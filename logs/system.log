@@ -32789,3 +32789,8 @@
 [2026-11-28 11:29:39 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 621 in / 474 out tokens
 [2026-11-28 11:29:57 PM] [JOBS_BOT] [SUCCESS] Published: Allied Health Professionals Council Jobs Announcement
 [2026-11-28 11:29:58 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1556 in / 729 out tokens
+[2026-11-28 11:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b63f63af84f06972434f8fe0861c
+[2026-11-28 11:29:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2026-11-28 11:29:59 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-28 11:30:13 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week: Thanksgiving Weekend 2026
+[2026-11-28 11:30:14 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1817 in / 542 out tokens
