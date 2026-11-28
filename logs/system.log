@@ -32804,3 +32804,6 @@
 [2026-11-28 11:30:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-11-28 11:30:51 PM] [HEALTH_BOT] [SUCCESS] Published: 5 Fruits to Eat Before Bed That May Help You Sleep Better
 [2026-11-28 11:30:53 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1530 in / 590 out tokens
+[2026-11-28 11:31:06 PM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (131 words, need 150)): Incident occurs between Beşiktaş and Hapoel fans at Batumi Airport - V
+[2026-11-28 11:31:23 PM] [HISTORY_BOT] [SUCCESS] Published: CENTCOM announces maritime security secured in Strait of Hormuz
+[2026-11-28 11:31:23 PM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 2472 in / 699 out tokens
