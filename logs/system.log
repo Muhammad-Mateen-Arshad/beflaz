@@ -32800,3 +32800,7 @@
 [2026-11-28 11:30:15 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): The Civil-Rights Law That Activists Say Prohibits Civil-Rights Program
 [2026-11-28 11:30:33 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Nepal Flood Child Support Program: Overview and Details
 [2026-11-28 11:30:34 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1716 in / 622 out tokens
+[2026-11-28 11:30:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-28 11:30:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-28 11:30:51 PM] [HEALTH_BOT] [SUCCESS] Published: 5 Fruits to Eat Before Bed That May Help You Sleep Better
+[2026-11-28 11:30:53 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1530 in / 590 out tokens
