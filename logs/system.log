@@ -33033,3 +33033,20 @@
 [2026-11-29 07:41:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fea379f4e2a8852a3d738c415f
 [2026-11-29 07:41:32 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 186/800 chars, resolved=True): The two-step exercise routine that could ward off Alzheimer's disease
 [2026-11-29 07:41:32 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-11-29 07:41:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fec362a4435bea6f7dbdce565f
+[2026-11-29 07:41:33 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Are we in the midst of a dinosaur bone investment boom? Don't bet on i
+[2026-11-29 07:41:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fec362a4435bea6f7dbdce565f
+[2026-11-29 07:41:33 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
+[2026-11-29 07:41:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fec362a4435bea6f7dbdce565f
+[2026-11-29 07:41:33 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): Nigersaurus: The Mesozoic Cow With Over 500 Teeth
+[2026-11-29 07:41:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fed716d46c780a5d62059b4670
+[2026-11-29 07:41:34 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-11-29 07:41:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fee4aad448b8a35961a4e0c37f
+[2026-11-29 07:41:34 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 54 remarkable archaeological discoveries from ancient civilizations
+[2026-11-29 07:41:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fee4aad448b8a35961a4e0c37f
+[2026-11-29 07:41:34 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-11-29 07:41:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fee4aad448b8a35961a4e0c37f
+[2026-11-29 07:41:34 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): Discovery of an Egyptian structure hidden for 2,600 years offers clues
+[2026-11-29 07:41:35 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 07:41:56 PM] [HISTORY_BOT] [SUCCESS] Published: The Mystery of 34 Degrees North: What Do Asuka and the World's Ancient Cities Have in Common?
+[2026-11-29 07:41:57 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1459 in / 516 out tokens
