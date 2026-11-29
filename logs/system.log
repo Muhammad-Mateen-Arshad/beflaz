@@ -32858,3 +32858,13 @@
 [2026-11-29 07:30:12 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-11-29 07:30:55 AM] [DRAMAS_BOT] [SUCCESS] Published: India asks Netflix not to air Pakistani show, local media report
 [2026-11-29 07:30:55 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 872 in / 473 out tokens
+[2026-11-29 07:30:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd4b0ac6242809dac5587754ae7e
+[2026-11-29 07:30:56 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): British Council GREAT Scholarships: 14 UK Universities Listed for Nige
+[2026-11-29 07:30:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd4b0ac6242809dac5587754ae7e
+[2026-11-29 07:30:56 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): The Civil-Rights Law That Activists Say Prohibits Civil-Rights Program
+[2026-11-29 07:30:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd4b0ac6242809dac5587754ae7e
+[2026-11-29 07:30:57 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): From ASCON to National School of Government: Towards a future-ready pu
+[2026-11-29 07:30:58 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 07:31:00 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-11-29 07:31:19 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Bangladesh MBBS and BDS Scholarships for Pakistanis
+[2026-11-29 07:31:20 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1008 in / 542 out tokens
