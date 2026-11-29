@@ -33085,3 +33085,19 @@
 [2026-11-29 10:21:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca579977149388bab98d897c0288
 [2026-11-29 10:21:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 186/800 chars, resolved=True): The two-step exercise routine that could ward off Alzheimer's disease
 [2026-11-29 10:21:46 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-11-29 10:21:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca57a45234effb4c791c99f822ec
+[2026-11-29 10:21:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Are we in the midst of a dinosaur bone investment boom? Don't bet on i
+[2026-11-29 10:21:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca57a45234effb4c791c99f822ec
+[2026-11-29 10:21:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
+[2026-11-29 10:21:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca57bdc8b4754937c9770ed22975
+[2026-11-29 10:21:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-11-29 10:21:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca57b6aca4395b5a4ee8dfa65934
+[2026-11-29 10:21:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 54 remarkable archaeological discoveries from ancient civilizations
+[2026-11-29 10:21:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca57b6aca4395b5a4ee8dfa65934
+[2026-11-29 10:21:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-11-29 10:21:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca57b6aca4395b5a4ee8dfa65934
+[2026-11-29 10:21:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): Discovery of an Egyptian structure hidden for 2,600 years offers clues
+[2026-11-29 10:21:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca57c562b440dbbcb39f735e8023
+[2026-11-29 10:21:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Ancient humans collected stones as souvenirs 500,000 years ago, Israel
+[2026-11-29 10:22:58 PM] [HISTORY_BOT] [SUCCESS] Published: They compiled 47 studies on 49 species of sick reptiles and amphibians. Then the amphibians broke the prediction.
+[2026-11-29 10:22:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1442 in / 450 out tokens
