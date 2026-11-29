@@ -32810,3 +32810,13 @@
 [2026-11-29 12:51:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-29 12:51:43 AM] [NEWS_BOT] [SUCCESS] Published: At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot
 [2026-11-29 12:51:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 584 in / 391 out tokens
+[2026-11-29 12:51:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b772152cc4135bbbc81eb6327a1e
+[2026-11-29 12:51:45 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pakistan-occupied Kashmir finds a mention in Delimitation Bill, Electi
+[2026-11-29 12:51:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b772152cc4135bbbc81eb6327a1e
+[2026-11-29 12:51:45 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Bill leaves job of delimiting PoK seats in J&K assembly to Election Co
+[2026-11-29 12:52:03 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Brahmins should reconnect with Cong: Ex-Uttarakhand CM Rawat
+[2026-11-29 12:52:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b7733b14d418587d6ce9f64f8535
+[2026-11-29 12:52:03 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-29 12:52:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 256/400 chars, resolved=True): Dar orders immediate wheat import, swift implementation of additional 
+[2026-11-29 12:52:23 AM] [JOBS_BOT] [SUCCESS] Published: Lahore Garrison Education System Teaching Jobs 2026
+[2026-11-29 12:52:24 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2788 in / 1083 out tokens
