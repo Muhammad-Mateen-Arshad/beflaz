@@ -32943,3 +32943,9 @@
 [2026-11-29 12:44:27 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): British Council GREAT Scholarships: 14 UK Universities Listed for Nige
 [2026-11-29 12:44:43 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Connecticut Special Education Support Program Details
 [2026-11-29 12:44:44 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1761 in / 498 out tokens
+[2026-11-29 12:44:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-29 12:44:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-29 12:44:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e3d318b4764af89c67d6ee27cb
+[2026-11-29 12:44:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 65/800 chars, resolved=True): The Best After-Dinner Drink for Healthy Aging, According to Dietitians
+[2026-11-29 12:47:05 PM] [HEALTH_BOT] [SUCCESS] Published: Peeing More Often In Winter? Here's Why Cold Weather Makes You Visit The Toilet Frequently
+[2026-11-29 12:47:07 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1476 in / 577 out tokens
