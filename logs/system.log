@@ -33101,3 +33101,6 @@
 [2026-11-29 10:21:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Ancient humans collected stones as souvenirs 500,000 years ago, Israel
 [2026-11-29 10:22:58 PM] [HISTORY_BOT] [SUCCESS] Published: They compiled 47 studies on 49 species of sick reptiles and amphibians. Then the amphibians broke the prediction.
 [2026-11-29 10:22:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1442 in / 450 out tokens
+[2026-11-29 11:29:30 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 11:29:46 PM] [NEWS_BOT] [SUCCESS] Published: PIA plans to place single largest aircraft order in Pakistan's history: CEO
+[2026-11-29 11:29:47 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1013 in / 494 out tokens
