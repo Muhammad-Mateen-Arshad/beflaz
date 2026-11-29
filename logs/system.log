@@ -32927,3 +32927,15 @@
 [2026-11-29 12:44:06 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1024 in / 611 out tokens
 [2026-11-29 12:44:23 PM] [JOBS_BOT] [SUCCESS] Published: Election Commission Delimitation Role Bill 2026 Updates
 [2026-11-29 12:44:25 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1567 in / 591 out tokens
+[2026-11-29 12:44:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e29c6e346268d0d2264b0f30eb
+[2026-11-29 12:44:25 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2026-11-29 12:44:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-29 12:44:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e2a3b404d54a33a56659e5f151
+[2026-11-29 12:44:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-29 12:44:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e2a3b404d54a33a56659e5f151
+[2026-11-29 12:44:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Fool Night anime adds three new voice actors ahead of its Netflix rele
+[2026-11-29 12:44:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e2a3b404d54a33a56659e5f151
+[2026-11-29 12:44:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 126/300 chars, resolved=True): Every Season of Beloved Marlon Wayans Sitcom Is Coming to Netflix
+[2026-11-29 12:44:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e2b37634abbab78520e25f46d4
+[2026-11-29 12:44:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
+[2026-11-29 12:44:27 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 6, 'thin': 6}
