@@ -33000,3 +33000,9 @@
 [2026-11-29 03:37:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c46cba9f34ceaae18c11574e58ce
 [2026-11-29 03:37:48 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 130/800 chars, resolved=True): Why do older adults sleep so much?
 [2026-11-29 03:37:48 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-11-29 03:37:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c46cc08254a328d4e6dac3e4a8f5
+[2026-11-29 03:37:49 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Are we in the midst of a dinosaur bone investment boom? Don't bet on i
+[2026-11-29 03:37:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c46cc08254a328d4e6dac3e4a8f5
+[2026-11-29 03:37:49 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
+[2026-11-29 03:38:07 PM] [HISTORY_BOT] [SUCCESS] Published: The Lost Universe: Ancient Giant Amphibians ③ Colossal Amphibians
+[2026-11-29 03:38:08 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1499 in / 590 out tokens
