@@ -32846,3 +32846,8 @@
 [2026-11-29 12:53:38 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1635 in / 540 out tokens
 [2026-11-29 07:29:41 AM] [NEWS_BOT] [SUCCESS] Published: Pakistani troops given send-off as they head to Saudi Arabia to bolster its defence: ISPR
 [2026-11-29 07:29:42 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1456 in / 514 out tokens
+[2026-11-29 07:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd46611b44613b8d6930bd0dba76
+[2026-11-29 07:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pakistan-occupied Kashmir finds a mention in Delimitation Bill, Electi
+[2026-11-29 07:29:44 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 07:30:05 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Economic Reforms and Job Creation Overview
+[2026-11-29 07:30:05 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1105 in / 442 out tokens
