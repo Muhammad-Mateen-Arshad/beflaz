@@ -33070,3 +33070,18 @@
 [2026-11-29 10:20:41 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 11}
 [2026-11-29 10:21:41 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Postgraduate Scholarships for Students in Bangladesh
 [2026-11-29 10:21:41 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1488 in / 567 out tokens
+[2026-11-29 10:21:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-29 10:21:44 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-29 10:21:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca5780f3c4fd686ded1232a39f61
+[2026-11-29 10:21:44 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Can Your Diet Slow Aging? Researchers Examine Popular Eating Patterns
+[2026-11-29 10:21:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca5780f3c4fd686ded1232a39f61
+[2026-11-29 10:21:44 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 41/800 chars, resolved=True): New Nutrition Guidelines for Older Adults Reveal the Key Nutrient for 
+[2026-11-29 10:21:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca5780f3c4fd686ded1232a39f61
+[2026-11-29 10:21:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Lemon Water For Liver Health: Does This Daily Drink Really Detox Your 
+[2026-11-29 10:21:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca579977149388bab98d897c0288
+[2026-11-29 10:21:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
+[2026-11-29 10:21:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca579977149388bab98d897c0288
+[2026-11-29 10:21:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Neighborhood Socioeconomic Status Links to Afternoon Physical Activity
+[2026-11-29 10:21:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca579977149388bab98d897c0288
+[2026-11-29 10:21:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 186/800 chars, resolved=True): The two-step exercise routine that could ward off Alzheimer's disease
+[2026-11-29 10:21:46 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
