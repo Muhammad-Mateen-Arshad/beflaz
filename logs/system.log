@@ -32881,3 +32881,16 @@
 [2026-11-29 07:32:46 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1227 in / 531 out tokens
 [2026-11-29 11:29:47 AM] [NEWS_BOT] [SUCCESS] Published: Multiple roads in Karachi's Saddar closed due to nationalist party's planned rally
 [2026-11-29 11:29:48 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1680 in / 480 out tokens
+[2026-11-29 11:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cac1ac84486bf01fa7859a48a6
+[2026-11-29 11:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pakistan-occupied Kashmir finds a mention in Delimitation Bill, Electi
+[2026-11-29 11:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cac1ac84486bf01fa7859a48a6
+[2026-11-29 11:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Keralam govt to launch project to make women into job providers: CM Sa
+[2026-11-29 11:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cad69984318a3379c92f582bbb
+[2026-11-29 11:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-29 11:29:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 256/400 chars, resolved=True): Dar orders immediate wheat import, swift implementation of additional 
+[2026-11-29 11:29:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cad69984318a3379c92f582bbb
+[2026-11-29 11:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-11-29 11:29:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cb060444a509de2da179f29301
+[2026-11-29 11:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan deploys troops in Saudi Arabia, army says
+[2026-11-29 11:30:10 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Army Deployment to Saudi Arabia Under Defence Pact
+[2026-11-29 11:30:10 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 846 in / 419 out tokens
