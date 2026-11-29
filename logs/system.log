@@ -32953,3 +32953,20 @@
 [2026-11-29 12:47:24 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1469 in / 566 out tokens
 [2026-11-29 03:29:50 PM] [NEWS_BOT] [SUCCESS] Published: Rana Sana urges consensus on new provinces referendum, says 'disputed' exercise will not benefit country
 [2026-11-29 03:29:50 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1156 in / 543 out tokens
+[2026-11-29 03:29:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c44ef56a94a1aab09d852c1a703a
+[2026-11-29 03:29:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): It Took Her Years to Land a Government Job in India. Then It Got Cance
+[2026-11-29 03:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c44ef372a4be4a3250f46d93a482
+[2026-11-29 03:29:52 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): National Bank of Pakistan Jobs 2026 NBP Apply Online for Relationship 
+[2026-11-29 03:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c44ef372a4be4a3250f46d93a482
+[2026-11-29 03:29:52 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): The Bank of Punjab BOP Jobs 2026 Apply Online for Officer Cash Counter
+[2026-11-29 03:29:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c44ef372a4be4a3250f46d93a482
+[2026-11-29 03:29:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-29 03:29:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c44f1abdb4b6faa06060898f20c9
+[2026-11-29 03:29:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Pakistan to send troops to Saudi Arabia to bolster defenses following 
+[2026-11-29 03:30:08 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Pakistan says it will send troops to Saudi Arabia to bolster defenses 
+[2026-11-29 03:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c44f1abdb4b6faa06060898f20c9
+[2026-11-29 03:30:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan deploys troops in Saudi Arabia, army says
+[2026-11-29 03:30:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c44f1abdb4b6faa06060898f20c9
+[2026-11-29 03:30:23 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan Will Send Troops to Saudi Arabia to Strengthen Defenses After
+[2026-11-29 03:30:23 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 964 in / 383 out tokens
+[2026-11-29 03:30:23 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 7, 'rejected': 1}
