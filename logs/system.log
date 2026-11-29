@@ -33056,3 +33056,15 @@
 [2026-11-29 10:19:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Keralam govt to launch project to make women into job providers: CM Sa
 [2026-11-29 10:20:37 PM] [JOBS_BOT] [SUCCESS] Published: KP Civil Administration Rules 2026 Officer Placement
 [2026-11-29 10:20:38 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1362 in / 595 out tokens
+[2026-11-29 10:20:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca536991349e3a7abeb0827ff118
+[2026-11-29 10:20:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2026-11-29 10:20:40 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-29 10:20:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca538437749849f69d8abbe6caa3
+[2026-11-29 10:20:40 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 157/300 chars, resolved=True): Everything Coming To Netflix In December 2026 — The Best New Movies An
+[2026-11-29 10:20:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca538437749849f69d8abbe6caa3
+[2026-11-29 10:20:41 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-29 10:20:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca538437749849f69d8abbe6caa3
+[2026-11-29 10:20:41 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Netflix and Paramount+ lead December 2026 streaming slate with seven n
+[2026-11-29 10:20:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca539391e462f82dac01509a9377
+[2026-11-29 10:20:41 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
+[2026-11-29 10:20:41 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 11}
