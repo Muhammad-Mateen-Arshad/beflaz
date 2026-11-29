@@ -33109,3 +33109,16 @@
 [2026-11-29 11:29:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-29 11:30:05 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Digital Skills Demand: World Bank Report Overview
 [2026-11-29 11:30:06 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1307 in / 462 out tokens
+[2026-11-29 11:30:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb57f6e334e419b730455f51ddf6
+[2026-11-29 11:30:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2026-11-29 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb57f22d248318671d520ebab3e3
+[2026-11-29 11:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 157/300 chars, resolved=True): Everything Coming To Netflix In December 2026 — The Best New Movies An
+[2026-11-29 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb57f22d248318671d520ebab3e3
+[2026-11-29 11:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-29 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb57f22d248318671d520ebab3e3
+[2026-11-29 11:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Netflix and Paramount+ lead December 2026 streaming slate with seven n
+[2026-11-29 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb57f22d248318671d520ebab3e3
+[2026-11-29 11:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Chris Pratt & Anya Taylor-Joy’s $1 Billion Hit and More Netflix Releas
+[2026-11-29 11:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb58050fc41debdff4fe59c0dff4
+[2026-11-29 11:30:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
+[2026-11-29 11:30:09 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 6, 'thin': 6}
