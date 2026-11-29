@@ -32970,3 +32970,10 @@
 [2026-11-29 03:30:23 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan Will Send Troops to Saudi Arabia to Strengthen Defenses After
 [2026-11-29 03:30:23 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 964 in / 383 out tokens
 [2026-11-29 03:30:23 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 7, 'rejected': 1}
+[2026-11-29 03:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c4510dc29403b8e1bfbfc4e9f6b0
+[2026-11-29 03:30:24 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2026-11-29 03:30:25 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-29 03:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c451124024161a062048e4b8864f
+[2026-11-29 03:30:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-29 03:37:19 PM] [DRAMAS_BOT] [SUCCESS] Published: 6 Upcoming Netflix Series, Ranked by Anticipation
+[2026-11-29 03:37:21 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1578 in / 519 out tokens
