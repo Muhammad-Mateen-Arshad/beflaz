@@ -33104,3 +33104,8 @@
 [2026-11-29 11:29:30 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-29 11:29:46 PM] [NEWS_BOT] [SUCCESS] Published: PIA plans to place single largest aircraft order in Pakistan's history: CEO
 [2026-11-29 11:29:47 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1013 in / 494 out tokens
+[2026-11-29 11:29:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb56bf1a1442ebd4c7cbdbdab228
+[2026-11-29 11:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Keralam govt to launch project to make women into job providers: CM Sa
+[2026-11-29 11:29:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 11:30:05 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Digital Skills Demand: World Bank Report Overview
+[2026-11-29 11:30:06 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1307 in / 462 out tokens
