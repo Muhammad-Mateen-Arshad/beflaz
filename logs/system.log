@@ -32920,3 +32920,5 @@
 [2026-11-29 11:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0d05d04145f091890859bfc9701
 [2026-11-29 11:31:19 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Neighborhood Socioeconomic Status Links to Afternoon Physical Activity
 [2026-11-29 11:31:19 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-11-29 11:31:40 AM] [HISTORY_BOT] [SUCCESS] Published: How Are Fossils Made? The Story of How Bone Turns to Stone
+[2026-11-29 11:31:42 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1539 in / 544 out tokens
