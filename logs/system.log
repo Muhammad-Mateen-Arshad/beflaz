@@ -32826,3 +32826,11 @@
 [2026-11-29 12:52:26 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-29 12:52:42 AM] [DRAMAS_BOT] [SUCCESS] Published: Everything Coming to Netflix in December 2026
 [2026-11-29 12:52:43 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1582 in / 711 out tokens
+[2026-11-29 12:52:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b775b93804397a71b5cf7a582ae5
+[2026-11-29 12:52:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): British Council GREAT Scholarships: 14 UK Universities Listed for Nige
+[2026-11-29 12:52:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b775b93804397a71b5cf7a582ae5
+[2026-11-29 12:52:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): The Civil-Rights Law That Activists Say Prohibits Civil-Rights Program
+[2026-11-29 12:52:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b775b93804397a71b5cf7a582ae5
+[2026-11-29 12:52:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): He’s telling the story of his people, the history of California’s Nati
+[2026-11-29 12:52:58 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Jos Academic Programs and Initiatives
+[2026-11-29 12:52:58 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1727 in / 372 out tokens
