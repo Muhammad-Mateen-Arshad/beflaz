@@ -33124,3 +33124,11 @@
 [2026-11-29 11:30:09 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 6, 'thin': 6}
 [2026-11-29 11:30:25 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Unyime Idem Postgraduate UK Scholarships Overview
 [2026-11-29 11:30:26 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1092 in / 461 out tokens
+[2026-11-29 11:30:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-29 11:30:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-29 11:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb593ce5f4483b36936b78c81fd8
+[2026-11-29 11:30:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 41/800 chars, resolved=True): New Nutrition Guidelines for Older Adults Reveal the Key Nutrient for 
+[2026-11-29 11:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb594061a4f308b1746ac10f0e61
+[2026-11-29 11:30:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
+[2026-11-29 11:30:43 PM] [HEALTH_BOT] [SUCCESS] Published: Five exercises may help older adults build hip strength
+[2026-11-29 11:30:44 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 608 in / 453 out tokens
