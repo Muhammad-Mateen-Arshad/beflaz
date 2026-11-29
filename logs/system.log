@@ -33015,3 +33015,8 @@
 [2026-11-29 07:35:59 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-29 07:39:21 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Economic Priorities and Job Growth 2026
 [2026-11-29 07:39:23 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1218 in / 412 out tokens
+[2026-11-29 07:39:25 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-29 07:39:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7f6d588d4a0f98ae164d5984fc3
+[2026-11-29 07:39:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-29 07:41:02 PM] [DRAMAS_BOT] [SUCCESS] Published: 5 Things You Might’ve Missed on Netflix in November 2026
+[2026-11-29 07:41:05 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1759 in / 597 out tokens
