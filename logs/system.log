@@ -33006,3 +33006,9 @@
 [2026-11-29 03:37:49 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
 [2026-11-29 03:38:07 PM] [HISTORY_BOT] [SUCCESS] Published: The Lost Universe: Ancient Giant Amphibians ③ Colossal Amphibians
 [2026-11-29 03:38:08 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1499 in / 590 out tokens
+[2026-11-29 07:29:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-11-29 07:29:55 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-11-29 07:30:16 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-11-29 07:34:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-11-29 07:35:55 PM] [NEWS_BOT] [SUCCESS] Published: 11 coal miners killed by armed men in Balochistan's Kohlu: police
+[2026-11-29 07:35:57 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1182 in / 512 out tokens
