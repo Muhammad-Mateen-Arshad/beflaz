@@ -33132,3 +33132,20 @@
 [2026-11-29 11:30:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
 [2026-11-29 11:30:43 PM] [HEALTH_BOT] [SUCCESS] Published: Five exercises may help older adults build hip strength
 [2026-11-29 11:30:44 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 608 in / 453 out tokens
+[2026-11-29 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a4c242436b8d996996336912b
+[2026-11-29 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
+[2026-11-29 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a4c242436b8d996996336912b
+[2026-11-29 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Are we in the midst of a dinosaur bone investment boom? Don't bet on i
+[2026-11-29 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a51d8c4cdd8e91807bbdd8cc0
+[2026-11-29 11:30:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-11-29 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a649fe486eafcfedcc210181b
+[2026-11-29 11:30:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 54 remarkable archaeological discoveries from ancient civilizations
+[2026-11-29 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a649fe486eafcfedcc210181b
+[2026-11-29 11:30:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-11-29 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a649fe486eafcfedcc210181b
+[2026-11-29 11:30:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): Discovery of an Egyptian structure hidden for 2,600 years offers clues
+[2026-11-29 11:30:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a6922a459fbde7658fddba00e
+[2026-11-29 11:30:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Ancient humans collected stones as souvenirs 500,000 years ago, Israel
+[2026-11-29 11:30:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a6922a459fbde7658fddba00e
+[2026-11-29 11:30:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 85/400 chars, resolved=True): New test on almost 3,000-year-old hair hints at key drug use by ancien
+[2026-11-29 11:30:47 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 12}
