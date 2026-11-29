@@ -32977,3 +32977,11 @@
 [2026-11-29 03:30:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
 [2026-11-29 03:37:19 PM] [DRAMAS_BOT] [SUCCESS] Published: 6 Upcoming Netflix Series, Ranked by Anticipation
 [2026-11-29 03:37:21 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1578 in / 519 out tokens
+[2026-11-29 03:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c46b1b9db47329fd46e63cd8941a
+[2026-11-29 03:37:22 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): British Council GREAT Scholarships: 14 UK Universities Listed for Nige
+[2026-11-29 03:37:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c46b1b9db47329fd46e63cd8941a
+[2026-11-29 03:37:23 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Dollar Tree Is Giving Out $40 Million - Here's Who Could Benefit
+[2026-11-29 03:37:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c46b1b9db47329fd46e63cd8941a
+[2026-11-29 03:37:23 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): What to do with leftover money in a 529 college savings account
+[2026-11-29 03:37:43 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Turkish University Fair 2026 for Pakistani Students
+[2026-11-29 03:37:44 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 805 in / 558 out tokens
