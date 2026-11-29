@@ -32939,3 +32939,7 @@
 [2026-11-29 12:44:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e2b37634abbab78520e25f46d4
 [2026-11-29 12:44:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
 [2026-11-29 12:44:27 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 6, 'thin': 6}
+[2026-11-29 12:44:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c1e2ba1a54cb1877248e2cb5e23c
+[2026-11-29 12:44:27 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): British Council GREAT Scholarships: 14 UK Universities Listed for Nige
+[2026-11-29 12:44:43 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Connecticut Special Education Support Program Details
+[2026-11-29 12:44:44 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1761 in / 498 out tokens
