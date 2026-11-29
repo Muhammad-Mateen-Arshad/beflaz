@@ -33052,3 +33052,7 @@
 [2026-11-29 07:41:57 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1459 in / 516 out tokens
 [2026-11-29 10:19:51 PM] [NEWS_BOT] [SUCCESS] Published: China's Shenzhou-23 spacecraft carrying Pakistani astronaut Zeeshan Ali begins journey back to Earth
 [2026-11-29 10:19:52 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1654 in / 555 out tokens
+[2026-11-29 10:19:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca5096b7b4c63bba23491d42b172
+[2026-11-29 10:19:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Keralam govt to launch project to make women into job providers: CM Sa
+[2026-11-29 10:20:37 PM] [JOBS_BOT] [SUCCESS] Published: KP Civil Administration Rules 2026 Officer Placement
+[2026-11-29 10:20:38 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1362 in / 595 out tokens
