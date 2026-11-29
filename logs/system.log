@@ -32834,3 +32834,10 @@
 [2026-11-29 12:52:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): He’s telling the story of his people, the history of California’s Nati
 [2026-11-29 12:52:58 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Jos Academic Programs and Initiatives
 [2026-11-29 12:52:58 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1727 in / 372 out tokens
+[2026-11-29 12:53:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-29 12:53:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-29 12:53:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b776cd0ce4d548d6665abcdc87b0
+[2026-11-29 12:53:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 65/800 chars, resolved=True): The Best After-Dinner Drink for Healthy Aging, According to Dietitians
+[2026-11-29 12:53:02 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 12:53:18 AM] [HEALTH_BOT] [SUCCESS] Published: Wearable tech can help caregivers track older adults' health. Here's what experts recommend
+[2026-11-29 12:53:19 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1633 in / 500 out tokens
