@@ -33012,3 +33012,6 @@
 [2026-11-29 07:34:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-11-29 07:35:55 PM] [NEWS_BOT] [SUCCESS] Published: 11 coal miners killed by armed men in Balochistan's Kohlu: police
 [2026-11-29 07:35:57 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1182 in / 512 out tokens
+[2026-11-29 07:35:59 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 07:39:21 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Economic Priorities and Job Growth 2026
+[2026-11-29 07:39:23 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1218 in / 412 out tokens
