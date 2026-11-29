@@ -33068,3 +33068,5 @@
 [2026-11-29 10:20:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ca539391e462f82dac01509a9377
 [2026-11-29 10:20:41 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
 [2026-11-29 10:20:41 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 11}
+[2026-11-29 10:21:41 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Postgraduate Scholarships for Students in Bangladesh
+[2026-11-29 10:21:41 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1488 in / 567 out tokens
