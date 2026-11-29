@@ -33022,3 +33022,14 @@
 [2026-11-29 07:41:05 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1759 in / 597 out tokens
 [2026-11-29 07:41:26 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Cranfield University MSc by Research Scholarships UK
 [2026-11-29 07:41:28 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1498 in / 536 out tokens
+[2026-11-29 07:41:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-29 07:41:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-29 07:41:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fea268e458692df2896e3b2659
+[2026-11-29 07:41:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 65/800 chars, resolved=True): The Best After-Dinner Drink for Healthy Aging, According to Dietitians
+[2026-11-29 07:41:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fea379f4e2a8852a3d738c415f
+[2026-11-29 07:41:31 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
+[2026-11-29 07:41:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fea379f4e2a8852a3d738c415f
+[2026-11-29 07:41:32 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Neighborhood Socioeconomic Status Links to Afternoon Physical Activity
+[2026-11-29 07:41:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c7fea379f4e2a8852a3d738c415f
+[2026-11-29 07:41:32 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 186/800 chars, resolved=True): The two-step exercise routine that could ward off Alzheimer's disease
+[2026-11-29 07:41:32 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
