@@ -32807,3 +32807,6 @@
 [2026-11-28 11:31:06 PM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (131 words, need 150)): Incident occurs between Beşiktaş and Hapoel fans at Batumi Airport - V
 [2026-11-28 11:31:23 PM] [HISTORY_BOT] [SUCCESS] Published: CENTCOM announces maritime security secured in Strait of Hormuz
 [2026-11-28 11:31:23 PM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 2472 in / 699 out tokens
+[2026-11-29 12:51:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-29 12:51:43 AM] [NEWS_BOT] [SUCCESS] Published: At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot
+[2026-11-29 12:51:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 584 in / 391 out tokens
