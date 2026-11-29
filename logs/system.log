@@ -32922,3 +32922,6 @@
 [2026-11-29 11:31:19 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
 [2026-11-29 11:31:40 AM] [HISTORY_BOT] [SUCCESS] Published: How Are Fossils Made? The Story of How Bone Turns to Stone
 [2026-11-29 11:31:42 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1539 in / 544 out tokens
+[2026-11-29 12:43:44 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-11-29 12:44:06 PM] [NEWS_BOT] [SUCCESS] Published: Israeli leadership rivals hold talks to break election deadlock
+[2026-11-29 12:44:06 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1024 in / 611 out tokens
