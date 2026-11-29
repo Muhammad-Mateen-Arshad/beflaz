@@ -32894,3 +32894,14 @@
 [2026-11-29 11:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan deploys troops in Saudi Arabia, army says
 [2026-11-29 11:30:10 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Army Deployment to Saudi Arabia Under Defence Pact
 [2026-11-29 11:30:10 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 846 in / 419 out tokens
+[2026-11-29 11:30:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cc31bda4a1b9e42e909466d8b5
+[2026-11-29 11:30:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2026-11-29 11:30:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-29 11:30:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cc4e1f241bdb7e725194b1085c
+[2026-11-29 11:30:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-29 11:30:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cc4e1f241bdb7e725194b1085c
+[2026-11-29 11:30:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Fool Night anime adds three new voice actors ahead of its Netflix rele
+[2026-11-29 11:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c0cc4e1f241bdb7e725194b1085c
+[2026-11-29 11:30:13 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 126/300 chars, resolved=True): Every Season of Beloved Marlon Wayans Sitcom Is Coming to Netflix
+[2026-11-29 11:30:29 AM] [DRAMAS_BOT] [SUCCESS] Published: ‘The Hunting Wives’ Season 3: Everything We Know About the Cast, Release Date & What’s Next After That Finale
+[2026-11-29 11:30:29 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1019 in / 440 out tokens
