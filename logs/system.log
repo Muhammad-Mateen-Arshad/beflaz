@@ -33349,3 +33349,14 @@
 [2026-11-30 03:53:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-11-30 03:55:10 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: OGDCL National Talent Hunt Program 2027 Scholarships
 [2026-11-30 03:55:10 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1709 in / 597 out tokens
+[2026-11-30 03:55:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-30 03:55:17 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-30 03:57:39 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-11-30 03:57:44 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 03:57:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-11-30 03:58:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-11-30 03:58:23 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-11-30 03:59:23 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-11-30 04:07:04 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-11-30 04:12:42 PM] [HEALTH_BOT] [SUCCESS] Published: Sitting All Day? Study Finds Doing 5-Minute Walks Throughout The Day Is Better Than One Long Walk
+[2026-11-30 04:12:43 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1367 in / 495 out tokens
