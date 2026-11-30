@@ -33371,3 +33371,14 @@
 [2026-11-30 07:31:13 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-30 07:31:29 PM] [JOBS_BOT] [SUCCESS] Published: China Outbound Investment Rules and EU Strategy 2026
 [2026-11-30 07:31:30 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1599 in / 559 out tokens
+[2026-11-30 07:31:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dcf125e984816a56e1b4c010add1
+[2026-11-30 07:31:31 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-11-30 07:31:32 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-30 07:31:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dcf14b75148f2947fec2a5e580d3
+[2026-11-30 07:31:32 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 157/300 chars, resolved=True): Everything Coming To Netflix In December 2026 — The Best New Movies An
+[2026-11-30 07:31:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dcf14b75148f2947fec2a5e580d3
+[2026-11-30 07:31:32 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 113/300 chars, resolved=True): Netflix December 2026 new releases: Full list of everything coming thi
+[2026-11-30 07:31:33 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 07:33:09 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-11-30 07:34:31 PM] [DRAMAS_BOT] [SUCCESS] Published: Under Pressure, Netflix Drops Pak Series From India Release
+[2026-11-30 07:34:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 739 in / 481 out tokens
