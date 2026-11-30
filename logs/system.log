@@ -33245,3 +33245,20 @@
 [2026-11-30 07:29:33 AM] [NEWS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): Spain's far right eyeing role in power for first time in 51 years
 [2026-11-30 07:30:04 AM] [NEWS_BOT] [SUCCESS] Published: Spain's conservatives celebrate win, but can they reach deal to govern with Vox?
 [2026-11-30 07:30:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1641 in / 479 out tokens
+[2026-11-30 07:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d25fdd3ff4a6a872cbce11b301ab
+[2026-11-30 07:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Keralam govt to launch project to make women into job providers: CM Sa
+[2026-11-30 07:30:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 07:30:23 AM] [JOBS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 100000, 200000): BSP’s Akash Anand targets BJP, SP and Congress over jobs, education, w
+[2026-11-30 07:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d25fdd3ff4a6a872cbce11b301ab
+[2026-11-30 07:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-30 07:30:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d260f8c984559865cb8fe6e14b02
+[2026-11-30 07:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-30 07:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 239/400 chars, resolved=True): Pakistan's first astronaut begins journey home from China's Space Stat
+[2026-11-30 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d260f8c984559865cb8fe6e14b02
+[2026-11-30 07:30:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-11-30 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d2612a9dd41598b6c23c5000b551
+[2026-11-30 07:30:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan Deploys Troops to Saudi Arabia as Houthi Attacks Mount
+[2026-11-30 07:30:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d2612a9dd41598b6c23c5000b551
+[2026-11-30 07:30:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan deploys troops in Saudi Arabia, army says
+[2026-11-30 07:30:27 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1693 in / 572 out tokens
+[2026-11-30 07:30:27 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 7, 'rejected': 1}
