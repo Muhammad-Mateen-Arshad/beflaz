@@ -33479,3 +33479,12 @@
 [2026-11-30 11:30:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 113/300 chars, resolved=True): Netflix December 2026 new releases: Full list of everything coming thi
 [2026-11-30 11:30:23 PM] [DRAMAS_BOT] [SUCCESS] Published: Everything to Know About Trinity: Netflix’s New Political Thriller Series Releasing on December 01
 [2026-11-30 11:30:24 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1471 in / 522 out tokens
+[2026-11-30 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e071005ff4f1ebe7129441aff639
+[2026-11-30 11:30:25 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pakistan offers 500 fully funded scholarships to Bangladeshi students
+[2026-11-30 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e071140ee4c84ade908ec7278da3
+[2026-11-30 11:30:25 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pakistan offers 500 fully funded scholarships to Bangladeshi students
+[2026-11-30 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e071140ee4c84ade908ec7278da3
+[2026-11-30 11:30:25 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): CPEC’s Matiari-Lahore HVDC project completes five years of operations
+[2026-11-30 11:30:26 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 11:30:49 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: One League MBA Scholarships 2026: Application Guide
+[2026-11-30 11:30:49 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1080 in / 598 out tokens
