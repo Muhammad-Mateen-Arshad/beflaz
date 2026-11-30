@@ -33262,3 +33262,13 @@
 [2026-11-30 07:30:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan deploys troops in Saudi Arabia, army says
 [2026-11-30 07:30:27 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1693 in / 572 out tokens
 [2026-11-30 07:30:27 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 7, 'rejected': 1}
+[2026-11-30 07:30:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d26134d704a90bf87fcd266bfad2
+[2026-11-30 07:30:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-11-30 07:30:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-30 07:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d26141c934818bfcf9a5630a0c88
+[2026-11-30 07:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-30 07:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d26141c934818bfcf9a5630a0c88
+[2026-11-30 07:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Netflix and Paramount+ lead December 2026 streaming slate with seven n
+[2026-11-30 07:30:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 07:30:45 AM] [DRAMAS_BOT] [SUCCESS] Published: December 2026: 3 Best New Netflix Releases For Older Viewers
+[2026-11-30 07:30:46 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1785 in / 603 out tokens
