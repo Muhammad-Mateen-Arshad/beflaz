@@ -33446,3 +33446,14 @@
 [2026-11-30 08:42:49 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-11-30 08:51:37 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Rev Dr Martin Luther King Jr Legacy Youth Awards 2026
 [2026-11-30 08:51:38 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 808 in / 560 out tokens
+[2026-11-30 08:51:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-11-30 08:51:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-11-30 08:51:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0de1dcb8844abb8912e391e7c846e
+[2026-11-30 08:51:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 151/800 chars, resolved=True): Does junk food affect kids’ mental health and grades?
+[2026-11-30 08:51:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0de1ddc1824d0f80baefeba8c4186
+[2026-11-30 08:51:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
+[2026-11-30 08:51:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0de1ddc1824d0f80baefeba8c4186
+[2026-11-30 08:51:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 112/800 chars, resolved=True): Former bodybuilder Kevin McIsaac emphasizes health over muscles for lo
+[2026-11-30 08:51:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0de1ddc1824d0f80baefeba8c4186
+[2026-11-30 08:51:42 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Neighborhood Socioeconomic Status Links to Afternoon Physical Activity
+[2026-11-30 08:51:42 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
