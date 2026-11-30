@@ -33346,3 +33346,6 @@
 [2026-11-30 03:44:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-11-30 03:49:12 PM] [DRAMAS_BOT] [SUCCESS] Published: Horror, Thriller & True Crime on Netflix in December 2026
 [2026-11-30 03:49:13 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1544 in / 591 out tokens
+[2026-11-30 03:53:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-11-30 03:55:10 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: OGDCL National Talent Hunt Program 2027 Scholarships
+[2026-11-30 03:55:10 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1709 in / 597 out tokens
