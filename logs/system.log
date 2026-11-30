@@ -33329,3 +33329,8 @@
 [2026-11-30 03:29:36 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-11-30 03:30:27 PM] [NEWS_BOT] [SUCCESS] Published: 'Dangerous game': Bilawal warns federal ministers on consequences of talking about 'divisions'
 [2026-11-30 03:30:27 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1511 in / 464 out tokens
+[2026-11-30 03:31:53 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-11-30 03:32:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-11-30 03:32:12 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-11-30 03:33:54 PM] [JOBS_BOT] [SUCCESS] Published: UK Actors Union Demands Legal Protections Against AI
+[2026-11-30 03:33:55 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 923 in / 458 out tokens
