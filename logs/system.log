@@ -33334,3 +33334,15 @@
 [2026-11-30 03:32:12 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-11-30 03:33:54 PM] [JOBS_BOT] [SUCCESS] Published: UK Actors Union Demands Legal Protections Against AI
 [2026-11-30 03:33:55 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 923 in / 458 out tokens
+[2026-11-30 03:33:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d97642b024ce8a73e74299bbcf0b
+[2026-11-30 03:33:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-11-30 03:33:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-30 03:35:53 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-11-30 03:39:19 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-11-30 03:41:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-11-30 03:41:44 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 03:41:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-11-30 03:43:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-11-30 03:44:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-11-30 03:49:12 PM] [DRAMAS_BOT] [SUCCESS] Published: Horror, Thriller & True Crime on Netflix in December 2026
+[2026-11-30 03:49:13 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1544 in / 591 out tokens
