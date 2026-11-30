@@ -33208,3 +33208,8 @@
 [2026-11-30 04:45:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cff7d9abe4564996244a6aced0ee
 [2026-11-30 04:45:49 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
 [2026-11-30 04:45:49 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 7, 'thin': 7}
+[2026-11-30 04:46:03 AM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 140000, 180000, 40000, 40460, 65000): University of Debrecen Stipendium Hungaricum Scholarships For Internat
+[2026-11-30 04:46:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cff7ef2e04230a97827b269f5f75
+[2026-11-30 04:46:04 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): As Hasina Eyes A Return, How Does Pakistan View Bangladesh’s Political
+[2026-11-30 04:46:19 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Overview of Education in Pakistan and Scholarship Details
+[2026-11-30 04:46:20 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 3103 in / 1258 out tokens
