@@ -33164,3 +33164,6 @@
 [2026-11-30 03:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cedc9430347ee81afd465f3e7831
 [2026-11-30 03:30:17 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
 [2026-11-30 03:30:17 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 5, 'thin': 5}
+[2026-11-30 03:30:21 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 03:30:39 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: National Means-cum-Merit Scholarship Scheme Guide
+[2026-11-30 03:30:40 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1208 in / 481 out tokens
