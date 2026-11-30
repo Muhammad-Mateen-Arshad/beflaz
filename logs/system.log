@@ -33149,3 +33149,5 @@
 [2026-11-29 11:30:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cb5a6922a459fbde7658fddba00e
 [2026-11-29 11:30:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 85/400 chars, resolved=True): New test on almost 3,000-year-old hair hints at key drug use by ancien
 [2026-11-29 11:30:47 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 12}
+[2026-11-30 03:29:48 AM] [NEWS_BOT] [SUCCESS] Published: Zeeshan comes back after conquering ‘final frontier’
+[2026-11-30 03:29:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1532 in / 535 out tokens
