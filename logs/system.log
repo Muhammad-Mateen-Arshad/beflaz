@@ -33188,3 +33188,9 @@
 [2026-11-30 04:45:11 AM] [NEWS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): Watch: Spain's far right celebrates as it eyes role in power for first
 [2026-11-30 04:45:24 AM] [NEWS_BOT] [SUCCESS] Published: North Korean barbecue boom points to cash influx from war and cyber-crime
 [2026-11-30 04:45:24 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1630 in / 503 out tokens
+[2026-11-30 04:45:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cff65172a4bc694f7481a9a0fc24
+[2026-11-30 04:45:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Keralam govt to launch project to make women into job providers: CM Sa
+[2026-11-30 04:45:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cff65172a4bc694f7481a9a0fc24
+[2026-11-30 04:45:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-30 04:45:46 AM] [JOBS_BOT] [SUCCESS] Published: HEC Degree Attestation Process 2027: Complete Guide
+[2026-11-30 04:45:47 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1879 in / 532 out tokens
