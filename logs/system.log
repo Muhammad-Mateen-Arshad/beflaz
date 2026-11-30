@@ -33313,3 +33313,5 @@
 [2026-11-30 11:35:41 AM] [DRAMAS_BOT] [SUCCESS] Published: OTT releases of the week: 9 new movies and TV shows on Netflix, Prime Video, JioHotstar and more
 [2026-11-30 11:35:48 AM] [DRAMAS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
 [2026-11-30 11:35:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 722 in / 293 out tokens
+[2026-11-30 11:40:56 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: France Excellence Eiffel Scholarship 2027 Guide
+[2026-11-30 11:40:57 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1544 in / 588 out tokens
