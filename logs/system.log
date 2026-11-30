@@ -33151,3 +33151,6 @@
 [2026-11-29 11:30:47 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 12}
 [2026-11-30 03:29:48 AM] [NEWS_BOT] [SUCCESS] Published: Zeeshan comes back after conquering ‘final frontier’
 [2026-11-30 03:29:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1532 in / 535 out tokens
+[2026-11-30 03:29:51 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 03:30:13 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Freelancer Earnings and IT Training Sector Updates
+[2026-11-30 03:30:13 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1356 in / 587 out tokens
