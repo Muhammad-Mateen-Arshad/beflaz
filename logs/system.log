@@ -33289,3 +33289,10 @@
 [2026-11-30 07:31:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d263870e645eb921546a48461687
 [2026-11-30 07:31:05 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 186/800 chars, resolved=True): The two-step exercise routine that could ward off Alzheimer's disease
 [2026-11-30 07:31:05 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-11-30 07:31:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d26398e4746a1b83499fa157577b
+[2026-11-30 07:31:06 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Are we in the midst of a dinosaur bone investment boom? Don't bet on i
+[2026-11-30 07:31:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d26398e4746a1b83499fa157577b
+[2026-11-30 07:31:06 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
+[2026-11-30 07:31:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 07:31:21 AM] [HISTORY_BOT] [SUCCESS] Published: ️ WATCH: An important T. Rex skeleton is on display at the Telus Spark Science Centre
+[2026-11-30 07:31:21 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 560 in / 319 out tokens
