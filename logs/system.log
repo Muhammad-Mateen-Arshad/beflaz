@@ -33402,3 +33402,10 @@
 [2026-11-30 07:42:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-11-30 07:42:52 PM] [HEALTH_BOT] [SUCCESS] Published: Most Americans mistake two major dementia warning signs for normal parts of aging
 [2026-11-30 07:42:53 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1080 in / 600 out tokens
+[2026-11-30 07:42:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dd1be706541229fbb628b36625e2
+[2026-11-30 07:42:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Scientists found 2 dozen dinosaur footprints on a South African beach 
+[2026-11-30 07:42:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dd1be706541229fbb628b36625e2
+[2026-11-30 07:42:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Fossil skull from India identified as new species of ancient side-neck
+[2026-11-30 07:42:55 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 07:43:33 PM] [HISTORY_BOT] [SUCCESS] Published: A 15-cm pink-and-white agate kept in a museum's mineral collection for 175 years turned out to be a dinosaur egg discovered in India
+[2026-11-30 07:43:34 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 789 in / 313 out tokens
