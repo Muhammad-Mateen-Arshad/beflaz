@@ -33422,3 +33422,17 @@
 [2026-11-30 08:36:43 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-30 08:38:51 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Military Troops Deployment to Saudi Arabia
 [2026-11-30 08:38:52 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1164 in / 418 out tokens
+[2026-11-30 08:38:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ddedcc373487fbcabf4264b9f081
+[2026-11-30 08:38:53 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-11-30 08:38:54 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-30 08:38:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ddede1c5b4afe9630bc369ed6a06
+[2026-11-30 08:38:55 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Apple TV and more
+[2026-11-30 08:38:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ddede1c5b4afe9630bc369ed6a06
+[2026-11-30 08:38:55 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 157/300 chars, resolved=True): Everything Coming To Netflix In December 2026 — The Best New Movies An
+[2026-11-30 08:38:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ddede1c5b4afe9630bc369ed6a06
+[2026-11-30 08:38:55 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 113/300 chars, resolved=True): Netflix December 2026 new releases: Full list of everything coming thi
+[2026-11-30 08:38:56 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 08:38:58 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-11-30 08:39:09 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-11-30 08:42:43 PM] [DRAMAS_BOT] [SUCCESS] Published: What’s Coming to Netflix This Week: November 30 to December 6, 2026
+[2026-11-30 08:42:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1790 in / 557 out tokens
