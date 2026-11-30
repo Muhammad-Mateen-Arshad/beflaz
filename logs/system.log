@@ -33360,3 +33360,8 @@
 [2026-11-30 04:07:04 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-11-30 04:12:42 PM] [HEALTH_BOT] [SUCCESS] Published: Sitting All Day? Study Finds Doing 5-Minute Walks Throughout The Day Is Better Than One Long Walk
 [2026-11-30 04:12:43 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1367 in / 495 out tokens
+[2026-11-30 04:12:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0da07ccbcf4c50a0e4ffd33e986a3
+[2026-11-30 04:12:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Scientists found 2 dozen dinosaur footprints on a South African beach 
+[2026-11-30 04:12:45 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 04:13:22 PM] [HISTORY_BOT] [SUCCESS] Published: Feather found in dino droppings tells a groundbreaking tale, says Field Museum scientist
+[2026-11-30 04:13:23 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1420 in / 520 out tokens
