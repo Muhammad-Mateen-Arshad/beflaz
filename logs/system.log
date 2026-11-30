@@ -33303,3 +33303,13 @@
 [2026-11-30 11:33:20 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1091 in / 492 out tokens
 [2026-11-30 11:35:23 AM] [JOBS_BOT] [SUCCESS] Published: PIA Aircraft Expansion and Organizational Updates
 [2026-11-30 11:35:23 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1245 in / 400 out tokens
+[2026-11-30 11:35:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d5f7c9ec340c59e9a07e7cdb18e4
+[2026-11-30 11:35:24 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2026-11-30 11:35:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-30 11:35:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d5f7daa1e443b9cdf23a0dec67e6
+[2026-11-30 11:35:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 157/300 chars, resolved=True): Everything Coming To Netflix In December 2026 — The Best New Movies An
+[2026-11-30 11:35:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d5f7daa1e443b9cdf23a0dec67e6
+[2026-11-30 11:35:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 146/300 chars, resolved=True): OTT releases this week [December 1-6]: What's new on Netflix, Prime Vi
+[2026-11-30 11:35:41 AM] [DRAMAS_BOT] [SUCCESS] Published: OTT releases of the week: 9 new movies and TV shows on Netflix, Prime Video, JioHotstar and more
+[2026-11-30 11:35:48 AM] [DRAMAS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
+[2026-11-30 11:35:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 722 in / 293 out tokens
