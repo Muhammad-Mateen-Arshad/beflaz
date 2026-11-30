@@ -33412,3 +33412,13 @@
 [2026-11-30 08:34:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-30 08:36:38 PM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz arrives in Russia on 4-day official visit, scheduled to meet Putin
 [2026-11-30 08:36:39 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1215 in / 567 out tokens
+[2026-11-30 08:36:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dde58439443f79a0e0f6dfafbfd6
+[2026-11-30 08:36:40 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-30 08:36:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dde58a4d74f8ab879dcaeba440d0
+[2026-11-30 08:36:40 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-11-30 08:36:41 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 272/400 chars, resolved=True): Pakistan’s first orbital astronaut returns to earth, eyes second space
+[2026-11-30 08:36:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dde58a4d74f8ab879dcaeba440d0
+[2026-11-30 08:36:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-11-30 08:36:43 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 08:38:51 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Military Troops Deployment to Saudi Arabia
+[2026-11-30 08:38:52 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1164 in / 418 out tokens
