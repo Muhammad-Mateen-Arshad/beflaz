@@ -33154,3 +33154,13 @@
 [2026-11-30 03:29:51 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-11-30 03:30:13 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Freelancer Earnings and IT Training Sector Updates
 [2026-11-30 03:30:13 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1356 in / 587 out tokens
+[2026-11-30 03:30:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-11-30 03:30:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cedc8cf41486cabf1fa35a65a725
+[2026-11-30 03:30:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 157/300 chars, resolved=True): Everything Coming To Netflix In December 2026 — The Best New Movies An
+[2026-11-30 03:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cedc8cf41486cabf1fa35a65a725
+[2026-11-30 03:30:17 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Netflix to not release Pakistani series Jo Bachay Hain Sang Samait Lo 
+[2026-11-30 03:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cedc8cf41486cabf1fa35a65a725
+[2026-11-30 03:30:17 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Netflix and Paramount+ lead December 2026 streaming slate with seven n
+[2026-11-30 03:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cedc9430347ee81afd465f3e7831
+[2026-11-30 03:30:17 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): Below Deck brings back divisive former star in shock season 13 twist
+[2026-11-30 03:30:17 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 5, 'thin': 5}
