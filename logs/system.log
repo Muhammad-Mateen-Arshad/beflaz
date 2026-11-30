@@ -33178,3 +33178,9 @@
 [2026-11-30 03:30:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cede2b942486b9523fb56af4b86b
 [2026-11-30 03:30:44 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 186/800 chars, resolved=True): The two-step exercise routine that could ward off Alzheimer's disease
 [2026-11-30 03:30:44 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-11-30 03:30:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cede4723747f68c65d09b184e323
+[2026-11-30 03:30:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Are we in the midst of a dinosaur bone investment boom? Don't bet on i
+[2026-11-30 03:30:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cede4723747f68c65d09b184e323
+[2026-11-30 03:30:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
+[2026-11-30 03:31:13 AM] [HISTORY_BOT] [SUCCESS] Published: Katsuura Town's "Big Hina Matsuri" at a Crossroads: Toward Sustainable Regional Management Through Agri-Tourism Integration
+[2026-11-30 03:31:14 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1710 in / 622 out tokens
