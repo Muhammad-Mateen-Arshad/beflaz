@@ -33382,3 +33382,13 @@
 [2026-11-30 07:33:09 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-11-30 07:34:31 PM] [DRAMAS_BOT] [SUCCESS] Published: Under Pressure, Netflix Drops Pak Series From India Release
 [2026-11-30 07:34:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 739 in / 481 out tokens
+[2026-11-30 07:34:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dcfc8e04c49b3a4aee434e8fa8ed
+[2026-11-30 07:34:32 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pakistan offers 500 fully funded scholarships to Bangladeshi students
+[2026-11-30 07:34:34 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-11-30 07:36:15 PM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (too short (133 words, need 150)): Ruto gives Parliament Christmas deadline to pass free tertiary educati
+[2026-11-30 07:36:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dd02f4f2b49c394ba4ed6debc70c
+[2026-11-30 07:36:16 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pakistan offers 500 fully funded scholarships to Bangladeshi students
+[2026-11-30 07:36:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0dd02f4f2b49c394ba4ed6debc70c
+[2026-11-30 07:36:16 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): CPEC’s Matiari-Lahore HVDC project completes five years of operations
+[2026-11-30 07:36:33 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: One League Online MBA Scholarship Program 2026
+[2026-11-30 07:36:35 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 1649 in / 874 out tokens
