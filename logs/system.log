@@ -33184,3 +33184,7 @@
 [2026-11-30 03:30:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Montana rancher found a dinosaur on her own land in 2019. Seven year
 [2026-11-30 03:31:13 AM] [HISTORY_BOT] [SUCCESS] Published: Katsuura Town's "Big Hina Matsuri" at a Crossroads: Toward Sustainable Regional Management Through Agri-Tourism Integration
 [2026-11-30 03:31:14 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1710 in / 622 out tokens
+[2026-11-30 04:45:11 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-11-30 04:45:11 AM] [NEWS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): Watch: Spain's far right celebrates as it eyes role in power for first
+[2026-11-30 04:45:24 AM] [NEWS_BOT] [SUCCESS] Published: North Korean barbecue boom points to cash influx from war and cyber-crime
+[2026-11-30 04:45:24 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1630 in / 503 out tokens
