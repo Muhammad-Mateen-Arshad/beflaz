@@ -33536,3 +33536,11 @@
 [2026-12-01 03:32:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3faf9a8e4b149c91f69607f19b7
 [2026-12-01 03:32:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 186/800 chars, resolved=True): The two-step exercise routine that could ward off Alzheimer's disease
 [2026-12-01 03:32:01 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-01 03:32:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3fb1d8b14a448513e1d9c693a4d
+[2026-12-01 03:32:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Scientists found 2 dozen dinosaur footprints on a South African beach 
+[2026-12-01 03:32:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3fb1d8b14a448513e1d9c693a4d
+[2026-12-01 03:32:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Fossil skull from India identified as new species of ancient side-neck
+[2026-12-01 03:32:02 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-01 03:32:05 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-01 03:32:47 AM] [HISTORY_BOT] [SUCCESS] Published: Scientists Discover 99-Million-Year-Old Snail With a Bizarre Hairdo
+[2026-12-01 03:32:49 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1219 in / 599 out tokens
