@@ -33640,3 +33640,17 @@
 [2026-12-01 11:33:03 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 650 in / 446 out tokens
 [2026-12-01 12:35:01 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan, Russia explore avenues to strengthen defence, military-to-military cooperation: ISPR
 [2026-12-01 12:35:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1501 in / 569 out tokens
+[2026-12-01 12:35:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ebef66f6047ec92ce08b024c258b
+[2026-12-01 12:35:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
+[2026-12-01 12:35:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ebef7a27d423a9d64fc34cb0c304
+[2026-12-01 12:35:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-01 12:35:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ebef7a27d423a9d64fc34cb0c304
+[2026-12-01 12:35:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-01 12:35:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): Bilawal warns federal ministers against ‘dangerous game’ of dividing p
+[2026-12-01 12:35:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-01 12:35:22 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-01 12:35:43 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-01 12:36:33 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Pakistan Troops Depart for Saudi Arabia Under Pact
+[2026-12-01 12:36:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 277/400 chars, resolved=True): Labor Rights Abuses in Pakistan’s Agricultural Economy
+[2026-12-01 12:37:21 PM] [JOBS_BOT] [SUCCESS] Published: KP Doctors Demand Restoration of Civil Servant Posts
+[2026-12-01 12:37:21 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 1906 in / 870 out tokens
