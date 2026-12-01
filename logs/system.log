@@ -33552,3 +33552,13 @@
 [2026-12-01 07:30:14 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Five minor boys gang-rape girl child in Faisalabad
 [2026-12-01 07:30:33 AM] [JOBS_BOT] [SUCCESS] Published: Union Bank of India Chief Risk Officer Recruitment 2026
 [2026-12-01 07:30:34 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2696 in / 1206 out tokens
+[2026-12-01 07:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e779a2b974696bdb0bba001bdaad
+[2026-12-01 07:30:35 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-01 07:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-01 07:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e779c883a4c3a98ecfa9030f6e36
+[2026-12-01 07:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 113/300 chars, resolved=True): Netflix December 2026 new releases: Full list of everything coming thi
+[2026-12-01 07:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e779c883a4c3a98ecfa9030f6e36
+[2026-12-01 07:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): How a Netflix show has triggered an India-Pakistan streaming war
+[2026-12-01 07:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e779c883a4c3a98ecfa9030f6e36
+[2026-12-01 07:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): New to Netflix in December 2026
+[2026-12-01 07:30:36 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 5, 'thin': 5}
