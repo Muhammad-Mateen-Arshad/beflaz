@@ -33562,3 +33562,7 @@
 [2026-12-01 07:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e779c883a4c3a98ecfa9030f6e36
 [2026-12-01 07:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): New to Netflix in December 2026
 [2026-12-01 07:30:36 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 5, 'thin': 5}
+[2026-12-01 07:30:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e779db38546e6b130b997162f763
+[2026-12-01 07:30:37 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pakistan offers 500 fully funded scholarships to Bangladeshi students
+[2026-12-01 07:30:57 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: weltwärts Volunteer Programme in Germany Guide
+[2026-12-01 07:30:58 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1495 in / 561 out tokens
