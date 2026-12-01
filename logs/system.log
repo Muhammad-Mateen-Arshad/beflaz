@@ -33600,3 +33600,15 @@
 [2026-12-01 11:29:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 277/400 chars, resolved=True): Labor Rights Abuses in Pakistan’s Agricultural Economy
 [2026-12-01 11:30:06 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Agricultural Labour Market Overview 2026
 [2026-12-01 11:30:08 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1633 in / 531 out tokens
+[2026-12-01 11:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc0eeb5441fb4e71e17a2588a3
+[2026-12-01 11:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-01 11:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-01 11:30:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc2371e46108c91f720f2006a5
+[2026-12-01 11:30:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Apple TV and more
+[2026-12-01 11:30:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc2371e46108c91f720f2006a5
+[2026-12-01 11:30:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 113/300 chars, resolved=True): Netflix December 2026 new releases: Full list of everything coming thi
+[2026-12-01 11:30:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc2371e46108c91f720f2006a5
+[2026-12-01 11:30:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): New to Netflix in December 2026
+[2026-12-01 11:30:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc2371e46108c91f720f2006a5
+[2026-12-01 11:30:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New on Netflix, Amazon Prime Video and JioHotstar This Week: Movies an
+[2026-12-01 11:30:12 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 12}
