@@ -33780,3 +33780,8 @@
 [2026-12-01 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f58945fef420ea8f643d714eb2d9
 [2026-12-01 11:30:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Newspaper - Front Page - December 1, 2026
 [2026-12-01 11:30:29 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
+[2026-12-01 11:30:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f589576884f64ad6c0f8a956aaa4
+[2026-12-01 11:30:30 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-01 11:30:30 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-01 11:31:01 PM] [DRAMAS_BOT] [SUCCESS] Published: Reshaping the Turkic World: The Weight of the Israel Variable
+[2026-12-01 11:31:02 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1503 in / 524 out tokens
