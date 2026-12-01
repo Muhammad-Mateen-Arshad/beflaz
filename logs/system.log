@@ -33624,3 +33624,11 @@
 [2026-12-01 11:30:14 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): University of Nottingham Developing Solutions Masters Scholarship 2027
 [2026-12-01 11:31:00 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Al-Azhar University Scholarships for Pakistani Students
 [2026-12-01 11:31:01 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1225 in / 404 out tokens
+[2026-12-01 11:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-01 11:31:02 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-01 11:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eaff6b63c4662ba80fb8b9e9aec7
+[2026-12-01 11:31:03 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 65/800 chars, resolved=True): The Best After-Dinner Drink for Healthy Aging, According to Dietitians
+[2026-12-01 11:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eaff7fc4f427b985be1261d62a7c
+[2026-12-01 11:31:03 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-01 11:31:23 AM] [HEALTH_BOT] [SUCCESS] Published: Exercises that challenge your balance could help keep your brain healthy as you age
+[2026-12-01 11:31:24 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1404 in / 439 out tokens
