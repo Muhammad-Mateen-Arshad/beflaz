@@ -33760,3 +33760,7 @@
 [2026-12-01 04:11:05 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-01 04:12:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-01 04:12:56 PM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-01 11:29:30 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-01 11:29:33 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-01 11:30:23 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan, Russia call for ensuring Afghan soil not used by terrorist groups
+[2026-12-01 11:30:24 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1419 in / 526 out tokens
