@@ -33764,3 +33764,19 @@
 [2026-12-01 11:29:33 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-01 11:30:23 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan, Russia call for ensuring Afghan soil not used by terrorist groups
 [2026-12-01 11:30:24 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1419 in / 526 out tokens
+[2026-12-01 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f5891d7354c91a2f3d50e8565420
+[2026-12-01 11:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
+[2026-12-01 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f589198e745209ecb2bc4a65179a
+[2026-12-01 11:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-01 11:30:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f589198e745209ecb2bc4a65179a
+[2026-12-01 11:30:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-01 11:30:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 287/400 chars, resolved=True): Pakistan, Russia target $5b trade by 2030, vow joint action against te
+[2026-12-01 11:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f589198e745209ecb2bc4a65179a
+[2026-12-01 11:30:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Newspaper - Front Page - December 1, 2026
+[2026-12-01 11:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f58945fef420ea8f643d714eb2d9
+[2026-12-01 11:30:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-01 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f58945fef420ea8f643d714eb2d9
+[2026-12-01 11:30:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Newspaper - Business & Finance - December 1, 2026
+[2026-12-01 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f58945fef420ea8f643d714eb2d9
+[2026-12-01 11:30:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Newspaper - Front Page - December 1, 2026
+[2026-12-01 11:30:29 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
