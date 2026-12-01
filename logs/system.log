@@ -33785,3 +33785,11 @@
 [2026-12-01 11:30:30 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-01 11:31:01 PM] [DRAMAS_BOT] [SUCCESS] Published: Reshaping the Turkic World: The Weight of the Israel Variable
 [2026-12-01 11:31:02 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1503 in / 524 out tokens
+[2026-12-01 11:31:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f58b73d0f45f2be4f2959176a099
+[2026-12-01 11:31:03 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 186/400 chars, resolved=True): GST admission tests to begin on March 19
+[2026-12-01 11:31:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f58b73d0f45f2be4f2959176a099
+[2026-12-01 11:31:04 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Finland opens 2027 University scholarship opportunities for Nigerian S
+[2026-12-01 11:31:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-01 11:31:07 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-01 11:31:50 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Louisville Black Medical Scholarship Suit
+[2026-12-01 11:31:51 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1666 in / 491 out tokens
