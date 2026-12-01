@@ -33512,3 +33512,12 @@
 [2026-12-01 03:30:35 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-01 03:30:54 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Seeks IFC Support for Investment and Job Creation
 [2026-12-01 03:30:55 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1115 in / 564 out tokens
+[2026-12-01 03:30:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-01 03:30:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3f71eaf643e9a27d5cf2904a94f
+[2026-12-01 03:30:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Apple TV and more
+[2026-12-01 03:30:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3f71eaf643e9a27d5cf2904a94f
+[2026-12-01 03:30:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 113/300 chars, resolved=True): Netflix December 2026 new releases: Full list of everything coming thi
+[2026-12-01 03:30:59 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-01 03:31:01 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-01 03:31:26 AM] [DRAMAS_BOT] [SUCCESS] Published: Melissa McCarthy and Clive Owen seen for first time on screen as John and Patsy Ramsey ahead of Netflix’s highly anticipated JonBenet thriller
+[2026-12-01 03:31:27 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1729 in / 495 out tokens
