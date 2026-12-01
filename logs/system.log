@@ -33654,3 +33654,8 @@
 [2026-12-01 12:36:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 277/400 chars, resolved=True): Labor Rights Abuses in Pakistan’s Agricultural Economy
 [2026-12-01 12:37:21 PM] [JOBS_BOT] [SUCCESS] Published: KP Doctors Demand Restoration of Civil Servant Posts
 [2026-12-01 12:37:21 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 1906 in / 870 out tokens
+[2026-12-01 12:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ebf828029409aa0a6e8922a209a0
+[2026-12-01 12:37:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-01 12:37:23 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-01 12:46:53 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s Biggest Shows Are Officially Getting Surprise Holiday Releases
+[2026-12-01 12:46:54 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1545 in / 479 out tokens
