@@ -33591,3 +33591,12 @@
 [2026-12-01 07:31:26 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 887 in / 543 out tokens
 [2026-12-01 11:29:42 AM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz kicks off 2nd day of Russia visit
 [2026-12-01 11:29:43 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1483 in / 533 out tokens
+[2026-12-01 11:29:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafa851274517879f75e5c31cfa7
+[2026-12-01 11:29:44 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
+[2026-12-01 11:29:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafa88a1e456a9461acce4b62754
+[2026-12-01 11:29:45 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-01 11:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafa88a1e456a9461acce4b62754
+[2026-12-01 11:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-01 11:29:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 277/400 chars, resolved=True): Labor Rights Abuses in Pakistan’s Agricultural Economy
+[2026-12-01 11:30:06 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Agricultural Labour Market Overview 2026
+[2026-12-01 11:30:08 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1633 in / 531 out tokens
