@@ -33612,3 +33612,15 @@
 [2026-12-01 11:30:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc2371e46108c91f720f2006a5
 [2026-12-01 11:30:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New on Netflix, Amazon Prime Video and JioHotstar This Week: Movies an
 [2026-12-01 11:30:12 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 12}
+[2026-12-01 11:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc4cc1b44a186fdf00931cf075
+[2026-12-01 11:30:13 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Finland opens 2027 University scholarship opportunities for Nigerian S
+[2026-12-01 11:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc4cc1b44a186fdf00931cf075
+[2026-12-01 11:30:13 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pakistan offers 500 fully funded scholarships to Bangladeshi students
+[2026-12-01 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc4cc1b44a186fdf00931cf075
+[2026-12-01 11:30:14 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): University of Nottingham Developing Solutions Masters Scholarship 2027
+[2026-12-01 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc6d1ce443caeb17b5c5e02d76
+[2026-12-01 11:30:14 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pakistan offers 500 fully funded scholarships to Bangladeshi students
+[2026-12-01 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0eafc6d1ce443caeb17b5c5e02d76
+[2026-12-01 11:30:14 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): University of Nottingham Developing Solutions Masters Scholarship 2027
+[2026-12-01 11:31:00 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Al-Azhar University Scholarships for Pakistani Students
+[2026-12-01 11:31:01 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1225 in / 404 out tokens
