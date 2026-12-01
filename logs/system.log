@@ -33706,3 +33706,13 @@
 [2026-12-01 03:38:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9df83e54efc8a2973d8a2894c6
 [2026-12-01 03:38:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): The Bank of Punjab BOP Jobs 2026 Apply Online for Officer Cash Counter
 [2026-12-01 03:38:08 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
+[2026-12-01 03:38:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9e022a74f2899e4936a2c2fc0e
+[2026-12-01 03:38:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-01 03:38:10 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-01 03:38:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9e2aea742ecb1c8232e8381f9c
+[2026-12-01 03:38:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix New Releases December 2026
+[2026-12-01 03:38:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9e2aea742ecb1c8232e8381f9c
+[2026-12-01 03:38:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 113/300 chars, resolved=True): Netflix December 2026 new releases: Full list of everything coming thi
+[2026-12-01 03:38:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9e2aea742ecb1c8232e8381f9c
+[2026-12-01 03:38:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New on Netflix, Amazon Prime Video and JioHotstar This Week: Movies an
+[2026-12-01 03:38:12 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 5, 'thin': 5}
