@@ -33691,3 +33691,18 @@
 [2026-12-01 03:36:57 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-01 03:37:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-01 03:37:59 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-01 03:38:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9d862f649f8b24816f0ce08937
+[2026-12-01 03:38:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
+[2026-12-01 03:38:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9d998e74777b1d30cff023bdca
+[2026-12-01 03:38:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-01 03:38:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 283/400 chars, resolved=True): Pakistan’s first orbital astronaut returns to earth, eyes second space
+[2026-12-01 03:38:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9d998e74777b1d30cff023bdca
+[2026-12-01 03:38:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-01 03:38:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 277/400 chars, resolved=True): Labor Rights Abuses in Pakistan’s Agricultural Economy
+[2026-12-01 03:38:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9ddb51b431288519ca9e8264dc
+[2026-12-01 03:38:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-01 03:38:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9de779d435e84cef01f384d846
+[2026-12-01 03:38:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-01 03:38:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9df83e54efc8a2973d8a2894c6
+[2026-12-01 03:38:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): The Bank of Punjab BOP Jobs 2026 Apply Online for Officer Cash Counter
+[2026-12-01 03:38:08 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
