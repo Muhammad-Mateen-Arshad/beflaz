@@ -33676,3 +33676,18 @@
 [2026-12-01 12:47:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Scientists found 2 dozen dinosaur footprints on a South African beach 
 [2026-12-01 12:47:35 PM] [HISTORY_BOT] [SUCCESS] Published: In 2019, a rancher found a dinosaur on her Montana ranch; seven years later it sold for $47.3 million
 [2026-12-01 12:47:36 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 763 in / 548 out tokens
+[2026-12-01 03:29:57 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-01 03:30:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-01 03:30:14 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-01 03:30:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-01 03:31:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-01 03:31:38 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-01 03:33:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:33:35 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:34:06 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:34:37 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:35:08 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:36:23 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:36:57 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:37:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:37:59 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
