@@ -33716,3 +33716,15 @@
 [2026-12-01 03:38:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ee9e2aea742ecb1c8232e8381f9c
 [2026-12-01 03:38:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New on Netflix, Amazon Prime Video and JioHotstar This Week: Movies an
 [2026-12-01 03:38:12 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 5, 'thin': 5}
+[2026-12-01 03:38:19 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-01 03:38:24 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-01 03:38:28 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-01 03:38:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-01 03:39:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-01 03:39:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:40:10 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:41:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:42:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:43:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-01 03:57:07 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Axel Adler Scholarship 2027: Tuition Waiver in Sweden
+[2026-12-01 03:57:09 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1646 in / 566 out tokens
