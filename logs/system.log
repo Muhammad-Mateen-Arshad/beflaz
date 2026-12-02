@@ -34014,3 +34014,9 @@
 [2026-12-02 04:05:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1041c7dcd54301bac0d9ad2c59f41
 [2026-12-02 04:05:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): Long Island Acupuncture Practice Shares Winter Mobility Guidance for A
 [2026-12-02 04:05:27 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-02 04:05:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1041c8c7804593860d2535e0a14e1
+[2026-12-02 04:05:28 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Visit the first dinosaur fossil that was ever found in Hong Kong
+[2026-12-02 04:05:29 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 04:05:59 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-02 04:06:38 PM] [HISTORY_BOT] [SUCCESS] Published: Dinosaur Isle Museum launches Collector’s Corner for fossil hunters
+[2026-12-02 04:06:38 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 968 in / 473 out tokens
