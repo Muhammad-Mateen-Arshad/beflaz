@@ -33907,3 +33907,19 @@
 [2026-12-02 11:49:40 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 571 in / 415 out tokens
 [2026-12-02 01:20:24 PM] [NEWS_BOT] [SUCCESS] Published: In Moscow to negotiate modern plant for Pakistan Steel Mills site, PM Shehbaz tells businessmen
 [2026-12-02 01:20:26 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1347 in / 482 out tokens
+[2026-12-02 01:20:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b1a47df44c3be5095b1eb5d411
+[2026-12-02 01:20:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): ‘Stupid people ran US’: Trump defends weaponising tariff, says ‘mere m
+[2026-12-02 01:20:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b1a47df44c3be5095b1eb5d411
+[2026-12-02 01:20:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Analysis-Jailed Imran Khan May Hold Key to Pakistan Army's Plan to Spl
+[2026-12-02 01:20:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b1a47df44c3be5095b1eb5d411
+[2026-12-02 01:20:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Jailed Imran Khan may hold key to Pakistan army's plan to split provin
+[2026-12-02 01:20:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b2a282b4e5b8af5b050c57116e
+[2026-12-02 01:20:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-02 01:20:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 287/400 chars, resolved=True): Pakistan, Russia target $5b trade by 2030, vow joint action against te
+[2026-12-02 01:20:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b2a282b4e5b8af5b050c57116e
+[2026-12-02 01:20:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-02 01:21:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b2d09b54fa28ac9b421be8d9bd
+[2026-12-02 01:21:00 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Analysis-Jailed Imran Khan May Hold Key to Pakistan Army's Plan to Spl
+[2026-12-02 01:21:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b2d09b54fa28ac9b421be8d9bd
+[2026-12-02 01:21:00 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Jailed Imran Khan may hold key to Pakistan army's plan to split provin
+[2026-12-02 01:21:00 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
