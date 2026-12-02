@@ -33923,3 +33923,10 @@
 [2026-12-02 01:21:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b2d09b54fa28ac9b421be8d9bd
 [2026-12-02 01:21:00 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Jailed Imran Khan may hold key to Pakistan army's plan to split provin
 [2026-12-02 01:21:00 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-02 01:21:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b3d5921490da3e8a23d973deb6
+[2026-12-02 01:21:01 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-02 01:21:02 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-02 01:21:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101b3e9af941d3afc026b222008ea
+[2026-12-02 01:21:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 169/300 chars, resolved=True): The Best New TV Shows Streaming In December 2026, From ‘Harry Potter’ 
+[2026-12-02 01:21:16 PM] [DRAMAS_BOT] [SUCCESS] Published: Trinity Season 2 Release Date: Has Netflix Renewed Richard Madden’s Political Thriller?
+[2026-12-02 01:21:17 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1164 in / 516 out tokens
