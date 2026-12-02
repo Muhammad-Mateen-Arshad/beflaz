@@ -34022,3 +34022,8 @@
 [2026-12-02 04:06:38 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 968 in / 473 out tokens
 [2026-12-02 07:31:07 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan, Russia aim to achieve $5bn in bilateral trade by 2030
 [2026-12-02 07:31:08 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1376 in / 514 out tokens
+[2026-12-02 07:31:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1071fc16914a10be950f7cf0cac41
+[2026-12-02 07:31:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): ‘Stupid people ran US’: Trump defends weaponising tariff, says ‘mere m
+[2026-12-02 07:31:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 07:32:25 PM] [JOBS_BOT] [SUCCESS] Published: Syngenta Grangemouth Plant Closure: Job Loss Details
+[2026-12-02 07:32:26 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1073 in / 518 out tokens
