@@ -33978,3 +33978,23 @@
 [2026-12-02 04:00:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-02 04:00:10 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2733 in / 913 out tokens
 [2026-12-02 04:00:10 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'rejected': 2, 'thin': 6, 'already_seen': 3}
+[2026-12-02 04:00:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10408ad690471eb68e3d43f4eb98b
+[2026-12-02 04:00:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-02 04:00:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-02 04:00:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10408ce8704c87b083147c70e76b1
+[2026-12-02 04:00:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: Lily Collins resigns, meets new man in 'Emily in Paris'
+[2026-12-02 04:00:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10408ce8704c87b083147c70e76b1
+[2026-12-02 04:00:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: 'Sunshine Girls' trailer spotlights cast of Netflix YA series
+[2026-12-02 04:00:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10408ce8704c87b083147c70e76b1
+[2026-12-02 04:00:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 169/300 chars, resolved=True): The Best New TV Shows Streaming In December 2026, From ‘Harry Potter’ 
+[2026-12-02 04:00:14 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 04:00:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-02 04:00:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-02 04:00:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-02 04:01:07 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-02 04:01:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 04:02:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 04:02:42 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 04:03:12 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 04:04:34 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘The One Piece’ Reveals Netflix Release Date & Full English Voice Cast
+[2026-12-02 04:04:36 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1773 in / 544 out tokens
