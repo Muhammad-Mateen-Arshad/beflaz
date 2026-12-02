@@ -33894,3 +33894,5 @@
 [2026-12-02 11:38:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases December 2026
 [2026-12-02 11:39:23 AM] [DRAMAS_BOT] [SUCCESS] Published: From Olivia Colman to Emma Corrin, here's the full cast list for Netflix's brand-new Pride and Prejudice
 [2026-12-02 11:39:24 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1180 in / 491 out tokens
+[2026-12-02 11:46:53 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Makerere University PhD Scholarships: 2027/2028
+[2026-12-02 11:46:54 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1577 in / 665 out tokens
