@@ -34099,3 +34099,11 @@
 [2026-12-02 11:30:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0f7d2a4617b164bcaef8c2a91
 [2026-12-02 11:30:23 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
 [2026-12-02 11:30:23 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 11}
+[2026-12-02 11:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0f3f3d4ee5b72ae8ffceef189
+[2026-12-02 11:30:24 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): National University publishes honours first-year results in 43 working
+[2026-12-02 11:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0f3f3d4ee5b72ae8ffceef189
+[2026-12-02 11:30:24 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Barasch & McGarry Charitable Foundation Releases Tribute Video Honorin
+[2026-12-02 11:30:25 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 11:30:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-02 11:30:49 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan Fully Funded Scholarships in Russia for 50 Students
+[2026-12-02 11:30:50 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 813 in / 381 out tokens
