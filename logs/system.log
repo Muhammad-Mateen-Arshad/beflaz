@@ -33845,3 +33845,15 @@
 [2026-12-02 07:30:45 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
 [2026-12-02 07:32:39 AM] [JOBS_BOT] [SUCCESS] Published: US Job Openings Reach 7.74 Million in October 2026
 [2026-12-02 07:32:40 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1191 in / 553 out tokens
+[2026-12-02 07:32:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc9980e8d41e592e225f7807e0a0
+[2026-12-02 07:32:41 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-02 07:32:42 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-02 07:32:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc99a304448bcb76a23913803177
+[2026-12-02 07:32:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: 'Sunshine Girls' trailer spotlights cast of Netflix YA series
+[2026-12-02 07:32:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc99a304448bcb76a23913803177
+[2026-12-02 07:32:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 169/300 chars, resolved=True): The Best New TV Shows Streaming In December 2026, From ‘Harry Potter’ 
+[2026-12-02 07:32:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc99a304448bcb76a23913803177
+[2026-12-02 07:32:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases December 2026
+[2026-12-02 07:32:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc99b467f409ab897bcdefe612dd
+[2026-12-02 07:32:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
+[2026-12-02 07:32:43 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 12}
