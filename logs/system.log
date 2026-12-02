@@ -33943,3 +33943,7 @@
 [2026-12-02 01:25:04 PM] [HEALTH_BOT] [INFO] Rejected by quality gate (risky health claim wording): Institute of Clinical Excellence Examines Fall Prevention Physical The
 [2026-12-02 01:25:04 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1409 in / 504 out tokens
 [2026-12-02 01:25:04 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 4, 'rejected': 1}
+[2026-12-02 01:25:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b101c30468142b08b144218c3de779
+[2026-12-02 01:25:05 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Visit the first dinosaur fossil that was ever found in Hong Kong
+[2026-12-02 01:34:35 PM] [HISTORY_BOT] [SUCCESS] Published: Jurassic fossils reveal early mammals and their relatives grew at strikingly different rates
+[2026-12-02 01:34:36 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1476 in / 464 out tokens
