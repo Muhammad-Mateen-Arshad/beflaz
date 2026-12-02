@@ -33998,3 +33998,8 @@
 [2026-12-02 04:03:12 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-02 04:04:34 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘The One Piece’ Reveals Netflix Release Date & Full English Voice Cast
 [2026-12-02 04:04:36 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1773 in / 544 out tokens
+[2026-12-02 04:04:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10419436204832bf5d21a32ccd596
+[2026-12-02 04:04:37 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): National University publishes honours first-year results in 43 working
+[2026-12-02 04:04:38 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 04:05:24 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Centre for Civil Society Research Internship 2026–27
+[2026-12-02 04:05:25 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 904 in / 514 out tokens
