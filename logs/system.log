@@ -33838,3 +33838,6 @@
 [2026-12-02 03:32:57 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-02 03:33:27 AM] [HISTORY_BOT] [SUCCESS] Published: China’s smallest known assemblage of dinosaur and pterosaur tracks discovered in Gansu
 [2026-12-02 03:33:28 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 463 in / 264 out tokens
+[2026-12-02 07:29:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-02 07:30:43 AM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz calls for greater cooperation with Russia in AI, IT and other sectors
+[2026-12-02 07:30:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1392 in / 534 out tokens
