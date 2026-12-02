@@ -34062,3 +34062,20 @@
 [2026-12-02 07:47:52 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-02 07:48:34 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-02 07:49:04 PM] [HEALTH_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-02 07:49:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b107631410f4fc488a3ae04b391423
+[2026-12-02 07:49:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Visit the first dinosaur fossil that was ever found in Hong Kong
+[2026-12-02 07:49:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b107631410f4fc488a3ae04b391423
+[2026-12-02 07:49:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Fossil discovery reveals how life survived the dinosaur-killing astero
+[2026-12-02 07:49:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b107631410f4fc488a3ae04b391423
+[2026-12-02 07:49:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Can you dig it? A look at the role of citizen science in North Texas f
+[2026-12-02 07:49:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b107631410f4fc488a3ae04b391423
+[2026-12-02 07:49:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): How life recovered from Earth's worst one-day disaster
+[2026-12-02 07:49:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1076331e354d8bbbbd8ba319b0b24
+[2026-12-02 07:49:07 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-12-02 07:49:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1076331e354d8bbbbd8ba319b0b24
+[2026-12-02 07:49:07 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-02 07:49:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10763300914582bda2b72722a1ced
+[2026-12-02 07:49:07 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-12-02 07:49:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10763300914582bda2b72722a1ced
+[2026-12-02 07:49:08 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 138/400 chars, resolved=True): Archaeologist claims she’s uncovered Alexander the Great’s ancient tom
+[2026-12-02 07:49:08 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
