@@ -34038,3 +34038,10 @@
 [2026-12-02 07:32:29 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 135/300 chars, resolved=True): New trailer reveals release date for Netflix’s One Piece reboot
 [2026-12-02 07:33:43 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's 'The One Piece' Remake Announces February 4 Release Date With Upgraded Animation In New Trailer
 [2026-12-02 07:33:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1174 in / 482 out tokens
+[2026-12-02 07:33:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b107298ffda43e89cccb2ae42ca4d6
+[2026-12-02 07:33:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): National University publishes honours first-year results in 43 working
+[2026-12-02 07:33:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-02 07:33:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 07:33:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-02 07:36:59 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: PM Shehbaz Russia Scholarships for Pakistani Students
+[2026-12-02 07:37:00 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1304 in / 495 out tokens
