@@ -33817,3 +33817,7 @@
 [2026-12-02 03:31:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: 'Sunshine Girls' trailer spotlights cast of Netflix YA series
 [2026-12-02 03:31:40 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s YA Series ‘Sunshine Girls’ Gets Trailer & First Looks Ahead of December 15 Release
 [2026-12-02 03:31:41 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1035 in / 505 out tokens
+[2026-12-02 03:31:43 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 03:31:45 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-02 03:32:08 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Swedish Graduate School in Migration and Integration 2027
+[2026-12-02 03:32:09 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1635 in / 566 out tokens
