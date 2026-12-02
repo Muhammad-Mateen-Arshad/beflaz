@@ -33804,3 +33804,7 @@
 [2026-12-01 11:33:30 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1249 in / 473 out tokens
 [2026-12-02 03:30:13 AM] [NEWS_BOT] [SUCCESS] Published: IMF, industry clash over trade liberalisation
 [2026-12-02 03:30:14 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1405 in / 535 out tokens
+[2026-12-02 03:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f90c675664d8a9a6a8a139ce7c5d
+[2026-12-02 03:30:15 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
+[2026-12-02 03:30:59 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Teachers Union Dec 2 Strike: Key Demands
+[2026-12-02 03:31:00 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1074 in / 430 out tokens
