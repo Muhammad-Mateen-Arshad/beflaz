@@ -34085,3 +34085,17 @@
 [2026-12-02 11:30:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-02 11:30:19 PM] [JOBS_BOT] [SUCCESS] Published: Welsh Science Teaching Jobs: Key Details and Opportunities
 [2026-12-02 11:30:20 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1785 in / 536 out tokens
+[2026-12-02 11:30:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0cea524b5a94c8d26121f3edc
+[2026-12-02 11:30:21 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-02 11:30:21 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-02 11:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0e32a64fecbcf9c8214757ee0
+[2026-12-02 11:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: Lily Collins resigns, meets new man in 'Emily in Paris'
+[2026-12-02 11:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0e32a64fecbcf9c8214757ee0
+[2026-12-02 11:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 52/300 chars, resolved=True): Netflix's Emily in Paris season 6 trailer, photos, release date, and e
+[2026-12-02 11:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0e32a64fecbcf9c8214757ee0
+[2026-12-02 11:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Netflix’s One Piece reboot release date announced in new trailer
+[2026-12-02 11:30:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0e32a64fecbcf9c8214757ee0
+[2026-12-02 11:30:23 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): 'The Body': Netflix teen horror series renewed for Season 2
+[2026-12-02 11:30:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa0f7d2a4617b164bcaef8c2a91
+[2026-12-02 11:30:23 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
+[2026-12-02 11:30:23 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 11}
