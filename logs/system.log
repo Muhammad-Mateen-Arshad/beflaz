@@ -34079,3 +34079,6 @@
 [2026-12-02 07:49:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10763300914582bda2b72722a1ced
 [2026-12-02 07:49:08 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 138/400 chars, resolved=True): Archaeologist claims she’s uncovered Alexander the Great’s ancient tom
 [2026-12-02 07:49:08 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-02 11:29:32 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 11:30:02 PM] [NEWS_BOT] [SUCCESS] Published: Govt increases petrol price by Rs2 per litre, keeps diesel price unchanged
+[2026-12-02 11:30:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 982 in / 606 out tokens
