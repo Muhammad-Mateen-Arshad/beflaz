@@ -34027,3 +34027,14 @@
 [2026-12-02 07:31:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-02 07:32:25 PM] [JOBS_BOT] [SUCCESS] Published: Syngenta Grangemouth Plant Closure: Job Loss Details
 [2026-12-02 07:32:26 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1073 in / 518 out tokens
+[2026-12-02 07:32:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-02 07:32:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10724c52cd4e84b675ee8dcd56a91
+[2026-12-02 07:32:28 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: Lily Collins resigns, meets new man in 'Emily in Paris'
+[2026-12-02 07:32:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10724c52cd4e84b675ee8dcd56a91
+[2026-12-02 07:32:28 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 52/300 chars, resolved=True): Netflix's Emily in Paris season 6 trailer, photos, release date, and e
+[2026-12-02 07:32:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10724c52cd4e84b675ee8dcd56a91
+[2026-12-02 07:32:28 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): 'The Body': Netflix teen horror series renewed for Season 2
+[2026-12-02 07:32:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10724c52cd4e84b675ee8dcd56a91
+[2026-12-02 07:32:29 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 135/300 chars, resolved=True): New trailer reveals release date for Netflix’s One Piece reboot
+[2026-12-02 07:33:43 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's 'The One Piece' Remake Announces February 4 Release Date With Upgraded Animation In New Trailer
+[2026-12-02 07:33:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1174 in / 482 out tokens
