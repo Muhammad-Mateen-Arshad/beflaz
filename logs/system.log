@@ -33857,3 +33857,11 @@
 [2026-12-02 07:32:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc99b467f409ab897bcdefe612dd
 [2026-12-02 07:32:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
 [2026-12-02 07:32:43 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 12}
+[2026-12-02 07:32:45 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-02 07:32:50 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 07:34:52 AM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (too short (148 words, need 150)): 5 fully funded scholarships to study abroad in 2027
+[2026-12-02 07:34:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc99b8ca946dea00405944bf63f4
+[2026-12-02 07:34:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): India, Zimbabwe discuss more scholarships and university exchanges for
+[2026-12-02 07:34:52 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-02 07:35:51 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: CIEE BridgeUSA Community Engagement Scholarship Guide
+[2026-12-02 07:35:51 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 1670 in / 793 out tokens
