@@ -33883,3 +33883,14 @@
 [2026-12-02 11:35:37 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1353 in / 532 out tokens
 [2026-12-02 11:38:53 AM] [JOBS_BOT] [SUCCESS] Published: Scotland Public Sector Recruitment Restrictions
 [2026-12-02 11:38:54 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1177 in / 469 out tokens
+[2026-12-02 11:38:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10034e8f984c328b3279b015f67ea
+[2026-12-02 11:38:55 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-02 11:38:56 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-02 11:38:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1003500c5f4df9819eab849141b66
+[2026-12-02 11:38:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: 'Sunshine Girls' trailer spotlights cast of Netflix YA series
+[2026-12-02 11:38:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1003500c5f4df9819eab849141b66
+[2026-12-02 11:38:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 169/300 chars, resolved=True): The Best New TV Shows Streaming In December 2026, From ‘Harry Potter’ 
+[2026-12-02 11:38:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1003500c5f4df9819eab849141b66
+[2026-12-02 11:38:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases December 2026
+[2026-12-02 11:39:23 AM] [DRAMAS_BOT] [SUCCESS] Published: From Olivia Colman to Emma Corrin, here's the full cast list for Netflix's brand-new Pride and Prejudice
+[2026-12-02 11:39:24 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1180 in / 491 out tokens
