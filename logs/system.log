@@ -33876,3 +33876,5 @@
 [2026-12-02 07:36:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fca5959a4407aa3d646a71832945
 [2026-12-02 07:36:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 198/800 chars, resolved=True): Leg composition, not asymmetry, linked to jump performance in older ad
 [2026-12-02 07:36:01 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-02 07:37:03 AM] [HISTORY_BOT] [SUCCESS] Published: Why Parasaurolophus and Eastern Dinosaurs Rivaled the Might of Western Tyrants
+[2026-12-02 07:37:04 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1526 in / 550 out tokens
