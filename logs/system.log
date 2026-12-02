@@ -33878,3 +33878,6 @@
 [2026-12-02 07:36:01 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
 [2026-12-02 07:37:03 AM] [HISTORY_BOT] [SUCCESS] Published: Why Parasaurolophus and Eastern Dinosaurs Rivaled the Might of Western Tyrants
 [2026-12-02 07:37:04 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1526 in / 550 out tokens
+[2026-12-02 11:29:32 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-02 11:35:36 AM] [NEWS_BOT] [SUCCESS] Published: In Moscow to negotiate modern steel plant for PSM site, Shehbaz tells businessmen
+[2026-12-02 11:35:37 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1353 in / 532 out tokens
