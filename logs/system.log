@@ -33808,3 +33808,12 @@
 [2026-12-02 03:30:15 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
 [2026-12-02 03:30:59 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Teachers Union Dec 2 Strike: Key Demands
 [2026-12-02 03:31:00 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1074 in / 430 out tokens
+[2026-12-02 03:31:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f90f52f4d462483d32ea9d80cb48
+[2026-12-02 03:31:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-02 03:31:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-02 03:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f90f692cd467c8a8628db81a5986
+[2026-12-02 03:31:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix New Releases December 2026
+[2026-12-02 03:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f90f692cd467c8a8628db81a5986
+[2026-12-02 03:31:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): Watch: 'Sunshine Girls' trailer spotlights cast of Netflix YA series
+[2026-12-02 03:31:40 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s YA Series ‘Sunshine Girls’ Gets Trailer & First Looks Ahead of December 15 Release
+[2026-12-02 03:31:41 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1035 in / 505 out tokens
