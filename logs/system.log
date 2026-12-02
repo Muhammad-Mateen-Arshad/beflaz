@@ -33821,3 +33821,13 @@
 [2026-12-02 03:31:45 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-02 03:32:08 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Swedish Graduate School in Migration and Integration 2027
 [2026-12-02 03:32:09 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1635 in / 566 out tokens
+[2026-12-02 03:32:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-02 03:32:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-02 03:32:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f913a536844d7a47369516e6f631
+[2026-12-02 03:32:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 185/800 chars, resolved=True): Therapeutic plasma exchange and anti-aging
+[2026-12-02 03:32:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f913a536844d7a47369516e6f631
+[2026-12-02 03:32:11 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-02 03:32:12 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 03:32:14 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-02 03:32:50 AM] [HEALTH_BOT] [SUCCESS] Published: Study Links Frequent Napping to Higher Health Risks in Older Adults—What You Need to Know
+[2026-12-02 03:32:50 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1644 in / 503 out tokens
