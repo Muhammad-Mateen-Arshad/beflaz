@@ -33841,3 +33841,7 @@
 [2026-12-02 07:29:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-02 07:30:43 AM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz calls for greater cooperation with Russia in AI, IT and other sectors
 [2026-12-02 07:30:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1392 in / 534 out tokens
+[2026-12-02 07:30:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc92570fa4d359efdbd2d3abcbcf
+[2026-12-02 07:30:45 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Finmin, IFC discuss private investment, financial inclusion and job cr
+[2026-12-02 07:32:39 AM] [JOBS_BOT] [SUCCESS] Published: US Job Openings Reach 7.74 Million in October 2026
+[2026-12-02 07:32:40 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1191 in / 553 out tokens
