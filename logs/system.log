@@ -33947,3 +33947,19 @@
 [2026-12-02 01:25:05 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Visit the first dinosaur fossil that was ever found in Hong Kong
 [2026-12-02 01:34:35 PM] [HISTORY_BOT] [SUCCESS] Published: Jurassic fossils reveal early mammals and their relatives grew at strikingly different rates
 [2026-12-02 01:34:36 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1476 in / 464 out tokens
+[2026-12-02 03:29:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-02 03:29:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-02 03:29:49 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-02 03:30:04 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-02 03:30:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-02 03:30:50 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 03:31:20 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 03:31:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 03:32:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 03:32:51 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 03:32:53 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 03:48:46 PM] [NEWS_BOT] [ERROR] Pakistan, Russia aim to achieve $5bn in bilateral trade by 2030 -> RemoteProtocolError: Server disconnected without sending a response.
+[2026-12-02 03:48:46 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-02 03:48:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-02 03:57:51 PM] [NEWS_BOT] [SUCCESS] Published: Insurance Summit: Speakers highlight vulnerabilities due to widening insurance protection
+[2026-12-02 03:57:52 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1473 in / 439 out tokens
