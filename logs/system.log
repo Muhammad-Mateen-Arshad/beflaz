@@ -34120,3 +34120,28 @@
 [2026-12-02 11:30:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-02 11:31:12 PM] [HEALTH_BOT] [SUCCESS] Published: Jumping, hopping and skipping can help people over 50 stay independent as they get older—here's what the evidence says
 [2026-12-02 11:31:13 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1550 in / 530 out tokens
+[2026-12-02 11:31:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa4103c64a07bdafeafe18ab265
+[2026-12-02 11:31:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Visit the first dinosaur fossil that was ever found in Hong Kong
+[2026-12-02 11:31:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa4103c64a07bdafeafe18ab265
+[2026-12-02 11:31:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Fossil discovery reveals how life survived the dinosaur-killing astero
+[2026-12-02 11:31:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa4103c64a07bdafeafe18ab265
+[2026-12-02 11:31:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): 310-Million-Year-Old Fossil Provides a Mirror of Scorpion Evolution
+[2026-12-02 11:31:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa426115456d99d22f51ffe6f06
+[2026-12-02 11:31:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-12-02 11:31:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa426115456d99d22f51ffe6f06
+[2026-12-02 11:31:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-02 11:31:15 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 11:31:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-02 11:31:27 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-02 11:31:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-02 11:31:50 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-02 11:32:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:32:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:34:49 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:35:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:35:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:36:23 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:37:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:37:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:38:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-02 11:38:48 PM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
