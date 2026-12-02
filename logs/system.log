@@ -33963,3 +33963,18 @@
 [2026-12-02 03:48:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-02 03:57:51 PM] [NEWS_BOT] [SUCCESS] Published: Insurance Summit: Speakers highlight vulnerabilities due to widening insurance protection
 [2026-12-02 03:57:52 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1473 in / 439 out tokens
+[2026-12-02 03:59:26 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Avoidable deaths still happening in 'overwhelmed' NHS Grampian hospita
+[2026-12-02 03:59:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104001a31f4a7d9db9cb0d7f0f173
+[2026-12-02 03:59:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): ‘Stupid people ran US’: Trump defends weaponising tariff, says ‘mere m
+[2026-12-02 03:59:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104001a31f4a7d9db9cb0d7f0f173
+[2026-12-02 03:59:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-02 03:59:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10405ffc28413fbc46dc712d336af
+[2026-12-02 03:59:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-02 03:59:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 287/400 chars, resolved=True): Pakistan, Russia target $5b trade by 2030, vow joint action against te
+[2026-12-02 03:59:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10405ffc28413fbc46dc712d336af
+[2026-12-02 03:59:30 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-02 04:00:10 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Wapda, Islamabad open with emphatic wins in National Basketball Champi
+[2026-12-02 04:00:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104062fcfc41d7b26b6fd22b77439
+[2026-12-02 04:00:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-02 04:00:10 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2733 in / 913 out tokens
+[2026-12-02 04:00:10 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'rejected': 2, 'thin': 6, 'already_seen': 3}
