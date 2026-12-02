@@ -34107,3 +34107,16 @@
 [2026-12-02 11:30:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-02 11:30:49 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan Fully Funded Scholarships in Russia for 50 Students
 [2026-12-02 11:30:50 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 813 in / 381 out tokens
+[2026-12-02 11:30:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-02 11:30:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-02 11:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa2b853b4ffa99de218dfe26632
+[2026-12-02 11:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 171/800 chars, resolved=True): Kennedy’s definition of ultra-processed foods is here at last
+[2026-12-02 11:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa2b853b4ffa99de218dfe26632
+[2026-12-02 11:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-02 11:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa2cf67c4c5aa4209dd819defbf
+[2026-12-02 11:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-02 11:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10aa2cf67c4c5aa4209dd819defbf
+[2026-12-02 11:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-02 11:30:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-02 11:31:12 PM] [HEALTH_BOT] [SUCCESS] Published: Jumping, hopping and skipping can help people over 50 stay independent as they get older—here's what the evidence says
+[2026-12-02 11:31:13 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1550 in / 530 out tokens
