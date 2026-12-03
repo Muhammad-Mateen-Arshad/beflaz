@@ -34371,3 +34371,16 @@
 [2026-12-03 05:44:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 05:45:19 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 05:45:49 PM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-03 05:45:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11aacfa8cc4555adf0f6b58368fb4
+[2026-12-03 05:45:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-03 05:45:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-03 05:45:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 05:45:56 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-03 05:45:58 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-03 05:47:31 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 05:52:55 PM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (141 words, need 150)): Tbilisi International Film Festival brings world cinema to Georgia
+[2026-12-03 05:52:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11ac773aa44ba48e63841195badb9
+[2026-12-03 05:52:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): New Friday OTT Releases (December 4, 2026): 6 New Movies, Shows To Wat
+[2026-12-03 05:52:57 PM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-03 05:53:10 PM] [DRAMAS_BOT] [SUCCESS] Published: Why has a Netflix series sparked a row between India and Pakistan?
+[2026-12-03 05:53:11 PM] [DRAMAS_BOT] [INFO] AI usage: 2 calls, 1981 in / 639 out tokens
