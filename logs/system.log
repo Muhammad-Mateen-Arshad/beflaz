@@ -34172,3 +34172,14 @@
 [2026-12-03 07:30:15 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1691 in / 620 out tokens
 [2026-12-03 07:31:19 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Oxford Nuffield College DPhil Scholarship 2027/28
 [2026-12-03 07:31:21 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1597 in / 589 out tokens
+[2026-12-03 07:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-03 07:31:23 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-03 07:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111acb7a2b4e6fab055371a74cb6a
+[2026-12-03 07:31:23 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-03 07:31:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111acb7a2b4e6fab055371a74cb6a
+[2026-12-03 07:31:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 171/800 chars, resolved=True): Kennedy’s definition of ultra-processed foods is here at last
+[2026-12-03 07:31:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111acc74f54e29868c03c727fce8c
+[2026-12-03 07:31:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-03 07:31:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111acc74f54e29868c03c727fce8c
+[2026-12-03 07:31:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-03 07:31:24 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
