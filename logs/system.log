@@ -34388,3 +34388,14 @@
 [2026-12-03 05:53:16 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-03 05:53:43 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Tertiary Education Funding and Placement Bill 2026 Details
 [2026-12-03 05:53:44 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1334 in / 489 out tokens
+[2026-12-03 05:53:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-03 05:53:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-03 05:53:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11acaa88354e6fb48660904add902
+[2026-12-03 05:53:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 117/800 chars, resolved=True): Pasona Group Advances Wellness Industry Development Through Global Par
+[2026-12-03 05:53:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11acaa88354e6fb48660904add902
+[2026-12-03 05:53:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 185/800 chars, resolved=True): Therapeutic plasma exchange and anti-aging
+[2026-12-03 05:53:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11acaa69344519bc40ad166a65736
+[2026-12-03 05:53:47 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-03 05:53:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 05:54:06 PM] [HEALTH_BOT] [SUCCESS] Published: Centuries-old exercise practices can help older adults preserve bone density
+[2026-12-03 05:54:07 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1574 in / 536 out tokens
