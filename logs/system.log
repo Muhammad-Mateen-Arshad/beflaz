@@ -34270,3 +34270,10 @@
 [2026-12-03 11:42:57 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 11:43:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 11:43:57 AM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-03 03:32:05 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-03 03:32:12 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-03 03:32:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-03 03:32:40 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 03:33:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-03 03:36:37 PM] [NEWS_BOT] [SUCCESS] Published: Naqvi lauds PM Shehbaz's 'political acumen', calls him 'linchpin' of the entire system
+[2026-12-03 03:36:37 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1592 in / 571 out tokens
