@@ -34298,3 +34298,16 @@
 [2026-12-03 03:36:42 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-03 03:38:17 PM] [DRAMAS_BOT] [SUCCESS] Published: Top 10 Best Entertainment Apps In India In 2027
 [2026-12-03 03:38:19 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1248 in / 573 out tokens
+[2026-12-03 03:38:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 03:41:57 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-03 03:42:10 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-03 03:42:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 03:42:46 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-03 03:43:11 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 03:43:42 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 03:44:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 03:44:43 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 03:45:14 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 03:45:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 03:49:08 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Beit Trust Postgraduate Scholarships 2027/2028 Guide
+[2026-12-03 03:49:09 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 987 in / 661 out tokens
