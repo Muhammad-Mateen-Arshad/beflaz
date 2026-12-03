@@ -34219,3 +34219,22 @@
 [2026-12-03 11:29:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 498 in / 311 out tokens
 [2026-12-03 11:30:06 AM] [JOBS_BOT] [SUCCESS] Published: 7 Indian Cricketers Who Hold Government Positions
 [2026-12-03 11:30:07 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1216 in / 565 out tokens
+[2026-12-03 11:30:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1152c03cc34fe0b5011671ae840ff
+[2026-12-03 11:30:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-03 11:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-03 11:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1152c1bb4743c68ecfa09a0283ebc
+[2026-12-03 11:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 90/300 chars, resolved=True): 'Carrie meets Mean Girls': What are critics saying about Netflix horro
+[2026-12-03 11:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1152c1bb4743c68ecfa09a0283ebc
+[2026-12-03 11:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): The One Piece Trailer Finally Gives Monkey D. Luffy’s Netflix Reboot S
+[2026-12-03 11:33:02 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-03 11:33:07 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-03 11:33:18 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-03 11:33:33 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 11:33:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-03 11:34:25 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:34:56 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:35:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:35:57 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:36:30 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:37:25 AM] [DRAMAS_BOT] [SUCCESS] Published: What time is Netflix's Pride and Prejudice released? When to expect Jack Lowden series
+[2026-12-03 11:37:27 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 387 in / 301 out tokens
