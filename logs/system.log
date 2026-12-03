@@ -34343,3 +34343,31 @@
 [2026-12-03 05:39:08 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 05:39:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 05:40:08 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-03 05:40:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11a97abbdc430fb94d3ab123d8855
+[2026-12-03 05:40:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): President pledges Pakistan's commitment to PWDs' rightsPublished on: D
+[2026-12-03 05:40:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11a97abbdc430fb94d3ab123d8855
+[2026-12-03 05:40:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Interview | Drugs, Narco-terrorism Major Threats In Punjab: Gurdaspur 
+[2026-12-03 05:40:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11a97abbdc430fb94d3ab123d8855
+[2026-12-03 05:40:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 05:40:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11a97cbecf4ae98ec81559f589086
+[2026-12-03 05:40:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 05:40:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11a97cbecf4ae98ec81559f589086
+[2026-12-03 05:40:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-03 05:40:15 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 293/400 chars, resolved=True): Pakistan urges UN to unite against Houthi attacks on Saudi Arabia, Red
+[2026-12-03 05:40:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11a97f88af4a88a86d55c2eeed1a5
+[2026-12-03 05:40:15 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Hansal Mehta questions FWICE over demand to curb Pakistani content: 'C
+[2026-12-03 05:40:16 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-03 05:40:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 05:40:23 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-03 05:40:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 05:40:46 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-03 05:41:11 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:41:43 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:42:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:42:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:43:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:43:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:44:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:44:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:45:19 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:45:49 PM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
