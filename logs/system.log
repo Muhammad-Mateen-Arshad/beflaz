@@ -34324,3 +34324,7 @@
 [2026-12-03 03:49:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118f772d554d08a70ac5f40f25b73
 [2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-03 03:49:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118f7836854e73be046e382bae0f1
+[2026-12-03 03:49:12 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 128/400 chars, resolved=True): A high-school teacher found four huge North Dakota footprints; researc
+[2026-12-03 03:49:30 PM] [HISTORY_BOT] [SUCCESS] Published: New tyrannosaur species with a horn in front of each eye described in Canada — Live Science
+[2026-12-03 03:49:30 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 643 in / 500 out tokens
