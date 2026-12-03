@@ -34311,3 +34311,16 @@
 [2026-12-03 03:45:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 03:49:08 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Beit Trust Postgraduate Scholarships 2027/2028 Guide
 [2026-12-03 03:49:09 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 987 in / 661 out tokens
+[2026-12-03 03:49:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-03 03:49:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-03 03:49:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118f76744f4b93946d4b1e8c647a0
+[2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-03 03:49:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118f76744f4b93946d4b1e8c647a0
+[2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 41/800 chars, resolved=True): New Nutrition Guidelines for Older Adults Reveal the Key Nutrient for 
+[2026-12-03 03:49:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118f772d554d08a70ac5f40f25b73
+[2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-03 03:49:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118f772d554d08a70ac5f40f25b73
+[2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): This anti-aging supplement may help lower blood pressure, new research
+[2026-12-03 03:49:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118f772d554d08a70ac5f40f25b73
+[2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-03 03:49:11 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
