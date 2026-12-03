@@ -34147,3 +34147,20 @@
 [2026-12-02 11:38:48 PM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
 [2026-12-03 07:29:45 AM] [NEWS_BOT] [SUCCESS] Published: PSX plunges by over 2,800 points during intraday trade
 [2026-12-03 07:29:47 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 716 in / 512 out tokens
+[2026-12-03 07:29:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6c20ed40bb8d7cad275e8c98d
+[2026-12-03 07:29:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): President pledges Pakistan's commitment to PWDs' rightsPublished on: D
+[2026-12-03 07:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6c20ed40bb8d7cad275e8c98d
+[2026-12-03 07:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Interview | Drugs, Narco-terrorism Major Threats In Punjab: Gurdaspur 
+[2026-12-03 07:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6c20ed40bb8d7cad275e8c98d
+[2026-12-03 07:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Jailed Imran Khan may hold key to Pakistan army's plan to split provin
+[2026-12-03 07:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6c20ed40bb8d7cad275e8c98d
+[2026-12-03 07:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 94/400 chars, resolved=True): Britons advised to open second bank account in case of cyber attack
+[2026-12-03 07:29:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6dd2d445489c974eb28f3aeb8
+[2026-12-03 07:29:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 07:29:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6dd2d445489c974eb28f3aeb8
+[2026-12-03 07:29:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-03 07:29:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6fd2224758b42c91d41b18f12
+[2026-12-03 07:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): OECD Economist Says AI Is Not Eliminating Jobs on a Global Scale Now
+[2026-12-03 07:29:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6fd2224758b42c91d41b18f12
+[2026-12-03 07:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Munir's proposal could transform Pakistan's provincial structure
+[2026-12-03 07:29:52 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
