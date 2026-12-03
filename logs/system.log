@@ -34328,3 +34328,18 @@
 [2026-12-03 03:49:12 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 128/400 chars, resolved=True): A high-school teacher found four huge North Dakota footprints; researc
 [2026-12-03 03:49:30 PM] [HISTORY_BOT] [SUCCESS] Published: New tyrannosaur species with a horn in front of each eye described in Canada — Live Science
 [2026-12-03 03:49:30 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 643 in / 500 out tokens
+[2026-12-03 05:34:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-03 05:34:52 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-03 05:35:02 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 05:35:06 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 05:35:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-03 05:35:52 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:36:22 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-03 05:36:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:37:06 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:37:36 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:38:07 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:38:37 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:39:08 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:39:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 05:40:08 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
