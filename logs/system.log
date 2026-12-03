@@ -34277,3 +34277,19 @@
 [2026-12-03 03:33:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
 [2026-12-03 03:36:37 PM] [NEWS_BOT] [SUCCESS] Published: Naqvi lauds PM Shehbaz's 'political acumen', calls him 'linchpin' of the entire system
 [2026-12-03 03:36:37 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1592 in / 571 out tokens
+[2026-12-03 03:36:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118c86e50f448292ab078a7858212
+[2026-12-03 03:36:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): President pledges Pakistan's commitment to PWDs' rightsPublished on: D
+[2026-12-03 03:36:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118c86e50f448292ab078a7858212
+[2026-12-03 03:36:39 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Interview | Drugs, Narco-terrorism Major Threats In Punjab: Gurdaspur 
+[2026-12-03 03:36:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118c86e50f448292ab078a7858212
+[2026-12-03 03:36:39 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 03:36:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118c8785f24807828672186e629d4
+[2026-12-03 03:36:39 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 03:36:40 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 290/400 chars, resolved=True): Shehbaz pushes Russian energy imports, direct flights and rail links t
+[2026-12-03 03:36:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118c8831004013aef813f606ff8fb
+[2026-12-03 03:36:40 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Hansal Mehta questions FWICE over demand to curb Pakistani content: 'C
+[2026-12-03 03:36:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118c88f2f24633b14fb639edcb8c6
+[2026-12-03 03:36:40 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 03:36:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b118c88a17b40d7801375dc4d7e508
+[2026-12-03 03:36:41 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 03:36:41 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
