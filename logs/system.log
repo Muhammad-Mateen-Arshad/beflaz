@@ -34406,3 +34406,18 @@
 [2026-12-03 05:54:13 PM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-03 05:54:31 PM] [HISTORY_BOT] [SUCCESS] Published: A dinosaur king in India
 [2026-12-03 05:54:32 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1122 in / 485 out tokens
+[2026-12-03 07:30:06 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-03 07:32:13 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-03 07:32:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-03 07:32:49 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 07:32:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-03 07:37:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 07:38:54 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 07:39:24 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-03 07:39:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 07:40:22 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 07:40:52 PM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-03 07:41:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 07:41:43 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 07:42:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 07:42:45 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
