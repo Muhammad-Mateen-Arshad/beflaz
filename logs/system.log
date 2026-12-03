@@ -34421,3 +34421,19 @@
 [2026-12-03 07:41:43 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 07:42:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 07:42:45 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-03 07:42:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c6364a9f4706a1c88a2d2d35df5
+[2026-12-03 07:42:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): President pledges Pakistan's commitment to PWDs' rightsPublished on: D
+[2026-12-03 07:42:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c6364a9f4706a1c88a2d2d35df5
+[2026-12-03 07:42:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Interview | Drugs, Narco-terrorism Major Threats In Punjab: Gurdaspur 
+[2026-12-03 07:42:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c6364a9f4706a1c88a2d2d35df5
+[2026-12-03 07:42:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-03 07:42:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c6364a9f4706a1c88a2d2d35df5
+[2026-12-03 07:42:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 07:42:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c637656c4d32ad500c6c0fc9e66
+[2026-12-03 07:42:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-03 07:42:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c637656c4d32ad500c6c0fc9e66
+[2026-12-03 07:42:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-03 07:42:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c637656c4d32ad500c6c0fc9e66
+[2026-12-03 07:42:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-03 07:42:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 288/400 chars, resolved=True): Asif defends Saudi deployment, calls 18th Amendment 'a farce'
+[2026-12-03 07:42:50 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
