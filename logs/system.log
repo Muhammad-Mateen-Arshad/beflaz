@@ -34240,3 +34240,14 @@
 [2026-12-03 11:37:27 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 387 in / 301 out tokens
 [2026-12-03 11:37:48 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: DHET Japan Scholarship Programme 2027: Full Details
 [2026-12-03 11:37:49 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1636 in / 645 out tokens
+[2026-12-03 11:37:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-03 11:37:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-03 11:37:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11548e1e214581a346c3fd154bec8
+[2026-12-03 11:37:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-03 11:37:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11548f753b4fc4b56f026b3673204
+[2026-12-03 11:37:52 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-03 11:37:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11548f753b4fc4b56f026b3673204
+[2026-12-03 11:37:52 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-03 11:37:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11548f753b4fc4b56f026b3673204
+[2026-12-03 11:37:52 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
+[2026-12-03 11:37:52 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
