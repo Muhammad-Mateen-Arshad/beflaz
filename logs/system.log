@@ -34251,3 +34251,22 @@
 [2026-12-03 11:37:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11548f753b4fc4b56f026b3673204
 [2026-12-03 11:37:52 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
 [2026-12-03 11:37:52 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-03 11:37:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b115491c5b540e39d7dc451738649f
+[2026-12-03 11:37:53 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-12-03 11:37:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b115491c5b540e39d7dc451738649f
+[2026-12-03 11:37:54 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-03 11:38:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-03 11:38:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-03 11:38:45 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-03 11:39:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 11:39:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-03 11:39:46 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 11:39:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:40:19 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:40:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:41:20 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:41:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:42:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:42:57 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:43:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-03 11:43:57 AM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
