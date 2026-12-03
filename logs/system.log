@@ -34437,3 +34437,14 @@
 [2026-12-03 07:42:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
 [2026-12-03 07:42:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 288/400 chars, resolved=True): Asif defends Saudi deployment, calls 18th Amendment 'a farce'
 [2026-12-03 07:42:50 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
+[2026-12-03 07:42:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c63af18e47afaa65cee8e46d7fe
+[2026-12-03 07:42:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-03 07:42:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-03 07:42:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c63bc4d24280b7fedc9cb09bd84
+[2026-12-03 07:42:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-03 07:42:52 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 07:42:55 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-03 07:42:57 PM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-03 07:43:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-03 07:46:24 PM] [DRAMAS_BOT] [SUCCESS] Published: First Look at What’s Coming to Netflix in January 2027
+[2026-12-03 07:46:25 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1746 in / 605 out tokens
