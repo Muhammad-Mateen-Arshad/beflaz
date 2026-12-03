@@ -34455,3 +34455,20 @@
 [2026-12-03 07:46:32 PM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-03 07:48:39 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Allama Iqbal Undergraduate Exchange Scholarships 2026
 [2026-12-03 07:48:40 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1451 in / 635 out tokens
+[2026-12-03 07:48:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-03 07:48:42 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-03 07:48:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c79a795a41b0a2e09dbf133995c
+[2026-12-03 07:48:42 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 117/800 chars, resolved=True): Pasona Group Advances Wellness Industry Development Through Global Par
+[2026-12-03 07:48:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c79a795a41b0a2e09dbf133995c
+[2026-12-03 07:48:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-03 07:48:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c79a795a41b0a2e09dbf133995c
+[2026-12-03 07:48:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 41/800 chars, resolved=True): New Nutrition Guidelines for Older Adults Reveal the Key Nutrient for 
+[2026-12-03 07:48:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c79b75384bf6a407647fdebf85d
+[2026-12-03 07:48:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-03 07:48:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c79b75384bf6a407647fdebf85d
+[2026-12-03 07:48:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): This anti-aging supplement may help lower blood pressure, new research
+[2026-12-03 07:48:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c79b75384bf6a407647fdebf85d
+[2026-12-03 07:48:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-03 07:48:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b11c79b75384bf6a407647fdebf85d
+[2026-12-03 07:48:44 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 89/800 chars, resolved=True): Why Scientists Are Testing Longevity Workouts That Make Older Adults T
+[2026-12-03 07:48:44 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
