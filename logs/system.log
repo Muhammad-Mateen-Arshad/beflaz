@@ -34215,3 +34215,5 @@
 [2026-12-03 07:49:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 07:49:59 AM] [AI_BOT] [INFO] Switched to Gemini key 1 of 5
 [2026-12-03 07:50:01 AM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-03 11:29:49 AM] [NEWS_BOT] [SUCCESS] Published: Naqvi calls PM Shehbaz 'linchpin' of the system
+[2026-12-03 11:29:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 498 in / 311 out tokens
