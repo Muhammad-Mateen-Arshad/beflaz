@@ -34145,3 +34145,5 @@
 [2026-12-02 11:37:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-02 11:38:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-02 11:38:48 PM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-03 07:29:45 AM] [NEWS_BOT] [SUCCESS] Published: PSX plunges by over 2,800 points during intraday trade
+[2026-12-03 07:29:47 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 716 in / 512 out tokens
