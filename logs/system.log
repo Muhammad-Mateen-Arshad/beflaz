@@ -34164,3 +34164,9 @@
 [2026-12-03 07:29:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a6fd2224758b42c91d41b18f12
 [2026-12-03 07:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Munir's proposal could transform Pakistan's provincial structure
 [2026-12-03 07:29:52 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
+[2026-12-03 07:29:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b111a709054476e9cd729dc89a0f91
+[2026-12-03 07:29:53 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-03 07:29:54 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-03 07:29:55 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-03 07:30:14 AM] [DRAMAS_BOT] [SUCCESS] Published: All 104 Contenders for the Best International Feature Oscar
+[2026-12-03 07:30:15 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1691 in / 620 out tokens
