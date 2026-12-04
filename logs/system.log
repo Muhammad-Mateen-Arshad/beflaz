@@ -34544,3 +34544,7 @@
 [2026-12-04 07:29:29 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-04 07:29:46 AM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz concludes Russia visit, departs for Tehran to attend ECO meeting
 [2026-12-04 07:29:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1462 in / 535 out tokens
+[2026-12-04 07:29:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126beb8bc840e689c485a075cff3d
+[2026-12-04 07:29:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): Fake film jobs, $40,000 each: Pakistani man jailed for smuggling migra
+[2026-12-04 07:30:10 AM] [JOBS_BOT] [SUCCESS] Published: South Punjab Secretariat Jobs Debate and Details
+[2026-12-04 07:30:12 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1766 in / 558 out tokens
