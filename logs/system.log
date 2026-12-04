@@ -34489,3 +34489,7 @@
 [2026-12-03 07:59:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 08:00:00 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-03 08:00:30 PM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-04 03:29:32 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-04 03:29:34 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-04 03:30:26 AM] [NEWS_BOT] [SUCCESS] Published: State Bank of Pakistan says US action on bank in UAE doesn’t affect domestic operations
+[2026-12-04 03:30:27 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1461 in / 516 out tokens
