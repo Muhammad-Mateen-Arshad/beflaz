@@ -34493,3 +34493,10 @@
 [2026-12-04 03:29:34 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-04 03:30:26 AM] [NEWS_BOT] [SUCCESS] Published: State Bank of Pakistan says US action on bank in UAE doesn’t affect domestic operations
 [2026-12-04 03:30:27 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1461 in / 516 out tokens
+[2026-12-04 03:30:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1233d405ea404b923e4fca7247f2e
+[2026-12-04 03:30:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): President pledges Pakistan's commitment to PWDs' rightsPublished on: D
+[2026-12-04 03:30:29 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-04 03:30:31 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-04 03:30:33 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-04 03:31:42 AM] [JOBS_BOT] [SUCCESS] Published: GIC Re Appointed Actuary Recruitment 2026: Details
+[2026-12-04 03:31:42 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1764 in / 714 out tokens
