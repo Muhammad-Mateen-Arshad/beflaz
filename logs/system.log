@@ -34614,3 +34614,7 @@
 [2026-12-04 10:02:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128fc489e24274ae6926db03a5da8
 [2026-12-04 10:02:45 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-04 10:02:45 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-04 10:02:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128fc5177b454fa53ce720a653858
+[2026-12-04 10:02:46 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 127/400 chars, resolved=True): 'Dragon' tyrannosaur discovered in Canada is named after famous Tolkie
+[2026-12-04 10:03:03 AM] [HISTORY_BOT] [SUCCESS] Published: Palm-sized fossil footprints capture a Cretaceous lakeshore feeding party
+[2026-12-04 10:03:04 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1317 in / 542 out tokens
