@@ -34701,3 +34701,7 @@
 [2026-12-04 03:31:17 PM] [HEALTH_BOT] [SUCCESS] Published: Patient-derived cancer models mirror drug response rates in human clinical trials
 [2026-12-04 03:31:33 PM] [HEALTH_BOT] [WARN] Telegram sendPhoto 429, falling back to text: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 8","parameters":{"retry_after":8}}
 [2026-12-04 03:31:33 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1368 in / 536 out tokens
+[2026-12-04 03:31:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12dcd653ba477ea7eb1a3cd473f5f
+[2026-12-04 03:31:34 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 90/400 chars, resolved=True): Fossil spikes reveal complex beak that may have helped cool dinosaur’s
+[2026-12-04 03:31:51 PM] [HISTORY_BOT] [SUCCESS] Published: It’s a find of Jurassic proportions!
+[2026-12-04 03:31:53 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 944 in / 483 out tokens
