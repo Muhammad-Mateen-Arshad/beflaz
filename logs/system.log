@@ -34659,3 +34659,9 @@
 [2026-12-04 11:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a45b3b324b53b87af668ed70237
 [2026-12-04 11:30:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 137/800 chars, resolved=True): Why do older adults wake up at 3 a.m.?
 [2026-12-04 11:30:35 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-04 11:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a45b9a60468d8742f2caabc82ce
+[2026-12-04 11:30:36 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Forget Smaug! Experts discover real-life 'dragon dinosaur' that could 
+[2026-12-04 11:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a45b9a60468d8742f2caabc82ce
+[2026-12-04 11:30:36 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 127/400 chars, resolved=True): Metre-long scorpions and human-sized millipedes: The giant prehistoric
+[2026-12-04 11:30:56 AM] [HISTORY_BOT] [SUCCESS] Published: Across China: Palm-sized fossil footprints capture a Cretaceous lakeshore feeding party
+[2026-12-04 11:30:57 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1366 in / 499 out tokens
