@@ -34586,3 +34586,9 @@
 [2026-12-04 07:32:09 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1234 in / 523 out tokens
 [2026-12-04 10:01:53 AM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz arrives in Tehran to attend ECO meeting
 [2026-12-04 10:01:53 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1443 in / 559 out tokens
+[2026-12-04 10:01:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128f9232df4ef88c1318a871fae74
+[2026-12-04 10:01:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): Fake film jobs, $40,000 each: Pakistani man jailed for smuggling migra
+[2026-12-04 10:01:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128f9232df4ef88c1318a871fae74
+[2026-12-04 10:01:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Bangladesh's NCP cautions govt against embracing Pakistan while opposi
+[2026-12-04 10:02:10 AM] [JOBS_BOT] [SUCCESS] Published: Supreme Court Ruling on Ad Hoc Civil Service Jobs
+[2026-12-04 10:02:10 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1404 in / 510 out tokens
