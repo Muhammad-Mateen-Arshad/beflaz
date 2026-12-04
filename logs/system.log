@@ -34650,3 +34650,12 @@
 [2026-12-04 11:30:13 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 639 in / 368 out tokens
 [2026-12-04 11:30:32 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Youth Diplomacy Convention 2027 Scholarships in Belgium
 [2026-12-04 11:30:33 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1565 in / 624 out tokens
+[2026-12-04 11:30:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-04 11:30:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-04 11:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a45aaf84477f9267ca8178a14f3
+[2026-12-04 11:30:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-04 11:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a45b3b324b53b87af668ed70237
+[2026-12-04 11:30:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-04 11:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a45b3b324b53b87af668ed70237
+[2026-12-04 11:30:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 137/800 chars, resolved=True): Why do older adults wake up at 3 a.m.?
+[2026-12-04 11:30:35 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
