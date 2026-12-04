@@ -34564,3 +34564,14 @@
 [2026-12-04 07:31:06 AM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 500): Federal Study Finds Lack Of Accountability In State School Vouchers
 [2026-12-04 07:31:29 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Undergraduate Semester Exchange Scholarships 2026
 [2026-12-04 07:31:30 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 2612 in / 1063 out tokens
+[2026-12-04 07:31:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-04 07:31:31 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-04 07:31:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c53032944209309ed0858e44c9
+[2026-12-04 07:31:32 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-04 07:31:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c53032944209309ed0858e44c9
+[2026-12-04 07:31:32 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 117/800 chars, resolved=True): Pasona Group Advances Wellness Industry Development Through Global Par
+[2026-12-04 07:31:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c54bd06405f933ca7e7cd63bb2
+[2026-12-04 07:31:33 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-04 07:31:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c54bd06405f933ca7e7cd63bb2
+[2026-12-04 07:31:33 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-04 07:31:33 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
