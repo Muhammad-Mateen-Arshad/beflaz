@@ -34809,3 +34809,16 @@
 [2026-12-04 11:30:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Front Page - December 4, 2026
 [2026-12-04 11:30:02 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1743 in / 544 out tokens
 [2026-12-04 11:30:02 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'rejected': 1, 'thin': 7, 'already_seen': 1}
+[2026-12-04 11:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134cfa5e2a47ee8f0be2fb03585e8
+[2026-12-04 11:30:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-04 11:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134cfbdab44f90826be8a31b91a7b
+[2026-12-04 11:30:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-04 11:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134cfbdab44f90826be8a31b91a7b
+[2026-12-04 11:30:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-04 11:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134cfb1edd430195edfa033dea74f
+[2026-12-04 11:30:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski Releases Album for Netflix Show 'Collect & Praise'
+[2026-12-04 11:30:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134cfb1edd430195edfa033dea74f
+[2026-12-04 11:30:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 26/300 chars, resolved=True): Netflix's Kennedy first look, release date, cast, and everything we kn
+[2026-12-04 11:30:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-04 11:30:19 PM] [DRAMAS_BOT] [SUCCESS] Published: 'The Twin' trailer: Jamie Dornan plays dual roles in thriller series
+[2026-12-04 11:30:19 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 588 in / 342 out tokens
