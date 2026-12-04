@@ -34592,3 +34592,14 @@
 [2026-12-04 10:01:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Bangladesh's NCP cautions govt against embracing Pakistan while opposi
 [2026-12-04 10:02:10 AM] [JOBS_BOT] [SUCCESS] Published: Supreme Court Ruling on Ad Hoc Civil Service Jobs
 [2026-12-04 10:02:10 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1404 in / 510 out tokens
+[2026-12-04 10:02:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128fa3e37544e4b58b0c2d4e55152
+[2026-12-04 10:02:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-04 10:02:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-04 10:02:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128fa43f574d7ead518b49b90e8a5
+[2026-12-04 10:02:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-04 10:02:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128fa43f574d7ead518b49b90e8a5
+[2026-12-04 10:02:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-04 10:02:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128fa47dcd4d33ba46d87b791e733
+[2026-12-04 10:02:13 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski Releases Album for Netflix Show 'Collect & Praise'
+[2026-12-04 10:02:25 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix announces release date for Michael Fassbender drama series Kennedy
+[2026-12-04 10:02:25 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1008 in / 491 out tokens
