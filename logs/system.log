@@ -34698,3 +34698,6 @@
 [2026-12-04 03:30:39 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): HEC announces 160 undergraduate semester exchange scholarships for Pak
 [2026-12-04 03:30:56 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: JICA Pakistan Education Endowment Fund Proposal
 [2026-12-04 03:31:00 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 615 in / 495 out tokens
+[2026-12-04 03:31:17 PM] [HEALTH_BOT] [SUCCESS] Published: Patient-derived cancer models mirror drug response rates in human clinical trials
+[2026-12-04 03:31:33 PM] [HEALTH_BOT] [WARN] Telegram sendPhoto 429, falling back to text: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 8","parameters":{"retry_after":8}}
+[2026-12-04 03:31:33 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1368 in / 536 out tokens
