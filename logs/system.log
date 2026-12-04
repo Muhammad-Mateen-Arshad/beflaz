@@ -34683,3 +34683,8 @@
 [2026-12-04 03:30:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
 [2026-12-04 03:30:04 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1813 in / 382 out tokens
 [2026-12-04 03:30:04 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'rejected': 1, 'already_seen': 1}
+[2026-12-04 03:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12dc7df0434636850da2c91066680
+[2026-12-04 03:30:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-04 03:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-04 03:30:20 PM] [DRAMAS_BOT] [SUCCESS] Published: 'Resurrection: Ertugrul' star Engin Altan to play exiled imam in new drama
+[2026-12-04 03:30:22 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 553 in / 368 out tokens
