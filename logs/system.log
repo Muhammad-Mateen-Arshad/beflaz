@@ -34688,3 +34688,13 @@
 [2026-12-04 03:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-04 03:30:20 PM] [DRAMAS_BOT] [SUCCESS] Published: 'Resurrection: Ertugrul' star Engin Altan to play exiled imam in new drama
 [2026-12-04 03:30:22 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 553 in / 368 out tokens
+[2026-12-04 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12dc8ee02240fd8b1b86f068b0f74
+[2026-12-04 03:30:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Two Fully Funded Terra.do Learning for Action Climate Scholarships 202
+[2026-12-04 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12dc8ee02240fd8b1b86f068b0f74
+[2026-12-04 03:30:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 134/400 chars, resolved=True): Australia restricts family on Graduate Visas; three groups can still a
+[2026-12-04 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12dc8ee02240fd8b1b86f068b0f74
+[2026-12-04 03:30:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): From the Classroom to the State Capitol: St. Genevieve Wins Three Inte
+[2026-12-04 03:30:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12dc9e87394d788f2bd20012c5e31
+[2026-12-04 03:30:39 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): HEC announces 160 undergraduate semester exchange scholarships for Pak
+[2026-12-04 03:30:56 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: JICA Pakistan Education Endowment Fund Proposal
+[2026-12-04 03:31:00 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 615 in / 495 out tokens
