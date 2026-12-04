@@ -34822,3 +34822,8 @@
 [2026-12-04 11:30:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-04 11:30:19 PM] [DRAMAS_BOT] [SUCCESS] Published: 'The Twin' trailer: Jamie Dornan plays dual roles in thriller series
 [2026-12-04 11:30:19 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 588 in / 342 out tokens
+[2026-12-04 11:30:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134d0c18ce43a39edd9cf3f44371f
+[2026-12-04 11:30:20 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pour one out for the giant soda can, a championship weekend tradition
+[2026-12-04 11:30:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-04 11:30:40 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Wyoming Steamboat Legacy Scholarship Program Guide
+[2026-12-04 11:30:40 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1672 in / 480 out tokens
