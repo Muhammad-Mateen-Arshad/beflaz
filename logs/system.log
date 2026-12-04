@@ -34557,3 +34557,10 @@
 [2026-12-04 07:30:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski Releases Album for Netflix Show 'Collect & Praise'
 [2026-12-04 07:30:31 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's 'Kennedy' series sets release date, shares new photos
 [2026-12-04 07:30:32 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 758 in / 477 out tokens
+[2026-12-04 07:30:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c19288443d788a052d28ee1cdd
+[2026-12-04 07:30:33 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 134/400 chars, resolved=True): Australia restricts family on Graduate Visas; three groups can still a
+[2026-12-04 07:30:35 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-04 07:30:37 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-04 07:31:06 AM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 500): Federal Study Finds Lack Of Accountability In State School Vouchers
+[2026-12-04 07:31:29 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Undergraduate Semester Exchange Scholarships 2026
+[2026-12-04 07:31:30 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 2612 in / 1063 out tokens
