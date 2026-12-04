@@ -34762,3 +34762,14 @@
 [2026-12-04 07:58:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b5d97fc41c391bad422ac100a5
 [2026-12-04 07:58:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Nine Indians missing among 122 still serving in Russian Army, India se
 [2026-12-04 07:58:22 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
+[2026-12-04 07:58:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b5e39a64f67bedff409462b39b
+[2026-12-04 07:58:23 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-04 07:58:23 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-04 07:58:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b5f30474e2a844bd0ba01deb14
+[2026-12-04 07:58:24 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-04 07:58:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b5f30474e2a844bd0ba01deb14
+[2026-12-04 07:58:24 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-04 07:58:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b605d054e15b19ae4e51cec9bf
+[2026-12-04 07:58:25 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski Releases Album for Netflix Show 'Collect & Praise'
+[2026-12-04 07:59:08 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘A Man on the Inside’ Season 3 Targets Spring 2027 Netflix Release Following Wrap
+[2026-12-04 07:59:09 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1716 in / 597 out tokens
