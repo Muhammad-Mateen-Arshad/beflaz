@@ -34548,3 +34548,12 @@
 [2026-12-04 07:29:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): Fake film jobs, $40,000 each: Pakistani man jailed for smuggling migra
 [2026-12-04 07:30:10 AM] [JOBS_BOT] [SUCCESS] Published: South Punjab Secretariat Jobs Debate and Details
 [2026-12-04 07:30:12 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1766 in / 558 out tokens
+[2026-12-04 07:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c053760425d9406923c64239fc
+[2026-12-04 07:30:13 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-04 07:30:14 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-04 07:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c063ba84b908244d7254d90ae3
+[2026-12-04 07:30:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-04 07:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b126c07d01849fc89fab5af2725be9
+[2026-12-04 07:30:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski Releases Album for Netflix Show 'Collect & Praise'
+[2026-12-04 07:30:31 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's 'Kennedy' series sets release date, shares new photos
+[2026-12-04 07:30:32 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 758 in / 477 out tokens
