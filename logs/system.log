@@ -34500,3 +34500,12 @@
 [2026-12-04 03:30:33 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-04 03:31:42 AM] [JOBS_BOT] [SUCCESS] Published: GIC Re Appointed Actuary Recruitment 2026: Details
 [2026-12-04 03:31:42 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1764 in / 714 out tokens
+[2026-12-04 03:31:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12341fbbe24e8e837f00fc019f31b
+[2026-12-04 03:31:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-04 03:31:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12341f443347aa8d30f3b728c2b79
+[2026-12-04 03:31:44 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-04 03:31:45 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-04 03:31:47 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-04 03:31:49 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-04 03:32:42 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s 'Pride and Prejudice' Gets Official New Release on Launch Day
+[2026-12-04 03:32:43 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1633 in / 468 out tokens
