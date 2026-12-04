@@ -34620,3 +34620,18 @@
 [2026-12-04 10:03:04 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1317 in / 542 out tokens
 [2026-12-04 11:29:36 AM] [NEWS_BOT] [SUCCESS] Published: Troop deployment in Saudi Arabia 'not expected' to compromise Pakistan's role as facilitator of regional dialogue: FO
 [2026-12-04 11:29:38 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 770 in / 425 out tokens
+[2026-12-04 11:29:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a422869644bc93feb37722b1dfa
+[2026-12-04 11:29:38 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): Fake film jobs, $40,000 each: Pakistani man jailed for smuggling migra
+[2026-12-04 11:29:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a422869644bc93feb37722b1dfa
+[2026-12-04 11:29:38 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Bangladesh's NCP cautions govt against embracing Pakistan while opposi
+[2026-12-04 11:29:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a422869644bc93feb37722b1dfa
+[2026-12-04 11:29:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Nestlé doubles down on Dubai with Dhs50m manufacturing investment
+[2026-12-04 11:29:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a423224a4693be5019dad9a672b
+[2026-12-04 11:29:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-04 11:29:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a423224a4693be5019dad9a672b
+[2026-12-04 11:29:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-04 11:29:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a423224a4693be5019dad9a672b
+[2026-12-04 11:29:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Front Page - December 4, 2026
+[2026-12-04 11:29:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 275/400 chars, resolved=True): PM Shehbaz courts Russian regions for trade, investment and business t
+[2026-12-04 11:29:56 AM] [JOBS_BOT] [SUCCESS] Published: US Army Recruiting Revamp: Focus on High-Need Jobs
+[2026-12-04 11:29:57 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1796 in / 600 out tokens
