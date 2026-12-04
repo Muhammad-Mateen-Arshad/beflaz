@@ -34773,3 +34773,12 @@
 [2026-12-04 07:58:25 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski Releases Album for Netflix Show 'Collect & Praise'
 [2026-12-04 07:59:08 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘A Man on the Inside’ Season 3 Targets Spring 2027 Netflix Release Following Wrap
 [2026-12-04 07:59:09 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1716 in / 597 out tokens
+[2026-12-04 07:59:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b8d223642cbbb33a9fbaaa25ea
+[2026-12-04 07:59:10 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): From the Classroom to the State Capitol: St. Genevieve Wins Three Inte
+[2026-12-04 07:59:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b8d223642cbbb33a9fbaaa25ea
+[2026-12-04 07:59:10 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 183/400 chars, resolved=True): #Cannes2027 | Five South Africans on Cannes Lions 2027 scholarship and
+[2026-12-04 07:59:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b131b8e59aa4748ade489a93cb2ad9
+[2026-12-04 07:59:10 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): HEC announces 160 undergraduate semester exchange scholarships for Pak
+[2026-12-04 07:59:12 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-04 08:00:16 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistani Student Scholarships at St Petersburg AI University
+[2026-12-04 08:00:21 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 861 in / 369 out tokens
