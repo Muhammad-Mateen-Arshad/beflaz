@@ -34837,3 +34837,9 @@
 [2026-12-04 11:30:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134d22b9844f2b9907853d18aebdc
 [2026-12-04 11:30:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-04 11:30:43 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-04 11:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134d23c15a432d8b0ab26b8ca5035
+[2026-12-04 11:30:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 90/400 chars, resolved=True): Fossil spikes reveal complex beak that may have helped cool dinosaur’s
+[2026-12-04 11:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134d23c15a432d8b0ab26b8ca5035
+[2026-12-04 11:30:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Forget Smaug! Experts discover real-life 'dragon dinosaur' that could 
+[2026-12-04 11:30:57 PM] [HISTORY_BOT] [SUCCESS] Published: Smithsonian to display rare armored dinosaur skull found in Montana
+[2026-12-04 11:30:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1017 in / 511 out tokens
