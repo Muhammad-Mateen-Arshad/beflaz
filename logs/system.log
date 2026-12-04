@@ -34827,3 +34827,13 @@
 [2026-12-04 11:30:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-04 11:30:40 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Wyoming Steamboat Legacy Scholarship Program Guide
 [2026-12-04 11:30:40 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1672 in / 480 out tokens
+[2026-12-04 11:30:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-04 11:30:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-04 11:30:42 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 209/800 chars, resolved=True): Obsessed with living longer? These experts are, too
+[2026-12-04 11:30:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134d21c4454a79b0c51aa7f91e562
+[2026-12-04 11:30:42 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-04 11:30:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134d22b9844f2b9907853d18aebdc
+[2026-12-04 11:30:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-04 11:30:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b134d22b9844f2b9907853d18aebdc
+[2026-12-04 11:30:43 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-04 11:30:43 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
