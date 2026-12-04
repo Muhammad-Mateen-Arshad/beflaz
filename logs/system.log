@@ -34635,3 +34635,16 @@
 [2026-12-04 11:29:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 275/400 chars, resolved=True): PM Shehbaz courts Russian regions for trade, investment and business t
 [2026-12-04 11:29:56 AM] [JOBS_BOT] [SUCCESS] Published: US Army Recruiting Revamp: Focus on High-Need Jobs
 [2026-12-04 11:29:57 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1796 in / 600 out tokens
+[2026-12-04 11:29:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a4356ed94b648ee1cc7fa27281c
+[2026-12-04 11:29:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-04 11:29:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-04 11:29:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a436d3f842bab2ea9895acaf7d9
+[2026-12-04 11:29:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-04 11:29:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a436d3f842bab2ea9895acaf7d9
+[2026-12-04 11:29:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-04 11:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a436255c497b8c783a2191b0188
+[2026-12-04 11:29:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski Releases Album for Netflix Show 'Collect & Praise'
+[2026-12-04 11:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12a436255c497b8c783a2191b0188
+[2026-12-04 11:29:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 83/300 chars, resolved=True): Netflix's new 8-part military action thriller series officially featur
+[2026-12-04 11:30:11 AM] [DRAMAS_BOT] [SUCCESS] Published: Hide and See! – Series | Official Trailer | Netflix
+[2026-12-04 11:30:13 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 639 in / 368 out tokens
