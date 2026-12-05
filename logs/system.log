@@ -35049,3 +35049,15 @@
 [2026-12-05 12:44:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140735c0384942974dfccd0c1045f
 [2026-12-05 12:44:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 187/400 chars, resolved=True): Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Au
 [2026-12-05 12:44:37 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-05 12:44:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407368a5940119093ea057ca929f
+[2026-12-05 12:44:38 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-05 12:44:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140736f2ae4bd19954ee677ad73e5
+[2026-12-05 12:44:38 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-05 12:44:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140736f2ae4bd19954ee677ad73e5
+[2026-12-05 12:44:38 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): Kennedy Release Date Set on Netflix for March 2027
+[2026-12-05 12:44:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140736f2ae4bd19954ee677ad73e5
+[2026-12-05 12:44:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-05 12:44:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407376a7b41f28bb3d5275ec8877
+[2026-12-05 12:44:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new 8-part drama following America's most iconic dynasty con
+[2026-12-05 12:44:57 PM] [DRAMAS_BOT] [SUCCESS] Published: South OTT Releases December 2026: 10 New Movies And Series To Watch On Netflix, Prime Video And More
+[2026-12-05 12:44:58 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1429 in / 621 out tokens
