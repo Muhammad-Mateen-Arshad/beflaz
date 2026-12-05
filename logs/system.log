@@ -35224,3 +35224,6 @@
 [2026-12-05 10:31:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Has Alexander the Great’s 2,300-year-old tomb finally been found? Gree
 [2026-12-05 10:32:12 PM] [HISTORY_BOT] [SUCCESS] Published: Russian scientists started breeding only the friendliest foxes in 1959. 67 years later, here’s what changed inside their brains
 [2026-12-05 10:32:13 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1674 in / 445 out tokens
+[2026-12-05 11:29:26 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-05 11:29:43 PM] [NEWS_BOT] [SUCCESS] Published: President Zardari summons joint session of Parliament on Dec 8
+[2026-12-05 11:29:44 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 941 in / 493 out tokens
