@@ -34921,3 +34921,13 @@
 [2026-12-05 03:29:46 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
 [2026-12-05 03:29:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): 15th JCC to finalise CPEC-II roadmap this month, with focus on B2B tie
 [2026-12-05 03:29:47 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
+[2026-12-05 03:29:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13852b1bb24b18bc1caff40de7282
+[2026-12-05 03:29:48 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-05 03:29:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13852c99a7420f80814944e3221e6
+[2026-12-05 03:29:48 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-05 03:29:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13852c99a7420f80814944e3221e6
+[2026-12-05 03:29:48 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-05 03:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13852c937046fb82acbcba12eea50
+[2026-12-05 03:29:49 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski releases album for Netflix show 'Collect & Praise'
+[2026-12-05 03:30:01 AM] [DRAMAS_BOT] [SUCCESS] Published: 8 new TV shows to watch this weekend on Netflix, Prime Video, and Apple TV (December 4-6)
+[2026-12-05 03:30:02 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1545 in / 570 out tokens
