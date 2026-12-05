@@ -35033,3 +35033,19 @@
 [2026-12-05 12:44:31 PM] [NEWS_BOT] [SUCCESS] Published: Dar in Qatar for Doha Forum; meets Egypt, Kuwait and Qatar foreign ministers on sidelines
 [2026-12-05 12:44:32 PM] [NEWS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
 [2026-12-05 12:44:32 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 915 in / 531 out tokens
+[2026-12-05 12:44:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407317c934b9a9640db151aa5275
+[2026-12-05 12:44:33 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Nine Indians missing among 122 still serving in Russian Army, India se
+[2026-12-05 12:44:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407317c934b9a9640db151aa5275
+[2026-12-05 12:44:33 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Pakistan PM offers to host Iran-US talks in Islamabad
+[2026-12-05 12:44:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140731944d4eccb491731c15338cf
+[2026-12-05 12:44:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 12:44:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140731944d4eccb491731c15338cf
+[2026-12-05 12:44:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-05 12:44:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140731944d4eccb491731c15338cf
+[2026-12-05 12:44:36 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-05 12:44:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): 15th JCC to finalise CPEC-II roadmap this month, with focus on B2B tie
+[2026-12-05 12:44:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140735c0384942974dfccd0c1045f
+[2026-12-05 12:44:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Nine Indians missing among 122 still serving in Russian Army, India se
+[2026-12-05 12:44:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140735c0384942974dfccd0c1045f
+[2026-12-05 12:44:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 187/400 chars, resolved=True): Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Au
+[2026-12-05 12:44:37 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
