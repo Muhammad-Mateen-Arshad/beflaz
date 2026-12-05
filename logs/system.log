@@ -35170,3 +35170,16 @@
 [2026-12-05 07:31:12 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1265 in / 568 out tokens
 [2026-12-05 10:30:35 PM] [NEWS_BOT] [SUCCESS] Published: US army executes Fort Hood shooter Nidal Hasan by firing squad
 [2026-12-05 10:30:36 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 510 in / 394 out tokens
+[2026-12-05 10:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14908c8ee64dab8b714c659d1401c
+[2026-12-05 10:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 10:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14908c8ee64dab8b714c659d1401c
+[2026-12-05 10:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): How Reko Diq Mine Attack Threatens Trump's Critical Mineral Ambition A
+[2026-12-05 10:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14908de87143ffa1ef2954a10f4ef
+[2026-12-05 10:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 10:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14908de87143ffa1ef2954a10f4ef
+[2026-12-05 10:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Front Page - December 4, 2026
+[2026-12-05 10:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 291/400 chars, resolved=True): At ECO summit, PM renews offer to host US-Iran peace talks, urges regi
+[2026-12-05 10:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14908e502b46b0be41f1ddc2a13f8
+[2026-12-05 10:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Gunmen attack copper and gold mine in Pakistan and take foreign hostag
+[2026-12-05 10:31:05 PM] [JOBS_BOT] [SUCCESS] Published: Barrick Mining Reko Diq Project Update 2026: Details
+[2026-12-05 10:31:05 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1671 in / 525 out tokens
