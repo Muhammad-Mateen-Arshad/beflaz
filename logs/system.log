@@ -35061,3 +35061,7 @@
 [2026-12-05 12:44:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new 8-part drama following America's most iconic dynasty con
 [2026-12-05 12:44:57 PM] [DRAMAS_BOT] [SUCCESS] Published: South OTT Releases December 2026: 10 New Movies And Series To Watch On Netflix, Prime Video And More
 [2026-12-05 12:44:58 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1429 in / 621 out tokens
+[2026-12-05 12:44:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14074a379940b1a73fd798537664c
+[2026-12-05 12:44:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pour one out for the giant soda can, a championship weekend tradition
+[2026-12-05 12:47:42 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Indian Sports Scholarships and Athlete Support Guide
+[2026-12-05 12:47:44 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1610 in / 540 out tokens
