@@ -35006,3 +35006,14 @@
 [2026-12-05 11:29:55 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 793 in / 458 out tokens
 [2026-12-05 11:30:25 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Auto Industry Job Updates and Import Schemes 2025
 [2026-12-05 11:30:27 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1206 in / 569 out tokens
+[2026-12-05 11:30:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13f5d49ced4c308a95f992b62da7c
+[2026-12-05 11:30:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-05 11:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-05 11:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13f5d5dae34cd48d690737cb59299
+[2026-12-05 11:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): Kennedy Release Date Set on Netflix for March 2027
+[2026-12-05 11:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13f5d5dae34cd48d690737cb59299
+[2026-12-05 11:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-05 11:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13f5d5309948a89779b0ab18d6b5d
+[2026-12-05 11:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new 8-part drama following America's most iconic dynasty con
+[2026-12-05 11:30:51 AM] [DRAMAS_BOT] [SUCCESS] Published: Everything to Know About ‘Selling Sunset’ Season 10, Including the Major Changes to the Cast
+[2026-12-05 11:30:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1048 in / 475 out tokens
