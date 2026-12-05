@@ -34902,3 +34902,6 @@
 [2026-12-05 02:13:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
 [2026-12-05 02:14:13 AM] [HISTORY_BOT] [SUCCESS] Published: Major archaeological discovery in Guatemala: royal tombs found, among the oldest in the Mayan civilization
 [2026-12-05 02:14:14 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1029 in / 346 out tokens
+[2026-12-05 03:29:28 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-05 03:29:41 AM] [NEWS_BOT] [SUCCESS] Published: Bilawal says pitting politicians against one another derails system after each decade
+[2026-12-05 03:29:42 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1553 in / 415 out tokens
