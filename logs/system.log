@@ -34965,3 +34965,8 @@
 [2026-12-05 07:29:28 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-05 07:29:43 AM] [NEWS_BOT] [SUCCESS] Published: Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says
 [2026-12-05 07:29:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 725 in / 448 out tokens
+[2026-12-05 07:29:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bd6954b84c4397a8977c0fabcab
+[2026-12-05 07:29:45 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pak Man Used Fake Film Jobs To Smuggle People Into US, Gets 41 Months 
+[2026-12-05 07:29:46 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-05 07:30:06 AM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Mining Project Incident 2026: Overview
+[2026-12-05 07:30:08 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1006 in / 431 out tokens
