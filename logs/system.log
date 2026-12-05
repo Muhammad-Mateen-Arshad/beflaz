@@ -34931,3 +34931,7 @@
 [2026-12-05 03:29:49 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Druski releases album for Netflix show 'Collect & Praise'
 [2026-12-05 03:30:01 AM] [DRAMAS_BOT] [SUCCESS] Published: 8 new TV shows to watch this weekend on Netflix, Prime Video, and Apple TV (December 4-6)
 [2026-12-05 03:30:02 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1545 in / 570 out tokens
+[2026-12-05 03:30:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13853a40df4b249c38a2d655fe09a
+[2026-12-05 03:30:03 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pour one out for the giant soda can, a championship weekend tradition
+[2026-12-05 03:30:16 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Eugene Lang College Scholarship: Overview and Benefits
+[2026-12-05 03:30:16 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1799 in / 331 out tokens
