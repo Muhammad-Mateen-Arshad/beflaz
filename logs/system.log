@@ -35253,3 +35253,10 @@
 [2026-12-05 11:29:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e6ca20d4474827806bab5acaf1
 [2026-12-05 11:29:48 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
 [2026-12-05 11:29:48 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
+[2026-12-05 11:29:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e6c6e1c40e7a2d0fed0e3e38dd
+[2026-12-05 11:29:48 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): 2026 mathematics competition: NTIC offers full scholarships to 30 outs
+[2026-12-05 11:29:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e6c6e1c40e7a2d0fed0e3e38dd
+[2026-12-05 11:29:49 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): After Months of Delay, Smithsonian Submits Board Replacements to Congr
+[2026-12-05 11:29:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-05 11:30:10 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Annal Ambedkar Overseas Scholarship: Eligibility and Amount
+[2026-12-05 11:30:11 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1645 in / 627 out tokens
