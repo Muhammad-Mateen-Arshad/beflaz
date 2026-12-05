@@ -35088,3 +35088,19 @@
 [2026-12-05 12:48:06 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 956 in / 455 out tokens
 [2026-12-05 03:29:45 PM] [NEWS_BOT] [SUCCESS] Published: Dar in Qatar for Doha Forum; meets Saudi, Egypt, Kuwait and Qatar foreign ministers on sidelines
 [2026-12-05 03:29:46 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1214 in / 568 out tokens
+[2026-12-05 03:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dea1b3545ce8641f89cbc352b8
+[2026-12-05 03:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Pakistan PM offers to host Iran-US talks in Islamabad
+[2026-12-05 03:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dea1b3545ce8641f89cbc352b8
+[2026-12-05 03:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 03:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 282/400 chars, resolved=True): At ECO summit, PM renews offer to host US-Iran peace talks, urges regi
+[2026-12-05 03:29:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142deb78ba4b1691d2af6c7e83ef8
+[2026-12-05 03:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 03:29:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142deb78ba4b1691d2af6c7e83ef8
+[2026-12-05 03:29:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-05 03:29:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dee18e145129280a6d8e475a54
+[2026-12-05 03:29:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Gunmen attack copper and gold mine in Pakistan and take foreign hostag
+[2026-12-05 03:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dee18e145129280a6d8e475a54
+[2026-12-05 03:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): An Army Firing Squad Is Set to Execute Nidal Hasan for Fatally Shootin
+[2026-12-05 03:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dee18e145129280a6d8e475a54
+[2026-12-05 03:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): Military prepares to execute Fort Hood shooter. What we know – and don
+[2026-12-05 03:30:06 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
