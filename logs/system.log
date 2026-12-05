@@ -34886,3 +34886,19 @@
 [2026-12-05 02:13:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137363fa9847c7bbd5bf20999c8c1
 [2026-12-05 02:13:56 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-05 02:13:56 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-05 02:13:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137364af4d464389fb4c1ced2d1b5
+[2026-12-05 02:13:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 90/400 chars, resolved=True): Fossil spikes reveal complex beak that may have helped cool dinosaur’s
+[2026-12-05 02:13:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137364af4d464389fb4c1ced2d1b5
+[2026-12-05 02:13:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Forget Smaug! Experts discover real-life 'dragon dinosaur' that could 
+[2026-12-05 02:13:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137364af4d464389fb4c1ced2d1b5
+[2026-12-05 02:13:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-05 02:13:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137364af4d464389fb4c1ced2d1b5
+[2026-12-05 02:13:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 127/400 chars, resolved=True): Metre-long scorpions and human-sized millipedes: The giant prehistoric
+[2026-12-05 02:13:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13736645724b768dd33cfade95b2c
+[2026-12-05 02:13:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-12-05 02:13:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13736645724b768dd33cfade95b2c
+[2026-12-05 02:13:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-05 02:13:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13736645724b768dd33cfade95b2c
+[2026-12-05 02:13:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-05 02:14:13 AM] [HISTORY_BOT] [SUCCESS] Published: Major archaeological discovery in Guatemala: royal tombs found, among the oldest in the Mayan civilization
+[2026-12-05 02:14:14 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1029 in / 346 out tokens
