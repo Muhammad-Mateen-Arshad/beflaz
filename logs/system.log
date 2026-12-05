@@ -35195,3 +35195,16 @@
 [2026-12-05 10:31:26 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): After Months of Delay, Smithsonian Submits Board Replacements to Congr
 [2026-12-05 10:31:42 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: ASEAN Scholarship Overview: Information and Guide
 [2026-12-05 10:31:43 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1762 in / 348 out tokens
+[2026-12-05 10:31:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-05 10:31:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-05 10:31:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490d157b847daad90402cb0858a1
+[2026-12-05 10:31:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-05 10:31:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490d157b847daad90402cb0858a1
+[2026-12-05 10:31:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 183/800 chars, resolved=True): Closing Out 2026: Major M&A Deals and Strategic Partnerships
+[2026-12-05 10:31:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490d2d2324619a2ae67a3cce2334
+[2026-12-05 10:31:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-05 10:31:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490d2d2324619a2ae67a3cce2334
+[2026-12-05 10:31:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Higher-Normal Serum Sodium Linked to Older Biological Age in Healthy A
+[2026-12-05 10:31:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490d2d2324619a2ae67a3cce2334
+[2026-12-05 10:31:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-05 10:31:54 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
