@@ -34996,3 +34996,9 @@
 [2026-12-05 07:30:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bda087a244d38fd1c6837aa5892
 [2026-12-05 07:30:43 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-05 07:30:43 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-05 07:30:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bda341764d5e9da917a66c61db8
+[2026-12-05 07:30:44 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 90/400 chars, resolved=True): Fossil spikes reveal complex beak that may have helped cool dinosaur’s
+[2026-12-05 07:30:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bda341764d5e9da917a66c61db8
+[2026-12-05 07:30:44 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Forget Smaug! Experts discover real-life 'dragon dinosaur' that could 
+[2026-12-05 07:31:04 AM] [HISTORY_BOT] [SUCCESS] Published: The Dinosaurs Lost at the Bottom of the Atlantic
+[2026-12-05 07:31:05 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1701 in / 591 out tokens
