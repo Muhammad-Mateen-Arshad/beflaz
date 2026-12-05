@@ -35189,3 +35189,9 @@
 [2026-12-05 10:31:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
 [2026-12-05 10:31:24 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week and Top 10 Movies & Series: December 5, 2026
 [2026-12-05 10:31:25 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1886 in / 444 out tokens
+[2026-12-05 10:31:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490beab804efeab6733e6e52629f
+[2026-12-05 10:31:26 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): 2026 mathematics competition: NTIC offers full scholarships to 30 outs
+[2026-12-05 10:31:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490beab804efeab6733e6e52629f
+[2026-12-05 10:31:26 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): After Months of Delay, Smithsonian Submits Board Replacements to Congr
+[2026-12-05 10:31:42 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: ASEAN Scholarship Overview: Information and Guide
+[2026-12-05 10:31:43 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1762 in / 348 out tokens
