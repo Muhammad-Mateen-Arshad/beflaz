@@ -34984,3 +34984,15 @@
 [2026-12-05 07:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): HEC announces 160 undergraduate semester exchange scholarships for Pak
 [2026-12-05 07:30:37 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan-Philippines Academic Cooperation and Exchanges
 [2026-12-05 07:30:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1216 in / 485 out tokens
+[2026-12-05 07:30:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-05 07:30:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-05 07:30:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bd9fd951490088749c84f8decdf
+[2026-12-05 07:30:39 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-05 07:30:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 209/800 chars, resolved=True): Obsessed with living longer? These experts are, too
+[2026-12-05 07:30:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bda087a244d38fd1c6837aa5892
+[2026-12-05 07:30:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-05 07:30:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bda087a244d38fd1c6837aa5892
+[2026-12-05 07:30:43 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 94/800 chars, resolved=True): Older adults ate peanuts—scientists spotted a startling brain change
+[2026-12-05 07:30:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bda087a244d38fd1c6837aa5892
+[2026-12-05 07:30:43 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-05 07:30:43 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
