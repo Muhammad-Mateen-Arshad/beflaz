@@ -35151,3 +35151,13 @@
 [2026-12-05 07:30:11 PM] [DRAMAS_BOT] [SUCCESS] Published: Harlan Coben Officially Crowned the King of Netflix in 2026
 [2026-12-05 07:30:11 PM] [DRAMAS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
 [2026-12-05 07:30:12 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1659 in / 468 out tokens
+[2026-12-05 07:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b146644254148bd884e58b4e34dfd0
+[2026-12-05 07:30:13 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): 2026 Mathematics Competition: NTIC Offers Full Scholarships to 30 Outs
+[2026-12-05 07:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b146644254148bd884e58b4e34dfd0
+[2026-12-05 07:30:13 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): After Months of Delay, Smithsonian Submits Board Replacements to Congr
+[2026-12-05 07:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1466452179473eafc74068811456c
+[2026-12-05 07:30:14 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 184/400 chars, resolved=True): Pakistan Russia High Level Moscow Talks Trigger Strategic Shift
+[2026-12-05 07:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1466452179473eafc74068811456c
+[2026-12-05 07:30:14 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Ahsan Iqbal: CPEC Phase II to Focus on B2B and Key Strategic Sectors
+[2026-12-05 07:30:33 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Turkish University Fair 2026 Higher Education Guide
+[2026-12-05 07:30:33 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1178 in / 468 out tokens
