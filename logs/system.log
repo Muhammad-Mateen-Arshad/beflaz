@@ -34845,3 +34845,19 @@
 [2026-12-04 11:30:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1017 in / 511 out tokens
 [2026-12-05 02:13:05 AM] [NEWS_BOT] [SUCCESS] Published: Five killed in explosion at Russian nuclear centre, officials say
 [2026-12-05 02:13:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1255 in / 546 out tokens
+[2026-12-05 02:13:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13733245bf4b348a9210f5dab482f
+[2026-12-05 02:13:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pak Man Used Fake Film Jobs To Smuggle People Into US, Gets 41 Months 
+[2026-12-05 02:13:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13733245bf4b348a9210f5dab482f
+[2026-12-05 02:13:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): Fake film jobs, $40,000 each: Pakistani man jailed for smuggling migra
+[2026-12-05 02:13:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13733245bf4b348a9210f5dab482f
+[2026-12-05 02:13:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Bangladesh's NCP cautions govt against embracing Pakistan while opposi
+[2026-12-05 02:13:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13733245bf4b348a9210f5dab482f
+[2026-12-05 02:13:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Nine Indians missing among 122 still serving in Russian Army, India se
+[2026-12-05 02:13:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137333b6844a988f02f9e843674a9
+[2026-12-05 02:13:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 02:13:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137333b6844a988f02f9e843674a9
+[2026-12-05 02:13:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-05 02:13:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137333b6844a988f02f9e843674a9
+[2026-12-05 02:13:09 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-05 02:13:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): 15th JCC to finalise CPEC-II roadmap this month, with focus on B2B tie
+[2026-12-05 02:13:10 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
