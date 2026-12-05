@@ -35271,3 +35271,20 @@
 [2026-12-05 11:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e857a444437a54f1a7d3929050
 [2026-12-05 11:30:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Higher-Normal Serum Sodium Linked to Older Biological Age in Healthy A
 [2026-12-05 11:30:28 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-05 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e945c53472f9048cc97a5c84c2
+[2026-12-05 11:30:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): This Italian dinosaur’s bizarre spiked snout may have supported a much
+[2026-12-05 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e945c53472f9048cc97a5c84c2
+[2026-12-05 11:30:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): From rainforest roots to dinosaurs: 10 fossils that show what Antarcti
+[2026-12-05 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e945c53472f9048cc97a5c84c2
+[2026-12-05 11:30:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Fostoria Species Identification: Researchers identify four partial ske
+[2026-12-05 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e952d8d47a39bbfd489653289c
+[2026-12-05 11:30:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-05 11:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e952d8d47a39bbfd489653289c
+[2026-12-05 11:30:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-05 11:30:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e96179d4b23a2c98b3e7ce7746
+[2026-12-05 11:30:30 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-12-05 11:30:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e96179d4b23a2c98b3e7ce7746
+[2026-12-05 11:30:30 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Why so many ancient civilizations collapsed around the same time
+[2026-12-05 11:30:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e9614d14690803e65358207a04
+[2026-12-05 11:30:30 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Prehistoric seafarers carried live wallabies to a remote Indonesian is
+[2026-12-05 11:30:30 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
