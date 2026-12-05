@@ -35227,3 +35227,19 @@
 [2026-12-05 11:29:26 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-05 11:29:43 PM] [NEWS_BOT] [SUCCESS] Published: President Zardari summons joint session of Parliament on Dec 8
 [2026-12-05 11:29:44 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 941 in / 493 out tokens
+[2026-12-05 11:29:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e68d7da46df8b53513ba8df1bb
+[2026-12-05 11:29:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 11:29:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e68d7da46df8b53513ba8df1bb
+[2026-12-05 11:29:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): How Reko Diq Mine Attack Threatens Trump's Critical Mineral Ambition A
+[2026-12-05 11:29:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e69e46144f38ed5f81dd1e43c7
+[2026-12-05 11:29:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-05 11:29:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e69e46144f38ed5f81dd1e43c7
+[2026-12-05 11:29:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Front Page - December 4, 2026
+[2026-12-05 11:29:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 291/400 chars, resolved=True): At ECO summit, PM renews offer to host US-Iran peace talks, urges regi
+[2026-12-05 11:29:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e6924044209bd2548547f297cd
+[2026-12-05 11:29:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Gunmen attack copper and gold mine in Pakistan and take foreign hostag
+[2026-12-05 11:29:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e6924044209bd2548547f297cd
+[2026-12-05 11:29:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Fort Hood Shooter Is Executed by Army Firing Squad
+[2026-12-05 11:29:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e6924044209bd2548547f297cd
+[2026-12-05 11:29:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 184/400 chars, resolved=True): Ongoing coverage: Nidal Hasan faces execution by firing squad for Fort
+[2026-12-05 11:29:46 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 8}
