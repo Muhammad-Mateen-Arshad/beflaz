@@ -34978,3 +34978,9 @@
 [2026-12-05 07:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 184/300 chars, resolved=True): Netflix viewers discover addictive new period drama to binge watch
 [2026-12-05 07:30:25 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix House goes all in on Vegas
 [2026-12-05 07:30:25 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1730 in / 474 out tokens
+[2026-12-05 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bd92a0fa482e910c5461d094be7
+[2026-12-05 07:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pour one out for the giant soda can, a championship weekend tradition
+[2026-12-05 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bd92bebf4e1b9ed90a429985432
+[2026-12-05 07:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): HEC announces 160 undergraduate semester exchange scholarships for Pak
+[2026-12-05 07:30:37 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan-Philippines Academic Cooperation and Exchanges
+[2026-12-05 07:30:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1216 in / 485 out tokens
