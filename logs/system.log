@@ -35140,3 +35140,14 @@
 [2026-12-05 07:29:43 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1389 in / 436 out tokens
 [2026-12-05 07:29:56 PM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Project Employment and Job Updates 2026
 [2026-12-05 07:29:57 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1628 in / 372 out tokens
+[2026-12-05 07:29:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b146635ca9a44d78596cc95743a92e
+[2026-12-05 07:29:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-05 07:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b146635f48c4a82b7753542d8324b5
+[2026-12-05 07:29:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-05 07:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b146635f48c4a82b7753542d8324b5
+[2026-12-05 07:29:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): Kennedy Release Date Set on Netflix for March 2027
+[2026-12-05 07:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14663664504d14a1a8ba4cc680992
+[2026-12-05 07:29:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new 8-part drama following America's most iconic dynasty con
+[2026-12-05 07:30:11 PM] [DRAMAS_BOT] [SUCCESS] Published: Harlan Coben Officially Crowned the King of Netflix in 2026
+[2026-12-05 07:30:11 PM] [DRAMAS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
+[2026-12-05 07:30:12 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1659 in / 468 out tokens
