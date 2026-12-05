@@ -34962,3 +34962,6 @@
 [2026-12-05 03:30:23 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
 [2026-12-05 03:30:38 AM] [HISTORY_BOT] [SUCCESS] Published: Two Royal Tombs Sealed for Over 1,500 Years Discovered Beneath an Ancient Maya Palace
 [2026-12-05 03:30:39 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1456 in / 565 out tokens
+[2026-12-05 07:29:28 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-05 07:29:43 AM] [NEWS_BOT] [SUCCESS] Published: Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US military says
+[2026-12-05 07:29:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 725 in / 448 out tokens
