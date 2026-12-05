@@ -35115,3 +35115,7 @@
 [2026-12-05 03:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new 8-part drama following America's most iconic dynasty con
 [2026-12-05 03:30:27 PM] [DRAMAS_BOT] [SUCCESS] Published: Gift Kdrama Episode 1 Release Time In India: When And Where To Watch Kim Woo-bin's New Korean Series?
 [2026-12-05 03:30:28 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1057 in / 480 out tokens
+[2026-12-05 03:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e15fc4c486189306570f52cc81
+[2026-12-05 03:30:29 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pour one out for the giant soda can, a championship weekend tradition
+[2026-12-05 03:30:48 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mount Kenya University Scholarships and Alumni Awards 2026
+[2026-12-05 03:30:48 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1811 in / 508 out tokens
