@@ -35132,3 +35132,7 @@
 [2026-12-05 03:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e2c26024ce1ba8fa95434679b3
 [2026-12-05 03:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-05 03:30:52 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-05 03:30:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e2ddc3f4f2b8e59d2934a24086
+[2026-12-05 03:30:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): This Italian dinosaur’s bizarre spiked snout may have supported a much
+[2026-12-05 03:31:36 PM] [HISTORY_BOT] [SUCCESS] Published: Wandering off during a youth club fossil hunt led a Kansas boy to a 15-foot Tylosaurus, the state’s official marine fossil
+[2026-12-05 03:31:37 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1617 in / 440 out tokens
