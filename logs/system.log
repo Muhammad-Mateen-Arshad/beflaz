@@ -35030,3 +35030,6 @@
 [2026-12-05 11:31:39 AM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (122 words, need 150)): Private Equity Is Jacking Up the Price of Firetrucks, and City Governm
 [2026-12-05 11:31:59 AM] [HISTORY_BOT] [SUCCESS] Published: Roam Among Life-Sized Dinosaurs At This Jurassic-Themed Park In Connecticut
 [2026-12-05 11:32:00 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 3246 in / 771 out tokens
+[2026-12-05 12:44:31 PM] [NEWS_BOT] [SUCCESS] Published: Dar in Qatar for Doha Forum; meets Egypt, Kuwait and Qatar foreign ministers on sidelines
+[2026-12-05 12:44:32 PM] [NEWS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
+[2026-12-05 12:44:32 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 915 in / 531 out tokens
