@@ -35078,3 +35078,11 @@
 [2026-12-05 12:47:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407f383184f27a2c3419709f6a23
 [2026-12-05 12:47:47 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 117/800 chars, resolved=True): Simple diet and exercise adjustments can measurably improve ED symptom
 [2026-12-05 12:47:47 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-05 12:47:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407f4d75845eebb1b8f1d747124e
+[2026-12-05 12:47:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): From rainforest roots to dinosaurs: 10 fossils that show what Antarcti
+[2026-12-05 12:47:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407f4d75845eebb1b8f1d747124e
+[2026-12-05 12:47:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 90/400 chars, resolved=True): Fossil spikes reveal complex beak that may have helped cool dinosaur’s
+[2026-12-05 12:47:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1407f4d75845eebb1b8f1d747124e
+[2026-12-05 12:47:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-05 12:48:05 PM] [HISTORY_BOT] [SUCCESS] Published: A fish that was supposed to be "extinct" was alive in a fisherman's net
+[2026-12-05 12:48:06 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 956 in / 455 out tokens
