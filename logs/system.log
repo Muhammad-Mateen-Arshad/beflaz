@@ -35119,3 +35119,16 @@
 [2026-12-05 03:30:29 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Pour one out for the giant soda can, a championship weekend tradition
 [2026-12-05 03:30:48 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mount Kenya University Scholarships and Alumni Awards 2026
 [2026-12-05 03:30:48 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1811 in / 508 out tokens
+[2026-12-05 03:30:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-05 03:30:50 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-05 03:30:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e2ade2a48238f7aef60d39a850
+[2026-12-05 03:30:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 183/800 chars, resolved=True): Closing Out 2026: Major M&A Deals and Strategic Partnerships
+[2026-12-05 03:30:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e2ade2a48238f7aef60d39a850
+[2026-12-05 03:30:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 79/800 chars, resolved=True): Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising F
+[2026-12-05 03:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e2c26024ce1ba8fa95434679b3
+[2026-12-05 03:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-05 03:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e2c26024ce1ba8fa95434679b3
+[2026-12-05 03:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 94/800 chars, resolved=True): Older adults ate peanuts—scientists spotted a startling brain change
+[2026-12-05 03:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e2c26024ce1ba8fa95434679b3
+[2026-12-05 03:30:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-05 03:30:52 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
