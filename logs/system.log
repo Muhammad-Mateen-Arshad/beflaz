@@ -35104,3 +35104,14 @@
 [2026-12-05 03:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dee18e145129280a6d8e475a54
 [2026-12-05 03:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): Military prepares to execute Fort Hood shooter. What we know – and don
 [2026-12-05 03:30:06 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
+[2026-12-05 03:30:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dfeb06149f8a912bb9cb8c05a4
+[2026-12-05 03:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-05 03:30:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-05 03:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dffcbc341edb9147a2a425d7bc
+[2026-12-05 03:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-05 03:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142dffcbc341edb9147a2a425d7bc
+[2026-12-05 03:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-05 03:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b142e007d0e488a99fd8c67cc62406
+[2026-12-05 03:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new 8-part drama following America's most iconic dynasty con
+[2026-12-05 03:30:27 PM] [DRAMAS_BOT] [SUCCESS] Published: Gift Kdrama Episode 1 Release Time In India: When And Where To Watch Kim Woo-bin's New Korean Series?
+[2026-12-05 03:30:28 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1057 in / 480 out tokens
