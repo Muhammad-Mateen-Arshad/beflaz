@@ -34970,3 +34970,11 @@
 [2026-12-05 07:29:46 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-05 07:30:06 AM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Mining Project Incident 2026: Overview
 [2026-12-05 07:30:08 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1006 in / 431 out tokens
+[2026-12-05 07:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bd806d7a46e6912b89d8a09b2d4
+[2026-12-05 07:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-05 07:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bd81c26e457186745291060362d
+[2026-12-05 07:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Angelicoussis and Marinakis Among the Top 10 Most Powerful Figures in 
+[2026-12-05 07:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13bd8163c24c05b2170c4eb52c2eb
+[2026-12-05 07:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 184/300 chars, resolved=True): Netflix viewers discover addictive new period drama to binge watch
+[2026-12-05 07:30:25 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix House goes all in on Vegas
+[2026-12-05 07:30:25 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1730 in / 474 out tokens
