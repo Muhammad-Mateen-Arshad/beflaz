@@ -35208,3 +35208,19 @@
 [2026-12-05 10:31:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490d2d2324619a2ae67a3cce2334
 [2026-12-05 10:31:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-05 10:31:54 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-05 10:31:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490da35db4ffebf3d20529331669
+[2026-12-05 10:31:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): This Italian dinosaur’s bizarre spiked snout may have supported a much
+[2026-12-05 10:31:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490da35db4ffebf3d20529331669
+[2026-12-05 10:31:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): From rainforest roots to dinosaurs: 10 fossils that show what Antarcti
+[2026-12-05 10:31:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490db45294d328b8678dfa4946e8
+[2026-12-05 10:31:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): Revisiting ‘Jurassic Park’: An Adventure That Never Gets Old
+[2026-12-05 10:31:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490db45294d328b8678dfa4946e8
+[2026-12-05 10:31:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-05 10:31:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490dc760d4a9786b91e3c50b1588
+[2026-12-05 10:31:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-12-05 10:31:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490dc760d4a9786b91e3c50b1588
+[2026-12-05 10:31:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Why so many ancient civilizations collapsed around the same time
+[2026-12-05 10:31:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1490dc760d4a9786b91e3c50b1588
+[2026-12-05 10:31:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Has Alexander the Great’s 2,300-year-old tomb finally been found? Gree
+[2026-12-05 10:32:12 PM] [HISTORY_BOT] [SUCCESS] Published: Russian scientists started breeding only the friendliest foxes in 1959. 67 years later, here’s what changed inside their brains
+[2026-12-05 10:32:13 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1674 in / 445 out tokens
