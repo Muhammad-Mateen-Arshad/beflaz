@@ -35019,3 +35019,7 @@
 [2026-12-05 11:30:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1048 in / 475 out tokens
 [2026-12-05 11:31:08 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Missouri Rural Public School Funding Overview
 [2026-12-05 11:31:08 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1770 in / 404 out tokens
+[2026-12-05 11:31:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-05 11:31:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-05 11:31:26 AM] [HEALTH_BOT] [SUCCESS] Published: Persistent Back or Shoulder Pain? When Could It Be An Early Warning Sign Of Lung Cancer?
+[2026-12-05 11:31:27 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1498 in / 589 out tokens
