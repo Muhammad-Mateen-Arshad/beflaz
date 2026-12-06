@@ -35548,3 +35548,10 @@
 [2026-12-06 04:40:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15900b04664624b4220874ebe96ef
 [2026-12-06 04:40:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Archaeological discoveries reshape understanding of human history
 [2026-12-06 04:40:44 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-06 07:29:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-06 07:29:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-06 07:29:55 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-06 07:30:55 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-06 07:31:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-06 07:34:50 PM] [NEWS_BOT] [SUCCESS] Published: CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security
+[2026-12-06 07:34:51 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1418 in / 537 out tokens
