@@ -35473,3 +35473,9 @@
 [2026-12-06 03:30:30 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
 [2026-12-06 03:30:30 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 212/400 chars, resolved=True): Eight killed after militants take hostages at Barrick mine in Pakistan
 [2026-12-06 03:30:30 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-06 03:30:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157f967cd54e0c984df8823468f20
+[2026-12-06 03:30:30 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-06 03:30:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157f9661d9461998494a5a907abae
+[2026-12-06 03:30:31 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-06 03:31:13 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's 'The Gilded Age' Replacement Officially Sets Winter Release Date
+[2026-12-06 03:31:13 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1608 in / 445 out tokens
