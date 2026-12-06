@@ -35381,3 +35381,8 @@
 [2026-12-06 07:29:32 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-06 07:29:49 AM] [NEWS_BOT] [SUCCESS] Published: Karachiites warned of traffic congestion as several routes to be shut for Sindh Culture Day rallies
 [2026-12-06 07:29:50 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1638 in / 483 out tokens
+[2026-12-06 07:29:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b150eef02554cd692e1bd190d9a60f
+[2026-12-06 07:29:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Attacks on Balochistan mines threaten jobs, foreign investment, offici
+[2026-12-06 07:29:52 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-06 07:30:11 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Police Officers Transfer Orders to Balochistan
+[2026-12-06 07:30:12 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1441 in / 530 out tokens
