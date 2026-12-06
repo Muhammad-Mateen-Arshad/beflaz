@@ -35288,3 +35288,5 @@
 [2026-12-05 11:30:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b149e9614d14690803e65358207a04
 [2026-12-05 11:30:30 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Prehistoric seafarers carried live wallabies to a remote Indonesian is
 [2026-12-05 11:30:30 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
+[2026-12-06 03:29:41 AM] [NEWS_BOT] [SUCCESS] Published: Joint sitting on 8th to extend governor’s rule
+[2026-12-06 03:29:42 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1504 in / 488 out tokens
