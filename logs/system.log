@@ -35396,3 +35396,6 @@
 [2026-12-06 07:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b150f06cad446cbb7f98067401aa9f
 [2026-12-06 07:30:14 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
 [2026-12-06 07:30:14 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
+[2026-12-06 07:30:16 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-06 07:30:33 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mastercard Foundation AUB Scholars Program 2027–2028
+[2026-12-06 07:30:34 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1515 in / 631 out tokens
