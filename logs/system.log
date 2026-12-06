@@ -35399,3 +35399,8 @@
 [2026-12-06 07:30:16 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-06 07:30:33 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mastercard Foundation AUB Scholars Program 2027–2028
 [2026-12-06 07:30:34 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1515 in / 631 out tokens
+[2026-12-06 07:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-06 07:30:36 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-06 07:30:37 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-06 07:30:54 AM] [HEALTH_BOT] [SUCCESS] Published: Is your daily walk endangering your baby? A gynaecologist explains the link between air pollution and pregnancy
+[2026-12-06 07:30:55 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1497 in / 488 out tokens
