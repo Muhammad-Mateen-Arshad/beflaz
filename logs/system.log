@@ -35378,3 +35378,6 @@
 [2026-12-06 04:31:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e52a51e04167ba7d6cdbc197129
 [2026-12-06 04:31:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Prehistoric seafarers carried live wallabies to a remote Indonesian is
 [2026-12-06 04:31:39 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 8}
+[2026-12-06 07:29:32 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-06 07:29:49 AM] [NEWS_BOT] [SUCCESS] Published: Karachiites warned of traffic congestion as several routes to be shut for Sindh Culture Day rallies
+[2026-12-06 07:29:50 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1638 in / 483 out tokens
