@@ -35485,3 +35485,15 @@
 [2026-12-06 03:32:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-06 03:32:39 PM] [HEALTH_BOT] [SUCCESS] Published: Just a handful of peanuts a day could benefit your brain, waistline and cholesterol
 [2026-12-06 03:32:39 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1548 in / 549 out tokens
+[2026-12-06 03:32:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1580184b4d4ca6b1556f1edb90cc5
+[2026-12-06 03:32:40 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Fostoria species identification: Researchers identify four partial ske
+[2026-12-06 03:32:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1580184b4d4ca6b1556f1edb90cc5
+[2026-12-06 03:32:40 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Canada's new dragon dinosaur challenges tyrannosaur evolution tree
+[2026-12-06 03:32:41 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Smithsonian acquires exceptionally complete skull of iconic armored di
+[2026-12-06 03:32:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158019931d44b592fa1cb03a2c285
+[2026-12-06 03:32:41 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-06 03:32:41 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Smithsonian acquires exceptionally complete skull of iconic armored di
+[2026-12-06 03:32:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158019a7184f70a6ae235cb638806
+[2026-12-06 03:32:42 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-12-06 03:33:40 PM] [HISTORY_BOT] [SUCCESS] Published: In Guatemala, archaeologists have discovered two tombs of Mayan rulers dating back more than 1,600 years
+[2026-12-06 03:33:41 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 909 in / 483 out tokens
