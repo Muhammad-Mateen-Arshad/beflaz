@@ -35290,3 +35290,8 @@
 [2026-12-05 11:30:30 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
 [2026-12-06 03:29:41 AM] [NEWS_BOT] [SUCCESS] Published: Joint sitting on 8th to extend governor’s rule
 [2026-12-06 03:29:42 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1504 in / 488 out tokens
+[2026-12-06 03:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d6a632014b69a3980434b97fdf6
+[2026-12-06 03:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Attacks on Balochistan mines threaten jobs, foreign investment, offici
+[2026-12-06 03:29:44 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-06 03:30:04 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Civil Service Reform Proposals 2026: Details
+[2026-12-06 03:30:05 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1625 in / 487 out tokens
