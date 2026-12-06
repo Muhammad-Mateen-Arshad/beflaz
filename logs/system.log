@@ -35435,3 +35435,5 @@
 [2026-12-06 11:31:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15479fb6e04c8e8694ce0e2151a5e
 [2026-12-06 11:31:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
 [2026-12-06 11:31:43 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 4, 'thin': 4, 'already_seen': 12}
+[2026-12-06 11:32:22 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Food Transitions 2050 PhD Scholarships New Zealand 2027
+[2026-12-06 11:32:23 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1606 in / 631 out tokens
