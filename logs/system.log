@@ -35555,3 +35555,19 @@
 [2026-12-06 07:31:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
 [2026-12-06 07:34:50 PM] [NEWS_BOT] [SUCCESS] Published: CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security
 [2026-12-06 07:34:51 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1418 in / 537 out tokens
+[2026-12-06 07:34:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8dcef54497e94646ceac0f550e
+[2026-12-06 07:34:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Reko Diq Attack Kills Eight and Halts Barrick’s Pakistan Copper Mine
+[2026-12-06 07:34:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8dcef54497e94646ceac0f550e
+[2026-12-06 07:34:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-06 07:34:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8dcef54497e94646ceac0f550e
+[2026-12-06 07:34:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Eight killed after militants take hostages at Barrick mine in Pakistan
+[2026-12-06 07:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8dcef54497e94646ceac0f550e
+[2026-12-06 07:34:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Reko Diq Attack: Why The Balochistan Mine Matters To Pakistan And Glob
+[2026-12-06 07:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8dee27744968e62d1f1a0d3720
+[2026-12-06 07:34:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-06 07:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8dee27744968e62d1f1a0d3720
+[2026-12-06 07:34:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Front Page - December 4, 2026
+[2026-12-06 07:34:55 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 261/400 chars, resolved=True): At ECO summit, PM renews offer to host US-Iran peace talks, urges regi
+[2026-12-06 07:34:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8df47a24062b9c841a3005638f
+[2026-12-06 07:34:55 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-06 07:34:55 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
