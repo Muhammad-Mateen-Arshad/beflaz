@@ -35437,3 +35437,7 @@
 [2026-12-06 11:31:43 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 4, 'thin': 4, 'already_seen': 12}
 [2026-12-06 11:32:22 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Food Transitions 2050 PhD Scholarships New Zealand 2027
 [2026-12-06 11:32:23 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1606 in / 631 out tokens
+[2026-12-06 11:32:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-06 11:32:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-06 11:33:30 AM] [HEALTH_BOT] [SUCCESS] Published: Regular Coffee Drinking Appears to Change How Your Gut Works
+[2026-12-06 11:33:30 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1089 in / 495 out tokens
