@@ -35295,3 +35295,12 @@
 [2026-12-06 03:29:44 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-06 03:30:04 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Civil Service Reform Proposals 2026: Details
 [2026-12-06 03:30:05 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1625 in / 487 out tokens
+[2026-12-06 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d6bd3ee5487aa6dc55f70200580
+[2026-12-06 03:30:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-06 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d6be996c4a90beb28237a4b9f25
+[2026-12-06 03:30:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-06 03:30:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 221/300 chars, resolved=True): New Netflix thriller show starring two Jamie Dornans gets first look
+[2026-12-06 03:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d6beff90423cbd2886337105533
+[2026-12-06 03:30:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): Steel Ball Run anime announces fourth stage release date on Netflix
+[2026-12-06 03:30:21 AM] [DRAMAS_BOT] [SUCCESS] Published: TAKING PAKISTAN TO THE WORLD, FROM PAGE 1
+[2026-12-06 03:30:22 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1630 in / 477 out tokens
