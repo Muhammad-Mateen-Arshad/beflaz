@@ -35613,3 +35613,9 @@
 [2026-12-06 11:29:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Reko Diq Attack Kills Eight and Halts Barrick’s Pakistan Copper Mine
 [2026-12-06 11:30:24 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Electric Motorcycle Market Overview 2026
 [2026-12-06 11:30:25 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1861 in / 575 out tokens
+[2026-12-06 11:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15f012237e44d2bef9b219f283552
+[2026-12-06 11:30:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-06 11:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15f012ed614f938c725086383aab9
+[2026-12-06 11:30:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-06 11:33:55 PM] [DRAMAS_BOT] [SUCCESS] Published: CBS Soap ‘Beyond the Gates’ Is Coming to Netflix With Hundreds of Episodes
+[2026-12-06 11:33:56 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1076 in / 512 out tokens
