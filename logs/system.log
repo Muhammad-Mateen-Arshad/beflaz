@@ -35323,3 +35323,19 @@
 [2026-12-06 03:31:21 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1553 in / 450 out tokens
 [2026-12-06 04:30:51 AM] [NEWS_BOT] [SUCCESS] Published: Asian Development Bank to help Pakistan build agrifood chains
 [2026-12-06 04:30:52 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1432 in / 504 out tokens
+[2026-12-06 04:30:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4fc1bf7459fa155268e18ca370
+[2026-12-06 04:30:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Attacks on Balochistan mines threaten jobs, foreign investment, offici
+[2026-12-06 04:30:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4fc1bf7459fa155268e18ca370
+[2026-12-06 04:30:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Eight killed after militants take hostages at Barrick mine in Pakistan
+[2026-12-06 04:30:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4fd0dd8446a87b6343538e8322
+[2026-12-06 04:30:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-06 04:30:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4fd0dd8446a87b6343538e8322
+[2026-12-06 04:30:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Karachi - December 5, 2026
+[2026-12-06 04:30:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4fd0dd8446a87b6343538e8322
+[2026-12-06 04:30:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Newspaper - Front Page - December 6, 2026
+[2026-12-06 04:30:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 291/400 chars, resolved=True): Eight martyred as Pakistan Army concludes Reko Diq rescue operation, k
+[2026-12-06 04:30:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4ff0620486680d59cd4326c6e5
+[2026-12-06 04:30:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Attacks on Balochistan mines threaten jobs, foreign investment, offici
+[2026-12-06 04:30:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4ff0620486680d59cd4326c6e5
+[2026-12-06 04:30:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Eight killed after militants take hostages at Barrick mine in Pakistan
+[2026-12-06 04:30:55 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
