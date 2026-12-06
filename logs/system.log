@@ -35499,3 +35499,19 @@
 [2026-12-06 03:33:41 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 909 in / 483 out tokens
 [2026-12-06 04:39:39 PM] [NEWS_BOT] [SUCCESS] Published: CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security domains
 [2026-12-06 04:39:39 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1415 in / 465 out tokens
+[2026-12-06 04:39:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158fcc07864e528cd742ee05c9f1f
+[2026-12-06 04:39:41 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-06 04:39:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158fcc07864e528cd742ee05c9f1f
+[2026-12-06 04:39:41 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Eight killed after militants take hostages at Barrick mine in Pakistan
+[2026-12-06 04:39:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158fcc07864e528cd742ee05c9f1f
+[2026-12-06 04:39:41 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Reko Diq Attack: Why The Balochistan Mine Matters To Pakistan And Glob
+[2026-12-06 04:39:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158fcdbf1643bc891c14ec6d433f6
+[2026-12-06 04:39:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-06 04:39:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158fcdbf1643bc891c14ec6d433f6
+[2026-12-06 04:39:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Karachi - December 5, 2026
+[2026-12-06 04:39:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158fcdbf1643bc891c14ec6d433f6
+[2026-12-06 04:39:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Newspaper - Front Page - December 6, 2026
+[2026-12-06 04:39:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 291/400 chars, resolved=True): Eight martyred as Pakistan Army concludes Reko Diq rescue operation, k
+[2026-12-06 04:39:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158fcf97204f86996ff2cd16a713b
+[2026-12-06 04:39:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-06 04:39:43 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
