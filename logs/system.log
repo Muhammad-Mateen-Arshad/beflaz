@@ -35339,3 +35339,9 @@
 [2026-12-06 04:30:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e4ff0620486680d59cd4326c6e5
 [2026-12-06 04:30:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Eight killed after militants take hostages at Barrick mine in Pakistan
 [2026-12-06 04:30:55 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-06 04:30:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e500f8a443e0826dc6eb546d34c
+[2026-12-06 04:30:56 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-06 04:30:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14e5009ca1403b9bebd740bdfea71
+[2026-12-06 04:30:56 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-06 04:31:12 AM] [DRAMAS_BOT] [SUCCESS] Published: 5 new Netflix shows to watch in December
+[2026-12-06 04:31:13 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1482 in / 572 out tokens
