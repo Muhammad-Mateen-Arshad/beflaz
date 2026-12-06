@@ -35481,3 +35481,7 @@
 [2026-12-06 03:31:13 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1608 in / 445 out tokens
 [2026-12-06 03:32:07 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Felix Scholarships 2027: UK Postgraduate Guide
 [2026-12-06 03:32:09 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1167 in / 691 out tokens
+[2026-12-06 03:32:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-06 03:32:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-06 03:32:39 PM] [HEALTH_BOT] [SUCCESS] Published: Just a handful of peanuts a day could benefit your brain, waistline and cholesterol
+[2026-12-06 03:32:39 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1548 in / 549 out tokens
