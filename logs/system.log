@@ -35441,3 +35441,19 @@
 [2026-12-06 11:32:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-06 11:33:30 AM] [HEALTH_BOT] [SUCCESS] Published: Regular Coffee Drinking Appears to Change How Your Gut Works
 [2026-12-06 11:33:30 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1089 in / 495 out tokens
+[2026-12-06 11:33:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15480b9ebb4394bcf4552093c828a
+[2026-12-06 11:33:31 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Canada's new dragon dinosaur challenges tyrannosaur evolution tree
+[2026-12-06 11:33:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15480b9ebb4394bcf4552093c828a
+[2026-12-06 11:33:31 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Fostoria species identification: Researchers identify four partial ske
+[2026-12-06 11:33:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15480bae19451cb879eb62b654916
+[2026-12-06 11:33:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-06 11:33:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15480bae19451cb879eb62b654916
+[2026-12-06 11:33:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-06 11:33:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Smithsonian acquires exceptionally complete skull of iconic armored di
+[2026-12-06 11:33:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15480c57124f6e9f6c9ebb351ff61
+[2026-12-06 11:33:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Archaeological discoveries reshape understanding of human history
+[2026-12-06 11:33:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15480c57124f6e9f6c9ebb351ff61
+[2026-12-06 11:33:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): 17 extraordinary archaeological discoveries that changed history
+[2026-12-06 11:33:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15480c57124f6e9f6c9ebb351ff61
+[2026-12-06 11:33:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Has Alexander the Great’s 2,300-year-old tomb finally been found? Gree
+[2026-12-06 11:33:33 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
