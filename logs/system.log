@@ -35315,3 +35315,9 @@
 [2026-12-06 03:30:44 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-06 03:31:03 AM] [HEALTH_BOT] [SUCCESS] Published: Spirits Linked to Highest Heart Death Risk, Study Reveals Surprising Findings
 [2026-12-06 03:31:04 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1626 in / 583 out tokens
+[2026-12-06 03:31:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d6f826a747269cc571df2984b15
+[2026-12-06 03:31:04 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Fostoria species identification: Researchers identify four partial ske
+[2026-12-06 03:31:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d6f826a747269cc571df2984b15
+[2026-12-06 03:31:05 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): This Italian dinosaur’s bizarre spiked snout may have supported a much
+[2026-12-06 03:31:20 AM] [HISTORY_BOT] [SUCCESS] Published: A Journey Through National Natural History Museums [88]: TCA Tokyo ECO College of Animal & Marine Technology Dinosaur Museum
+[2026-12-06 03:31:21 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1553 in / 450 out tokens
