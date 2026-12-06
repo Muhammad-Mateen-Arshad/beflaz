@@ -35422,3 +35422,8 @@
 [2026-12-06 11:29:30 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-06 11:30:44 AM] [NEWS_BOT] [SUCCESS] Published: Balochistan CM, interior minister provide details of Reko Diq attack, ensuing clearance operation
 [2026-12-06 11:30:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1565 in / 495 out tokens
+[2026-12-06 11:30:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b154765d6cf47a581ae53feda2ad7e
+[2026-12-06 11:30:45 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Attacks on Balochistan mines threaten jobs, foreign investment, offici
+[2026-12-06 11:30:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-06 11:31:40 AM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Mining Project Jobs: Overview and Status
+[2026-12-06 11:31:41 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1599 in / 457 out tokens
