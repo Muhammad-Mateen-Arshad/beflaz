@@ -35419,3 +35419,6 @@
 [2026-12-06 07:30:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b150f31cd88482f8a38581605e9e3d
 [2026-12-06 07:30:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Has Alexander the Great’s 2,300-year-old tomb finally been found? Gree
 [2026-12-06 07:30:58 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-06 11:29:30 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-06 11:30:44 AM] [NEWS_BOT] [SUCCESS] Published: Balochistan CM, interior minister provide details of Reko Diq attack, ensuing clearance operation
+[2026-12-06 11:30:44 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1565 in / 495 out tokens
