@@ -35571,3 +35571,10 @@
 [2026-12-06 07:34:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8df47a24062b9c841a3005638f
 [2026-12-06 07:34:55 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
 [2026-12-06 07:34:55 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-06 07:34:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8e02051418ba461f5298e38373
+[2026-12-06 07:34:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-06 07:34:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15b8e07f4142d0ab595d78f6d7ab4
+[2026-12-06 07:34:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-06 07:34:58 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-06 07:35:25 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Officially Drops Your Next Gritty True-Crime Obsession This Week
+[2026-12-06 07:35:26 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1574 in / 494 out tokens
