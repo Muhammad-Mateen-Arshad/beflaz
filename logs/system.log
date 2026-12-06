@@ -35386,3 +35386,13 @@
 [2026-12-06 07:29:52 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-06 07:30:11 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Police Officers Transfer Orders to Balochistan
 [2026-12-06 07:30:12 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1441 in / 530 out tokens
+[2026-12-06 07:30:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b150f04811440d3954e581bfc9894c
+[2026-12-06 07:30:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-06 07:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b150f05b2b7459dbc68d3f1eb5df14
+[2026-12-06 07:30:13 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-06 07:30:13 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 221/300 chars, resolved=True): New Netflix thriller show starring two Jamie Dornans gets first look
+[2026-12-06 07:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b150f05aa0a4ac3bebbc911894e818
+[2026-12-06 07:30:14 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): Steel Ball Run anime announces fourth stage release date on Netflix
+[2026-12-06 07:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b150f06cad446cbb7f98067401aa9f
+[2026-12-06 07:30:14 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
+[2026-12-06 07:30:14 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
