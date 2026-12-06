@@ -35523,3 +35523,12 @@
 [2026-12-06 04:40:00 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 576 in / 432 out tokens
 [2026-12-06 04:40:21 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: SHEA Spring 2027 Scholarships for Healthcare Professionals
 [2026-12-06 04:40:22 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1508 in / 539 out tokens
+[2026-12-06 04:40:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-06 04:40:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-06 04:40:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ff8a8874a80bab38da1f1e7b35
+[2026-12-06 04:40:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-06 04:40:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ff8a8874a80bab38da1f1e7b35
+[2026-12-06 04:40:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Unhealthful Plant-Based Diets Linked to Distress in Older Chinese Adul
+[2026-12-06 04:40:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b158ff8a8874a80bab38da1f1e7b35
+[2026-12-06 04:40:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-06 04:40:41 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
