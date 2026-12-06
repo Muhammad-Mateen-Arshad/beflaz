@@ -35607,3 +35607,9 @@
 [2026-12-06 07:35:48 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
 [2026-12-06 11:29:52 PM] [NEWS_BOT] [SUCCESS] Published: Sit-ins in AJK's Poonch end after 6 months
 [2026-12-06 11:29:52 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1162 in / 468 out tokens
+[2026-12-06 11:29:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15eff19cad4d278a9543d6f75d276
+[2026-12-06 11:29:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-06 11:29:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15eff19cad4d278a9543d6f75d276
+[2026-12-06 11:29:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Reko Diq Attack Kills Eight and Halts Barrick’s Pakistan Copper Mine
+[2026-12-06 11:30:24 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Electric Motorcycle Market Overview 2026
+[2026-12-06 11:30:25 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1861 in / 575 out tokens
