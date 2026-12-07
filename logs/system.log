@@ -35735,3 +35735,6 @@
 [2026-12-07 03:30:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16286378454d0d96ac59793f6e424
 [2026-12-07 03:30:43 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Has Alexander the Great’s 2,300-year-old tomb finally been found? Gree
 [2026-12-07 03:30:43 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-07 07:29:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 07:29:47 AM] [NEWS_BOT] [SUCCESS] Published: Consumers pay as coal terminal holds back Rs6.4bn in royalties
+[2026-12-07 07:29:48 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1741 in / 554 out tokens

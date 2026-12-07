@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:9e918947a98fe530": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "A.Team: Senior Independent AI Engineer / Architect",
-   "at": ""
-  },
-  "t:19a0dce11db5b5b3": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Pinterest: Content Designer II, Personalization",
-   "at": ""
-  },
   "t:82bcd58a9df709b3": {
    "s": "legacy",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "HEC offers 160 semester exchange scholarships for Pakistani students abroad",
    "at": "2026-12-07T03:30:36+00:00"
+  },
+  "t:79299a2ed8fa800a": {
+   "s": "posted",
+   "n": "news",
+   "t": "Consumers pay as coal terminal holds back Rs6.4bn in royalties",
+   "at": "2026-12-07T07:29:47+00:00"
+  },
+  "u:23ea3565191e5b3e": {
+   "s": "posted",
+   "n": "news",
+   "t": "Consumers pay as coal terminal holds back Rs6.4bn in royalties",
+   "at": "2026-12-07T07:29:47+00:00"
   }
  }
 }
