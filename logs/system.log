@@ -35811,3 +35811,6 @@
 [2026-12-07 11:34:59 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-07 11:35:51 AM] [DRAMAS_BOT] [SUCCESS] Published: Hande Erçel Net Worth
 [2026-12-07 11:35:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1505 in / 531 out tokens
+[2026-12-07 11:35:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-07 11:37:28 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal Scholarship Tax Credit Program in Illinois
+[2026-12-07 11:37:34 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1642 in / 372 out tokens
