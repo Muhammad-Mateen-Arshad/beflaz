@@ -35928,3 +35928,16 @@
 [2026-12-07 03:39:16 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 03:39:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 03:40:17 PM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-07 03:40:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d36294944fb38dc9a352ab22d3a
+[2026-12-07 03:40:19 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-07 03:40:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d363aa9d4ff7a2e03c9bceb4554
+[2026-12-07 03:40:19 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-07 03:40:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d363aa9d4ff7a2e03c9bceb4554
+[2026-12-07 03:40:19 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-07 03:40:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d363aa9d4ff7a2e03c9bceb4554
+[2026-12-07 03:40:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-07 03:40:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d364b0fe4b7ca9228e9c9a8e6e5
+[2026-12-07 03:40:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): OTT releases this week (December 7-13): What’s new on Netflix, JioHots
+[2026-12-07 03:40:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 03:40:44 PM] [DRAMAS_BOT] [SUCCESS] Published: Period Dramas Coming to Netflix in 2027 & Beyond, From Bridgerton to Kennedy
+[2026-12-07 03:40:46 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1793 in / 532 out tokens
