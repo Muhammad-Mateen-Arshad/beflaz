@@ -35947,3 +35947,12 @@
 [2026-12-07 03:40:48 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Indian students can study for free at 3 UK universities thanks to the 
 [2026-12-07 03:41:36 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Kenya Fully Funded Tertiary Education Model 2027
 [2026-12-07 03:41:36 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1084 in / 467 out tokens
+[2026-12-07 03:41:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-07 03:41:38 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-07 03:41:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3b25e2846aaa8e15cda2fbfbea
+[2026-12-07 03:41:39 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-07 03:41:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3b25e2846aaa8e15cda2fbfbea
+[2026-12-07 03:41:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-07 03:41:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3b25e2846aaa8e15cda2fbfbea
+[2026-12-07 03:41:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-07 03:41:40 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
