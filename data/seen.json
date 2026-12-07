@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:925496ec962e7959": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Tines: Deal Desk Analyst",
-   "at": ""
-  },
-  "t:c094cc75be78b033": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Lemon.io: Senior React Native Developer",
-   "at": ""
-  },
   "t:e7c4de19302ef469": {
    "s": "legacy",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "dramas",
    "t": "When is Season 5 of ‘From’ coming out? Where to watch, Netflix/MGM+ info",
    "at": "2026-12-07T07:30:36+00:00"
+  },
+  "t:c525afc82742868f": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Apply for the Hertie School Data for Good Scholarship 2027: Fully Funded Master’s in Data ",
+   "at": "2026-12-07T07:31:17+00:00"
+  },
+  "u:0fd83335cd4679ff": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Apply for the Hertie School Data for Good Scholarship 2027: Fully Funded Master’s in Data ",
+   "at": "2026-12-07T07:31:17+00:00"
   }
  }
 }
