@@ -35990,3 +35990,20 @@
 [2026-12-07 07:35:05 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-07 07:35:43 PM] [HEALTH_BOT] [SUCCESS] Published: Dr. Anna E. Mazzucco named director of the National Institute of Arthritis and Musculoskeletal and Skin Diseases
 [2026-12-07 07:35:44 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1220 in / 548 out tokens
+[2026-12-07 07:35:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a91c813424daf7ebb52818c59a
+[2026-12-07 07:35:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Dragon-like dinosaur discovered in Canada may reveal clues about T Rex
+[2026-12-07 07:35:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a91c813424daf7ebb52818c59a
+[2026-12-07 07:35:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Dinosaur bones were found in Wyoming quarry in 2023; 21-foot Stegosaur
+[2026-12-07 07:35:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a91c813424daf7ebb52818c59a
+[2026-12-07 07:35:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): N.J. fossil museum plans Dino Claws brunch and New Year’s Eve asteroid
+[2026-12-07 07:35:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a91c813424daf7ebb52818c59a
+[2026-12-07 07:35:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 115/400 chars, resolved=True): Before Dinosaurs, Giant Insects Ruled Earth. Why Were They So Massive?
+[2026-12-07 07:35:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a9208374fa59ff3161473fa74b
+[2026-12-07 07:35:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-07 07:35:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a9208374fa59ff3161473fa74b
+[2026-12-07 07:35:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-07 07:35:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a93e05c43d7a36eabce7787447
+[2026-12-07 07:35:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Archaeologist's discoveries in Guatemala could reshape Maya history
+[2026-12-07 07:35:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a93e05c43d7a36eabce7787447
+[2026-12-07 07:35:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Why so many ancient civilizations collapsed around the same time
+[2026-12-07 07:35:47 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
