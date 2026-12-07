@@ -35738,3 +35738,10 @@
 [2026-12-07 07:29:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-07 07:29:47 AM] [NEWS_BOT] [SUCCESS] Published: Consumers pay as coal terminal holds back Rs6.4bn in royalties
 [2026-12-07 07:29:48 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1741 in / 554 out tokens
+[2026-12-07 07:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16606c2d6146848d779b9393916e6
+[2026-12-07 07:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-07 07:29:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16606c2d6146848d779b9393916e6
+[2026-12-07 07:29:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Reko Diq Attack: Why The Balochistan Mine Matters To Pakistan And Glob
+[2026-12-07 07:29:50 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 07:30:13 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan PAVE Electric Two-Wheeler Subsidy Scheme 2026
+[2026-12-07 07:30:14 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1864 in / 581 out tokens
