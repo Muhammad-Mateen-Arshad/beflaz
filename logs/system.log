@@ -35956,3 +35956,17 @@
 [2026-12-07 03:41:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3b25e2846aaa8e15cda2fbfbea
 [2026-12-07 03:41:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-07 03:41:40 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-07 03:41:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3b5cff64decacbc9c516b77cd4
+[2026-12-07 03:41:41 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Dragon-like dinosaur discovered in Canada may reveal clues about T Rex
+[2026-12-07 03:41:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3b5cff64decacbc9c516b77cd4
+[2026-12-07 03:41:41 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Dinosaur bones were found in Wyoming quarry in 2023; 21-foot Stegosaur
+[2026-12-07 03:41:53 PM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (112 words, need 150)): Sculptor hosted a New Year's Eve dinner inside a giant Iguanodon mould
+[2026-12-07 03:41:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3c1eff84ee4b1461df42261734
+[2026-12-07 03:41:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-07 03:41:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3c1eff84ee4b1461df42261734
+[2026-12-07 03:41:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-07 03:41:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Smithsonian acquires exceptionally complete skull of iconic armored di
+[2026-12-07 03:41:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d3c25e2d407d8b4645e8295c000
+[2026-12-07 03:41:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Archaeologist's discoveries in Guatemala could reshape Maya history
+[2026-12-07 03:42:13 PM] [HISTORY_BOT] [SUCCESS] Published: CGTN: A millennia-long legacy: Bronze inscriptions and modern craftsmanship
+[2026-12-07 03:42:14 PM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 2287 in / 750 out tokens
