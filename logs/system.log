@@ -36042,3 +36042,9 @@
 [2026-12-07 11:32:07 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-07 11:33:14 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘The Eternaut’ Season 2 Confirms 2027 Filming Start Date But Its Release Is A Long Way Off
 [2026-12-07 11:33:16 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1103 in / 464 out tokens
+[2026-12-07 11:33:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17423c36c64b30ac3616d7e8dcfac
+[2026-12-07 11:33:16 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): HMP Global Launches PVTL365, a First-of its-Kind Online Community for 
+[2026-12-07 11:33:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17423c36c64b30ac3616d7e8dcfac
+[2026-12-07 11:33:17 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Indian students can study for free at 3 UK universities thanks to the 
+[2026-12-07 11:34:11 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Kenya Tertiary Education Funding Model for 2027
+[2026-12-07 11:34:12 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1086 in / 409 out tokens
