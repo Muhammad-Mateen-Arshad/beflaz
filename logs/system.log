@@ -35646,3 +35646,6 @@
 [2026-12-06 11:34:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15f11ddbd44cfdb3ea2e48d367104
 [2026-12-06 11:34:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Has Alexander the Great’s 2,300-year-old tomb finally been found? Gree
 [2026-12-06 11:34:53 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-07 01:32:07 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-07 01:33:45 AM] [NEWS_BOT] [SUCCESS] Published: Eisenkot says he's ready to form Israeli government
+[2026-12-07 01:33:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1339 in / 520 out tokens
