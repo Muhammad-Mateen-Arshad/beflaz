@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:e7c4de19302ef469": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Fin: Senior Solutions Engineer- LATAM",
-   "at": ""
-  },
-  "t:ab50633f7e8c6ab4": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "IxDF - Interaction Design Foundation: Education Designer: UX, UI, and AI",
-   "at": ""
-  },
   "t:ae200a8b80bc3266": {
    "s": "legacy",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Apply for the Hertie School Data for Good Scholarship 2027: Fully Funded Master’s in Data ",
    "at": "2026-12-07T07:31:17+00:00"
+  },
+  "t:13a19f30340daee5": {
+   "s": "posted",
+   "n": "news",
+   "t": "No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH",
+   "at": "2026-12-07T11:33:49+00:00"
+  },
+  "u:e3cbe55b04c478db": {
+   "s": "posted",
+   "n": "news",
+   "t": "No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH",
+   "at": "2026-12-07T11:33:49+00:00"
   }
  }
 }
