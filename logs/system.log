@@ -35832,3 +35832,18 @@
 [2026-12-07 11:37:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-07 11:39:44 AM] [HISTORY_BOT] [SUCCESS] Published: Older People Share The False Facts They Were Taught In School
 [2026-12-07 11:39:45 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1472 in / 516 out tokens
+[2026-12-07 02:21:00 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-07 02:21:05 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-07 02:21:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-07 02:21:31 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-07 02:21:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-07 02:22:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:22:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:23:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:23:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:24:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:24:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 02:24:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:25:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:25:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:26:21 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
