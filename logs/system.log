@@ -35649,3 +35649,19 @@
 [2026-12-07 01:32:07 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
 [2026-12-07 01:33:45 AM] [NEWS_BOT] [SUCCESS] Published: Eisenkot says he's ready to form Israeli government
 [2026-12-07 01:33:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1339 in / 520 out tokens
+[2026-12-07 01:33:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160cfaadb44e4293c332420151b91
+[2026-12-07 01:33:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Reko Diq Attack: Why The Balochistan Mine Matters To Pakistan And Glob
+[2026-12-07 01:33:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160cfaadb44e4293c332420151b91
+[2026-12-07 01:33:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-07 01:33:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160cfaadb44e4293c332420151b91
+[2026-12-07 01:33:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Reko Diq Attack Kills Eight and Halts Barrick’s Pakistan Copper Mine
+[2026-12-07 01:33:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160cfaadb44e4293c332420151b91
+[2026-12-07 01:33:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Eight killed after militants take hostages at Barrick mine in Pakistan
+[2026-12-07 01:33:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160cfb9e824042bf4796cdf62aa00
+[2026-12-07 01:33:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-07 01:33:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160cfb9e824042bf4796cdf62aa00
+[2026-12-07 01:33:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Newspaper - Front Page - December 6, 2026
+[2026-12-07 01:33:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): Naqvi says RAW masterminded Reko Diq attack, urges global action again
+[2026-12-07 01:33:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160cfcb2694df688678e904cde962
+[2026-12-07 01:33:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Three foreign nationals among eight dead in attack on Pakistan mine
+[2026-12-07 01:33:48 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
