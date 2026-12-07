@@ -35696,3 +35696,14 @@
 [2026-12-07 03:30:00 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): New provinces and economy
 [2026-12-07 03:30:15 AM] [JOBS_BOT] [SUCCESS] Published: PTI Punjab Local Government Elections 2027 Details
 [2026-12-07 03:30:16 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2855 in / 851 out tokens
+[2026-12-07 03:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1628490e864337a1e6fa556fe81b8
+[2026-12-07 03:30:17 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-07 03:30:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b162849d7d24bee8457e7cb5b17a47
+[2026-12-07 03:30:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-07 03:30:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b162849d7d24bee8457e7cb5b17a47
+[2026-12-07 03:30:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-07 03:30:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16284accf14051a8d2ece62846858
+[2026-12-07 03:30:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 26/300 chars, resolved=True): When is Season 5 of ‘From’ coming out? Where to watch, Netflix/MGM+ in
+[2026-12-07 03:30:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16284a0b5047458aa5ab2fe996ea5
+[2026-12-07 03:30:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
+[2026-12-07 03:30:19 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
