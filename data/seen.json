@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:787a68afc48e8393": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Legion: Chief Architect",
-   "at": ""
-  },
-  "t:3b7907ceed18ea75": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Track it Forward: Lead Developer — Rebuild, Modernize, & Scale (Social Good SaaS, Remote)",
-   "at": ""
-  },
   "t:9e918947a98fe530": {
    "s": "legacy",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "jobs",
    "t": "PTI to contest Punjab LG polls despite reservations",
    "at": "2026-12-07T03:30:15+00:00"
+  },
+  "t:2932294ee1570c4f": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "HEC offers 160 semester exchange scholarships for Pakistani students abroad",
+   "at": "2026-12-07T03:30:36+00:00"
+  },
+  "u:fc016fbfae1df98e": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "HEC offers 160 semester exchange scholarships for Pakistani students abroad",
+   "at": "2026-12-07T03:30:36+00:00"
   }
  }
 }

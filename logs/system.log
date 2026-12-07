@@ -35707,3 +35707,5 @@
 [2026-12-07 03:30:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16284a0b5047458aa5ab2fe996ea5
 [2026-12-07 03:30:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): 'Sakrat El Hob' series: When and where to watch it?
 [2026-12-07 03:30:19 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
+[2026-12-07 03:30:36 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Semester Exchange Scholarships for Pakistani Students 2026
+[2026-12-07 03:30:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 915 in / 571 out tokens
