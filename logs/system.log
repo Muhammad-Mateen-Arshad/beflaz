@@ -35768,3 +35768,20 @@
 [2026-12-07 07:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660c878ee476c96f48cbf7ad34c3
 [2026-12-07 07:31:22 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-07 07:31:22 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-07 07:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cac3594f7e9e38f8567a8b169
+[2026-12-07 07:31:23 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Dinosaur bones were found in Wyoming quarry in 2023; 21-foot Stegosaur
+[2026-12-07 07:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cac3594f7e9e38f8567a8b169
+[2026-12-07 07:31:23 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): ‘Dinosaur Cowboy’ Unearths Rare 67-Million-Year-Old Ankylosaurus Skull
+[2026-12-07 07:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cac3594f7e9e38f8567a8b169
+[2026-12-07 07:31:23 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Fossil recovery: Museum recovers rare toe bone; adds to South Australi
+[2026-12-07 07:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cac3594f7e9e38f8567a8b169
+[2026-12-07 07:31:23 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Sculptor's 1853 Iguanodon dinner; his dinosaur sculptures still stand 
+[2026-12-07 07:31:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cba0254be69d2887a2e73a06e
+[2026-12-07 07:31:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-07 07:31:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cba0254be69d2887a2e73a06e
+[2026-12-07 07:31:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-07 07:31:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cc8d6b477288b8ffad2591a08
+[2026-12-07 07:31:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Why so many ancient civilizations collapsed around the same time
+[2026-12-07 07:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660cc8d6b477288b8ffad2591a08
+[2026-12-07 07:31:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Has Alexander the Great’s 2,300-year-old tomb finally been found? Gree
+[2026-12-07 07:31:25 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
