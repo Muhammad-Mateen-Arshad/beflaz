@@ -35974,3 +35974,13 @@
 [2026-12-07 07:32:23 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1652 in / 446 out tokens
 [2026-12-07 07:33:04 PM] [JOBS_BOT] [SUCCESS] Published: Punjab E-Cigarette Ban Puts Over 100,000 Jobs at Risk
 [2026-12-07 07:33:06 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1197 in / 514 out tokens
+[2026-12-07 07:33:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1709f33c9d432f814d7d411077522
+[2026-12-07 07:33:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-07 07:33:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1709f3db144676b61cef0d5114a08
+[2026-12-07 07:33:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-07 07:33:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1709f3db144676b61cef0d5114a08
+[2026-12-07 07:33:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-07 07:33:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1709f3db144676b61cef0d5114a08
+[2026-12-07 07:33:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-07 07:33:57 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Motel Transylvania’ Finally Sets Netflix Release Date for April 2027; First Look Revealed
+[2026-12-07 07:33:58 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1169 in / 496 out tokens
