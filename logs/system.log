@@ -35941,3 +35941,9 @@
 [2026-12-07 03:40:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-07 03:40:44 PM] [DRAMAS_BOT] [SUCCESS] Published: Period Dramas Coming to Netflix in 2027 & Beyond, From Bridgerton to Kennedy
 [2026-12-07 03:40:46 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1793 in / 532 out tokens
+[2026-12-07 03:40:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d37f44f8442b91ffc643a89c8d8
+[2026-12-07 03:40:47 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): HMP Global Launches PVTL365, a First-of its-Kind Online Community for 
+[2026-12-07 03:40:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d37f44f8442b91ffc643a89c8d8
+[2026-12-07 03:40:48 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Indian students can study for free at 3 UK universities thanks to the 
+[2026-12-07 03:41:36 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Kenya Fully Funded Tertiary Education Model 2027
+[2026-12-07 03:41:36 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1084 in / 467 out tokens
