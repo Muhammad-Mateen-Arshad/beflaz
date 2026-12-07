@@ -35987,3 +35987,6 @@
 [2026-12-07 07:34:55 PM] [IMAGES_BOT] [WARN] Openverse failed: HTTPSConnectionPool(host='api.openverse.org', port=443): Read timed out. (read timeout=15)
 [2026-12-07 07:34:55 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Maastricht University Social Justice Scholarship 2027-2028
 [2026-12-07 07:34:57 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1611 in / 737 out tokens
+[2026-12-07 07:35:05 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 07:35:43 PM] [HEALTH_BOT] [SUCCESS] Published: Dr. Anna E. Mazzucco named director of the National Institute of Arthritis and Musculoskeletal and Skin Diseases
+[2026-12-07 07:35:44 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1220 in / 548 out tokens
