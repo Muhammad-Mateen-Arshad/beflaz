@@ -35880,3 +35880,19 @@
 [2026-12-07 02:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c3a4b3934e8885af669699eef86
 [2026-12-07 02:33:09 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-07 02:33:09 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-07 02:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c3a59d5c415cbbc5f6f869ccb5f
+[2026-12-07 02:33:10 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Dinosaur bones were found in Wyoming quarry in 2023; 21-foot Stegosaur
+[2026-12-07 02:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c3a59d5c415cbbc5f6f869ccb5f
+[2026-12-07 02:33:10 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): Dinosaur cowboy unearths rare 67-million-year-old ankylosaurus skull t
+[2026-12-07 02:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c3a59d5c415cbbc5f6f869ccb5f
+[2026-12-07 02:33:10 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Running Speed
+[2026-12-07 02:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c3a59d5c415cbbc5f6f869ccb5f
+[2026-12-07 02:33:10 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Sculptor's 1853 Iguanodon dinner; his dinosaur sculptures still stand 
+[2026-12-07 02:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c3a631ec4a708117085b7d2e647
+[2026-12-07 02:33:10 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-07 02:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c3a631ec4a708117085b7d2e647
+[2026-12-07 02:33:10 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Smithsonian Acquires Exceptionally Complete Skull of Iconic Armored Di
+[2026-12-07 02:33:11 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Smithsonian acquires exceptionally complete skull of iconic armored di
+[2026-12-07 02:33:12 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 02:33:34 PM] [HISTORY_BOT] [SUCCESS] Published: Archaeologists Studying Ancient Inscriptions Discovered the Name of an Unknown Maya Mathematician
+[2026-12-07 02:33:35 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1207 in / 446 out tokens

@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:7badcc7f5b6cc0ac": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Abnormal: Customer Success Manager, Enterprise (Missouri Valley)",
-   "at": ""
-  },
-  "t:87f02b10c37b75f4": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "LaunchDarkly: Engineering Manager, Experimentation",
-   "at": ""
-  },
   "t:863da02ec32f6dc6": {
    "s": "legacy",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Study Abroad Scholarships 2027: Key UK Funding Opportunities for Students",
    "at": "2026-12-07T14:33:05+00:00"
+  },
+  "t:7ee8269f9c0d66e5": {
+   "s": "posted",
+   "n": "history",
+   "t": "Archaeologists Studying Ancient Inscriptions Discovered the Name of an Unknown Maya Mathem",
+   "at": "2026-12-07T14:33:34+00:00"
+  },
+  "u:3bc36403add6011f": {
+   "s": "posted",
+   "n": "history",
+   "t": "Archaeologists Studying Ancient Inscriptions Discovered the Name of an Unknown Maya Mathem",
+   "at": "2026-12-07T14:33:34+00:00"
   }
  }
 }
