@@ -35862,3 +35862,10 @@
 [2026-12-07 02:31:02 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 02:31:32 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 02:32:02 PM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-07 02:32:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c36404fa4e90984013bd680cde6
+[2026-12-07 02:32:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-07 02:32:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c36404fa4e90984013bd680cde6
+[2026-12-07 02:32:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-07 02:32:06 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 02:32:32 PM] [DRAMAS_BOT] [SUCCESS] Published: Cameron Diaz, Melissa McCarthy and Stephen Curry all have Netflix new releases dropping this week
+[2026-12-07 02:32:33 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1620 in / 588 out tokens
