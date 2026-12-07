@@ -35757,3 +35757,14 @@
 [2026-12-07 07:30:39 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-07 07:31:17 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Hertie School Data for Good Scholarship: Apply by 15 Jan
 [2026-12-07 07:31:18 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1558 in / 557 out tokens
+[2026-12-07 07:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-07 07:31:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-07 07:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660c8d6854211b78e04687e1c374
+[2026-12-07 07:31:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Why Your Skin May Look Dull and Tired in Winter? A Dermatologist Expla
+[2026-12-07 07:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660c878ee476c96f48cbf7ad34c3
+[2026-12-07 07:31:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-07 07:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660c878ee476c96f48cbf7ad34c3
+[2026-12-07 07:31:22 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-07 07:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1660c878ee476c96f48cbf7ad34c3
+[2026-12-07 07:31:22 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
+[2026-12-07 07:31:22 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
