@@ -35911,3 +35911,20 @@
 [2026-12-07 03:33:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 03:33:55 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 03:34:25 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-07 03:34:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16d2030bb14f8bbf30cbe11adcacf
+[2026-12-07 03:34:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Reko Diq Attack: Why The Balochistan Mine Matters To Pakistan And Glob
+[2026-12-07 03:34:29 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 03:34:31 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-07 03:34:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-07 03:34:49 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-07 03:35:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-07 03:35:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:36:14 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:36:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:37:14 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:37:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:38:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:38:46 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:39:16 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:39:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 03:40:17 PM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
