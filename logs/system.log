@@ -36007,3 +36007,6 @@
 [2026-12-07 07:35:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b170a93e05c43d7a36eabce7787447
 [2026-12-07 07:35:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Why so many ancient civilizations collapsed around the same time
 [2026-12-07 07:35:47 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-07 11:29:29 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 11:31:08 PM] [NEWS_BOT] [SUCCESS] Published: Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged
+[2026-12-07 11:31:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1627 in / 552 out tokens

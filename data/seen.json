@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:860d26be81d85e22": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Pakistan-China Diamer Basha Dam Project Announces Driver Jobs for Locals - thedailycpec.co",
-   "at": ""
-  },
-  "t:65c0dd46d0b595e2": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "No govt jobs will be sold, vows Bugti - The Express Tribune",
-   "at": ""
-  },
   "t:b51c642cec19f1d9": {
    "s": "legacy",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "health",
    "t": "Dr. Anna E. Mazzucco named director of the National Institute of Arthritis and Musculoskel",
    "at": "2026-12-07T19:35:43+00:00"
+  },
+  "t:b7a032d022e24941": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged",
+   "at": "2026-12-07T23:31:08+00:00"
+  },
+  "u:5545e2b901215e58": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged",
+   "at": "2026-12-07T23:31:08+00:00"
   }
  }
 }
