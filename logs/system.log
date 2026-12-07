@@ -35681,3 +35681,13 @@
 [2026-12-07 01:35:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160d6cf2ed4a5581af3062d640f2a
 [2026-12-07 01:35:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-07 01:35:41 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-07 01:35:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160d6d5ceb4a3eb385b2c9ed0739f
+[2026-12-07 01:35:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): Dinosaur cowboy unearths rare 67-million-year-old ankylosaurus skull t
+[2026-12-07 01:35:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160d6d5ceb4a3eb385b2c9ed0739f
+[2026-12-07 01:35:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Fossil recovery: Museum recovers rare toe bone; adds to South Australi
+[2026-12-07 01:35:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b160d6d5ceb4a3eb385b2c9ed0739f
+[2026-12-07 01:35:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 126/400 chars, resolved=True): A crushed Arctic fossil found in 2008 was identified by X-rays in 2023
+[2026-12-07 01:35:43 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 01:36:45 AM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (110 words, need 150)): Arenaerpeton Supinatus: Fossil identified decades later; preserves ski
+[2026-12-07 01:38:24 AM] [HISTORY_BOT] [SUCCESS] Published: Researchers gain rare access near Area 51 to search for Earth's earliest animals
+[2026-12-07 01:38:25 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 1762 in / 716 out tokens
