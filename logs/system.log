@@ -35847,3 +35847,18 @@
 [2026-12-07 02:25:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 02:25:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-07 02:26:21 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-07 02:26:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-07 02:26:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-07 02:26:40 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 02:26:42 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-07 02:27:04 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-07 02:27:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:28:00 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:28:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:29:00 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:29:31 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:30:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:30:31 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:31:02 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:31:32 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-07 02:32:02 PM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
