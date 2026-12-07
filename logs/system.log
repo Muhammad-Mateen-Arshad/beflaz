@@ -35823,3 +35823,12 @@
 [2026-12-07 11:37:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a7fe4d848e4a65bbb303abf0a4
 [2026-12-07 11:37:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-07 11:37:37 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-07 11:37:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a822b3c4187ab9eaae2e9f1afa
+[2026-12-07 11:37:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Dinosaur bones were found in Wyoming quarry in 2023; 21-foot Stegosaur
+[2026-12-07 11:37:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a822b3c4187ab9eaae2e9f1afa
+[2026-12-07 11:37:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): ‘Dinosaur Cowboy’ Unearths Rare 67-Million-Year-Old Ankylosaurus Skull
+[2026-12-07 11:37:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a822b3c4187ab9eaae2e9f1afa
+[2026-12-07 11:37:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Sculptor's 1853 Iguanodon dinner; his dinosaur sculptures still stand 
+[2026-12-07 11:37:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-07 11:39:44 AM] [HISTORY_BOT] [SUCCESS] Published: Older People Share The False Facts They Were Taught In School
+[2026-12-07 11:39:45 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1472 in / 516 out tokens
