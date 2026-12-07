@@ -36027,3 +36027,18 @@
 [2026-12-07 11:32:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): Test Match Special’s longest-serving producer: BBC nearly killed us of
 [2026-12-07 11:32:04 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 724 in / 415 out tokens
 [2026-12-07 11:32:04 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'rejected': 1, 'thin': 7}
+[2026-12-07 11:32:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f46016403599bc834c4d0f6c9
+[2026-12-07 11:32:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-07 11:32:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f463ce4184b5f746fb7a4202e
+[2026-12-07 11:32:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-07 11:32:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f463ce4184b5f746fb7a4202e
+[2026-12-07 11:32:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-07 11:32:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f463ce4184b5f746fb7a4202e
+[2026-12-07 11:32:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-07 11:32:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f6ec4b4b78a19f412c2d5a1e3
+[2026-12-07 11:32:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Hulu, and more
+[2026-12-07 11:32:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f6ec4b4b78a19f412c2d5a1e3
+[2026-12-07 11:32:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 195/300 chars, resolved=True): Netflix family films, series, and experiences previewed
+[2026-12-07 11:32:07 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 11:33:14 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘The Eternaut’ Season 2 Confirms 2027 Filming Start Date But Its Release Is A Long Way Off
+[2026-12-07 11:33:16 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1103 in / 464 out tokens
