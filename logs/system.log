@@ -35745,3 +35745,12 @@
 [2026-12-07 07:29:50 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-07 07:30:13 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan PAVE Electric Two-Wheeler Subsidy Scheme 2026
 [2026-12-07 07:30:14 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1864 in / 581 out tokens
+[2026-12-07 07:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16608603b744219f39d43c39673a3
+[2026-12-07 07:30:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-07 07:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16608755ca40bca03fd9d16417600
+[2026-12-07 07:30:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-07 07:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16608755ca40bca03fd9d16417600
+[2026-12-07 07:30:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-07 07:30:16 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 07:30:36 AM] [DRAMAS_BOT] [SUCCESS] Published: When is Season 5 of ‘From’ coming out? Where to watch, Netflix/MGM+ info
+[2026-12-07 07:30:37 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1065 in / 525 out tokens
