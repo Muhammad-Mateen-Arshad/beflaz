@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:7834e97006e817d4": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Taliban govt says Pakistan strikes kill 4 civilians in Afghanistan",
-   "at": "2026-09-25T12:11:51+00:00"
-  },
-  "u:638f13a860e8fd9b": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Taliban govt says Pakistan strikes kill 4 civilians in Afghanistan",
-   "at": "2026-09-25T12:11:51+00:00"
-  },
   "t:d2ca26be09703998": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Ruto says the new university funding model will ensure students from low-income households",
    "at": "2026-12-07T23:34:11+00:00"
+  },
+  "t:524cf26a12a04c86": {
+   "s": "posted",
+   "n": "health",
+   "t": "Older adults who move less and sleep poorly show nearly twice the dementia risk",
+   "at": "2026-12-07T23:35:25+00:00"
+  },
+  "u:0443b8276bd51409": {
+   "s": "posted",
+   "n": "health",
+   "t": "Older adults who move less and sleep poorly show nearly twice the dementia risk",
+   "at": "2026-12-07T23:35:25+00:00"
   }
  }
 }
