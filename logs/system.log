@@ -36010,3 +36010,20 @@
 [2026-12-07 11:29:29 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-07 11:31:08 PM] [NEWS_BOT] [SUCCESS] Published: Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged
 [2026-12-07 11:31:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1627 in / 552 out tokens
+[2026-12-07 11:31:12 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-07 11:31:14 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-07 11:32:00 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Tehran students chant anti-government slogans, defy Basij forces
+[2026-12-07 11:32:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f065a5490aab0aae99ab8f61f
+[2026-12-07 11:32:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-07 11:32:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f065a5490aab0aae99ab8f61f
+[2026-12-07 11:32:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Newspaper - Karachi - December 6, 2026
+[2026-12-07 11:32:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f065a5490aab0aae99ab8f61f
+[2026-12-07 11:32:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Newspaper - Front Page - December 6, 2026
+[2026-12-07 11:32:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Naqvi says RAW masterminded Reko Diq attack, urges global action again
+[2026-12-07 11:32:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f2d5d841549d36f5637c5d3c4
+[2026-12-07 11:32:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): After the Reko Diq attack, understanding the long history of Baloch in
+[2026-12-07 11:32:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1741f2d5d841549d36f5637c5d3c4
+[2026-12-07 11:32:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): The last junior hire
+[2026-12-07 11:32:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): Test Match Special’s longest-serving producer: BBC nearly killed us of
+[2026-12-07 11:32:04 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 724 in / 415 out tokens
+[2026-12-07 11:32:04 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'rejected': 1, 'thin': 7}
