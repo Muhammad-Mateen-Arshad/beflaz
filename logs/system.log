@@ -35804,3 +35804,10 @@
 [2026-12-07 11:33:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1699a1839f4db980e92b0d7b6a720
 [2026-12-07 11:33:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Reko Diq Attack Kills Eight and Halts Barrick’s Pakistan Copper Mine
 [2026-12-07 11:33:54 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
+[2026-12-07 11:33:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1699a3e5794c02ae16a03636084b3
+[2026-12-07 11:33:55 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-07 11:34:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-07 11:34:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-07 11:34:59 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-07 11:35:51 AM] [DRAMAS_BOT] [SUCCESS] Published: Hande Erçel Net Worth
+[2026-12-07 11:35:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1505 in / 531 out tokens
