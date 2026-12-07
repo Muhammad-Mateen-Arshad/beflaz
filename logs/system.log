@@ -35788,3 +35788,19 @@
 [2026-12-07 11:29:32 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-07 11:33:49 AM] [NEWS_BOT] [SUCCESS] Published: No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH
 [2026-12-07 11:33:50 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 821 in / 524 out tokens
+[2026-12-07 11:33:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16999ee30044c6856cf12cbade905
+[2026-12-07 11:33:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Reko Diq Attack: Why The Balochistan Mine Matters To Pakistan And Glob
+[2026-12-07 11:33:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16999ee30044c6856cf12cbade905
+[2026-12-07 11:33:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Reko Diq Attack Kills Eight and Halts Barrick’s Pakistan Copper Mine
+[2026-12-07 11:33:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16999f76a648708cb798afe79f1d9
+[2026-12-07 11:33:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pennsylvania hiring for Waterway officers; Here’s what to know
+[2026-12-07 11:33:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16999f76a648708cb798afe79f1d9
+[2026-12-07 11:33:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-07 11:33:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16999f76a648708cb798afe79f1d9
+[2026-12-07 11:33:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Newspaper - Karachi - December 6, 2026
+[2026-12-07 11:33:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16999f76a648708cb798afe79f1d9
+[2026-12-07 11:33:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Newspaper - Front Page - December 6, 2026
+[2026-12-07 11:33:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 283/400 chars, resolved=True): Test Match Special’s longest-serving producer: BBC nearly killed us of
+[2026-12-07 11:33:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1699a1839f4db980e92b0d7b6a720
+[2026-12-07 11:33:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Reko Diq Attack Kills Eight and Halts Barrick’s Pakistan Copper Mine
+[2026-12-07 11:33:54 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
