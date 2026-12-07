@@ -35693,3 +35693,6 @@
 [2026-12-07 01:38:25 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 1762 in / 716 out tokens
 [2026-12-07 03:29:44 AM] [NEWS_BOT] [SUCCESS] Published: US, Pakistan to resume dialogue after a decade
 [2026-12-07 03:29:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1365 in / 489 out tokens
+[2026-12-07 03:30:00 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): New provinces and economy
+[2026-12-07 03:30:15 AM] [JOBS_BOT] [SUCCESS] Published: PTI Punjab Local Government Elections 2027 Details
+[2026-12-07 03:30:16 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2855 in / 851 out tokens

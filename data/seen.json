@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:f155598725349bc0": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Wrike: Account Manager L4",
-   "at": ""
-  },
-  "t:1ed6e8316a4752a5": {
-   "s": "legacy",
-   "n": "jobs",
-   "t": "Sanctuary Computer: Senior Shopify Developer",
-   "at": ""
-  },
   "t:787a68afc48e8393": {
    "s": "legacy",
    "n": "jobs",
@@ -35996,6 +35984,30 @@
    "n": "news",
    "t": "US, Pakistan to resume dialogue after a decade",
    "at": "2026-12-07T03:29:44+00:00"
+  },
+  "t:e79af82f89ed97d9": {
+   "s": "rejected",
+   "n": "jobs",
+   "t": "New provinces and economy",
+   "at": "2026-12-07T03:30:00+00:00"
+  },
+  "u:66ac42bd83693b57": {
+   "s": "rejected",
+   "n": "jobs",
+   "t": "New provinces and economy",
+   "at": "2026-12-07T03:30:00+00:00"
+  },
+  "t:94fc2586b5b4d3c6": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "PTI to contest Punjab LG polls despite reservations",
+   "at": "2026-12-07T03:30:15+00:00"
+  },
+  "u:93bc72a663254b40": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "PTI to contest Punjab LG polls despite reservations",
+   "at": "2026-12-07T03:30:15+00:00"
   }
  }
 }
