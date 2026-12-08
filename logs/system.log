@@ -36147,3 +36147,14 @@
 [2026-12-08 04:42:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): The last junior hire
 [2026-12-08 04:42:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): Test Match Special’s longest-serving producer: BBC nearly killed us of
 [2026-12-08 04:42:02 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
+[2026-12-08 04:42:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a9abc6741b9910e075cb156c00
+[2026-12-08 04:42:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-08 04:42:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a9abc6741b9910e075cb156c00
+[2026-12-08 04:42:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-08 04:42:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a9abc6741b9910e075cb156c00
+[2026-12-08 04:42:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-08 04:42:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a9b5f0b431ba3bb5a318bdbba9
+[2026-12-08 04:42:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Hulu, and more
+[2026-12-08 04:42:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 04:42:32 AM] [DRAMAS_BOT] [SUCCESS] Published: Forget Harlan Coben, Netflix’s Newest 6-Part Miniseries Is the Perfect New Year’s Binge
+[2026-12-08 04:42:33 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1380 in / 512 out tokens
