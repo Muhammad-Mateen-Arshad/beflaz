@@ -36364,3 +36364,12 @@
 [2026-12-08 03:32:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
 [2026-12-08 03:32:36 PM] [HEALTH_BOT] [SUCCESS] Published: 6 ways to feel less anxiety about aging, according to psychologists
 [2026-12-08 03:32:37 PM] [HEALTH_BOT] [INFO] AI usage: 2 calls, 3062 in / 1067 out tokens
+[2026-12-08 03:32:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182316c14f4bdcb0832260f66e653
+[2026-12-08 03:32:38 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Dragon-like dinosaur discovered in Canada may reveal clues about T Rex
+[2026-12-08 03:32:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182316c14f4bdcb0832260f66e653
+[2026-12-08 03:32:39 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Dog-size dinosaur that sat above T rex in food chain discovered
+[2026-12-08 03:34:23 PM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (38 words, need 150)): A 7-year-old girl in Calgary stopped to examine a rock at a playground
+[2026-12-08 03:34:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18237f410c4a23b186284d4c1e45e
+[2026-12-08 03:34:23 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-08 03:34:46 PM] [HISTORY_BOT] [SUCCESS] Published: Gobi Desert fossils reveal multiple velociraptor species
+[2026-12-08 03:34:47 PM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 2120 in / 640 out tokens
