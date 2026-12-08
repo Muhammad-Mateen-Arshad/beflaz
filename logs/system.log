@@ -36516,3 +36516,18 @@
 [2026-12-08 11:30:48 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): ‘Scrappy’ California county defies behavioral health workforce shortag
 [2026-12-08 11:32:09 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: RUDN University Open Olympiad 2026-2027 Registration Open
 [2026-12-08 11:32:10 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 988 in / 563 out tokens
+[2026-12-08 11:32:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-08 11:32:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-08 11:32:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18937b63004151a89902bc36c284c
+[2026-12-08 11:32:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): We tested hundreds of products this year — these are the ones we recom
+[2026-12-08 11:32:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18937b63004151a89902bc36c284c
+[2026-12-08 11:32:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 124/800 chars, resolved=True): The biggest mistake in aging is waiting until something hurts | Opinio
+[2026-12-08 11:32:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18937cbf4241bd871eb79ad483723
+[2026-12-08 11:32:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-08 11:32:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18937cbf4241bd871eb79ad483723
+[2026-12-08 11:32:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 137/800 chars, resolved=True): Inactivity, not aging, is the primary driver of muscle loss in later l
+[2026-12-08 11:32:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18937cbf4241bd871eb79ad483723
+[2026-12-08 11:32:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
+[2026-12-08 11:32:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18937cbf4241bd871eb79ad483723
+[2026-12-08 11:32:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-08 11:32:13 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
