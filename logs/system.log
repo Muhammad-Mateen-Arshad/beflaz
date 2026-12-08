@@ -36351,3 +36351,16 @@
 [2026-12-08 03:31:10 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 256/400 chars, resolved=True): Fame Ooceeh Introduces Proprietary Business Funding Success Methodolog
 [2026-12-08 03:31:48 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UK Postgraduate Scholarships 2027: Deadlines and Options
 [2026-12-08 03:31:49 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1564 in / 688 out tokens
+[2026-12-08 03:31:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-08 03:31:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-08 03:31:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822e7d4bf42419720fe9ca894137
+[2026-12-08 03:31:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 124/800 chars, resolved=True): The biggest mistake in aging is waiting until something hurts | Opinio
+[2026-12-08 03:32:10 PM] [HEALTH_BOT] [INFO] Rejected by quality gate (risky health claim wording): Five Lives: Interview With Co-Founder And General Manager Sylvain Piqu
+[2026-12-08 03:32:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822fac5384366b7fb80a40d09282
+[2026-12-08 03:32:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-08 03:32:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822fac5384366b7fb80a40d09282
+[2026-12-08 03:32:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 124/800 chars, resolved=True): The biggest mistake in aging is waiting until something hurts | Opinio
+[2026-12-08 03:32:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822fac5384366b7fb80a40d09282
+[2026-12-08 03:32:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
+[2026-12-08 03:32:36 PM] [HEALTH_BOT] [SUCCESS] Published: 6 ways to feel less anxiety about aging, according to psychologists
+[2026-12-08 03:32:37 PM] [HEALTH_BOT] [INFO] AI usage: 2 calls, 3062 in / 1067 out tokens
