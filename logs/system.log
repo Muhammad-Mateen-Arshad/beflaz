@@ -36245,3 +36245,12 @@
 [2026-12-08 07:39:52 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-08 07:40:53 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Omani Government Fully Funded Scholarship to Study Abroad
 [2026-12-08 07:40:54 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1714 in / 439 out tokens
+[2026-12-08 07:40:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-08 07:40:55 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-08 07:40:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b487a49e4dfbab3e03565a1f980
+[2026-12-08 07:40:56 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 154/800 chars, resolved=True): What’s next for Filipino wellness? Bell-Kenz Pharma and top medical ex
+[2026-12-08 07:40:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b48895c64627a8c80bc7a3cb097
+[2026-12-08 07:40:56 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-08 07:40:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b48895c64627a8c80bc7a3cb097
+[2026-12-08 07:40:57 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-08 07:40:57 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
