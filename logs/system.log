@@ -36120,3 +36120,12 @@
 [2026-12-08 03:32:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b177a2f3bd04639b827f8d8b3554c1
 [2026-12-08 03:32:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-08 03:32:01 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-08 03:32:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b177a312d704af887c2797fcc65dcb
+[2026-12-08 03:32:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Dragon-like dinosaur discovered in Canada may reveal clues about T Rex
+[2026-12-08 03:32:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b177a312d704af887c2797fcc65dcb
+[2026-12-08 03:32:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Dinosaur bones were found in Wyoming quarry in 2023; 21-foot Stegosaur
+[2026-12-08 03:32:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b177a312d704af887c2797fcc65dcb
+[2026-12-08 03:32:03 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 110/400 chars, resolved=True): A New Dinosaur Named After Smaug the Dragon From Tolkien’s The Hobbit 
+[2026-12-08 03:32:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 03:32:44 AM] [HISTORY_BOT] [SUCCESS] Published: N.J. fossil museum plans Dino Claws brunch and New Year’s Eve asteroid drop
+[2026-12-08 03:32:45 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 830 in / 404 out tokens
