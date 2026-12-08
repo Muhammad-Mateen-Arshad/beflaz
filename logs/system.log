@@ -36084,3 +36084,17 @@
 [2026-12-08 03:30:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779df363e4fd0844c8b110da7aed
 [2026-12-08 03:30:40 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): The last junior hire
 [2026-12-08 03:30:40 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
+[2026-12-08 03:30:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779e09efb4a2cbfdd905776d4d16
+[2026-12-08 03:30:41 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-08 03:30:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779e09efb4a2cbfdd905776d4d16
+[2026-12-08 03:30:41 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-08 03:30:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779e09efb4a2cbfdd905776d4d16
+[2026-12-08 03:30:41 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-08 03:30:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779e126644849b99f1c294831771
+[2026-12-08 03:30:42 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Hulu, and more
+[2026-12-08 03:30:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779e126644849b99f1c294831771
+[2026-12-08 03:30:42 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 55/300 chars, resolved=True): Jamie Dornan plays twin brothers in the new Netflix thriller The Twin
+[2026-12-08 03:30:43 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 03:30:45 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-08 03:31:32 AM] [DRAMAS_BOT] [SUCCESS] Published: Hotel Transylvania Spin-Off Series Finally Gets Release Date at Netflix & a New First Look
+[2026-12-08 03:31:33 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1318 in / 545 out tokens
