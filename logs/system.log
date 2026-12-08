@@ -36273,3 +36273,5 @@
 [2026-12-08 07:47:34 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-08 07:48:04 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-08 07:48:34 AM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-08 11:30:18 AM] [NEWS_BOT] [SUCCESS] Published: Law minister moves resolution seeking extension of governor's rule in KP as joint parliamentary sitting underway
+[2026-12-08 11:30:19 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1557 in / 556 out tokens
