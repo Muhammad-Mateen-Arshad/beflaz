@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:4a10eb7309ccf3fd": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "PTI Long March | Islamabad on High Alert | Pak Army Strikes | Petrol Price | 12PM HEADLINE",
-   "at": "2026-09-25T12:15:36+00:00"
-  },
-  "t:63e3df99914fc7b7": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "NADRA Announces Jobs for IT Graduates Across Pakistan",
-   "at": "2026-09-25T12:15:38+00:00"
-  },
   "u:2840358b369bcc34": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged",
    "at": "2026-12-08T19:30:19+00:00"
+  },
+  "t:2460cf266471203e": {
+   "s": "posted",
+   "n": "dramas",
+   "t": "‘We are not robots’: Meryem Uzerli speaks about life’s unpredictable moments",
+   "at": "2026-12-08T19:31:10+00:00"
+  },
+  "u:cdfc63ae294c3e0e": {
+   "s": "posted",
+   "n": "dramas",
+   "t": "‘We are not robots’: Meryem Uzerli speaks about life’s unpredictable moments",
+   "at": "2026-12-08T19:31:10+00:00"
   }
  }
 }
