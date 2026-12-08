@@ -36444,3 +36444,9 @@
 [2026-12-08 07:51:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Hulu, and more
 [2026-12-08 07:57:31 PM] [DRAMAS_BOT] [SUCCESS] Published: Millie Bobby Brown’s New Netflix Movie Marks a Major First, Release Date & First Look Set
 [2026-12-08 07:57:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 865 in / 520 out tokens
+[2026-12-08 07:57:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18612de61c4cb69a2edda1e522c23
+[2026-12-08 07:57:33 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Read Gov. Larry Rhoden's 2026 budget address for South Dakota
+[2026-12-08 07:57:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18612de61c4cb69a2edda1e522c23
+[2026-12-08 07:57:33 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 190/400 chars, resolved=True): Read: Rhoden’s annual budget address
+[2026-12-08 07:58:11 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: RUDN University Open Olympiad Scholarships for Pakistan
+[2026-12-08 07:58:11 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 925 in / 519 out tokens
