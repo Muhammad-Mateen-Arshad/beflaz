@@ -36254,3 +36254,22 @@
 [2026-12-08 07:40:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b48895c64627a8c80bc7a3cb097
 [2026-12-08 07:40:57 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
 [2026-12-08 07:40:57 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-08 07:40:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b4896b444839962a9a0659114ca
+[2026-12-08 07:40:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Dragon-like dinosaur discovered in Canada may reveal clues about T Rex
+[2026-12-08 07:40:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b4896b444839962a9a0659114ca
+[2026-12-08 07:40:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): 8 (very weird) animals that outlived the dinosaurs – including one tha
+[2026-12-08 07:43:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-08 07:43:27 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 07:43:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-08 07:43:44 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-08 07:43:46 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-08 07:43:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:44:19 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:44:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:45:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:45:58 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:46:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:46:59 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:47:34 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:48:04 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:48:34 AM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
