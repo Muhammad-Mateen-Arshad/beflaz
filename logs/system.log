@@ -36499,3 +36499,14 @@
 [2026-12-08 11:29:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
 [2026-12-08 11:29:55 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
 [2026-12-08 11:29:55 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
+[2026-12-08 11:29:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f4c28a49f6b59ec85b0ea480b
+[2026-12-08 11:29:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-08 11:29:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f4c28a49f6b59ec85b0ea480b
+[2026-12-08 11:29:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-08 11:29:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f4c28a49f6b59ec85b0ea480b
+[2026-12-08 11:29:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-08 11:29:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f4849742eda240fc1f14a0393
+[2026-12-08 11:29:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Poser release date on Netflix, Bosch prequel series trailer on MGM+
+[2026-12-08 11:29:57 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 11:30:46 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Smiling Friends’ Creators Reunite for Netflix’s ‘Dad’s House’ – First Look and January Release Date Revealed
+[2026-12-08 11:30:47 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 882 in / 507 out tokens
