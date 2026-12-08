@@ -36434,3 +36434,13 @@
 [2026-12-08 07:51:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd7d0ad411fbcd8064c925b60d
 [2026-12-08 07:51:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-08 07:51:51 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
+[2026-12-08 07:51:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd789c248f2a6c1c6e731ce9f8
+[2026-12-08 07:51:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-08 07:51:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd789c248f2a6c1c6e731ce9f8
+[2026-12-08 07:51:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-08 07:51:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd789c248f2a6c1c6e731ce9f8
+[2026-12-08 07:51:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-08 07:51:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd8bc794c32aef548f93208edf
+[2026-12-08 07:51:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Hulu, and more
+[2026-12-08 07:57:31 PM] [DRAMAS_BOT] [SUCCESS] Published: Millie Bobby Brown’s New Netflix Movie Marks a Major First, Release Date & First Look Set
+[2026-12-08 07:57:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 865 in / 520 out tokens
