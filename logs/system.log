@@ -36323,3 +36323,11 @@
 [2026-12-08 11:44:23 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1408 in / 536 out tokens
 [2026-12-08 03:29:54 PM] [NEWS_BOT] [SUCCESS] Published: Joint sitting of Parliament approves resolution for extension of governor's rule in KP amid opposition outcry
 [2026-12-08 03:29:56 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1595 in / 557 out tokens
+[2026-12-08 03:29:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822749f5b4005bd7b1ea0e5c4e42
+[2026-12-08 03:29:57 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): 'Not Pak's damaads': Khawaja Asif blames own officials after Balochist
+[2026-12-08 03:29:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822749f5b4005bd7b1ea0e5c4e42
+[2026-12-08 03:29:57 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Pak's Khawaja Asif miffed as cops refuse Balochistan posting: 'Have yo
+[2026-12-08 03:29:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822749f5b4005bd7b1ea0e5c4e42
+[2026-12-08 03:29:57 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 181/400 chars, resolved=True): Gold Beneath, Poverty Above: Reko Diq And Balochistan's Long Resource 
+[2026-12-08 03:30:42 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan 5G Local Manufacturing Industry and Jobs Update
+[2026-12-08 03:30:43 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1265 in / 587 out tokens
