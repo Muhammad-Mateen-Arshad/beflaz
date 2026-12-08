@@ -36484,3 +36484,18 @@
 [2026-12-08 07:58:16 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
 [2026-12-08 11:29:52 PM] [NEWS_BOT] [SUCCESS] Published: 4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR
 [2026-12-08 11:29:52 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1212 in / 537 out tokens
+[2026-12-08 11:29:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f0e89c46f9a5785694ed0f12b
+[2026-12-08 11:29:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pak's own goal after blaming India, Khawaja Asif slams officials after
+[2026-12-08 11:29:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f0e89c46f9a5785694ed0f12b
+[2026-12-08 11:29:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): 'Not Pak's damaads': Khawaja Asif blames own officials after Balochist
+[2026-12-08 11:29:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 243/400 chars, resolved=True): Iran declares national holiday to save energy, US takes credit
+[2026-12-08 11:29:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f0e89c46f9a5785694ed0f12b
+[2026-12-08 11:29:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 11:29:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f12aa64000beec92cc3017943
+[2026-12-08 11:29:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 11:29:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f12aa64000beec92cc3017943
+[2026-12-08 11:29:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-08 11:29:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1892f12aa64000beec92cc3017943
+[2026-12-08 11:29:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
+[2026-12-08 11:29:55 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
+[2026-12-08 11:29:55 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
