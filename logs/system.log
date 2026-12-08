@@ -36068,3 +36068,19 @@
 [2026-12-08 03:29:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-08 03:30:33 AM] [NEWS_BOT] [SUCCESS] Published: Govt seeks up to $500m thru rupee-linked bond
 [2026-12-08 03:30:34 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1598 in / 531 out tokens
+[2026-12-08 03:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779daecb746f299fb5b285b2011b
+[2026-12-08 03:30:35 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Trump wants critical minerals, Shehbaz Sharif wants dollars. Why Reko 
+[2026-12-08 03:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779dbc03041839f4667ca9942418
+[2026-12-08 03:30:35 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 03:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779dbc03041839f4667ca9942418
+[2026-12-08 03:30:36 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-08 03:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779dbc03041839f4667ca9942418
+[2026-12-08 03:30:36 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
+[2026-12-08 03:30:37 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
+[2026-12-08 03:30:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779dbc03041839f4667ca9942418
+[2026-12-08 03:30:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-08 03:30:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779df363e4fd0844c8b110da7aed
+[2026-12-08 03:30:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): After the Reko Diq attack, understanding the long history of Baloch in
+[2026-12-08 03:30:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1779df363e4fd0844c8b110da7aed
+[2026-12-08 03:30:40 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): The last junior hire
+[2026-12-08 03:30:40 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
