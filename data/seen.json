@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:3e24c665cf6bf751": {
-   "s": "legacy",
-   "n": "news",
-   "t": "Healthcare in Africa ‘under growing strain’ after US withdrawal from aid programs, report ",
-   "at": ""
-  },
-  "t:4ba087ce01381560": {
-   "s": "legacy",
-   "n": "news",
-   "t": "Africa: World Recognizing Africa as a 'Gamechanger for Global Business' - UN Chief",
-   "at": ""
-  },
   "t:3be97e5c135e56b8": {
    "s": "legacy",
    "n": "news",
@@ -36008,6 +35996,18 @@
    "n": "dramas",
    "t": "Forget Harlan Coben, Netflix’s Newest 6-Part Miniseries Is the Perfect New Year’s Binge",
    "at": "2026-12-08T04:42:32+00:00"
+  },
+  "t:676b5d47c7b1de01": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "HEC announces first batch of Undergraduate Semester Exchange Programme",
+   "at": "2026-12-08T04:43:20+00:00"
+  },
+  "u:8430dae694272f18": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "HEC announces first batch of Undergraduate Semester Exchange Programme",
+   "at": "2026-12-08T04:43:20+00:00"
   }
  }
 }
