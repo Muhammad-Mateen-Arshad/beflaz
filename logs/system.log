@@ -36373,3 +36373,6 @@
 [2026-12-08 03:34:23 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
 [2026-12-08 03:34:46 PM] [HISTORY_BOT] [SUCCESS] Published: Gobi Desert fossils reveal multiple velociraptor species
 [2026-12-08 03:34:47 PM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 2120 in / 640 out tokens
+[2026-12-08 07:29:28 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-08 07:30:19 PM] [NEWS_BOT] [SUCCESS] Published: Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged
+[2026-12-08 07:30:21 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 968 in / 665 out tokens

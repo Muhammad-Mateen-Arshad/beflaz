@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:718eb60ee00332b5": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Pakistan Army Official Named First Secretary General of Saudi Defense Pact",
-   "at": "2026-09-25T12:15:34+00:00"
-  },
-  "t:b734fe6712583066": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "PTI Long March | Islamabad on High Alert | Pak Army Strikes | Petrol Price | 12PM HEADLINE",
-   "at": "2026-09-25T12:15:36+00:00"
-  },
   "u:4a10eb7309ccf3fd": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Gobi Desert fossils reveal multiple velociraptor species",
    "at": "2026-12-08T15:34:46+00:00"
+  },
+  "t:0ae084c886463027": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged",
+   "at": "2026-12-08T19:30:19+00:00"
+  },
+  "u:8bf871858fe765ed": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged",
+   "at": "2026-12-08T19:30:19+00:00"
   }
  }
 }
