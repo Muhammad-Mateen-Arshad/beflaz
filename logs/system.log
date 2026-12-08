@@ -36416,3 +36416,6 @@
 [2026-12-08 07:33:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Dog-size dinosaur that sat above T rex in food chain discovered
 [2026-12-08 07:34:01 PM] [HISTORY_BOT] [SUCCESS] Published: A scientist took his three sons to a dinosaur museum in Zurich and left a business card with staff. 10 days later the museum called him
 [2026-12-08 07:34:02 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1667 in / 488 out tokens
+[2026-12-08 07:51:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 07:51:46 PM] [NEWS_BOT] [SUCCESS] Published: Brother of South African killed in Reko Diq attack says terrorists sent hostage video
+[2026-12-08 07:51:47 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1358 in / 479 out tokens
