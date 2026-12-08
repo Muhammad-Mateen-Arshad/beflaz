@@ -36482,3 +36482,5 @@
 [2026-12-08 07:58:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b186158949548e29eb87f315d0e744
 [2026-12-08 07:58:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): New study identifies multiple velociraptor species. What did Jurassic 
 [2026-12-08 07:58:16 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
+[2026-12-08 11:29:52 PM] [NEWS_BOT] [SUCCESS] Published: 4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR
+[2026-12-08 11:29:52 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1212 in / 537 out tokens
