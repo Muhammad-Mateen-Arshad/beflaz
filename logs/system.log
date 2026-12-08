@@ -36291,3 +36291,20 @@
 [2026-12-08 11:30:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4fc5db43efa6790a31422dc8d
 [2026-12-08 11:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): After the Reko Diq attack, understanding the long history of Baloch in
 [2026-12-08 11:30:24 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
+[2026-12-08 11:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea509dd645beae3b06a3a0e6728
+[2026-12-08 11:30:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-08 11:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea509dd645beae3b06a3a0e6728
+[2026-12-08 11:30:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-08 11:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea509dd645beae3b06a3a0e6728
+[2026-12-08 11:30:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-08 11:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea516dc149a48ae74145d2b0f70
+[2026-12-08 11:30:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Hulu, and more
+[2026-12-08 11:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea516dc149a48ae74145d2b0f70
+[2026-12-08 11:30:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Why Netflix's new 7-part political thriller series has become a global
+[2026-12-08 11:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea516dc149a48ae74145d2b0f70
+[2026-12-08 11:30:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 55/300 chars, resolved=True): Jamie Dornan Plays Twin Brothers in the New Netflix Thriller The Twin
+[2026-12-08 11:30:31 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-08 11:30:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-08 11:31:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-08 11:42:20 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Previews 2027 Family Slate With Renewals for Puffin Rock & Gabby’s Dollhouse Universe + First Looks & Release Dates
+[2026-12-08 11:42:21 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1812 in / 649 out tokens
