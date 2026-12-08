@@ -36376,3 +36376,18 @@
 [2026-12-08 07:29:28 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-08 07:30:19 PM] [NEWS_BOT] [SUCCESS] Published: Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged
 [2026-12-08 07:30:21 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 968 in / 665 out tokens
+[2026-12-08 07:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185acdadf545e6879777089696f7e
+[2026-12-08 07:30:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): 'Not Pak's damaads': Khawaja Asif blames own officials after Balochist
+[2026-12-08 07:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185acdadf545e6879777089696f7e
+[2026-12-08 07:30:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185ace7d494f079c3f30314c8f192
+[2026-12-08 07:30:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185ace7d494f079c3f30314c8f192
+[2026-12-08 07:30:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-08 07:30:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185ace7d494f079c3f30314c8f192
+[2026-12-08 07:30:23 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
+[2026-12-08 07:30:23 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
+[2026-12-08 07:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 265/400 chars, resolved=True): Bessent warns Iran of a ‘reckoning’ in next 100 days of US campaign
+[2026-12-08 07:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185ad11692473eb4ab03ea179ab5e
+[2026-12-08 07:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:30:25 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
