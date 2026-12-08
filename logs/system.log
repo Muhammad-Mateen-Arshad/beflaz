@@ -36275,3 +36275,19 @@
 [2026-12-08 07:48:34 AM] [HISTORY_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
 [2026-12-08 11:30:18 AM] [NEWS_BOT] [SUCCESS] Published: Law minister moves resolution seeking extension of governor's rule in KP as joint parliamentary sitting underway
 [2026-12-08 11:30:19 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1557 in / 556 out tokens
+[2026-12-08 11:30:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4b5b2f4a61bad43adbe1c2aae
+[2026-12-08 11:30:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Trump wants critical minerals, Shehbaz Sharif wants dollars. Why Reko 
+[2026-12-08 11:30:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4b5b2f4a61bad43adbe1c2aae
+[2026-12-08 11:30:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 11:30:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4c0d2a4e1999ff5eb02f047b2
+[2026-12-08 11:30:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 11:30:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4c0d2a4e1999ff5eb02f047b2
+[2026-12-08 11:30:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-08 11:30:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4c0d2a4e1999ff5eb02f047b2
+[2026-12-08 11:30:21 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
+[2026-12-08 11:30:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
+[2026-12-08 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4c0d2a4e1999ff5eb02f047b2
+[2026-12-08 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-08 11:30:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ea4fc5db43efa6790a31422dc8d
+[2026-12-08 11:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): After the Reko Diq attack, understanding the long history of Baloch in
+[2026-12-08 11:30:24 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
