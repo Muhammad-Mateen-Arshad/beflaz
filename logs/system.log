@@ -36181,3 +36181,13 @@
 [2026-12-08 04:43:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178aeadcbe486c9b75bd8c5579dce
 [2026-12-08 04:43:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): The right kind of exercise for bone health matters for aging. Here’s w
 [2026-12-08 04:43:24 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-08 04:43:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178aec95c44a7eb008f1566734f6f
+[2026-12-08 04:43:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Dragon-like dinosaur discovered in Canada may reveal clues about T Rex
+[2026-12-08 04:43:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178aec95c44a7eb008f1566734f6f
+[2026-12-08 04:43:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Dinosaur bones were found in Wyoming quarry in 2023; 21-foot Stegosaur
+[2026-12-08 04:43:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178aec95c44a7eb008f1566734f6f
+[2026-12-08 04:43:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): 8 (very weird) animals that outlived the dinosaurs – including one tha
+[2026-12-08 04:43:25 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 04:43:27 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-08 04:43:59 AM] [HISTORY_BOT] [SUCCESS] Published: Multiple Species of the Fearsome Velociraptor Existed
+[2026-12-08 04:44:00 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1445 in / 453 out tokens

@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:3be97e5c135e56b8": {
-   "s": "legacy",
-   "n": "news",
-   "t": "Iraq’s Prime Minister Al-Zaidi Vows to Disarm Iran-backed Militias",
-   "at": ""
-  },
-  "t:48603aa1f4a63ec8": {
-   "s": "legacy",
-   "n": "news",
-   "t": "Muse, Meta's extraordinarily privileged AI assistant, has a serious 0-day",
-   "at": ""
-  },
   "t:2cb7acdaa41d8c6d": {
    "s": "legacy",
    "n": "news",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "HEC announces first batch of Undergraduate Semester Exchange Programme",
    "at": "2026-12-08T04:43:20+00:00"
+  },
+  "t:e7e9077adad98887": {
+   "s": "posted",
+   "n": "history",
+   "t": "Multiple Species of the Fearsome Velociraptor Existed",
+   "at": "2026-12-08T04:43:59+00:00"
+  },
+  "u:3a13045b73225bc4": {
+   "s": "posted",
+   "n": "history",
+   "t": "Multiple Species of the Fearsome Velociraptor Existed",
+   "at": "2026-12-08T04:43:59+00:00"
   }
  }
 }
