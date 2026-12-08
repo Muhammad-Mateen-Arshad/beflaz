@@ -36450,3 +36450,18 @@
 [2026-12-08 07:57:33 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 190/400 chars, resolved=True): Read: Rhoden’s annual budget address
 [2026-12-08 07:58:11 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: RUDN University Open Olympiad Scholarships for Pakistan
 [2026-12-08 07:58:11 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 925 in / 519 out tokens
+[2026-12-08 07:58:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-08 07:58:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-08 07:58:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b186154e5eb43e0814b5f9d460eee5
+[2026-12-08 07:58:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): We tested hundreds of products this year — these are the ones we recom
+[2026-12-08 07:58:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b186154e5eb43e0814b5f9d460eee5
+[2026-12-08 07:58:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 124/800 chars, resolved=True): The biggest mistake in aging is waiting until something hurts | Opinio
+[2026-12-08 07:58:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b186155454a47aca0177a4adc30d9d
+[2026-12-08 07:58:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-08 07:58:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b186155454a47aca0177a4adc30d9d
+[2026-12-08 07:58:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 124/800 chars, resolved=True): The biggest mistake in aging is waiting until something hurts | Opinio
+[2026-12-08 07:58:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b186155454a47aca0177a4adc30d9d
+[2026-12-08 07:58:14 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
+[2026-12-08 07:58:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b186155454a47aca0177a4adc30d9d
+[2026-12-08 07:58:14 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-08 07:58:14 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
