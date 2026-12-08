@@ -36132,3 +36132,18 @@
 [2026-12-08 04:41:32 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-08 04:41:58 AM] [NEWS_BOT] [SUCCESS] Published: FCC eyes provincial expansion by mid-2027 as caseload mounts
 [2026-12-08 04:41:58 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1368 in / 495 out tokens
+[2026-12-08 04:41:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a97824546808c3cc5388ddc3e2
+[2026-12-08 04:41:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Trump wants critical minerals, Shehbaz Sharif wants dollars. Why Reko 
+[2026-12-08 04:41:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a97af0b497392d3f53084547c9
+[2026-12-08 04:41:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 04:42:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a97af0b497392d3f53084547c9
+[2026-12-08 04:42:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-08 04:42:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a97af0b497392d3f53084547c9
+[2026-12-08 04:42:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
+[2026-12-08 04:42:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
+[2026-12-08 04:42:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a99bac74f0b96369aad8b04b16
+[2026-12-08 04:42:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): After the Reko Diq attack, understanding the long history of Baloch in
+[2026-12-08 04:42:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b178a99bac74f0b96369aad8b04b16
+[2026-12-08 04:42:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): The last junior hire
+[2026-12-08 04:42:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 294/400 chars, resolved=True): Test Match Special’s longest-serving producer: BBC nearly killed us of
+[2026-12-08 04:42:02 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
