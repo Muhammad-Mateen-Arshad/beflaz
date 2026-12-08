@@ -36348,3 +36348,6 @@
 [2026-12-08 03:31:08 PM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (137 words, need 150)): The 20 Best Albums of 2026
 [2026-12-08 03:31:08 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1695 in / 261 out tokens
 [2026-12-08 03:31:08 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 7, 'rejected': 1}
+[2026-12-08 03:31:10 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 256/400 chars, resolved=True): Fame Ooceeh Introduces Proprietary Business Funding Success Methodolog
+[2026-12-08 03:31:48 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UK Postgraduate Scholarships 2027: Deadlines and Options
+[2026-12-08 03:31:49 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1564 in / 688 out tokens
