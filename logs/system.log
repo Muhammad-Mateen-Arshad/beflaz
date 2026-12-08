@@ -36419,3 +36419,18 @@
 [2026-12-08 07:51:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-08 07:51:46 PM] [NEWS_BOT] [SUCCESS] Published: Brother of South African killed in Reko Diq attack says terrorists sent hostage video
 [2026-12-08 07:51:47 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1358 in / 479 out tokens
+[2026-12-08 07:51:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd3ba2f45dda3fe4265c3625b8
+[2026-12-08 07:51:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): 'Not Pak's damaads': Khawaja Asif blames own officials after Balochist
+[2026-12-08 07:51:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd3ba2f45dda3fe4265c3625b8
+[2026-12-08 07:51:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:51:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd489fe4873b77e38590f2a7c4
+[2026-12-08 07:51:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:51:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd489fe4873b77e38590f2a7c4
+[2026-12-08 07:51:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-08 07:51:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd489fe4873b77e38590f2a7c4
+[2026-12-08 07:51:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
+[2026-12-08 07:51:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
+[2026-12-08 07:51:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 265/400 chars, resolved=True): Bessent warns Iran of a ‘reckoning’ in next 100 days of US campaign
+[2026-12-08 07:51:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185fd7d0ad411fbcd8064c925b60d
+[2026-12-08 07:51:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:51:51 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
