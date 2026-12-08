@@ -36205,3 +36205,19 @@
 [2026-12-08 07:36:00 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-08 07:38:46 AM] [NEWS_BOT] [SUCCESS] Published: Two years after Assad, optimism gives way to realism in Syria
 [2026-12-08 07:38:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1615 in / 482 out tokens
+[2026-12-08 07:38:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b407bc4b48ea84ed381712d732a
+[2026-12-08 07:38:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Trump wants critical minerals, Shehbaz Sharif wants dollars. Why Reko 
+[2026-12-08 07:39:02 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Presidential Departments
+[2026-12-08 07:39:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b407bc4b48ea84ed381712d732a
+[2026-12-08 07:39:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:39:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b416e8924202833fa83bb5e6bb2
+[2026-12-08 07:39:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-08 07:39:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b416e8924202833fa83bb5e6bb2
+[2026-12-08 07:39:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-08 07:39:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b416e8924202833fa83bb5e6bb2
+[2026-12-08 07:39:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Newspaper - Front Page - December 8, 2026
+[2026-12-08 07:39:03 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Shehbaz assures South African President of justice for Reko Diq attack
+[2026-12-08 07:39:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17b417e2274460b0e027bced3dcdb
+[2026-12-08 07:39:03 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): The last junior hire
+[2026-12-08 07:39:03 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1554 in / 569 out tokens
+[2026-12-08 07:39:03 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 7, 'rejected': 1}
