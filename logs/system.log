@@ -36191,3 +36191,17 @@
 [2026-12-08 04:43:27 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-08 04:43:59 AM] [HISTORY_BOT] [SUCCESS] Published: Multiple Species of the Fearsome Velociraptor Existed
 [2026-12-08 04:44:00 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1445 in / 453 out tokens
+[2026-12-08 07:29:39 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-08 07:29:39 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-08 07:29:42 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-08 07:29:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-08 07:31:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-08 07:32:00 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-08 07:32:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:33:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:33:33 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:34:04 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-08 07:34:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:36:00 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-08 07:38:46 AM] [NEWS_BOT] [SUCCESS] Published: Two years after Assad, optimism gives way to realism in Syria
+[2026-12-08 07:38:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1615 in / 482 out tokens
