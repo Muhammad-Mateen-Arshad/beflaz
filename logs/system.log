@@ -36331,3 +36331,20 @@
 [2026-12-08 03:29:57 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 181/400 chars, resolved=True): Gold Beneath, Poverty Above: Reko Diq And Balochistan's Long Resource 
 [2026-12-08 03:30:42 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan 5G Local Manufacturing Industry and Jobs Update
 [2026-12-08 03:30:43 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1265 in / 587 out tokens
+[2026-12-08 03:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822a3d48744568e8f589ad082ba9
+[2026-12-08 03:30:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-08 03:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822a3d48744568e8f589ad082ba9
+[2026-12-08 03:30:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-08 03:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822a3d48744568e8f589ad082ba9
+[2026-12-08 03:30:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-08 03:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822a44abe4d83a767d5d3d38cb8c
+[2026-12-08 03:30:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 5 new shows to stream this week on Netflix, Hulu, and more
+[2026-12-08 03:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822a44abe4d83a767d5d3d38cb8c
+[2026-12-08 03:30:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Why Netflix's new 7-part political thriller series has become a global
+[2026-12-08 03:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822a44abe4d83a767d5d3d38cb8c
+[2026-12-08 03:30:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 55/300 chars, resolved=True): Jamie Dornan Plays Twin Brothers in the New Netflix Thriller The Twin
+[2026-12-08 03:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1822a44abe4d83a767d5d3d38cb8c
+[2026-12-08 03:30:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Netflix expands family offering with new films, series and games
+[2026-12-08 03:31:08 PM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (137 words, need 150)): The 20 Best Albums of 2026
+[2026-12-08 03:31:08 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1695 in / 261 out tokens
+[2026-12-08 03:31:08 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 7, 'rejected': 1}
