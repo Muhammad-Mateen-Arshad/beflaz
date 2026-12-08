@@ -36315,3 +36315,9 @@
 [2026-12-08 11:43:08 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-08 11:43:46 AM] [HEALTH_BOT] [SUCCESS] Published: 6 ways to feel less anxiety about getting older
 [2026-12-08 11:43:47 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1590 in / 483 out tokens
+[2026-12-08 11:43:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ed735d7f4954b63108413157363
+[2026-12-08 11:43:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Dragon-like dinosaur discovered in Canada may reveal clues about T Rex
+[2026-12-08 11:43:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17ed735d7f4954b63108413157363
+[2026-12-08 11:43:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Dog-size dinosaur that sat above T rex in food chain discovered
+[2026-12-08 11:44:22 AM] [HISTORY_BOT] [SUCCESS] Published: New Canadian Dinosaur Discovery Challenges What Scientists Know About T. Rex Origins
+[2026-12-08 11:44:23 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1408 in / 536 out tokens
