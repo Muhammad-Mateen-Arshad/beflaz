@@ -36510,3 +36510,9 @@
 [2026-12-08 11:29:57 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-08 11:30:46 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Smiling Friends’ Creators Reunite for Netflix’s ‘Dad’s House’ – First Look and January Release Date Revealed
 [2026-12-08 11:30:47 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 882 in / 507 out tokens
+[2026-12-08 11:30:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189327721b472aa634d4c5b54420c
+[2026-12-08 11:30:48 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Read Gov. Larry Rhoden's 2026 budget address for South Dakota
+[2026-12-08 11:30:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189327721b472aa634d4c5b54420c
+[2026-12-08 11:30:48 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): ‘Scrappy’ California county defies behavioral health workforce shortag
+[2026-12-08 11:32:09 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: RUDN University Open Olympiad 2026-2027 Registration Open
+[2026-12-08 11:32:10 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 988 in / 563 out tokens
