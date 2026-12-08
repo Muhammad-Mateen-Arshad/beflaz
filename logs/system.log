@@ -36393,3 +36393,7 @@
 [2026-12-08 07:30:25 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
 [2026-12-08 07:31:10 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘We are not robots’: Meryem Uzerli speaks about life’s unpredictable moments
 [2026-12-08 07:31:11 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 710 in / 478 out tokens
+[2026-12-08 07:31:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185aff2d2d452584be781048aa70a
+[2026-12-08 07:31:12 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Read Gov. Larry Rhoden's 2026 budget address for South Dakota
+[2026-12-08 07:33:18 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Westminster University Ultimate Scholarships 2027
+[2026-12-08 07:33:18 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1791 in / 583 out tokens
