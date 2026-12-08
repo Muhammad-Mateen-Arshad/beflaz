@@ -36412,3 +36412,7 @@
 [2026-12-08 07:33:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185b8123f2495cada093b46f794cd
 [2026-12-08 07:33:23 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
 [2026-12-08 07:33:23 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-08 07:33:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b185b835ee040118d3b56431fc3c28
+[2026-12-08 07:33:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Dog-size dinosaur that sat above T rex in food chain discovered
+[2026-12-08 07:34:01 PM] [HISTORY_BOT] [SUCCESS] Published: A scientist took his three sons to a dinosaur museum in Zurich and left a business card with staff. 10 days later the museum called him
+[2026-12-08 07:34:02 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1667 in / 488 out tokens
