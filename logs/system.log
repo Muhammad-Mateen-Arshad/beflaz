@@ -36308,3 +36308,6 @@
 [2026-12-08 11:31:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-08 11:42:20 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Previews 2027 Family Slate With Renewals for Puffin Rock & Gabby’s Dollhouse Universe + First Looks & Release Dates
 [2026-12-08 11:42:21 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1812 in / 649 out tokens
+[2026-12-08 11:42:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-08 11:43:05 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: JJ/WBGSP World Bank Graduate Scholarship 2027
+[2026-12-08 11:43:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1571 in / 660 out tokens
