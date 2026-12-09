@@ -36574,3 +36574,18 @@
 [2026-12-09 03:30:53 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-09 03:31:17 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Eiken Grade 1 Essay Writing Guide: Improving Content Scores
 [2026-12-09 03:31:18 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1738 in / 587 out tokens
+[2026-12-09 03:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-09 03:31:19 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-09 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb8760b640a3853264a8ebf7b66
+[2026-12-09 03:31:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 86/800 chars, resolved=True): The key to staying strong after 40 may have less to do with how hard y
+[2026-12-09 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb8760b640a3853264a8ebf7b66
+[2026-12-09 03:31:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 124/800 chars, resolved=True): The biggest mistake in aging is waiting until something hurts | Opinio
+[2026-12-09 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb8868d24227a87475ed8fbae15
+[2026-12-09 03:31:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 118/800 chars, resolved=True): Boston Neuropsychologist Launches Free Brain Health App to Help Older 
+[2026-12-09 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb8868d24227a87475ed8fbae15
+[2026-12-09 03:31:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 137/800 chars, resolved=True): Inactivity, not aging, is the primary driver of muscle loss in later l
+[2026-12-09 03:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb8868d24227a87475ed8fbae15
+[2026-12-09 03:31:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-09 03:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb8868d24227a87475ed8fbae15
+[2026-12-09 03:31:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
+[2026-12-09 03:31:21 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
