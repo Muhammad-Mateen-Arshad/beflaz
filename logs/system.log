@@ -36768,3 +36768,15 @@
 [2026-12-09 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Terrorism in Pakistan
 [2026-12-09 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 262/400 chars, resolved=True): PM Shehbaz reaffirms Pakistan's offer to facilitate US-Iran talks, rev
 [2026-12-09 07:30:10 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
+[2026-12-09 07:30:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-09 07:30:31 PM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (78 words, need 150)): Mehmed Fetihler Sultanı
+[2026-12-09 07:30:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac57b87d4aff98e689ca5b1db22
+[2026-12-09 07:30:32 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-09 07:30:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac57b87d4aff98e689ca5b1db22
+[2026-12-09 07:30:32 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-09 07:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac589723454aad2572010081758
+[2026-12-09 07:30:33 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 149/300 chars, resolved=True): Friday OTT releases [December 11]: 7 new movies and web series on Netf
+[2026-12-09 07:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac589723454aad2572010081758
+[2026-12-09 07:30:33 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Game of Thrones Creators’ Huge Netflix Series Is Finally Returning Wit
+[2026-12-09 07:30:58 PM] [DRAMAS_BOT] [SUCCESS] Published: 55 of the Best TV Shows on Netflix That Will Keep You Entertained
+[2026-12-09 07:30:59 PM] [DRAMAS_BOT] [INFO] AI usage: 2 calls, 2000 in / 675 out tokens
