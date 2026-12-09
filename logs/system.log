@@ -36749,3 +36749,5 @@
 [2026-12-09 11:30:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193bdff281444e830e7a33cf06c7b
 [2026-12-09 11:30:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
 [2026-12-09 11:30:40 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-09 11:30:56 AM] [HISTORY_BOT] [SUCCESS] Published: Why are so many dinosaur fossils discovered in Fukui Prefecture? — The Earth's environment 120 million years ago and the secrets of the Tetori Group｜ゼネコン設備職 ...
+[2026-12-09 11:30:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1547 in / 532 out tokens
