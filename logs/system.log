@@ -36861,3 +36861,5 @@
 [2026-12-09 11:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49cc67c46d7bf0cadf82e0aa7a
 [2026-12-09 11:30:37 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 148/300 chars, resolved=True): All 45 episodes of Netflix's best sci-fi series deliver peak visuals
 [2026-12-09 11:30:37 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 5, 'thin': 5}
+[2026-12-09 11:31:15 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: NNPC Foundation 2026 UTME Scholarship Programme
+[2026-12-09 11:31:15 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1238 in / 492 out tokens
