@@ -36589,3 +36589,11 @@
 [2026-12-09 03:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb8868d24227a87475ed8fbae15
 [2026-12-09 03:31:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
 [2026-12-09 03:31:21 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-09 03:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb89af944200a69aba6382190e9
+[2026-12-09 03:31:22 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Dog-size dinosaur that sat above T rex in food chain discovered
+[2026-12-09 03:31:33 AM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (102 words, need 150)): From Montana ranch to $47.3 million: Jodi the Nanotyrannus dinosaur fo
+[2026-12-09 03:31:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb89af944200a69aba6382190e9
+[2026-12-09 03:31:33 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 139/400 chars, resolved=True): Rare fossils – including from a prehistoric shark – secured for Dorset
+[2026-12-09 03:31:33 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-09 03:31:56 AM] [HISTORY_BOT] [SUCCESS] Published: 8 Places In Connecticut Nobody Tells You About Until You’ve Lived Here For Years
+[2026-12-09 03:31:57 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 2187 in / 681 out tokens
