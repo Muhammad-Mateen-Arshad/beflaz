@@ -36614,3 +36614,15 @@
 [2026-12-09 04:26:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Newspaper - Front Page - December 9, 2026
 [2026-12-09 04:26:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Parliament approves extension to governor's rule in KP amid opposition
 [2026-12-09 04:26:50 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
+[2026-12-09 04:26:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88ac7264acb8e0f940c7541ce4
+[2026-12-09 04:26:51 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-09 04:26:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88ac7264acb8e0f940c7541ce4
+[2026-12-09 04:26:51 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-09 04:26:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88ac7264acb8e0f940c7541ce4
+[2026-12-09 04:26:51 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-09 04:26:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88b54b440ce8c38db54208c4b2
+[2026-12-09 04:26:51 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Poser release date on Netflix, Bosch prequel series trailer on MGM+
+[2026-12-09 04:26:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88b54b440ce8c38db54208c4b2
+[2026-12-09 04:26:52 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 148/300 chars, resolved=True): Millie Bobby Brown's New Netflix Movie Unveils First Look & Release Da
+[2026-12-09 04:27:07 AM] [DRAMAS_BOT] [SUCCESS] Published: How to watch Dead Water online from anywhere – stream for *FREE*
+[2026-12-09 04:27:09 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1290 in / 487 out tokens
