@@ -36692,3 +36692,6 @@
 [2026-12-09 07:29:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b190371ba0a4426b2357771ab5f8ab
 [2026-12-09 07:29:53 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 137/300 chars, resolved=True): Netflix’s new Gossip Girl-esque thriller unveils first look ahead of 2
 [2026-12-09 07:29:53 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
+[2026-12-09 07:29:55 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-09 07:30:13 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Tertiary Education Funding Act 2026: System Overview
+[2026-12-09 07:30:13 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1374 in / 517 out tokens
