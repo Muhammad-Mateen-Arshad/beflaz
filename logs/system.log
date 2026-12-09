@@ -36700,3 +36700,10 @@
 [2026-12-09 07:30:16 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-09 07:30:29 AM] [HEALTH_BOT] [SUCCESS] Published: We Tested Hundreds of Products This Year — These Are the Ones We Recommend as Gifts for Him
 [2026-12-09 07:30:29 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1673 in / 496 out tokens
+[2026-12-09 07:30:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b190396ddb14f438e23fdcd7b83b2c
+[2026-12-09 07:30:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Dog-size dinosaur that sat above T rex in food chain discovered
+[2026-12-09 07:30:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b190396ddb14f438e23fdcd7b83b2c
+[2026-12-09 07:30:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Velociraptor may really be 4 different dinosaur species, surprising ne
+[2026-12-09 07:30:32 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-09 07:30:50 AM] [HISTORY_BOT] [SUCCESS] Published: Scientists have reported new species of velociraptors from the Gobi Desert
+[2026-12-09 07:30:52 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1478 in / 570 out tokens
