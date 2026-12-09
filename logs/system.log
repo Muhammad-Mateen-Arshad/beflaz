@@ -36834,3 +36834,19 @@
 [2026-12-09 11:29:31 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-09 11:30:31 PM] [NEWS_BOT] [SUCCESS] Published: Top US diplomat Rubio raps Ukraine's Zelensky for 'ungrateful' comment, urges gratitude
 [2026-12-09 11:30:32 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 701 in / 434 out tokens
+[2026-12-09 11:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49990c04b6f9fcb7c936d8ef60
+[2026-12-09 11:30:33 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Is Pakistan prepared for the AI wave?
+[2026-12-09 11:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49990c04b6f9fcb7c936d8ef60
+[2026-12-09 11:30:33 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
+[2026-12-09 11:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49990c04b6f9fcb7c936d8ef60
+[2026-12-09 11:30:33 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 11:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49990c04b6f9fcb7c936d8ef60
+[2026-12-09 11:30:33 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red car
+[2026-12-09 11:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e499bdee49b4a09d57abb164ca8
+[2026-12-09 11:30:33 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 11:30:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e499bdee49b4a09d57abb164ca8
+[2026-12-09 11:30:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-09 11:30:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e499bdee49b4a09d57abb164ca8
+[2026-12-09 11:30:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Newspaper - Front Page - December 9, 2026
+[2026-12-09 11:30:35 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 262/400 chars, resolved=True): Parliament approves extension to governor's rule in KP amid opposition
+[2026-12-09 11:30:35 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
