@@ -36831,3 +36831,6 @@
 [2026-12-09 10:52:54 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1544 in / 463 out tokens
 [2026-12-09 10:53:08 PM] [HISTORY_BOT] [SUCCESS] Published: Ancient Rocks Reveal How Life Rebounded After the Dinosaur-Killing Asteroid
 [2026-12-09 10:53:09 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1554 in / 474 out tokens
+[2026-12-09 11:29:31 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-09 11:30:31 PM] [NEWS_BOT] [SUCCESS] Published: Top US diplomat Rubio raps Ukraine's Zelensky for 'ungrateful' comment, urges gratitude
+[2026-12-09 11:30:32 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 701 in / 434 out tokens
