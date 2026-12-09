@@ -36850,3 +36850,14 @@
 [2026-12-09 11:30:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Newspaper - Front Page - December 9, 2026
 [2026-12-09 11:30:35 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 262/400 chars, resolved=True): Parliament approves extension to governor's rule in KP amid opposition
 [2026-12-09 11:30:35 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
+[2026-12-09 11:30:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49b5163461f915860444e4f0ec
+[2026-12-09 11:30:36 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-09 11:30:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49b5163461f915860444e4f0ec
+[2026-12-09 11:30:36 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-09 11:30:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49cc67c46d7bf0cadf82e0aa7a
+[2026-12-09 11:30:36 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 149/300 chars, resolved=True): Friday OTT releases [December 11]: 7 new movies and web series on Netf
+[2026-12-09 11:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49cc67c46d7bf0cadf82e0aa7a
+[2026-12-09 11:30:37 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Game of Thrones Creators’ Huge Netflix Series Is Finally Returning Wit
+[2026-12-09 11:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e49cc67c46d7bf0cadf82e0aa7a
+[2026-12-09 11:30:37 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 148/300 chars, resolved=True): All 45 episodes of Netflix's best sci-fi series deliver peak visuals
+[2026-12-09 11:30:37 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 5, 'thin': 5}
