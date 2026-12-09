@@ -36709,3 +36709,18 @@
 [2026-12-09 07:30:52 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1478 in / 570 out tokens
 [2026-12-09 11:29:40 AM] [NEWS_BOT] [SUCCESS] Published: Naqvi urges political parties to reach consensus on system reset, work towards ‘win-win situation’
 [2026-12-09 11:29:40 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1450 in / 455 out tokens
+[2026-12-09 11:29:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba571fc46ac8700d46d38a3bfd
+[2026-12-09 11:29:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
+[2026-12-09 11:29:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 243/400 chars, resolved=True): Iran declares national holiday to save energy, US takes credit
+[2026-12-09 11:29:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba571fc46ac8700d46d38a3bfd
+[2026-12-09 11:29:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 11:29:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba571fc46ac8700d46d38a3bfd
+[2026-12-09 11:29:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Enzo Maresca: Elliot Anderson's early sub vs. Barcelona due to red car
+[2026-12-09 11:29:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba68b6544e9840fbe4ac64a6a2
+[2026-12-09 11:29:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 11:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba68b6544e9840fbe4ac64a6a2
+[2026-12-09 11:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-09 11:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba68b6544e9840fbe4ac64a6a2
+[2026-12-09 11:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Newspaper - Front Page - December 9, 2026
+[2026-12-09 11:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Parliament approves extension to governor's rule in KP amid opposition
+[2026-12-09 11:29:43 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
