@@ -36599,3 +36599,18 @@
 [2026-12-09 03:31:57 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 2187 in / 681 out tokens
 [2026-12-09 04:26:46 AM] [NEWS_BOT] [SUCCESS] Published: Centre, Punjab to jointly address sugar sector crisis
 [2026-12-09 04:26:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1462 in / 477 out tokens
+[2026-12-09 04:26:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88701ae4a108f9bb1c48aac4bb
+[2026-12-09 04:26:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pak's own goal after blaming India, Khawaja Asif slams officials after
+[2026-12-09 04:26:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88701ae4a108f9bb1c48aac4bb
+[2026-12-09 04:26:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): 'Not Pak's damaads': Khawaja Asif blames own officials after Balochist
+[2026-12-09 04:26:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 243/400 chars, resolved=True): Iran declares national holiday to save energy, US takes credit
+[2026-12-09 04:26:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d88701ae4a108f9bb1c48aac4bb
+[2026-12-09 04:26:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 04:26:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8884a8e435fb05a3c69a1c85f8
+[2026-12-09 04:26:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 04:26:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8884a8e435fb05a3c69a1c85f8
+[2026-12-09 04:26:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-09 04:26:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8884a8e435fb05a3c69a1c85f8
+[2026-12-09 04:26:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Newspaper - Front Page - December 9, 2026
+[2026-12-09 04:26:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Parliament approves extension to governor's rule in KP amid opposition
+[2026-12-09 04:26:50 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
