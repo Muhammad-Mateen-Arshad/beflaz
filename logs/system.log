@@ -36550,3 +36550,11 @@
 [2026-12-08 11:32:16 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
 [2026-12-09 03:30:03 AM] [NEWS_BOT] [SUCCESS] Published: Haibatullah ‘unable or unwilling’ to confront TTP
 [2026-12-09 03:30:04 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1490 in / 582 out tokens
+[2026-12-09 03:30:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb3d45644d7a8315d572e8acaea
+[2026-12-09 03:30:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pak's own goal after blaming India, Khawaja Asif slams officials after
+[2026-12-09 03:30:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb3d45644d7a8315d572e8acaea
+[2026-12-09 03:30:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): 'Not Pak's damaads': Khawaja Asif blames own officials after Balochist
+[2026-12-09 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 243/400 chars, resolved=True): Iran declares national holiday to save energy, US takes credit
+[2026-12-09 03:30:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-09 03:30:32 AM] [JOBS_BOT] [SUCCESS] Published: Apple Pay Pakistan Launch 2026: Supported Banks and Setup
+[2026-12-09 03:30:32 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1708 in / 640 out tokens
