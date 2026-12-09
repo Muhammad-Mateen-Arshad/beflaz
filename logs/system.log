@@ -36753,3 +36753,18 @@
 [2026-12-09 11:30:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1547 in / 532 out tokens
 [2026-12-09 07:30:05 PM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz emphasises cooperation between Pakistan, US in countering terrorism
 [2026-12-09 07:30:07 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1429 in / 553 out tokens
+[2026-12-09 07:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac3ffc25418a868c70e9aa04332
+[2026-12-09 07:30:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Is Pakistan prepared for the AI wave?
+[2026-12-09 07:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac3ffc25418a868c70e9aa04332
+[2026-12-09 07:30:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
+[2026-12-09 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 243/400 chars, resolved=True): Iran declares national holiday to save energy, US takes credit
+[2026-12-09 07:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac3ffc25418a868c70e9aa04332
+[2026-12-09 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 07:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac41561948329e04575537980df
+[2026-12-09 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-09 07:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac41561948329e04575537980df
+[2026-12-09 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Karachi - December 9, 2026
+[2026-12-09 07:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac41561948329e04575537980df
+[2026-12-09 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Terrorism in Pakistan
+[2026-12-09 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 262/400 chars, resolved=True): PM Shehbaz reaffirms Pakistan's offer to facilitate US-Iran talks, rev
+[2026-12-09 07:30:10 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
