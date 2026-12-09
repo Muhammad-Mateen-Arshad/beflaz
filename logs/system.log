@@ -36662,3 +36662,6 @@
 [2026-12-09 04:27:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b49eb04c6084ff6a9f91df7b5
 [2026-12-09 04:27:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): New study identifies multiple velociraptor species. What did Jurassic 
 [2026-12-09 04:27:32 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
+[2026-12-09 07:29:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-09 07:29:45 AM] [NEWS_BOT] [SUCCESS] Published: Asian Development Bank keeps Pakistan’s growth forecast unchanged at 3.7pc
+[2026-12-09 07:29:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1076 in / 536 out tokens
