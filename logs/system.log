@@ -36558,3 +36558,14 @@
 [2026-12-09 03:30:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-09 03:30:32 AM] [JOBS_BOT] [SUCCESS] Published: Apple Pay Pakistan Launch 2026: Supported Banks and Setup
 [2026-12-09 03:30:32 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1708 in / 640 out tokens
+[2026-12-09 03:30:35 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-09 03:30:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb5bfdc84d0f8b1722e2dbe4b00
+[2026-12-09 03:30:35 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-09 03:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb5bfdc84d0f8b1722e2dbe4b00
+[2026-12-09 03:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Astronaut Adrianos Golemis Prepares for the First Space Mission in Gre
+[2026-12-09 03:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb5bfdc84d0f8b1722e2dbe4b00
+[2026-12-09 03:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-09 03:30:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb5c2fb44d359c11f56863ceae3
+[2026-12-09 03:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Poser release date on Netflix, Bosch prequel series trailer on MGM+
+[2026-12-09 03:30:50 AM] [DRAMAS_BOT] [SUCCESS] Published: Three ‘Puella Magi Madoka Magica’ Anime Films Hit Netflix in January 2027
+[2026-12-09 03:30:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 965 in / 537 out tokens
