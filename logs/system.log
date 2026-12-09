@@ -36810,3 +36810,16 @@
 [2026-12-09 10:51:58 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 111/400 chars, resolved=True): Newspaper - Front Page - December 9, 2026
 [2026-12-09 10:51:59 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 262/400 chars, resolved=True): PM Shehbaz reaffirms Pakistan's offer to facilitate US-Iran talks, rev
 [2026-12-09 10:51:59 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
+[2026-12-09 10:52:02 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-09 10:52:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19db92e8984d68a5eda191583006e
+[2026-12-09 10:52:02 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-09 10:52:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19db92e8984d68a5eda191583006e
+[2026-12-09 10:52:02 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-09 10:52:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19db92f8f24364bbb7f8c50cd4d29
+[2026-12-09 10:52:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 149/300 chars, resolved=True): Friday OTT releases [December 11]: 7 new movies and web series on Netf
+[2026-12-09 10:52:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19db92f8f24364bbb7f8c50cd4d29
+[2026-12-09 10:52:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Game of Thrones Creators’ Huge Netflix Series Is Finally Returning Wit
+[2026-12-09 10:52:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19db92f8f24364bbb7f8c50cd4d29
+[2026-12-09 10:52:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 148/300 chars, resolved=True): All 45 episodes of Netflix's best sci-fi series deliver peak visuals
+[2026-12-09 10:52:17 PM] [DRAMAS_BOT] [SUCCESS] Published: Trinity Season 2: Cast, Rumours & Release Date
+[2026-12-09 10:52:18 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 816 in / 498 out tokens
