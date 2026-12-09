@@ -36724,3 +36724,13 @@
 [2026-12-09 11:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Newspaper - Front Page - December 9, 2026
 [2026-12-09 11:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 276/400 chars, resolved=True): Parliament approves extension to governor's rule in KP amid opposition
 [2026-12-09 11:29:43 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8}
+[2026-12-09 11:29:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba836884274b8da6e252e850f8
+[2026-12-09 11:29:45 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-09 11:29:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba836884274b8da6e252e850f8
+[2026-12-09 11:29:45 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-09 11:29:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba96a514c2ca5fa8f5aff17711
+[2026-12-09 11:29:45 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 195/300 chars, resolved=True): Hirayasumi anime reveals new trailer and confirms January 2027 Netflix
+[2026-12-09 11:29:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b193ba96a514c2ca5fa8f5aff17711
+[2026-12-09 11:29:45 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Poser release date on Netflix, Bosch prequel series trailer on MGM+
+[2026-12-09 11:30:10 AM] [DRAMAS_BOT] [SUCCESS] Published: Can’t Stop Thinking About ‘The Body?’ Netflix’s New Teen Drama ‘Poser’ Will Fill The Void
+[2026-12-09 11:30:11 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 847 in / 465 out tokens
