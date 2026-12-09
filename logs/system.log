@@ -36695,3 +36695,8 @@
 [2026-12-09 07:29:55 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-09 07:30:13 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Tertiary Education Funding Act 2026: System Overview
 [2026-12-09 07:30:13 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1374 in / 517 out tokens
+[2026-12-09 07:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-09 07:30:14 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-09 07:30:16 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-09 07:30:29 AM] [HEALTH_BOT] [SUCCESS] Published: We Tested Hundreds of Products This Year — These Are the Ones We Recommend as Gifts for Him
+[2026-12-09 07:30:29 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1673 in / 496 out tokens
