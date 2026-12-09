@@ -36782,3 +36782,11 @@
 [2026-12-09 07:30:59 PM] [DRAMAS_BOT] [INFO] AI usage: 2 calls, 2000 in / 675 out tokens
 [2026-12-09 07:31:32 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: TechLeaders Exchange Programme 2027: How to Apply
 [2026-12-09 07:31:33 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1549 in / 671 out tokens
+[2026-12-09 07:31:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-09 07:31:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-09 07:31:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac974e5c41fca61c58ec44e6bd0
+[2026-12-09 07:31:36 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 124/800 chars, resolved=True): The biggest mistake in aging is waiting until something hurts | Opinio
+[2026-12-09 07:31:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19ac986e3d40869e176f2df090437
+[2026-12-09 07:31:36 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 201/800 chars, resolved=True): Combinations of air pollutants linked to worse lung function in middle
+[2026-12-09 07:32:06 PM] [HEALTH_BOT] [SUCCESS] Published: Microdosing Exercise May Help Lower Your Risk of Dementia
+[2026-12-09 07:32:07 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1403 in / 596 out tokens
