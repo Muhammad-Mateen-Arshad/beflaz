@@ -36569,3 +36569,8 @@
 [2026-12-09 03:30:36 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Poser release date on Netflix, Bosch prequel series trailer on MGM+
 [2026-12-09 03:30:50 AM] [DRAMAS_BOT] [SUCCESS] Published: Three ‘Puella Magi Madoka Magica’ Anime Films Hit Netflix in January 2027
 [2026-12-09 03:30:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 965 in / 537 out tokens
+[2026-12-09 03:30:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cb6b872c4ad4bc7dd447426999b
+[2026-12-09 03:30:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Read Gov. Larry Rhoden's 2026 budget address for South Dakota
+[2026-12-09 03:30:53 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-09 03:31:17 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Eiken Grade 1 Essay Writing Guide: Improving Content Scores
+[2026-12-09 03:31:18 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1738 in / 587 out tokens
