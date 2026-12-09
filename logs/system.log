@@ -36645,3 +36645,20 @@
 [2026-12-09 04:27:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b08cc44967b8916dec1a204a3
 [2026-12-09 04:27:30 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New Science Has An Unexpected Suggestion for Better Aging: Adult Jump 
 [2026-12-09 04:27:30 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-09 04:27:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b2bac14f948ce5665edb8e417
+[2026-12-09 04:27:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Dog-size dinosaur that sat above T rex in food chain discovered
+[2026-12-09 04:27:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b2bac14f948ce5665edb8e417
+[2026-12-09 04:27:31 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Velociraptor may really be 4 different dinosaur species, surprising ne
+[2026-12-09 04:27:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b3ab31447c91aaee85fb17f56
+[2026-12-09 04:27:31 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-09 04:27:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b3ab31447c91aaee85fb17f56
+[2026-12-09 04:27:31 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new ‘dragon’ dinosaur unveiled after 77 million-year-old bones p
+[2026-12-09 04:27:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b32c4740f2be684d6a44571ac
+[2026-12-09 04:27:31 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): The mysterious ancient burials that leave archaeologists with question
+[2026-12-09 04:27:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b32c4740f2be684d6a44571ac
+[2026-12-09 04:27:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 51/400 chars, resolved=True): Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya
+[2026-12-09 04:27:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b32c4740f2be684d6a44571ac
+[2026-12-09 04:27:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Why so many ancient civilizations collapsed around the same time
+[2026-12-09 04:27:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d8b49eb04c6084ff6a9f91df7b5
+[2026-12-09 04:27:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): New study identifies multiple velociraptor species. What did Jurassic 
+[2026-12-09 04:27:32 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
