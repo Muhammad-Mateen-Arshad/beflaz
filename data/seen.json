@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:40b69c4da1492bfd": {
-   "s": "legacy",
-   "n": "dramas",
-   "t": "Ride Or Die Canceled At Prime Video After 1 Season",
-   "at": ""
-  },
-  "t:6308d8b787031da1": {
-   "s": "legacy",
-   "n": "dramas",
-   "t": "William Shatner's First Starring TV Role Was On A Short-Lived '60s Legal Drama",
-   "at": ""
-  },
   "t:1fcd05960f4da5b0": {
    "s": "legacy",
    "n": "dramas",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Russian University Opens Olympiad Registration for Pakistani Students",
    "at": "2026-12-08T23:32:09+00:00"
+  },
+  "t:4e00dbe42b54dbf4": {
+   "s": "posted",
+   "n": "news",
+   "t": "Haibatullah ‘unable or unwilling’ to confront TTP",
+   "at": "2026-12-09T03:30:03+00:00"
+  },
+  "u:d5fb46e12f58d051": {
+   "s": "posted",
+   "n": "news",
+   "t": "Haibatullah ‘unable or unwilling’ to confront TTP",
+   "at": "2026-12-09T03:30:03+00:00"
   }
  }
 }
