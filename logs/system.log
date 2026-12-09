@@ -36863,3 +36863,10 @@
 [2026-12-09 11:30:37 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 5, 'thin': 5}
 [2026-12-09 11:31:15 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: NNPC Foundation 2026 UTME Scholarship Programme
 [2026-12-09 11:31:15 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1238 in / 492 out tokens
+[2026-12-09 11:31:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-09 11:31:17 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-09 11:31:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e4c519564ec98a7c74e3ed3dfbc
+[2026-12-09 11:31:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-09 11:31:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19e4c519564ec98a7c74e3ed3dfbc
+[2026-12-09 11:31:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New science has an unexpected suggestion for better aging: adult jump 
+[2026-12-09 11:31:18 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 17, 'tried': 3, 'thin': 3}
