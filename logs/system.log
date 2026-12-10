@@ -37014,3 +37014,9 @@
 [2026-12-10 11:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9101574742268e764179c23e616
 [2026-12-10 11:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Why do older men get big bellies?
 [2026-12-10 11:46:09 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 17, 'tried': 3, 'thin': 3}
+[2026-12-10 11:46:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a910253614339b91d32dcd215d86
+[2026-12-10 11:46:10 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Fossil discovery reveals 70 million year old birdlike dinosaur in New 
+[2026-12-10 11:46:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a910253614339b91d32dcd215d86
+[2026-12-10 11:46:11 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): We’ve Been Studying Velociraptor for a Century. It Turns Out They Were
+[2026-12-10 11:46:30 AM] [HISTORY_BOT] [SUCCESS] Published: Spinosaurus fossil reveals a violent method of fighting between rival dinosaurs
+[2026-12-10 11:46:31 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1149 in / 500 out tokens
