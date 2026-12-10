@@ -36901,3 +36901,9 @@
 [2026-12-10 03:31:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1289 in / 458 out tokens
 [2026-12-10 07:29:57 AM] [NEWS_BOT] [SUCCESS] Published: KP police become ‘highest-paid force’ in country
 [2026-12-10 07:29:58 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1609 in / 586 out tokens
+[2026-12-10 07:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a54f6626e4f63a10af23ccce5a5a
+[2026-12-10 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Is Pakistan prepared for the AI wave?
+[2026-12-10 07:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a54f6626e4f63a10af23ccce5a5a
+[2026-12-10 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
+[2026-12-10 07:30:25 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Foreign Ministry Staffing and Vacancies
+[2026-12-10 07:30:26 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1135 in / 608 out tokens
