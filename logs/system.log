@@ -37007,3 +37007,10 @@
 [2026-12-10 11:45:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): What's trending in British luxury news? December 2026
 [2026-12-10 11:46:06 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: MOL Pakistan E&P Scholarship Program at Bahria University
 [2026-12-10 11:46:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1149 in / 460 out tokens
+[2026-12-10 11:46:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-10 11:46:08 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-10 11:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9101574742268e764179c23e616
+[2026-12-10 11:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New science has an unexpected suggestion for better aging: adult jump 
+[2026-12-10 11:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9101574742268e764179c23e616
+[2026-12-10 11:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Why do older men get big bellies?
+[2026-12-10 11:46:09 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 17, 'tried': 3, 'thin': 3}
