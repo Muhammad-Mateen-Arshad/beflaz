@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:3d4b6bf679102e5b": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "Pakistan launches second phase of Allama Muhammad Iqbal Scholarships for Students from Ban",
-   "at": ""
-  },
-  "t:a08ef2f403e6a748": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "Erasmus Mundus MAPP Scholarship 2027–2029: Fully Funded Joint Master's in Public Policy - ",
-   "at": ""
-  },
   "t:3a0bc95daf2c14ca": {
    "s": "legacy",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Rare Idaho crocodilian fossils reveal ancient links between continents",
    "at": "2026-12-10T11:32:46+00:00"
+  },
+  "t:546749417edd2fe3": {
+   "s": "posted",
+   "n": "news",
+   "t": "Pakistan committed to fulfilling international human rights obligations, says PM Shehbaz",
+   "at": "2026-12-10T11:45:12+00:00"
+  },
+  "u:72f2597a67a44e0a": {
+   "s": "posted",
+   "n": "news",
+   "t": "Pakistan committed to fulfilling international human rights obligations, says PM Shehbaz",
+   "at": "2026-12-10T11:45:12+00:00"
   }
  }
 }
