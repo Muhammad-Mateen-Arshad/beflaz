@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:820aef2144b2182b": {
-   "s": "thin",
-   "n": "scholarships",
-   "t": "Adelaide University 200+ Fully Funded PhD & MPhil Scholarships 2027 – Apply Now for Full F",
-   "at": "2026-09-25T12:15:59+00:00"
-  },
-  "u:231518e4e8a72afd": {
-   "s": "thin",
-   "n": "scholarships",
-   "t": "Adelaide University 200+ Fully Funded PhD & MPhil Scholarships 2027 – Apply Now for Full F",
-   "at": "2026-09-25T12:15:59+00:00"
-  },
   "t:f32df09eee05684d": {
    "s": "thin",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Govt, opposition express willingness for talks but continue to trade blame in Senate",
    "at": "2026-12-10T15:29:45+00:00"
+  },
+  "t:3a73b3d63face168": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "SC denounces nepotism and favouritism in appointments to state departments",
+   "at": "2026-12-10T15:30:01+00:00"
+  },
+  "u:f68693e9695dcdd5": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "SC denounces nepotism and favouritism in appointments to state departments",
+   "at": "2026-12-10T15:30:01+00:00"
   }
  }
 }

@@ -37022,3 +37022,7 @@
 [2026-12-10 11:46:31 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1149 in / 500 out tokens
 [2026-12-10 03:29:45 PM] [NEWS_BOT] [SUCCESS] Published: Govt, opposition express willingness for talks but continue to trade blame in Senate
 [2026-12-10 03:29:47 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1413 in / 478 out tokens
+[2026-12-10 03:29:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac56ba7d5457a95426cfab461b1c
+[2026-12-10 03:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
+[2026-12-10 03:30:01 PM] [JOBS_BOT] [SUCCESS] Published: Supreme Court Ruling on Merit-Based Public Recruitment
+[2026-12-10 03:30:02 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1509 in / 409 out tokens
