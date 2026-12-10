@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:4244de5aa120a4ea": {
-   "s": "legacy",
-   "n": "health",
-   "t": "As Health Insurance Costs Soar, Healthcare Workers Also Feel the Pinch",
-   "at": ""
-  },
-  "t:da57837edfaa738e": {
-   "s": "legacy",
-   "n": "health",
-   "t": "Economic Frustration Tests Trump’s Standing With Rural Voters, New KFF-AP Poll Finds",
-   "at": ""
-  },
   "t:f1bb111bc83538fa": {
    "s": "legacy",
    "n": "health",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "University of California, Irvine (UCI) Graduate Scholarships 2027 | Computer Science, Info",
    "at": "2026-12-10T23:30:50+00:00"
+  },
+  "t:2e89b125fa024803": {
+   "s": "posted",
+   "n": "health",
+   "t": "Sweat Is the Original Data: Sports Research® Ushers in a New Era for Sweet Sweat®, the Inv",
+   "at": "2026-12-10T23:31:10+00:00"
+  },
+  "u:852454ed33626814": {
+   "s": "posted",
+   "n": "health",
+   "t": "Sweat Is the Original Data: Sports Research® Ushers in a New Era for Sweet Sweat®, the Inv",
+   "at": "2026-12-10T23:31:10+00:00"
   }
  }
 }
