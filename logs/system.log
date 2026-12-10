@@ -36970,3 +36970,9 @@
 [2026-12-10 11:31:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New science has an unexpected suggestion for better aging: adult jump 
 [2026-12-10 11:31:19 AM] [HEALTH_BOT] [SUCCESS] Published: Older adults with mild depressive symptoms adhere to blueberry powder intervention
 [2026-12-10 11:31:20 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1197 in / 506 out tokens
+[2026-12-10 11:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d89a3ee461881267de791de5f4
+[2026-12-10 11:31:21 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 138/400 chars, resolved=True): Spinosaurus fossil reveals a violent method of fighting between rival 
+[2026-12-10 11:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d89a3ee461881267de791de5f4
+[2026-12-10 11:31:21 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Fossil discovery reveals 70 million year old birdlike dinosaur in New 
+[2026-12-10 11:32:46 AM] [HISTORY_BOT] [SUCCESS] Published: Rare Idaho crocodilian fossils reveal ancient links between continents
+[2026-12-10 11:32:47 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1575 in / 516 out tokens
