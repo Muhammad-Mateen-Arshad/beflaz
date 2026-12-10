@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:2faebcc3d1a200bb": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "Global Mental Health Fellowship Program 2026 (Cohort 5)",
-   "at": ""
-  },
-  "t:d5ea92fcfd8dde93": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "OpenAI’s AI & Teen Development Research Grant Program 2026",
-   "at": ""
-  },
   "t:e4673e57b9f789dd": {
    "s": "legacy",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Interior Minister Naqvi seeks NFC share for Islamabad",
    "at": "2026-12-10T03:29:55+00:00"
+  },
+  "t:a928dce4e77f5012": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "World Cup winner Irfan says funding must for snooker’s survival",
+   "at": "2026-12-10T03:30:25+00:00"
+  },
+  "u:76534f54d1136d07": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "World Cup winner Irfan says funding must for snooker’s survival",
+   "at": "2026-12-10T03:30:25+00:00"
   }
  }
 }
