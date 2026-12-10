@@ -37037,3 +37037,16 @@
 [2026-12-10 03:30:27 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 114/400 chars, resolved=True): How Darren Ambrose built Vanderbilt soccer's path to College Cup | Exc
 [2026-12-10 03:30:53 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: IsDB Merit Scholarship Program 2027-28 Applications
 [2026-12-10 03:30:54 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1404 in / 665 out tokens
+[2026-12-10 03:30:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-10 03:30:55 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-10 03:30:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac5aff29441e08815d6a9afc93c1
+[2026-12-10 03:30:55 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
+[2026-12-10 03:31:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac5aff29441e08815d6a9afc93c1
+[2026-12-10 03:31:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-10 03:31:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac5be99184ba283b3c8dc0f7010f
+[2026-12-10 03:31:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-10 03:31:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac5be99184ba283b3c8dc0f7010f
+[2026-12-10 03:31:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
+[2026-12-10 03:31:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac5be99184ba283b3c8dc0f7010f
+[2026-12-10 03:31:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
+[2026-12-10 03:31:12 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
