@@ -36895,3 +36895,7 @@
 [2026-12-10 03:31:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1d15a01a4019b0614ce989d4c50
 [2026-12-10 03:31:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
 [2026-12-10 03:31:35 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-10 03:31:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1d1855f94aa99458c1d73df0e05
+[2026-12-10 03:31:36 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 138/400 chars, resolved=True): Spinosaurus fossil reveals a violent method of fighting between rival 
+[2026-12-10 03:31:57 AM] [HISTORY_BOT] [SUCCESS] Published: Stony Brook team discovers three dinosaur species, using new technique that shows distinctive skulls
+[2026-12-10 03:31:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1289 in / 458 out tokens

@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:7cbd025cb6a44944": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "World Bank Group Small AI for Development Hackathon Challenge 2026",
-   "at": ""
-  },
-  "t:dd6367ab51d1270d": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "MAIA AI Safety Fundamentals (AISF) Fellowship – Fall 2026",
-   "at": ""
-  },
   "t:5651b920ff1a71c0": {
    "s": "legacy",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Fact Check: Elon Musk Did NOT Say He Would Give Jacky Liang's Son A Fully Funded College S",
    "at": "2026-12-10T03:31:31+00:00"
+  },
+  "t:caf28dfef85df1be": {
+   "s": "posted",
+   "n": "history",
+   "t": "Stony Brook team discovers three dinosaur species, using new technique that shows distinct",
+   "at": "2026-12-10T03:31:57+00:00"
+  },
+  "u:f2e1a00297e338d8": {
+   "s": "posted",
+   "n": "history",
+   "t": "Stony Brook team discovers three dinosaur species, using new technique that shows distinct",
+   "at": "2026-12-10T03:31:57+00:00"
   }
  }
 }
