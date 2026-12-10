@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:184aeed63bedda96": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "AAUW International Fellowships 2027 in the USA: Fully Funded STEM Scholarships for Women W",
-   "at": ""
-  },
-  "t:fb50a12cce62cb39": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "Mandela Washington Fellowship for Young African Leaders 2027 (Fully-funded to the U.S.)",
-   "at": ""
-  },
   "t:5fcdd4050cb28907": {
    "s": "legacy",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Fully Funded Master’s Research Scholarship 2027 at Strathmore University, Kenya | @iLabAfr",
    "at": "2026-12-10T11:30:57+00:00"
+  },
+  "t:bb90c4b42709b1ee": {
+   "s": "posted",
+   "n": "health",
+   "t": "Older adults with mild depressive symptoms adhere to blueberry powder intervention",
+   "at": "2026-12-10T11:31:19+00:00"
+  },
+  "u:126b1967fbad442f": {
+   "s": "posted",
+   "n": "health",
+   "t": "Older adults with mild depressive symptoms adhere to blueberry powder intervention",
+   "at": "2026-12-10T11:31:19+00:00"
   }
  }
 }

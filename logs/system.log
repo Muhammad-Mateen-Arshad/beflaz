@@ -36962,3 +36962,11 @@
 [2026-12-10 11:30:37 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1457 in / 580 out tokens
 [2026-12-10 11:30:57 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Strathmore University Research Scholarship 2027
 [2026-12-10 11:30:57 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1580 in / 562 out tokens
+[2026-12-10 11:30:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-10 11:30:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-10 11:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d74061f4a3b86e0de55ad282fc
+[2026-12-10 11:31:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 3 Ultra-Processed Foods Linked to Faster Aging—And 1 That May Slow Agi
+[2026-12-10 11:31:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d745a2443c88d5f40d055b3351
+[2026-12-10 11:31:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New science has an unexpected suggestion for better aging: adult jump 
+[2026-12-10 11:31:19 AM] [HEALTH_BOT] [SUCCESS] Published: Older adults with mild depressive symptoms adhere to blueberry powder intervention
+[2026-12-10 11:31:20 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1197 in / 506 out tokens
