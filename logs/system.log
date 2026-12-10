@@ -37122,3 +37122,20 @@
 [2026-12-10 11:30:53 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-10 11:31:10 PM] [HEALTH_BOT] [SUCCESS] Published: Sweat Is the Original Data: Sports Research® Ushers in a New Era for Sweet Sweat®, the Invention That Launched the Company
 [2026-12-10 11:31:11 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1548 in / 456 out tokens
+[2026-12-10 11:31:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b36402f89475795385ff7386f70b
+[2026-12-10 11:31:12 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): We’ve been studying velociraptor for a century. It turns out they were
+[2026-12-10 11:31:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b36402f89475795385ff7386f70b
+[2026-12-10 11:31:13 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Fossil discovery reveals 70 million year old birdlike dinosaur in New 
+[2026-12-10 11:31:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b36402f89475795385ff7386f70b
+[2026-12-10 11:31:13 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Face-biting fights: Fossil shows Spinosaurus survived repeated battles
+[2026-12-10 11:31:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b364143c347c6b507e04f2765e65
+[2026-12-10 11:31:13 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-10 11:31:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b364143c347c6b507e04f2765e65
+[2026-12-10 11:31:13 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-10 11:31:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3641601e4817bc49213325eac30
+[2026-12-10 11:31:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): The mysterious ancient burials that leave archaeologists with question
+[2026-12-10 11:31:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3641601e4817bc49213325eac30
+[2026-12-10 11:31:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Ancient Maya royal tombs and a tortilla griddle reveal clues to a cent
+[2026-12-10 11:31:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3641601e4817bc49213325eac30
+[2026-12-10 11:31:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 51/400 chars, resolved=True): Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya
+[2026-12-10 11:31:16 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
