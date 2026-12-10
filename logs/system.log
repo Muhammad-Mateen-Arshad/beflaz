@@ -37085,3 +37085,18 @@
 [2026-12-10 07:35:45 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1267 in / 511 out tokens
 [2026-12-10 11:30:01 PM] [NEWS_BOT] [SUCCESS] Published: Govt reduces diesel price by Rs3 per litre as petrol rate remains unchanged
 [2026-12-10 11:30:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 987 in / 580 out tokens
+[2026-12-10 11:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b35fb2dd54353b6c79ab7c5aa0d1
+[2026-12-10 11:30:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-10 11:30:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b35fbaa7641968d00f5df8b0ea28
+[2026-12-10 11:30:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-10 11:30:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b35fbaa7641968d00f5df8b0ea28
+[2026-12-10 11:30:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 186/400 chars, resolved=True): Newspaper - Front Page - December 10, 2026
+[2026-12-10 11:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Conflict Between India and Pakistan
+[2026-12-10 11:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b35fd61af4dca821900fc5e9dc60
+[2026-12-10 11:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-10 11:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b35fd61af4dca821900fc5e9dc60
+[2026-12-10 11:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 186/400 chars, resolved=True): Newspaper - Front Page - December 10, 2026
+[2026-12-10 11:30:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Conflict Between India and Pakistan
+[2026-12-10 11:30:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b35fd61af4dca821900fc5e9dc60
+[2026-12-10 11:30:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Newspaper - Karachi - December 10, 2026
+[2026-12-10 11:30:06 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
