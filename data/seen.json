@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:abfcba5473fa0a8f": {
-   "s": "thin",
-   "n": "scholarships",
-   "t": "Pak students invited to vie for Russian scholarships",
-   "at": "2026-09-25T12:16:02+00:00"
-  },
-  "u:1508216dcb5b6411": {
-   "s": "thin",
-   "n": "scholarships",
-   "t": "Pak students invited to vie for Russian scholarships",
-   "at": "2026-09-25T12:16:02+00:00"
-  },
   "t:610102055b6b34f5": {
    "s": "thin",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "dramas",
    "t": "Netflix Orders ‘Cover’: A New A24 Comedy Series Starring Kristen Wiig",
    "at": "2026-12-10T15:30:25+00:00"
+  },
+  "t:fc55d55314976793": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Islamic Development Bank Opens Scholarship Applications for Pakistani Students",
+   "at": "2026-12-10T15:30:53+00:00"
+  },
+  "u:50f556a462779a42": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Islamic Development Bank Opens Scholarship Applications for Pakistani Students",
+   "at": "2026-12-10T15:30:53+00:00"
   }
  }
 }

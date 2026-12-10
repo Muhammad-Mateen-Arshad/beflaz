@@ -37033,3 +37033,7 @@
 [2026-12-10 03:30:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
 [2026-12-10 03:30:25 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Orders ‘Cover’: A New A24 Comedy Series Starring Kristen Wiig
 [2026-12-10 03:30:26 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 985 in / 524 out tokens
+[2026-12-10 03:30:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac5931a1e466a8345367b3016ef7
+[2026-12-10 03:30:27 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 114/400 chars, resolved=True): How Darren Ambrose built Vanderbilt soccer's path to College Cup | Exc
+[2026-12-10 03:30:53 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: IsDB Merit Scholarship Program 2027-28 Applications
+[2026-12-10 03:30:54 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1404 in / 665 out tokens
