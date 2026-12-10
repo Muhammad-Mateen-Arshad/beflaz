@@ -37116,3 +37116,5 @@
 [2026-12-10 11:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b36025c5845919fa04e584576f5a
 [2026-12-10 11:30:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): What happened to JonBenét Ramsey? Inside the unsolved murder revisited
 [2026-12-10 11:30:12 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-10 11:30:50 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UCI Donald Bren Graduate Admissions 2027 Guide
+[2026-12-10 11:30:51 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1476 in / 589 out tokens

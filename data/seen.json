@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:7b99c2fbeb8606f8": {
-   "s": "legacy",
-   "n": "health",
-   "t": "Is produce from a home garden safer than store bought? 'It depends'",
-   "at": ""
-  },
-  "t:c9a5960437767ed9": {
-   "s": "legacy",
-   "n": "health",
-   "t": "Pediatric Acute Kidney Injury Cases Increased Tenfold Over Past 25 Years",
-   "at": ""
-  },
   "t:4244de5aa120a4ea": {
    "s": "legacy",
    "n": "health",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Govt reduces diesel price by Rs3 per litre as petrol rate remains unchanged",
    "at": "2026-12-10T23:30:01+00:00"
+  },
+  "t:81f360b2f5c5c0cc": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "University of California, Irvine (UCI) Graduate Scholarships 2027 | Computer Science, Info",
+   "at": "2026-12-10T23:30:50+00:00"
+  },
+  "u:5ffcb2303f28bd5d": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "University of California, Irvine (UCI) Graduate Scholarships 2027 | Computer Science, Info",
+   "at": "2026-12-10T23:30:50+00:00"
   }
  }
 }
