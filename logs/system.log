@@ -36907,3 +36907,19 @@
 [2026-12-10 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
 [2026-12-10 07:30:25 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Foreign Ministry Staffing and Vacancies
 [2026-12-10 07:30:26 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1135 in / 608 out tokens
+[2026-12-10 07:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-10 07:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a5512c9f34b11bbc3a37caeb341a
+[2026-12-10 07:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 170/300 chars, resolved=True): Jim Osman
+[2026-12-10 07:30:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a55153c02476f83f3d4074cccde6
+[2026-12-10 07:30:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Christopher Nolan’s ‘The Odyssey’ Leads Golden Globes Nominations With
+[2026-12-10 07:30:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a55153c02476f83f3d4074cccde6
+[2026-12-10 07:30:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-10 07:30:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a551633d643ed8ed7da0c4465caa
+[2026-12-10 07:30:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 149/300 chars, resolved=True): Friday OTT releases [December 11]: 7 new movies and web series on Netf
+[2026-12-10 07:30:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a551633d643ed8ed7da0c4465caa
+[2026-12-10 07:30:31 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Game of Thrones Creators’ Huge Netflix Series Is Finally Returning Wit
+[2026-12-10 07:30:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a551633d643ed8ed7da0c4465caa
+[2026-12-10 07:30:31 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 195/300 chars, resolved=True): Hirayasumi anime reveals new trailer and confirms January 2027 Netflix
+[2026-12-10 07:30:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a551633d643ed8ed7da0c4465caa
+[2026-12-10 07:30:31 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): South OTT releases this week: Bouma, John Doe and other fresh releases
+[2026-12-10 07:30:31 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
