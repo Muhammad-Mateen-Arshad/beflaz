@@ -36933,3 +36933,10 @@
 [2026-12-10 07:31:14 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-10 07:31:30 AM] [HEALTH_BOT] [SUCCESS] Published: Microbiome supplement launches dominated by novel formats and metabolic benefits
 [2026-12-10 07:31:31 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1615 in / 581 out tokens
+[2026-12-10 07:31:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a5554db1c48ee845a0886635086d
+[2026-12-10 07:31:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 138/400 chars, resolved=True): Spinosaurus fossil reveals a violent method of fighting between rival 
+[2026-12-10 07:31:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a5554db1c48ee845a0886635086d
+[2026-12-10 07:31:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Pokémon fossil museum December individual tickets sell out in 10 minut
+[2026-12-10 07:31:33 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-10 07:32:04 AM] [HISTORY_BOT] [SUCCESS] Published: Fossil Fest brings dino-centric festivities to Orlando Science Center
+[2026-12-10 07:32:05 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1217 in / 667 out tokens
