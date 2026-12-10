@@ -36942,3 +36942,18 @@
 [2026-12-10 07:32:05 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1217 in / 667 out tokens
 [2026-12-10 11:29:51 AM] [NEWS_BOT] [SUCCESS] Published: Remittances increase 15.6pc YoY in Nov 2026: SBP
 [2026-12-10 11:29:51 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 822 in / 548 out tokens
+[2026-12-10 11:29:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d30324b49c4b581eefe0d11214
+[2026-12-10 11:29:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Human Rights Day: In 2026, the fight was over who gets counted
+[2026-12-10 11:29:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d30324b49c4b581eefe0d11214
+[2026-12-10 11:29:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Is Pakistan prepared for the AI wave?
+[2026-12-10 11:29:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d30324b49c4b581eefe0d11214
+[2026-12-10 11:29:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
+[2026-12-10 11:29:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d3159094b42b38e77103864de7
+[2026-12-10 11:29:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-10 11:29:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d3159094b42b38e77103864de7
+[2026-12-10 11:29:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Karachi - December 9, 2026
+[2026-12-10 11:29:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 262/400 chars, resolved=True): PM Shehbaz reaffirms Pakistan's offer to facilitate US-Iran talks, rev
+[2026-12-10 11:29:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a8d32195c430c88e34cf4cfb3bfd
+[2026-12-10 11:29:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 152/400 chars, resolved=True): Pakistan and Afghanistan Trade Strikes After Attack on Mining Project
+[2026-12-10 11:30:09 AM] [JOBS_BOT] [SUCCESS] Published: Greek Physician Fellowship in Jerusalem Training Program
+[2026-12-10 11:30:11 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1000 in / 395 out tokens
