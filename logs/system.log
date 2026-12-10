@@ -37064,3 +37064,7 @@
 [2026-12-10 07:31:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
 [2026-12-10 07:31:47 PM] [DRAMAS_BOT] [SUCCESS] Published: Millie Bobby Brown’s Upcoming Netflix Movies & Series, Including a ‘Stranger Things’ Reunion
 [2026-12-10 07:31:48 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1695 in / 447 out tokens
+[2026-12-10 07:31:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1afe24fedb45e082f9c1547e7c66c
+[2026-12-10 07:31:49 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): From Manipur to the United Nations: Class 9 student wins national Chan
+[2026-12-10 07:34:06 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC 110 Scholarships for International Students
+[2026-12-10 07:34:07 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 996 in / 503 out tokens
