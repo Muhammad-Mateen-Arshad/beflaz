@@ -36877,3 +36877,10 @@
 [2026-12-10 03:29:57 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1564 in / 519 out tokens
 [2026-12-10 03:30:25 AM] [JOBS_BOT] [SUCCESS] Published: Snooker Career Insights and Sports Funding Updates
 [2026-12-10 03:30:25 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1187 in / 567 out tokens
+[2026-12-10 03:30:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-10 03:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1cd4bb3e417abc2fdde4efd31cd
+[2026-12-10 03:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-10 03:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a1cd4bb3e417abc2fdde4efd31cd
+[2026-12-10 03:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): REVIEW: ‘The Gilded Age’ Season 4 Episode 6 Is Gutting
+[2026-12-10 03:31:05 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix South December 2026 Releases – Bouma, O.M, Hail Mary, Cosmic Samson and More
+[2026-12-10 03:31:06 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1205 in / 689 out tokens
