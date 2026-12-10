@@ -37081,3 +37081,5 @@
 [2026-12-10 07:34:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1afec056cf45a799d406296a3ead1
 [2026-12-10 07:34:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 116/800 chars, resolved=True): New science has an unexpected suggestion for better aging: adult jump 
 [2026-12-10 07:34:27 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-10 07:35:44 PM] [HISTORY_BOT] [SUCCESS] Published: There was more than 1 species of Velociraptor
+[2026-12-10 07:35:45 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1267 in / 511 out tokens
