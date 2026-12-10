@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:13a6cfe57128b0d9": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "Cornell University AI for Sustainability (AI4S) Visiting Professorship Program 2027",
-   "at": ""
-  },
-  "t:e71fc309f7ba8fec": {
-   "s": "legacy",
-   "n": "scholarships",
-   "t": "Interactivity Foundation Collaborative Discussion Emerging Fellowship 2027 ($6,000 stipend",
-   "at": ""
-  },
   "t:2faebcc3d1a200bb": {
    "s": "legacy",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Orlando Science Center hosts Fossil Fest with dinosaurs and lights Dec. 12-13",
    "at": "2026-12-09T23:31:46+00:00"
+  },
+  "t:a11d6d72ed902bc2": {
+   "s": "posted",
+   "n": "news",
+   "t": "Interior Minister Naqvi seeks NFC share for Islamabad",
+   "at": "2026-12-10T03:29:55+00:00"
+  },
+  "u:8e4114fe578f7fa8": {
+   "s": "posted",
+   "n": "news",
+   "t": "Interior Minister Naqvi seeks NFC share for Islamabad",
+   "at": "2026-12-10T03:29:55+00:00"
   }
  }
 }
