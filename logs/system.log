@@ -36994,3 +36994,12 @@
 [2026-12-10 11:45:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a90cd06724c3ba7d01be5a29aaf8
 [2026-12-10 11:45:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 152/400 chars, resolved=True): Pakistan and Afghanistan Trade Strikes After Attack on Mining Project
 [2026-12-10 11:45:17 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
+[2026-12-10 11:45:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-10 11:45:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a90ce4f3a4922b757983a022008f
+[2026-12-10 11:45:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 170/300 chars, resolved=True): Jim Osman
+[2026-12-10 11:45:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a90d00e1f489fb11311b6489ff65
+[2026-12-10 11:45:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-10 11:45:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a90d00e1f489fb11311b6489ff65
+[2026-12-10 11:45:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-10 11:45:42 AM] [DRAMAS_BOT] [SUCCESS] Published: New Netflix Shows and Movies in December 2026
+[2026-12-10 11:45:43 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1780 in / 535 out tokens
