@@ -37026,3 +37026,10 @@
 [2026-12-10 03:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Knesset set to vote on Gadi Eisenkot government on ThursdayPublished o
 [2026-12-10 03:30:01 PM] [JOBS_BOT] [SUCCESS] Published: Supreme Court Ruling on Merit-Based Public Recruitment
 [2026-12-10 03:30:02 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1509 in / 409 out tokens
+[2026-12-10 03:30:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-10 03:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac57deaee4f8f8fd03ced0d46e3d
+[2026-12-10 03:30:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-10 03:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac57deaee4f8f8fd03ced0d46e3d
+[2026-12-10 03:30:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-10 03:30:25 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Orders ‘Cover’: A New A24 Comedy Series Starring Kristen Wiig
+[2026-12-10 03:30:26 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 985 in / 524 out tokens
