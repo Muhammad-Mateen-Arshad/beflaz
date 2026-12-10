@@ -37083,3 +37083,5 @@
 [2026-12-10 07:34:27 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
 [2026-12-10 07:35:44 PM] [HISTORY_BOT] [SUCCESS] Published: There was more than 1 species of Velociraptor
 [2026-12-10 07:35:45 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1267 in / 511 out tokens
+[2026-12-10 11:30:01 PM] [NEWS_BOT] [SUCCESS] Published: Govt reduces diesel price by Rs3 per litre as petrol rate remains unchanged
+[2026-12-10 11:30:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 987 in / 580 out tokens
