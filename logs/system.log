@@ -37050,3 +37050,5 @@
 [2026-12-10 03:31:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ac5be99184ba283b3c8dc0f7010f
 [2026-12-10 03:31:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): Non-Pharmacological Interventions for Cognitive Health and Well-Being 
 [2026-12-10 03:31:12 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-10 03:31:35 PM] [HISTORY_BOT] [SUCCESS] Published: Dinosaur discovered in Montana reveals evidence of specialized fruit-eating species
+[2026-12-10 03:31:36 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 713 in / 448 out tokens
