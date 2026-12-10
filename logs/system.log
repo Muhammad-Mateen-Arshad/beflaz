@@ -37003,3 +37003,7 @@
 [2026-12-10 11:45:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
 [2026-12-10 11:45:42 AM] [DRAMAS_BOT] [SUCCESS] Published: New Netflix Shows and Movies in December 2026
 [2026-12-10 11:45:43 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1780 in / 535 out tokens
+[2026-12-10 11:45:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a90e815574f1cb38967c09d4646b
+[2026-12-10 11:45:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): What's trending in British luxury news? December 2026
+[2026-12-10 11:46:06 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: MOL Pakistan E&P Scholarship Program at Bahria University
+[2026-12-10 11:46:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1149 in / 460 out tokens
