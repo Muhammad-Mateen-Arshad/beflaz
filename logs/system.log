@@ -37052,3 +37052,6 @@
 [2026-12-10 03:31:12 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
 [2026-12-10 03:31:35 PM] [HISTORY_BOT] [SUCCESS] Published: Dinosaur discovered in Montana reveals evidence of specialized fruit-eating species
 [2026-12-10 03:31:36 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 713 in / 448 out tokens
+[2026-12-10 07:29:34 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-10 07:30:38 PM] [NEWS_BOT] [SUCCESS] Published: Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end
+[2026-12-10 07:30:38 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1600 in / 491 out tokens
