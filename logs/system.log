@@ -37318,3 +37318,19 @@
 [2026-12-11 11:29:32 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-11 11:30:21 AM] [NEWS_BOT] [SUCCESS] Published: Pak-Afghan border crossings to remain closed until security improves, minister tells Senate
 [2026-12-11 11:30:22 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1403 in / 517 out tokens
+[2026-12-11 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdeced0224c9986eb92e2364bd0f
+[2026-12-11 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Government recruitments must be based on merit rather than personal ti
+[2026-12-11 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdeced0224c9986eb92e2364bd0f
+[2026-12-11 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Jinnah ji: Congress leader's tribute at Rahul Gandhi's Mathura rally t
+[2026-12-11 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdeced0224c9986eb92e2364bd0f
+[2026-12-11 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-11 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdecf2f14463f82ef463dafb6d81
+[2026-12-11 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-11 11:30:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdecf2f14463f82ef463dafb6d81
+[2026-12-11 11:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Newspaper - Front Page - December 10, 2026
+[2026-12-11 11:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 267/400 chars, resolved=True): PM Shehbaz reaffirms Pakistan's offer to facilitate US-Iran talks, rev
+[2026-12-11 11:30:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bded032cd4313a1bb1fafaaa46da
+[2026-12-11 11:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 139/400 chars, resolved=True): Punjabistan in uniform. The reality of the Pakistan military
+[2026-12-11 11:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bded01e5f48f6afcc0f461fe268a
+[2026-12-11 11:30:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-11 11:30:25 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
