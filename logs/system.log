@@ -37407,3 +37407,20 @@
 [2026-12-11 07:30:56 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-11 07:31:13 PM] [HEALTH_BOT] [SUCCESS] Published: Ultraprocessed meats and drinks tied to faster aging, except yogurt, study finds
 [2026-12-11 07:31:15 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1608 in / 571 out tokens
+[2026-12-11 07:31:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f8333c34ad7b244f76296012fd
+[2026-12-11 07:31:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipw
+[2026-12-11 07:31:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f8333c34ad7b244f76296012fd
+[2026-12-11 07:31:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Fresh look at a Brazilian fossil sheds light on how bird and crocodile
+[2026-12-11 07:31:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f8476a449df845a42d67988cdc
+[2026-12-11 07:31:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-11 07:31:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f8476a449df845a42d67988cdc
+[2026-12-11 07:31:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-11 07:31:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f84aaf94a0d9638643528bbded
+[2026-12-11 07:31:17 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Czech mission’s rediscovery of two Saqqara tombs among top 10 archaeol
+[2026-12-11 07:31:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f84aaf94a0d9638643528bbded
+[2026-12-11 07:31:17 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 51/400 chars, resolved=True): Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya
+[2026-12-11 07:31:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f84aaf94a0d9638643528bbded
+[2026-12-11 07:31:17 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): The mysterious ancient burials that leave archaeologists with question
+[2026-12-11 07:31:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f84aaf94a0d9638643528bbded
+[2026-12-11 07:31:18 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Archaeologist's discoveries in Guatemala could reshape Maya history
+[2026-12-11 07:31:18 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
