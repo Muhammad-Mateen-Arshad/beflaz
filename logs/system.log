@@ -37281,3 +37281,9 @@
 [2026-12-11 07:29:53 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-11 07:30:07 AM] [DRAMAS_BOT] [SUCCESS] Published: Cyberpunk: Night City Stories anthology series announced for 2027 release on Netflix featuring Keanu Reeves
 [2026-12-11 07:30:07 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1029 in / 513 out tokens
+[2026-12-11 07:30:08 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 339/400 chars, resolved=True): Ashoka University opens YIF admissions, all 100 fellows to receive sch
+[2026-12-11 07:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ba680f0c84446b446f1040c43ccf
+[2026-12-11 07:30:09 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): India At UNSC: ‘Millions Cannot Be Held Hostage’ By Pakistan’s Afghan 
+[2026-12-11 07:30:10 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-11 07:30:28 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Undergraduate Semester Exchange Program 2027
+[2026-12-11 07:30:29 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 999 in / 547 out tokens
