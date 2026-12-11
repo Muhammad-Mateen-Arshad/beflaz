@@ -37354,3 +37354,5 @@
 [2026-12-11 11:31:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf2d2d0c4de8ac2b5de8468cc96
 [2026-12-11 11:31:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
 [2026-12-11 11:31:58 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-11 11:32:41 AM] [HISTORY_BOT] [SUCCESS] Published: Scientist hopes to recover 75-million-year-old fossils from shipwreck 14,400 feet underwater
+[2026-12-11 11:32:43 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1212 in / 655 out tokens
