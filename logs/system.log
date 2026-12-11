@@ -37183,3 +37183,7 @@
 [2026-12-11 03:32:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-11 03:32:54 AM] [HEALTH_BOT] [SUCCESS] Published: Tai Chi May Be One of the Best Exercises for Strengthening Bones in Older Adults
 [2026-12-11 03:32:55 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1587 in / 576 out tokens
+[2026-12-11 03:32:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6ee895724e09b0ec53631d71245
+[2026-12-11 03:32:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): We’ve been studying velociraptor for a century. It turns out they were
+[2026-12-11 03:33:13 AM] [HISTORY_BOT] [SUCCESS] Published: X-Rays Reveal the Extraordinary Secret Inside a Dinosaur’s Beak
+[2026-12-11 03:33:13 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 980 in / 545 out tokens
