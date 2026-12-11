@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:f1bb111bc83538fa": {
-   "s": "legacy",
-   "n": "health",
-   "t": "Man goes to doctor to prove he’s 'in perfect shape,' test reveals shocking diagnosis",
-   "at": ""
-  },
-  "t:074e1518091ee090": {
-   "s": "legacy",
-   "n": "health",
-   "t": "‘Miracle on the Hudson’ hero Sully Sullenberger reveals Alzheimer’s warning signs he misse",
-   "at": ""
-  },
   "t:193177282fcb6bee": {
    "s": "legacy",
    "n": "health",
@@ -36008,6 +35996,18 @@
    "n": "health",
    "t": "Sweat Is the Original Data: Sports Research® Ushers in a New Era for Sweet Sweat®, the Inv",
    "at": "2026-12-10T23:31:10+00:00"
+  },
+  "t:14dae130decbaf1e": {
+   "s": "posted",
+   "n": "news",
+   "t": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "at": "2026-12-11T03:30:05+00:00"
+  },
+  "u:d3ccf511cc7a24d0": {
+   "s": "posted",
+   "n": "news",
+   "t": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "at": "2026-12-11T03:30:05+00:00"
   }
  }
 }

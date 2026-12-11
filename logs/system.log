@@ -37139,3 +37139,6 @@
 [2026-12-10 11:31:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b3641601e4817bc49213325eac30
 [2026-12-10 11:31:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 51/400 chars, resolved=True): Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya
 [2026-12-10 11:31:16 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-11 03:29:36 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-11 03:30:05 AM] [NEWS_BOT] [SUCCESS] Published: Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
+[2026-12-11 03:30:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1601 in / 563 out tokens
