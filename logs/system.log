@@ -37403,3 +37403,7 @@
 [2026-12-11 07:30:28 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1170 in / 524 out tokens
 [2026-12-11 07:30:53 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Manitoba Graduate Fellowship: Master's & PhD Guide
 [2026-12-11 07:30:54 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1619 in / 646 out tokens
+[2026-12-11 07:30:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-11 07:30:56 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-11 07:31:13 PM] [HEALTH_BOT] [SUCCESS] Published: Ultraprocessed meats and drinks tied to faster aging, except yogurt, study finds
+[2026-12-11 07:31:15 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1608 in / 571 out tokens
