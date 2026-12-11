@@ -37142,3 +37142,17 @@
 [2026-12-11 03:29:36 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
 [2026-12-11 03:30:05 AM] [NEWS_BOT] [SUCCESS] Published: Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote
 [2026-12-11 03:30:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1601 in / 563 out tokens
+[2026-12-11 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e3ea03e46fa89aa245e5295d0c
+[2026-12-11 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-11 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e3ea03e46fa89aa245e5295d0c
+[2026-12-11 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Newspaper - Karachi - December 10, 2026
+[2026-12-11 03:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e3e189e4c418b37a7ca79ab245
+[2026-12-11 03:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-11 03:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Conflict Between India and Pakistan
+[2026-12-11 03:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e3e189e4c418b37a7ca79ab245
+[2026-12-11 03:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Newspaper - Front Page - December 11, 2026
+[2026-12-11 03:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 266/400 chars, resolved=True): PM Shehbaz launches policy to end violence against women, girls
+[2026-12-11 03:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e3f2a9544bba7318fdcc5ec76f
+[2026-12-11 03:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Human Rights Day: In 2026, the fight was over who gets counted
+[2026-12-11 03:30:59 AM] [JOBS_BOT] [SUCCESS] Published: UN MONUSCO Peacekeeping Mandate and Troop Details 2026
+[2026-12-11 03:30:59 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1782 in / 387 out tokens
