@@ -37398,3 +37398,6 @@
 [2026-12-11 07:29:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Rahul Gandhi on stage, Congress leader's tribute to Pakistan founder a
 [2026-12-11 07:30:05 PM] [JOBS_BOT] [SUCCESS] Published: Uttar Pradesh Government Jobs Update and News Notice
 [2026-12-11 07:30:06 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1700 in / 450 out tokens
+[2026-12-11 07:30:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-11 07:30:26 PM] [DRAMAS_BOT] [SUCCESS] Published: Actor who played Erdoğan arrested on suspicion of assaulting a 14-year-old boy
+[2026-12-11 07:30:28 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1170 in / 524 out tokens
