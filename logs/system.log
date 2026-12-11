@@ -37169,3 +37169,6 @@
 [2026-12-11 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): What happened to JonBenét Ramsey? Inside the unsolved murder revisited
 [2026-12-11 03:31:19 AM] [DRAMAS_BOT] [SUCCESS] Published: The Cast of ‘The Murder of JonBenét Ramsey’ vs Their Real-Life Counterparts
 [2026-12-11 03:31:19 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1264 in / 576 out tokens
+[2026-12-11 03:31:21 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-11 03:32:02 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Global Scholarship Opportunities for 2026 and 2027
+[2026-12-11 03:32:03 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1634 in / 891 out tokens
