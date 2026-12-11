@@ -37392,3 +37392,9 @@
 [2026-12-11 03:32:52 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1538 in / 478 out tokens
 [2026-12-11 07:29:47 PM] [NEWS_BOT] [SUCCESS] Published: Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre
 [2026-12-11 07:29:48 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 989 in / 623 out tokens
+[2026-12-11 07:29:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f2da11544b1947a312f3f4f355
+[2026-12-11 07:29:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Government recruitments must be based on merit rather than personal ti
+[2026-12-11 07:29:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c4f2da11544b1947a312f3f4f355
+[2026-12-11 07:29:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Rahul Gandhi on stage, Congress leader's tribute to Pakistan founder a
+[2026-12-11 07:30:05 PM] [JOBS_BOT] [SUCCESS] Published: Uttar Pradesh Government Jobs Update and News Notice
+[2026-12-11 07:30:06 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1700 in / 450 out tokens
