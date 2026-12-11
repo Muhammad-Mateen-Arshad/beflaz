@@ -37203,3 +37203,19 @@
 [2026-12-11 04:53:15 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Conflict Between India and Pakistan
 [2026-12-11 04:53:34 AM] [JOBS_BOT] [SUCCESS] Published: NCCIA Fraud Warning: Fake Call Centre Jobs and Websites
 [2026-12-11 04:53:35 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1141 in / 561 out tokens
+[2026-12-11 04:53:38 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-11 04:53:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b81d0b51546c09a3c6f08739b640
+[2026-12-11 04:53:38 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 170/300 chars, resolved=True): Jim Osman
+[2026-12-11 04:53:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b81d28e654198abfcfca73ae9189
+[2026-12-11 04:53:39 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-11 04:53:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b81d28e654198abfcfca73ae9189
+[2026-12-11 04:53:39 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-11 04:53:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b81d3a08f4c32a1aeb12d271b69e
+[2026-12-11 04:53:40 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 101/300 chars, resolved=True): The murder of JonBenét Ramsey on Netflix: Release date, cast, episode 
+[2026-12-11 04:53:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b81d3a08f4c32a1aeb12d271b69e
+[2026-12-11 04:53:40 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New Friday OTT releases (December 11, 2026): 9 new movies, shows to wa
+[2026-12-11 04:53:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b81d3a08f4c32a1aeb12d271b69e
+[2026-12-11 04:53:40 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): What happened to JonBenét Ramsey? Inside the unsolved murder revisited
+[2026-12-11 04:53:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-11 04:53:58 AM] [DRAMAS_BOT] [SUCCESS] Published: Cardi B reveals eight-year-old daughter Kulture's lavish Christmas list that includes a Birkin bag
+[2026-12-11 04:53:59 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1749 in / 422 out tokens
