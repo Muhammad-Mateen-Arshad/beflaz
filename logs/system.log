@@ -37172,3 +37172,14 @@
 [2026-12-11 03:31:21 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-11 03:32:02 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Global Scholarship Opportunities for 2026 and 2027
 [2026-12-11 03:32:03 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1634 in / 891 out tokens
+[2026-12-11 03:32:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-11 03:32:04 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-11 03:32:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6eb44b1744018547e888b71becc
+[2026-12-11 03:32:04 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
+[2026-12-11 03:32:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6eb44b1744018547e888b71becc
+[2026-12-11 03:32:19 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-11 03:32:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6ec3806b4e6fb60554e378ea25d
+[2026-12-11 03:32:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-11 03:32:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-11 03:32:54 AM] [HEALTH_BOT] [SUCCESS] Published: Tai Chi May Be One of the Best Exercises for Strengthening Bones in Older Adults
+[2026-12-11 03:32:55 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1587 in / 576 out tokens
