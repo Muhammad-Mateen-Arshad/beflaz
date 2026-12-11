@@ -37315,3 +37315,6 @@
 [2026-12-11 07:30:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ba6a747bf4ca1a157ab2252507c5
 [2026-12-11 07:30:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Archaeologist's discoveries in Guatemala could reshape Maya history
 [2026-12-11 07:30:49 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-11 11:29:32 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-11 11:30:21 AM] [NEWS_BOT] [SUCCESS] Published: Pak-Afghan border crossings to remain closed until security improves, minister tells Senate
+[2026-12-11 11:30:22 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1403 in / 517 out tokens
