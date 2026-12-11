@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:c285f66d0c2c9e2d": {
-   "s": "legacy",
-   "n": "history",
-   "t": "Workplace AI adoption remains slow, informal and uneven, survey finds",
-   "at": ""
-  },
-  "t:f74ea19db8d9cdd8": {
-   "s": "legacy",
-   "n": "history",
-   "t": "To read 2,000-year-old burned scrolls, scientists burn their own",
-   "at": ""
-  },
   "t:47468d9779adfbf1": {
    "s": "legacy",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Trapped between volcanic eruptions and flash floods, these 66-million-year-old turtles rev",
    "at": "2026-12-11T15:32:51+00:00"
+  },
+  "t:47f026a2ac6a5795": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre",
+   "at": "2026-12-11T19:29:47+00:00"
+  },
+  "u:b990966d646ab1c8": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre",
+   "at": "2026-12-11T19:29:47+00:00"
   }
  }
 }
