@@ -37467,3 +37467,7 @@
 [2026-12-11 11:30:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87a9f4ba4c7ba324e7beb1a04db
 [2026-12-11 11:30:50 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
 [2026-12-11 11:30:50 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-11 11:30:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87aa2a5b4576a325eb397cad12e
+[2026-12-11 11:30:51 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipw
+[2026-12-11 11:31:09 PM] [HISTORY_BOT] [SUCCESS] Published: Jaws of the Cretaceous: Fossil finds reveal that giant and cat-sized crocodiles once roamed Idaho
+[2026-12-11 11:31:09 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1479 in / 531 out tokens
