@@ -37358,3 +37358,9 @@
 [2026-12-11 11:32:43 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1212 in / 655 out tokens
 [2026-12-11 03:29:41 PM] [NEWS_BOT] [SUCCESS] Published: Bilawal reiterates objection to referendum on new provinces, says move akin to 'embracing dictatorship'
 [2026-12-11 03:29:42 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1539 in / 447 out tokens
+[2026-12-11 03:29:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c16e7dc69419db2fe4f39ed82330
+[2026-12-11 03:29:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Government recruitments must be based on merit rather than personal ti
+[2026-12-11 03:29:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c16e7dc69419db2fe4f39ed82330
+[2026-12-11 03:29:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Rahul Gandhi on stage, Congress leader's tribute to Pakistan founder a
+[2026-12-11 03:30:17 PM] [JOBS_BOT] [SUCCESS] Published: Uttar Pradesh Hak Ki Ladai Campaign Employment Alert
+[2026-12-11 03:30:18 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1696 in / 396 out tokens
