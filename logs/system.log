@@ -37364,3 +37364,19 @@
 [2026-12-11 03:29:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Rahul Gandhi on stage, Congress leader's tribute to Pakistan founder a
 [2026-12-11 03:30:17 PM] [JOBS_BOT] [SUCCESS] Published: Uttar Pradesh Hak Ki Ladai Campaign Employment Alert
 [2026-12-11 03:30:18 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1696 in / 396 out tokens
+[2026-12-11 03:30:21 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-11 03:30:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c170dd39642b8a6dade282b40c46
+[2026-12-11 03:30:21 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-11 03:30:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c170dd39642b8a6dade282b40c46
+[2026-12-11 03:30:21 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-11 03:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c170dd39642b8a6dade282b40c46
+[2026-12-11 03:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-11 03:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c170ec46c4ab1805e7b3912a362d
+[2026-12-11 03:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 56/300 chars, resolved=True): New shows & movies to watch this weekend: Netflix’s ‘The Murder of Jon
+[2026-12-11 03:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c170ec46c4ab1805e7b3912a362d
+[2026-12-11 03:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New Friday OTT releases (December 11, 2026): 9 new movies, shows to wa
+[2026-12-11 03:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c170ec46c4ab1805e7b3912a362d
+[2026-12-11 03:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Netflix 2026 lineup brings together diverse genres and new originals
+[2026-12-11 03:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c170ec46c4ab1805e7b3912a362d
+[2026-12-11 03:30:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on SonyLI
+[2026-12-11 03:30:23 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
