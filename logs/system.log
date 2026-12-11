@@ -37426,3 +37426,9 @@
 [2026-12-11 07:31:18 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
 [2026-12-11 11:29:48 PM] [NEWS_BOT] [SUCCESS] Published: IMF board to take up Pakistan's loan programmes
 [2026-12-11 11:29:49 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 976 in / 551 out tokens
+[2026-12-11 11:29:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c876ef4ea499f9ae645ab0c7e932
+[2026-12-11 11:29:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Government recruitments must be based on merit rather than personal ti
+[2026-12-11 11:29:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c876ef4ea499f9ae645ab0c7e932
+[2026-12-11 11:29:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Rahul Gandhi on stage, Congress leader's tribute to Pakistan founder a
+[2026-12-11 11:30:06 PM] [JOBS_BOT] [SUCCESS] Published: Sindh School Education Budget 2026-27 Details Released
+[2026-12-11 11:30:07 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 999 in / 479 out tokens
