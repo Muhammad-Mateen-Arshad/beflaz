@@ -37448,3 +37448,9 @@
 [2026-12-11 11:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87835ae64f9eb47e6b46d97ae0d
 [2026-12-11 11:30:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 133/300 chars, resolved=True): From 'Bad Day' to 'Practical Magic 2,' 10 movies to stream right now
 [2026-12-11 11:30:13 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-11 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c878541e14ed28dc55e0dbf88408
+[2026-12-11 11:30:14 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 83/400 chars, resolved=True): Santa Clara Women’s Soccer Points at Post-House Strategy For College S
+[2026-12-11 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c878541e14ed28dc55e0dbf88408
+[2026-12-11 11:30:14 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 13 to December 19, 2026): Here's the cosmic r
+[2026-12-11 11:30:31 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Reko Diq Project Scholarships: Details and Overview
+[2026-12-11 11:30:31 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1584 in / 416 out tokens
