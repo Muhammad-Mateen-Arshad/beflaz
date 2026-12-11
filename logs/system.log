@@ -37454,3 +37454,16 @@
 [2026-12-11 11:30:14 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 13 to December 19, 2026): Here's the cosmic r
 [2026-12-11 11:30:31 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Reko Diq Project Scholarships: Details and Overview
 [2026-12-11 11:30:31 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1584 in / 416 out tokens
+[2026-12-11 11:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-11 11:30:33 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-11 11:30:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87999cc947c48af9579724b4115
+[2026-12-11 11:30:34 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-11 11:30:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87999cc947c48af9579724b4115
+[2026-12-11 11:30:49 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-11 11:30:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87a9f4ba4c7ba324e7beb1a04db
+[2026-12-11 11:30:50 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-11 11:30:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87a9f4ba4c7ba324e7beb1a04db
+[2026-12-11 11:30:50 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 53/800 chars, resolved=True): This Low-Impact Workout May Be More Effective Than Weight Lifting, New
+[2026-12-11 11:30:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c87a9f4ba4c7ba324e7beb1a04db
+[2026-12-11 11:30:50 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
+[2026-12-11 11:30:50 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
