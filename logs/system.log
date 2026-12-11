@@ -37219,3 +37219,7 @@
 [2026-12-11 04:53:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-11 04:53:58 AM] [DRAMAS_BOT] [SUCCESS] Published: Cardi B reveals eight-year-old daughter Kulture's lavish Christmas list that includes a Birkin bag
 [2026-12-11 04:53:59 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1749 in / 422 out tokens
+[2026-12-11 04:54:00 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 339/400 chars, resolved=True): Ashoka University opens YIF admissions, all 100 fellows to receive sch
+[2026-12-11 04:54:00 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-11 04:54:20 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: The New School Academic Programs and Campus Status
+[2026-12-11 04:54:21 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1691 in / 446 out tokens
