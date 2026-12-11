@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:6de3332b0f68964a": {
-   "s": "legacy",
-   "n": "history",
-   "t": "The Founders of the 'New York Times' Pledged to Cover 'Every Subject of Public Importance.",
-   "at": ""
-  },
-  "t:fd51800c2b5a27f1": {
-   "s": "legacy",
-   "n": "history",
-   "t": "Peer sexual harassment emerges early, highlighting need for prevention before Grade 4",
-   "at": ""
-  },
   "t:1eb7d54fecbf681b": {
    "s": "legacy",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "PSEG Foundation Awards $560,000 to Organizations Advancing Education and Workforce Develop",
    "at": "2026-12-11T15:31:51+00:00"
+  },
+  "t:76487fd308fc98e8": {
+   "s": "posted",
+   "n": "health",
+   "t": "U.S. Teens Continue to Abstain From Drug Use at Historically High Levels, Annual Survey Fi",
+   "at": "2026-12-11T15:32:20+00:00"
+  },
+  "u:dc2d0107391e7ee8": {
+   "s": "posted",
+   "n": "health",
+   "t": "U.S. Teens Continue to Abstain From Drug Use at Historically High Levels, Annual Survey Fi",
+   "at": "2026-12-11T15:32:20+00:00"
   }
  }
 }
