@@ -37156,3 +37156,16 @@
 [2026-12-11 03:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Human Rights Day: In 2026, the fight was over who gets counted
 [2026-12-11 03:30:59 AM] [JOBS_BOT] [SUCCESS] Published: UN MONUSCO Peacekeeping Mandate and Troop Details 2026
 [2026-12-11 03:30:59 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1782 in / 387 out tokens
+[2026-12-11 03:31:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-11 03:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e76fbf847409a952e7f16293d7
+[2026-12-11 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-11 03:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e76fbf847409a952e7f16293d7
+[2026-12-11 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-11 03:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e776551466c8ba40289ed6eb22
+[2026-12-11 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 101/300 chars, resolved=True): The murder of JonBenét Ramsey on Netflix: Release date, cast, episode 
+[2026-12-11 03:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e776551466c8ba40289ed6eb22
+[2026-12-11 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New Friday OTT releases (December 11, 2026): 9 new movies, shows to wa
+[2026-12-11 03:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6e776551466c8ba40289ed6eb22
+[2026-12-11 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): What happened to JonBenét Ramsey? Inside the unsolved murder revisited
+[2026-12-11 03:31:19 AM] [DRAMAS_BOT] [SUCCESS] Published: The Cast of ‘The Murder of JonBenét Ramsey’ vs Their Real-Life Counterparts
+[2026-12-11 03:31:19 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1264 in / 576 out tokens
