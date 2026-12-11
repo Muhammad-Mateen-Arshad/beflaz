@@ -37223,3 +37223,12 @@
 [2026-12-11 04:54:00 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-11 04:54:20 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: The New School Academic Programs and Campus Status
 [2026-12-11 04:54:21 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1691 in / 446 out tokens
+[2026-12-11 04:54:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-11 04:54:22 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-11 04:54:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b81feb1bd4ee4b4ec9b545433feb
+[2026-12-11 04:54:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-11 04:54:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b820d6e94403c9583fa7c0fcf123
+[2026-12-11 04:54:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-11 04:54:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b820d6e94403c9583fa7c0fcf123
+[2026-12-11 04:54:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
+[2026-12-11 04:54:38 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
