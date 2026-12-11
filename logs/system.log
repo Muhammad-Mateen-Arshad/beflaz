@@ -37232,3 +37232,21 @@
 [2026-12-11 04:54:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b820d6e94403c9583fa7c0fcf123
 [2026-12-11 04:54:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
 [2026-12-11 04:54:38 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
+[2026-12-11 04:54:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b820ec9b7442291eea6fb65f1966
+[2026-12-11 04:54:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): We’ve been studying velociraptor for a century. It turns out they were
+[2026-12-11 04:54:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b820ec9b7442291eea6fb65f1966
+[2026-12-11 04:54:40 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Face-biting fights: Fossil shows Spinosaurus survived repeated battles
+[2026-12-11 04:54:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b82106dc3428dbb1e939b810f9e7
+[2026-12-11 04:54:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-11 04:54:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b82106dc3428dbb1e939b810f9e7
+[2026-12-11 04:54:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-11 04:54:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b8211e48141c884cddfbe1d1d58a
+[2026-12-11 04:54:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Czech mission’s rediscovery of two Saqqara tombs among top 10 archaeol
+[2026-12-11 04:54:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b8211e48141c884cddfbe1d1d58a
+[2026-12-11 04:54:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): The mysterious ancient burials that leave archaeologists with question
+[2026-12-11 04:54:43 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-11 04:55:01 AM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (101 words, need 150)): Ancient Chinese bronzes artifacts solidify cultural links with Italy
+[2026-12-11 04:55:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b8211e48141c884cddfbe1d1d58a
+[2026-12-11 04:55:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 51/400 chars, resolved=True): Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya
+[2026-12-11 04:55:01 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 486 in / 210 out tokens
+[2026-12-11 04:55:01 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'already_seen': 6, 'rejected': 1}
