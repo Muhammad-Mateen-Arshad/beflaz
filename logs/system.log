@@ -37250,3 +37250,5 @@
 [2026-12-11 04:55:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 51/400 chars, resolved=True): Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya
 [2026-12-11 04:55:01 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 486 in / 210 out tokens
 [2026-12-11 04:55:01 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'already_seen': 6, 'rejected': 1}
+[2026-12-11 07:29:45 AM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz cancels LPG bidding over violation of directives on open auction
+[2026-12-11 07:29:45 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 774 in / 496 out tokens
