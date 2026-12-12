@@ -37756,3 +37756,7 @@
 [2026-12-12 07:02:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
 [2026-12-12 07:02:40 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week and Top 10 Movies & Series: December 12, 2026
 [2026-12-12 07:02:41 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1880 in / 551 out tokens
+[2026-12-12 07:02:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d9a5241504dd6a88496deb7fd0a7
+[2026-12-12 07:02:43 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 128/400 chars, resolved=True): Ireland refused 79% of Palestinian student visa applications in 2026, 
+[2026-12-12 07:03:00 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pilot Training Cost UK: ATPL Funding Guide 2026
+[2026-12-12 07:03:01 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1740 in / 676 out tokens
