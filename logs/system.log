@@ -37596,3 +37596,13 @@
 [2026-12-12 07:30:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cf808d5cc41ff87e80ba150ca48f
 [2026-12-12 07:30:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on SonyLI
 [2026-12-12 07:30:17 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-12 07:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cf8098dbd4a5ea2d41a6687e6710
+[2026-12-12 07:30:17 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 128/400 chars, resolved=True): Ireland refused 79% of Palestinian student visa applications in 2026, 
+[2026-12-12 07:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cf8098dbd4a5ea2d41a6687e6710
+[2026-12-12 07:30:17 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 83/400 chars, resolved=True): Santa Clara Women’s Soccer Points at Post-House Strategy For College S
+[2026-12-12 07:30:18 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-12 07:30:33 AM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 500000): IMF Lends Pakistan $1.2 Bn, Reward For ‘Strong Policy Performance’
+[2026-12-12 07:30:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cf80910764a1d920bf26381be446
+[2026-12-12 07:30:33 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): UN Security Council: Concern Over Terrorist Groups and Taliban Interfe
+[2026-12-12 07:30:49 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Sukkur IBA University Fully Funded Scholarships Guide
+[2026-12-12 07:30:49 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 2294 in / 834 out tokens
