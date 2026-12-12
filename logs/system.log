@@ -37559,3 +37559,8 @@
 [2026-12-12 03:30:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-12 03:31:13 AM] [HEALTH_BOT] [SUCCESS] Published: This Surprising Habit May Be as Effective as Weight Lifting for Older Adults
 [2026-12-12 03:31:14 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1588 in / 672 out tokens
+[2026-12-12 03:31:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cc002c44942288c4c032d4bf5d4f
+[2026-12-12 03:31:15 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipw
+[2026-12-12 03:31:18 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-12 03:31:30 AM] [HISTORY_BOT] [SUCCESS] Published: South African fossil sheds light on giant plant-eating dinosaur evolution
+[2026-12-12 03:31:31 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1350 in / 493 out tokens
