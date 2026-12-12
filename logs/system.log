@@ -37524,3 +37524,18 @@
 [2026-12-12 03:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 139/400 chars, resolved=True): Punjabistan in uniform. The reality of the Pakistan military
 [2026-12-12 03:30:06 AM] [JOBS_BOT] [SUCCESS] Published: 71st National Track Cycling Championship Wapda News
 [2026-12-12 03:30:06 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 773 in / 418 out tokens
+[2026-12-12 03:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-12 03:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfc1b81542eb95d215111d0f97b
+[2026-12-12 03:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-12 03:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfc1b81542eb95d215111d0f97b
+[2026-12-12 03:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-12 03:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfc1c41c4db2917cbee52c0fdd3
+[2026-12-12 03:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): The 8 best new movies and shows to stream this weekend on Netflix, Hul
+[2026-12-12 03:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfc1c41c4db2917cbee52c0fdd3
+[2026-12-12 03:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 56/300 chars, resolved=True): New shows & movies to watch this weekend: Netflix’s ‘The Murder of Jon
+[2026-12-12 03:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfc1c41c4db2917cbee52c0fdd3
+[2026-12-12 03:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 116/300 chars, resolved=True): The Corrections on Netflix: Cast, plot, release date and everything to
+[2026-12-12 03:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfc1c41c4db2917cbee52c0fdd3
+[2026-12-12 03:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 133/300 chars, resolved=True): From 'Bad Day' to 'The Man with the Bag,' 10 movies to stream now
+[2026-12-12 03:30:23 AM] [DRAMAS_BOT] [SUCCESS] Published: ‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series
+[2026-12-12 03:30:24 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 815 in / 448 out tokens
