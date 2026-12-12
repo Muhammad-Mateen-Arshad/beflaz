@@ -37783,3 +37783,19 @@
 [2026-12-12 07:03:35 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 719 in / 481 out tokens
 [2026-12-12 07:29:40 PM] [NEWS_BOT] [SUCCESS] Published: Serbia blasts toll rises to 11 dead, more than 1,600 injured
 [2026-12-12 07:29:41 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1599 in / 558 out tokens
+[2026-12-12 07:29:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da0a6a41e466fb99a1883ac844c6
+[2026-12-12 07:29:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): For first time, youth getting jobs on merit: Punjab CM Mann
+[2026-12-12 07:29:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da0a6a41e466fb99a1883ac844c6
+[2026-12-12 07:29:42 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 07:29:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da0a66a744bbbb22a6412f8a68a5
+[2026-12-12 07:29:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 07:29:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da0a66a744bbbb22a6412f8a68a5
+[2026-12-12 07:29:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-12 07:29:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da0a66a744bbbb22a6412f8a68a5
+[2026-12-12 07:29:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 12, 2026
+[2026-12-12 07:29:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da0a7ad59430bac962ad2f02fd13
+[2026-12-12 07:29:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 07:29:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1da0a7ad59430bac962ad2f02fd13
+[2026-12-12 07:29:44 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-12 07:29:44 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Conflict Between India and Pakistan
+[2026-12-12 07:29:44 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
