@@ -37511,3 +37511,16 @@
 [2026-12-12 12:59:10 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1330 in / 589 out tokens
 [2026-12-12 03:29:44 AM] [NEWS_BOT] [SUCCESS] Published: IMF board clears $1.2bn disbursement for Pakistan under two programmes
 [2026-12-12 03:29:48 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1428 in / 577 out tokens
+[2026-12-12 03:29:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfad62004e6bb49698ea64bb3ba
+[2026-12-12 03:29:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Government recruitments must be based on merit rather than personal ti
+[2026-12-12 03:29:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfad62004e6bb49698ea64bb3ba
+[2026-12-12 03:29:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Rahul Gandhi on stage, Congress leader's tribute to Pakistan founder a
+[2026-12-12 03:29:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfae076f4e0c829b11632888c61
+[2026-12-12 03:29:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 03:29:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 268/400 chars, resolved=True): PM Shehbaz launches policy to end violence against women, girls
+[2026-12-12 03:29:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfae076f4e0c829b11632888c61
+[2026-12-12 03:29:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Newspaper - Front Page - December 11, 2026
+[2026-12-12 03:29:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfafb64441f6bc542604b26839a
+[2026-12-12 03:29:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 139/400 chars, resolved=True): Punjabistan in uniform. The reality of the Pakistan military
+[2026-12-12 03:30:06 AM] [JOBS_BOT] [SUCCESS] Published: 71st National Track Cycling Championship Wapda News
+[2026-12-12 03:30:06 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 773 in / 418 out tokens
