@@ -37638,3 +37638,5 @@
 [2026-12-12 07:31:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cf83c25e14d0a9db15c9e75c33cf
 [2026-12-12 07:31:09 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 51/400 chars, resolved=True): Archaeologists Unearth Two Ancient Royal Tombs That Could Rewrite Maya
 [2026-12-12 07:31:09 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-12 11:30:11 AM] [NEWS_BOT] [SUCCESS] Published: Khawaja Asif expressed his 'weakness', says Murad on minister’s claim of PPP blackmailing govt
+[2026-12-12 11:30:12 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1110 in / 516 out tokens
