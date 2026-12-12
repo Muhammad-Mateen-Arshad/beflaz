@@ -37775,3 +37775,9 @@
 [2026-12-12 07:03:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d9a77498f4969933360bb6d88de2
 [2026-12-12 07:03:20 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
 [2026-12-12 07:03:20 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-12 07:03:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d9a786e574e519f0a4ed17cfe36e
+[2026-12-12 07:03:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipw
+[2026-12-12 07:03:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d9a786e574e519f0a4ed17cfe36e
+[2026-12-12 07:03:21 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Ngwevu Intloko Identification: Researchers confirm distinct species; r
+[2026-12-12 07:03:34 PM] [HISTORY_BOT] [SUCCESS] Published: Idaho professor unlocks secrets of the state's prehistoric crocodile country
+[2026-12-12 07:03:35 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 719 in / 481 out tokens
