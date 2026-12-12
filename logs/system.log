@@ -37887,3 +37887,20 @@
 [2026-12-12 11:30:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-12 11:30:43 PM] [HEALTH_BOT] [SUCCESS] Published: Healthy aging habits that support a stronger and more fulfilling life
 [2026-12-12 11:30:44 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1548 in / 561 out tokens
+[2026-12-12 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd924739d411aa9d5504114787dd
+[2026-12-12 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Ngwevu Intloko Identification: Researchers confirm distinct species; r
+[2026-12-12 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd924739d411aa9d5504114787dd
+[2026-12-12 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Scientists found new clues hidden inside T rex bones - the results are
+[2026-12-12 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd924739d411aa9d5504114787dd
+[2026-12-12 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): A 66-Million-Year-Old Skull Fell Into a Scientist's Hand. It Turned Ou
+[2026-12-12 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd9257e174971a4f417a44f999a4
+[2026-12-12 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-12 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd9257e174971a4f417a44f999a4
+[2026-12-12 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-12 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd9257e174971a4f417a44f999a4
+[2026-12-12 11:30:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-12 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd92530f84c9ca408b1a5bd6fc52
+[2026-12-12 11:30:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): New study identifies multiple velociraptor species. What did Jurassic 
+[2026-12-12 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd92530f84c9ca408b1a5bd6fc52
+[2026-12-12 11:30:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): 8 (very weird) animals that outlived the dinosaurs – including one tha
+[2026-12-12 11:30:46 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
