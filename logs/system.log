@@ -37856,3 +37856,18 @@
 [2026-12-12 11:29:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
 [2026-12-12 11:29:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Conflict Between India and Pakistan
 [2026-12-12 11:29:46 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
+[2026-12-12 11:29:49 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-12 11:29:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8eae343490c814abf9c9a14ef1
+[2026-12-12 11:29:49 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 170/300 chars, resolved=True): Jim Osman
+[2026-12-12 11:29:50 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-12 11:29:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8ee517a4a808dd4906b2b0c3f4
+[2026-12-12 11:29:50 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-12 11:29:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8ee517a4a808dd4906b2b0c3f4
+[2026-12-12 11:29:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-12 11:29:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8ef46044720bf4bd39cac3e457
+[2026-12-12 11:29:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): Netflix Is About To Bring a New Kind of Squid Game Series Very Soon
+[2026-12-12 11:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8ef46044720bf4bd39cac3e457
+[2026-12-12 11:29:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 127/300 chars, resolved=True): The best Netflix series of 2026 worth every minute of your screen time
+[2026-12-12 11:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8f0bf864a4c81619b6d301da13
+[2026-12-12 11:29:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 160/300 chars, resolved=True): Everything to Know About Hide and See!: Turkish Series Adapted From Hi
+[2026-12-12 11:29:52 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
