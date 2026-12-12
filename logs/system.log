@@ -37505,3 +37505,7 @@
 [2026-12-12 12:58:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c3dd2224da7a27705c207f625c
 [2026-12-12 12:58:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
 [2026-12-12 12:58:37 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-12 12:58:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c3e32a444be846df7bafa35010
+[2026-12-12 12:58:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Canadian fossil expert hopes to find SS Mount Temple, a 1916 WWI shipw
+[2026-12-12 12:59:08 AM] [HISTORY_BOT] [SUCCESS] Published: Prehistoric ‘Dawn Turtle’ fossil shows India’s wandering subcontinent created unique wildlife
+[2026-12-12 12:59:10 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1330 in / 589 out tokens
