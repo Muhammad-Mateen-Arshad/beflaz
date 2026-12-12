@@ -37702,3 +37702,5 @@
 [2026-12-12 11:31:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d309f5fbd4adb81aa6aff3cafaff
 [2026-12-12 11:31:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): The mysterious ancient burials that leave archaeologists with question
 [2026-12-12 11:31:45 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-12 03:29:45 PM] [NEWS_BOT] [SUCCESS] Published: CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi
+[2026-12-12 03:29:46 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 645 in / 461 out tokens

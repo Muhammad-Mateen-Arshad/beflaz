@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:d7eeff0677deb2c6": {
-   "s": "legacy",
-   "n": "history",
-   "t": "Workers Dredging a River Found Lost Iron Age Cargo Meant for an Ancient Army - Popular Mec",
-   "at": ""
-  },
-  "t:f231c178f412d762": {
-   "s": "legacy",
-   "n": "history",
-   "t": "Perrysburg dedicates Native American burial monument - Sent-trib",
-   "at": ""
-  },
   "t:df2c6a05cd41080b": {
    "s": "legacy",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "A blind Tay student’s journey beyond boundaries",
    "at": "2026-12-12T11:31:21+00:00"
+  },
+  "t:358cd44c1faf1a49": {
+   "s": "posted",
+   "n": "news",
+   "t": "CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi",
+   "at": "2026-12-12T15:29:45+00:00"
+  },
+  "u:de7038e5e58a04fd": {
+   "s": "posted",
+   "n": "news",
+   "t": "CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi",
+   "at": "2026-12-12T15:29:45+00:00"
   }
  }
 }
