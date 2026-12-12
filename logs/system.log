@@ -37704,3 +37704,19 @@
 [2026-12-12 11:31:45 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
 [2026-12-12 03:29:45 PM] [NEWS_BOT] [SUCCESS] Published: CTD claims 3 TTP terrorists planning to target sensitive institutions arrested in Karachi
 [2026-12-12 03:29:46 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 645 in / 461 out tokens
+[2026-12-12 03:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686a84fd4ec199bfdcb0cf24904
+[2026-12-12 03:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 86/400 chars, resolved=True): Cash-strapped Pakistan allows foreigners to hunt its national animal
+[2026-12-12 03:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686a84fd4ec199bfdcb0cf24904
+[2026-12-12 03:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): For first time, youth getting jobs on merit: Punjab CM Mann
+[2026-12-12 03:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686a84fd4ec199bfdcb0cf24904
+[2026-12-12 03:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): 'Jinnah Ji Ko Naman' Remark: Cong Leader Apologises After Sparking Row
+[2026-12-12 03:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686a84fd4ec199bfdcb0cf24904
+[2026-12-12 03:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 03:29:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686b7ef34e878e01627ff164127
+[2026-12-12 03:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 03:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 268/400 chars, resolved=True): Pakistan launches final 2026 polio drive today to halt virus spread
+[2026-12-12 03:29:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686b7ef34e878e01627ff164127
+[2026-12-12 03:29:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-12 03:29:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686cbac1463aa585d068bd9b046
+[2026-12-12 03:29:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 03:29:49 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
