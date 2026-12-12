@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:7b0c961df6e76fb8": {
-   "s": "legacy",
-   "n": "history",
-   "t": "'Of course I am worried': Live Science readers react to US weapons in space",
-   "at": ""
-  },
-  "t:16abd5c733417532": {
-   "s": "legacy",
-   "n": "history",
-   "t": "Climate change will harm our health. Here's what could protect us.",
-   "at": ""
-  },
   "t:b9d85a55ee40fc68": {
    "s": "legacy",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Jaws of the Cretaceous: Fossil finds reveal that giant and cat-sized crocodiles once roame",
    "at": "2026-12-11T23:31:09+00:00"
+  },
+  "t:100b4767bf9865a5": {
+   "s": "posted",
+   "n": "news",
+   "t": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
+   "at": "2026-12-12T00:55:27+00:00"
+  },
+  "u:af5a5ef70d3a8bf5": {
+   "s": "posted",
+   "n": "news",
+   "t": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships",
+   "at": "2026-12-12T00:55:27+00:00"
   }
  }
 }
