@@ -37473,3 +37473,7 @@
 [2026-12-11 11:31:09 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1479 in / 531 out tokens
 [2026-12-12 12:55:27 AM] [NEWS_BOT] [SUCCESS] Published: Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships
 [2026-12-12 12:55:28 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1091 in / 549 out tokens
+[2026-12-12 12:55:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9b8049b7492994ba838f6c28b19
+[2026-12-12 12:55:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Government recruitments must be based on merit rather than personal ti
+[2026-12-12 12:56:36 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Supreme Court Mandates Merit in Public Job Hiring
+[2026-12-12 12:56:37 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1007 in / 396 out tokens
