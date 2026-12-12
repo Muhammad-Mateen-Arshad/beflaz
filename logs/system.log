@@ -37735,3 +37735,11 @@
 [2026-12-12 03:30:06 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 975 in / 388 out tokens
 [2026-12-12 03:30:23 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Berry College Inclusive Program State Grant Funding
 [2026-12-12 03:30:24 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 808 in / 420 out tokens
+[2026-12-12 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-12 03:30:25 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-12 03:30:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d68912124475da8a1ebc9fd23f93
+[2026-12-12 03:30:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-12 03:30:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d68a155ce4576adaffc1b1d258fa
+[2026-12-12 03:30:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-12 03:31:00 PM] [HEALTH_BOT] [SUCCESS] Published: This simple supplement may give older adults more energy and a better mood
+[2026-12-12 03:31:00 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1092 in / 599 out tokens
