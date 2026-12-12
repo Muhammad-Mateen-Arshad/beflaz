@@ -37666,3 +37666,7 @@
 [2026-12-12 11:30:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 56/300 chars, resolved=True): New shows & movies to watch this weekend: Netflix’s ‘The Murder of Jon
 [2026-12-12 11:30:51 AM] [DRAMAS_BOT] [SUCCESS] Published: ‘Spider-Man: Brand New Day’ Swings Onto Netflix This Month
 [2026-12-12 11:30:53 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1505 in / 551 out tokens
+[2026-12-12 11:30:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d306d9f49444e97daa47c638b747
+[2026-12-12 11:30:54 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 128/400 chars, resolved=True): Ireland refused 79% of Palestinian student visa applications in 2026, 
+[2026-12-12 11:31:21 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Fulbright and YSEALI Fully Funded Scholarship Guide
+[2026-12-12 11:31:23 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1641 in / 481 out tokens
