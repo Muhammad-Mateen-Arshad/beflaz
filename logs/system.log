@@ -37720,3 +37720,16 @@
 [2026-12-12 03:29:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686cbac1463aa585d068bd9b046
 [2026-12-12 03:29:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-12 03:29:49 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
+[2026-12-12 03:29:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-12 03:29:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686f913241b89d1968b473e4421
+[2026-12-12 03:29:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-12 03:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d686f913241b89d1968b473e4421
+[2026-12-12 03:29:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-12 03:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d6870bc7e4748a62786336e9c6fc
+[2026-12-12 03:29:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 150/300 chars, resolved=True): 3 best Netflix series to binge-watch this weekend (Dec 11–13, 2026)
+[2026-12-12 03:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d6870bc7e4748a62786336e9c6fc
+[2026-12-12 03:29:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 131/300 chars, resolved=True): 8 new TV shows to watch this weekend on Netflix, Hulu, and Apple TV (D
+[2026-12-12 03:29:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d6870bc7e4748a62786336e9c6fc
+[2026-12-12 03:29:53 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 116/300 chars, resolved=True): ‘The Corrections’ on Netflix: Cast, Plot, Release Date and Everything 
+[2026-12-12 03:30:05 PM] [DRAMAS_BOT] [SUCCESS] Published: Melissa McCarthy explains why she doesn't think JonBenét Ramsey's family killed her
+[2026-12-12 03:30:06 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 975 in / 388 out tokens
