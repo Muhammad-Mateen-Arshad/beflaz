@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:46cd2529b7884974": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Solar manufacturing policy needed to unlock jobs, exports: Punjab governor",
-   "at": "2026-09-25T14:47:58+00:00"
-  },
-  "t:d79fbcbf6197993d": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "NADRA announces new job opportunities for 2026",
-   "at": "2026-09-25T14:48:01+00:00"
-  },
   "u:cbe261259cd2e600": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Bolsena: A Gigantic Etruscan Sanctuary Discovered—Altars, Votive Offerings, and a Temple A",
    "at": "2026-12-12T19:31:33+00:00"
+  },
+  "t:29644fb542234f43": {
+   "s": "posted",
+   "n": "news",
+   "t": "Iranian Supreme Leader Mojtaba Khamenei rejects calls to act as top Shia authority",
+   "at": "2026-12-12T23:29:42+00:00"
+  },
+  "u:6ffa25c12649be21": {
+   "s": "posted",
+   "n": "news",
+   "t": "Iranian Supreme Leader Mojtaba Khamenei rejects calls to act as top Shia authority",
+   "at": "2026-12-12T23:29:42+00:00"
   }
  }
 }
