@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:cbe261259cd2e600": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "NADRA announces new job opportunities for 2026",
-   "at": "2026-09-25T14:48:01+00:00"
-  },
-  "t:c4912f811687fc2a": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Pakistanis in Saudi Arabia Get New NADRA, Passport Appointment System",
-   "at": "2026-09-25T14:48:02+00:00"
-  },
   "u:cb94f43cecaea059": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Iranian Supreme Leader Mojtaba Khamenei rejects calls to act as top Shia authority",
    "at": "2026-12-12T23:29:42+00:00"
+  },
+  "t:6400d92f34932c98": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Punjab Approves Increase in Honhaar Scholarships",
+   "at": "2026-12-12T23:30:07+00:00"
+  },
+  "u:7b3d6638dd2d7b87": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Punjab Approves Increase in Honhaar Scholarships",
+   "at": "2026-12-12T23:30:07+00:00"
   }
  }
 }

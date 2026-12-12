@@ -37871,3 +37871,7 @@
 [2026-12-12 11:29:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8f0bf864a4c81619b6d301da13
 [2026-12-12 11:29:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 160/300 chars, resolved=True): Everything to Know About Hide and See!: Turkish Series Adapted From Hi
 [2026-12-12 11:29:52 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
+[2026-12-12 11:29:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd8f004dd4d88ab2419be8cc2978
+[2026-12-12 11:29:53 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 128/400 chars, resolved=True): Ireland refused 79% of Palestinian student visa applications in 2026, 
+[2026-12-12 11:30:07 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Honhaar Scholarship Program Expansion Details
+[2026-12-12 11:30:08 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 917 in / 466 out tokens
