@@ -37657,3 +37657,12 @@
 [2026-12-12 11:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304624cf4e159cc095aca1422ac
 [2026-12-12 11:30:15 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
 [2026-12-12 11:30:15 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
+[2026-12-12 11:30:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-12 11:30:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304a2a3c4353aec785b404e5521
+[2026-12-12 11:30:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-12 11:30:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304a2a3c4353aec785b404e5521
+[2026-12-12 11:30:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-12 11:30:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304b039c40a58bc3baf5485b023
+[2026-12-12 11:30:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 56/300 chars, resolved=True): New shows & movies to watch this weekend: Netflix’s ‘The Murder of Jon
+[2026-12-12 11:30:51 AM] [DRAMAS_BOT] [SUCCESS] Published: ‘Spider-Man: Brand New Day’ Swings Onto Netflix This Month
+[2026-12-12 11:30:53 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1505 in / 551 out tokens
