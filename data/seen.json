@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:846868b389b3d0af": {
-   "s": "thin",
-   "n": "history",
-   "t": "Remarkable 40 Million Year Old Discovery in Oceanside",
-   "at": "2026-09-25T12:16:26+00:00"
-  },
-  "t:431f05f485f2be03": {
-   "s": "thin",
-   "n": "history",
-   "t": "New Fossil Discovery Challenges Timeline of Tanzania’s Oldest Dinosaur Fossils",
-   "at": "2026-09-25T12:16:28+00:00"
-  },
   "u:21af54ad2db96bb0": {
    "s": "thin",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Rare skull of a 67-million-year-old armored dinosaur that lived alongside T. rex was found",
    "at": "2026-12-12T15:31:18+00:00"
+  },
+  "t:d067e8b24de63afe": {
+   "s": "posted",
+   "n": "news",
+   "t": "No final Saudi nuclear power deal until Riyadh recognises Israel, US says",
+   "at": "2026-12-12T19:02:01+00:00"
+  },
+  "u:8aecd485d8dac1de": {
+   "s": "posted",
+   "n": "news",
+   "t": "No final Saudi nuclear power deal until Riyadh recognises Israel, US says",
+   "at": "2026-12-12T19:02:01+00:00"
   }
  }
 }
