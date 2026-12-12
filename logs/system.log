@@ -37488,3 +37488,20 @@
 [2026-12-12 12:57:26 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1143 in / 548 out tokens
 [2026-12-12 12:58:19 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Sukkur IBA University Scholarships and Youth Opportunities
 [2026-12-12 12:58:19 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1135 in / 506 out tokens
+[2026-12-12 12:58:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-12 12:58:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-12 12:58:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c2d11c74fdfa3a26dffd338dc4
+[2026-12-12 12:58:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 3 Ultra-Processed Foods Linked to Faster Aging—And 1 That May Slow Agi
+[2026-12-12 12:58:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c2d11c74fdfa3a26dffd338dc4
+[2026-12-12 12:58:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Top 5 nutritionists transforming health and wellness in 2026
+[2026-12-12 12:58:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c2d11c74fdfa3a26dffd338dc4
+[2026-12-12 12:58:22 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-12 12:58:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c2d11c74fdfa3a26dffd338dc4
+[2026-12-12 12:58:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-12 12:58:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c3dd2224da7a27705c207f625c
+[2026-12-12 12:58:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-12 12:58:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c3dd2224da7a27705c207f625c
+[2026-12-12 12:58:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 53/800 chars, resolved=True): This Low-Impact Workout May Be More Effective Than Weight Lifting, New
+[2026-12-12 12:58:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c9c3dd2224da7a27705c207f625c
+[2026-12-12 12:58:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 74/800 chars, resolved=True): Experts say tai chi is one of the best low-impact workouts for healthy
+[2026-12-12 12:58:37 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
