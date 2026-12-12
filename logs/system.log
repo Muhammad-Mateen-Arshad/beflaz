@@ -37539,3 +37539,13 @@
 [2026-12-12 03:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 133/300 chars, resolved=True): From 'Bad Day' to 'The Man with the Bag,' 10 movies to stream now
 [2026-12-12 03:30:23 AM] [DRAMAS_BOT] [SUCCESS] Published: ‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series
 [2026-12-12 03:30:24 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 815 in / 448 out tokens
+[2026-12-12 03:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfd14b874e93944717636c17ff2
+[2026-12-12 03:30:25 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 83/400 chars, resolved=True): Santa Clara Women’s Soccer Points at Post-House Strategy For College S
+[2026-12-12 03:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfd14b874e93944717636c17ff2
+[2026-12-12 03:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 13 to December 19, 2026): Here's the cosmic r
+[2026-12-12 03:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfd29b9f4f04b01d58a41b16912
+[2026-12-12 03:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): ADB supports gender equality; inclusion in Pakistan’s power transmissi
+[2026-12-12 03:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfd29b9f4f04b01d58a41b16912
+[2026-12-12 03:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): India asks UNSC to look beyond Afghanistan to tackle terror networks, 
+[2026-12-12 03:30:40 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan UK Educational Cooperation and Scholarships
+[2026-12-12 03:30:41 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1609 in / 446 out tokens
