@@ -37640,3 +37640,20 @@
 [2026-12-12 07:31:09 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
 [2026-12-12 11:30:11 AM] [NEWS_BOT] [SUCCESS] Published: Khawaja Asif expressed his 'weakness', says Murad on minister’s claim of PPP blackmailing govt
 [2026-12-12 11:30:12 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1110 in / 516 out tokens
+[2026-12-12 11:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304491634f048555cc06dc805a3
+[2026-12-12 11:30:13 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Government recruitments must be based on merit rather than personal ti
+[2026-12-12 11:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304491634f048555cc06dc805a3
+[2026-12-12 11:30:13 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Haleon Pakistan inaugurates expansion of Panadol manufacturing facilit
+[2026-12-12 11:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304491634f048555cc06dc805a3
+[2026-12-12 11:30:13 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): 'Jinnah Ji Ko Naman' Remark: Cong Leader Apologises After Sparking Row
+[2026-12-12 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d30459d604015b1424407708b3eb
+[2026-12-12 11:30:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d30459d604015b1424407708b3eb
+[2026-12-12 11:30:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 12, 2026
+[2026-12-12 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d30459d604015b1424407708b3eb
+[2026-12-12 11:30:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Pakistan Economy
+[2026-12-12 11:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304624cf4e159cc095aca1422ac
+[2026-12-12 11:30:15 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-12 11:30:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d304624cf4e159cc095aca1422ac
+[2026-12-12 11:30:15 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-12 11:30:15 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
