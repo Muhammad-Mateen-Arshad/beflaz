@@ -37549,3 +37549,13 @@
 [2026-12-12 03:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): India asks UNSC to look beyond Afghanistan to tackle terror networks, 
 [2026-12-12 03:30:40 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan UK Educational Cooperation and Scholarships
 [2026-12-12 03:30:41 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1609 in / 446 out tokens
+[2026-12-12 03:30:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-12 03:30:42 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-12 03:30:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfe2a2f54d7997b78e6b4251973
+[2026-12-12 03:30:43 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-12 03:30:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbfe2a2f54d7997b78e6b4251973
+[2026-12-12 03:30:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-12 03:30:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cbff2d3aa48f0b31244051826859
+[2026-12-12 03:30:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-12 03:31:13 AM] [HEALTH_BOT] [SUCCESS] Published: This Surprising Habit May Be as Effective as Weight Lifting for Older Adults
+[2026-12-12 03:31:14 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1588 in / 672 out tokens
