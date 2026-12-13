@@ -38008,3 +38008,18 @@
 [2026-12-13 07:34:25 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
 [2026-12-13 07:35:07 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mansfield College Oxford-Foster Graduate Scholarships
 [2026-12-13 07:35:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1124 in / 454 out tokens
+[2026-12-13 07:35:08 AM] [HEALTH_BOT] [WARN] Feed HTTP 403: https://www.nih.gov/news-releases/feed.xml
+[2026-12-13 07:35:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-13 07:35:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-13 07:35:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4aadbbdc41f190e74f521d6bd98
+[2026-12-13 07:35:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-13 07:35:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4aadbbdc41f190e74f521d6bd98
+[2026-12-13 07:35:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-13 07:35:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4aadbbdc41f190e74f521d6bd98
+[2026-12-13 07:35:25 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Beauty and Longevity, at Your Convenience
+[2026-12-13 07:35:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4abdf64b473f8252ca284bf295a
+[2026-12-13 07:35:25 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-13 07:35:26 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 07:35:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-13 07:36:06 AM] [HEALTH_BOT] [SUCCESS] Published: Creatine may help build muscle and strength even without exercise
+[2026-12-13 07:36:07 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1388 in / 548 out tokens
