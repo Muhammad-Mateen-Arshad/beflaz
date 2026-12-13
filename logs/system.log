@@ -37907,3 +37907,19 @@
 [2026-12-13 03:29:25 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-13 03:29:40 AM] [NEWS_BOT] [SUCCESS] Published: PTI’s KP lawmakers form panel for talks
 [2026-12-13 03:29:41 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1495 in / 496 out tokens
+[2026-12-13 03:29:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e11263cac414eb4f67fbaa4fc154
+[2026-12-13 03:29:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): For first time, youth getting jobs on merit: Punjab CM Mann
+[2026-12-13 03:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e11263cac414eb4f67fbaa4fc154
+[2026-12-13 03:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 03:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e1127168848c092cfb15e5533303
+[2026-12-13 03:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 03:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e1127168848c092cfb15e5533303
+[2026-12-13 03:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-13 03:29:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e1127168848c092cfb15e5533303
+[2026-12-13 03:29:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 12, 2026
+[2026-12-13 03:29:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e1128d11849c3b3d43759133cc2e
+[2026-12-13 03:29:44 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 03:29:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e1128d11849c3b3d43759133cc2e
+[2026-12-13 03:29:44 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-13 03:29:44 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Conflict Between India and Pakistan
+[2026-12-13 03:29:45 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
