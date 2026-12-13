@@ -38154,3 +38154,8 @@
 [2026-12-13 07:31:32 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Top 5 nutritionists transforming health and wellness in 2026
 [2026-12-13 07:31:51 PM] [HEALTH_BOT] [SUCCESS] Published: Losing Weight Without Trying? Lung Cancer May Show This Warning Sign Before Respiratory Symptoms Appear
 [2026-12-13 07:31:52 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1470 in / 547 out tokens
+[2026-12-13 07:31:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ef2a994e74717a4648e3f6b47cab
+[2026-12-13 07:31:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Fossils collected in the Gobi Desert in the 1920s just revealed three 
+[2026-12-13 07:31:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 07:32:29 PM] [HISTORY_BOT] [SUCCESS] Published: A dinosaur fossil may have preserved traces of its own blood
+[2026-12-13 07:32:30 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1549 in / 557 out tokens
