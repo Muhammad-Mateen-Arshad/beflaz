@@ -38103,3 +38103,11 @@
 [2026-12-13 11:30:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 174/400 chars, resolved=True): Mumbai 3.0: Raigad Pen City to attract USD 9 bn investment, generate 2
 [2026-12-13 11:31:12 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Government Jobs Merit Recruitment Update
 [2026-12-13 11:31:12 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1672 in / 408 out tokens
+[2026-12-13 11:31:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-13 11:31:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-13 11:31:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8204965e40e8bf6e2d7a97e9dc2
+[2026-12-13 11:31:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-13 11:31:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8204965e40e8bf6e2d7a97e9dc2
+[2026-12-13 11:31:17 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-13 11:33:19 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Officially Confirms Very Gritty New Series From ‘On My Block’ Creator
+[2026-12-13 11:33:20 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1649 in / 542 out tokens
