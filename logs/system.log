@@ -38145,3 +38145,6 @@
 [2026-12-13 07:30:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 50/300 chars, resolved=True): In just 1 day, Netflix's new 6-part true crime series is already No. 1
 [2026-12-13 07:30:58 PM] [DRAMAS_BOT] [SUCCESS] Published: The True Story of ‘The Murder of JonBenét Ramsey’ Is More Chilling Than the Netflix Series
 [2026-12-13 07:30:59 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1694 in / 491 out tokens
+[2026-12-13 07:31:01 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 07:31:28 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: BGTS Doctoral Positions at Freie Universitat Berlin
+[2026-12-13 07:31:29 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1522 in / 668 out tokens
