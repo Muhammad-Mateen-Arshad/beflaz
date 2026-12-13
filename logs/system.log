@@ -38034,3 +38034,19 @@
 [2026-12-13 07:36:45 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1586 in / 444 out tokens
 [2026-12-13 08:15:53 AM] [NEWS_BOT] [SUCCESS] Published: Americans show solidarity with Muslims as Milwaukee mosque shooting, rising threats compound fears
 [2026-12-13 08:15:54 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1466 in / 510 out tokens
+[2026-12-13 08:15:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543af0d640fbac87efd547ec7e7
+[2026-12-13 08:15:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Ruling BNP can 'rein in' Hasina's Awami League without police help: Ba
+[2026-12-13 08:15:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543af0d640fbac87efd547ec7e7
+[2026-12-13 08:15:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): For first time, youth getting jobs on merit: Punjab CM Mann
+[2026-12-13 08:15:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543af0d640fbac87efd547ec7e7
+[2026-12-13 08:15:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 08:15:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543ba5cb4fceb7715b9ca5706a8
+[2026-12-13 08:15:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 08:15:56 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 290/400 chars, resolved=True): Pakistan launches final 2026 polio drive today to halt virus spread
+[2026-12-13 08:15:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543ba5cb4fceb7715b9ca5706a8
+[2026-12-13 08:15:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-13 08:15:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543df0f04e3ba39d595948be9f3
+[2026-12-13 08:15:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 08:15:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543df0f04e3ba39d595948be9f3
+[2026-12-13 08:15:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-13 08:15:57 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
