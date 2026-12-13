@@ -38006,3 +38006,5 @@
 [2026-12-13 07:34:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a8166334c96880eec276f13229
 [2026-12-13 07:34:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 54/300 chars, resolved=True): Netflix's first-ever release of horror hit celebrates almost 10B minut
 [2026-12-13 07:34:25 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
+[2026-12-13 07:35:07 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mansfield College Oxford-Foster Graduate Scholarships
+[2026-12-13 07:35:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1124 in / 454 out tokens
