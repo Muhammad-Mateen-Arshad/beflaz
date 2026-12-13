@@ -37974,3 +37974,20 @@
 [2026-12-13 07:30:07 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-13 07:34:16 AM] [NEWS_BOT] [SUCCESS] Published: Dr Richard Montgomery to replace Jane Marriott as British envoy to Pakistan
 [2026-12-13 07:34:17 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 800 in / 550 out tokens
+[2026-12-13 07:34:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7964654d1db21fe1ed708b184
+[2026-12-13 07:34:18 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): For first time, youth getting jobs on merit: Punjab CM Mann
+[2026-12-13 07:34:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7964654d1db21fe1ed708b184
+[2026-12-13 07:34:18 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 07:34:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7a52364af0af57a48e7800a16
+[2026-12-13 07:34:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 07:34:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7a52364af0af57a48e7800a16
+[2026-12-13 07:34:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-13 07:34:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7a52364af0af57a48e7800a16
+[2026-12-13 07:34:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 12, 2026
+[2026-12-13 07:34:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7be1bc431db28858f8c7c649d
+[2026-12-13 07:34:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-13 07:34:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7be1bc431db28858f8c7c649d
+[2026-12-13 07:34:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-13 07:34:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4a7be1bc431db28858f8c7c649d
+[2026-12-13 07:34:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 12, 2026
+[2026-12-13 07:34:20 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
