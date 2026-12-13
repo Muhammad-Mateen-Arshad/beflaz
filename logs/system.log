@@ -37968,3 +37968,9 @@
 [2026-12-13 03:30:46 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
 [2026-12-13 03:31:01 AM] [HISTORY_BOT] [SUCCESS] Published: Hunan Museum Unveils "Spirit of the Earth: World Jade Culture Exhibition"
 [2026-12-13 03:31:03 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1196 in / 507 out tokens
+[2026-12-13 07:29:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-13 07:29:41 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-13 07:29:52 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-13 07:30:07 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 07:34:16 AM] [NEWS_BOT] [SUCCESS] Published: Dr Richard Montgomery to replace Jane Marriott as British envoy to Pakistan
+[2026-12-13 07:34:17 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 800 in / 550 out tokens
