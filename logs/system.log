@@ -38126,3 +38126,5 @@
 [2026-12-13 11:37:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e83844bd94f0ba51752227ee5087
 [2026-12-13 11:37:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-13 11:37:41 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-13 11:43:11 AM] [HISTORY_BOT] [SUCCESS] Published: Fossilized vomit reveals the secret lives of Jurassic sea monsters
+[2026-12-13 11:43:11 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1463 in / 482 out tokens
