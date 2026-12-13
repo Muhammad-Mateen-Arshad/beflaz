@@ -38161,3 +38161,9 @@
 [2026-12-13 07:32:30 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1549 in / 557 out tokens
 [2026-12-13 11:30:22 PM] [NEWS_BOT] [SUCCESS] Published: MQM-P attendance in NA session uncertain as party's call-attention notice dropped from agenda
 [2026-12-13 11:30:23 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 896 in / 535 out tokens
+[2026-12-13 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2a9075b94cc68ab7a049824f7f1
+[2026-12-13 11:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 124/400 chars, resolved=True): UP freed from stigma of curfews, riots and violence: CM Yogi
+[2026-12-13 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2a9075b94cc68ab7a049824f7f1
+[2026-12-13 11:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Ruling BNP can rein in Hasina's Awami League without police help: Bang
+[2026-12-13 11:31:09 PM] [JOBS_BOT] [SUCCESS] Published: Chhattisgarh Youth Entrepreneurship Initiative Details
+[2026-12-13 11:31:09 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1738 in / 363 out tokens
