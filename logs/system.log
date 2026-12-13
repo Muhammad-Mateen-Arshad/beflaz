@@ -37943,3 +37943,14 @@
 [2026-12-13 03:30:09 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-13 03:30:25 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Romania Government Scholarships for Pakistani Students
 [2026-12-13 03:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 982 in / 447 out tokens
+[2026-12-13 03:30:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-13 03:30:27 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-13 03:30:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e115303684d2fa159befa63beca8
+[2026-12-13 03:30:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-13 03:30:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e115303684d2fa159befa63beca8
+[2026-12-13 03:30:43 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-13 03:30:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e115303684d2fa159befa63beca8
+[2026-12-13 03:30:43 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Beauty and Longevity, at Your Convenience
+[2026-12-13 03:30:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e1163a3654c5fb1ca85f573bbc3c
+[2026-12-13 03:30:44 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-13 03:30:44 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
