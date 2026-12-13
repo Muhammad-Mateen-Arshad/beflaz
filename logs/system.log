@@ -38023,3 +38023,12 @@
 [2026-12-13 07:35:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-13 07:36:06 AM] [HEALTH_BOT] [SUCCESS] Published: Creatine may help build muscle and strength even without exercise
 [2026-12-13 07:36:07 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1388 in / 548 out tokens
+[2026-12-13 07:36:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4ae71bb3491f93f993c6a75cccc
+[2026-12-13 07:36:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Ngwevu Intloko Identification: Researchers confirm distinct species; r
+[2026-12-13 07:36:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4ae71bb3491f93f993c6a75cccc
+[2026-12-13 07:36:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Ultimate dinosaur fossil dig! Unboxing & excavating surprising dino to
+[2026-12-13 07:36:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e4ae71bb3491f93f993c6a75cccc
+[2026-12-13 07:36:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Major freshwater fish lineages emerged near the extinction of nonavian
+[2026-12-13 07:36:09 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 07:36:43 AM] [HISTORY_BOT] [SUCCESS] Published: This Underrated Connecticut Museum Hides Real Mummies And A Jaw-Dropping 110-Foot Dinosaur Mural
+[2026-12-13 07:36:45 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1586 in / 444 out tokens
