@@ -38065,3 +38065,5 @@
 [2026-12-13 08:16:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5442b6df46228523a4ddd7e34ae
 [2026-12-13 08:16:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Einstein' Trailer: Matthew Gray Gubler and Melissa Fumero Solve Cases
 [2026-12-13 08:16:02 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
+[2026-12-13 08:16:19 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Onsi Sawiris Scholarship 2027: USA Study Guide
+[2026-12-13 08:16:21 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1564 in / 649 out tokens
