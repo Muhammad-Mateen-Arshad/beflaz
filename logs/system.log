@@ -38113,3 +38113,16 @@
 [2026-12-13 11:33:20 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1649 in / 542 out tokens
 [2026-12-13 11:37:22 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Oxford-Foster Graduate Scholarships at Mansfield College
 [2026-12-13 11:37:23 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1130 in / 454 out tokens
+[2026-12-13 11:37:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-13 11:37:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-13 11:37:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8374d82b44e1b7b208df095866d
+[2026-12-13 11:37:25 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-13 11:37:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8374d82b44e1b7b208df095866d
+[2026-12-13 11:37:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-13 11:37:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8374d82b44e1b7b208df095866d
+[2026-12-13 11:37:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-13 11:37:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e8374d82b44e1b7b208df095866d
+[2026-12-13 11:37:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Beauty and Longevity, at Your Convenience
+[2026-12-13 11:37:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e83844bd94f0ba51752227ee5087
+[2026-12-13 11:37:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-13 11:37:41 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
