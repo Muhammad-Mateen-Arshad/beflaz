@@ -37904,3 +37904,6 @@
 [2026-12-12 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1dd92530f84c9ca408b1a5bd6fc52
 [2026-12-12 11:30:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): 8 (very weird) animals that outlived the dinosaurs – including one tha
 [2026-12-12 11:30:46 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-13 03:29:25 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 03:29:40 AM] [NEWS_BOT] [SUCCESS] Published: PTI’s KP lawmakers form panel for talks
+[2026-12-13 03:29:41 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1495 in / 496 out tokens
