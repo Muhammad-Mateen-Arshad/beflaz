@@ -38187,3 +38187,17 @@
 [2026-12-13 11:31:59 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-13 11:32:27 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Al-Azhar University Scholarships for Pakistani Students
 [2026-12-13 11:32:28 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1496 in / 348 out tokens
+[2026-12-13 11:32:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-13 11:32:29 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-13 11:32:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b0d82424744ac6048d8cd007ac
+[2026-12-13 11:32:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Top 5 nutritionists transforming health and wellness in 2026
+[2026-12-13 11:32:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b0d82424744ac6048d8cd007ac
+[2026-12-13 11:32:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-13 11:32:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b0d82424744ac6048d8cd007ac
+[2026-12-13 11:32:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-13 11:32:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b0e377048d88a2f8560cf7b408
+[2026-12-13 11:32:31 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-13 11:32:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b0e377048d88a2f8560cf7b408
+[2026-12-13 11:32:31 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-13 11:32:50 PM] [HEALTH_BOT] [SUCCESS] Published: Understanding How the Aging Process Affects Overall Health
+[2026-12-13 11:32:51 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1526 in / 582 out tokens
