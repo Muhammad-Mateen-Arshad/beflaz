@@ -38148,3 +38148,9 @@
 [2026-12-13 07:31:01 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-13 07:31:28 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: BGTS Doctoral Positions at Freie Universitat Berlin
 [2026-12-13 07:31:29 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1522 in / 668 out tokens
+[2026-12-13 07:31:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-13 07:31:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-13 07:31:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ef29262e247e99bdd366c015078e
+[2026-12-13 07:31:32 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Top 5 nutritionists transforming health and wellness in 2026
+[2026-12-13 07:31:51 PM] [HEALTH_BOT] [SUCCESS] Published: Losing Weight Without Trying? Lung Cancer May Show This Warning Sign Before Respiratory Symptoms Appear
+[2026-12-13 07:31:52 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1470 in / 547 out tokens
