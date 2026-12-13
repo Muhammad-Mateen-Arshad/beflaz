@@ -38130,3 +38130,9 @@
 [2026-12-13 11:43:11 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1463 in / 482 out tokens
 [2026-12-13 07:30:02 PM] [NEWS_BOT] [SUCCESS] Published: 'ACC should exist only if it serves a purpose': Naqvi casts doubt on Asian cricket body's future
 [2026-12-13 07:30:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1556 in / 480 out tokens
+[2026-12-13 07:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ef23b9e424d14bb6a7789a949550
+[2026-12-13 07:30:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 124/400 chars, resolved=True): UP freed from stigma of curfews, riots and violence: CM Yogi
+[2026-12-13 07:30:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ef23b9e424d14bb6a7789a949550
+[2026-12-13 07:30:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Ruling BNP can rein in Hasina's Awami League without police help: Bang
+[2026-12-13 07:30:30 PM] [JOBS_BOT] [SUCCESS] Published: Chhattisgarh Youth Entrepreneurship Initiative Details
+[2026-12-13 07:30:32 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1719 in / 392 out tokens
