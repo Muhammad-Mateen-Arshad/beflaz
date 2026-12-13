@@ -38201,3 +38201,16 @@
 [2026-12-13 11:32:31 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-13 11:32:50 PM] [HEALTH_BOT] [SUCCESS] Published: Understanding How the Aging Process Affects Overall Health
 [2026-12-13 11:32:51 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1526 in / 582 out tokens
+[2026-12-13 11:32:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b2423e64df8a4b88e8c0052992
+[2026-12-13 11:32:52 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Fossils collected in the Gobi Desert in the 1920s just revealed three 
+[2026-12-13 11:32:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 11:33:09 PM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (145 words, need 150)): Scientists studying fossils from Idaho have identified a cat-sized cro
+[2026-12-13 11:33:31 PM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (121 words, need 150)): Ferrisaurus Identification: Scientists identify new dinosaur; find poi
+[2026-12-13 11:33:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b4b09ea4238aba4e89976c91b0
+[2026-12-13 11:33:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-13 11:33:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b4b09ea4238aba4e89976c91b0
+[2026-12-13 11:33:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-13 11:33:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2b4b09ea4238aba4e89976c91b0
+[2026-12-13 11:33:32 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-13 11:33:58 PM] [HISTORY_BOT] [SUCCESS] Published: 4,000-Year-Old Goat Grave Discovered with a Scepter, Jewelry, and Elaborate Human-Style Grave Goods
+[2026-12-13 11:34:00 PM] [HISTORY_BOT] [INFO] AI usage: 3 calls, 2796 in / 1015 out tokens
