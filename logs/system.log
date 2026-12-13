@@ -38080,3 +38080,20 @@
 [2026-12-13 08:16:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e546767ca47cbb6fc315b1e8def6
 [2026-12-13 08:16:39 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-13 08:16:39 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-13 08:16:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5467328a49aab854b6539f8bc7a
+[2026-12-13 08:16:40 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Ngwevu Intloko Identification: Researchers confirm distinct species; r
+[2026-12-13 08:16:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5467328a49aab854b6539f8bc7a
+[2026-12-13 08:16:40 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Ultimate dinosaur fossil dig! Unboxing & excavating surprising dino to
+[2026-12-13 08:16:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5467328a49aab854b6539f8bc7a
+[2026-12-13 08:16:40 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Major freshwater fish lineages emerged near the extinction of nonavian
+[2026-12-13 08:16:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5467328a49aab854b6539f8bc7a
+[2026-12-13 08:16:40 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): A 66-Million-Year-Old Skull Fell Into a Scientist's Hand. It Turned Ou
+[2026-12-13 08:16:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e546862b341428cf2f906d7f6f9d
+[2026-12-13 08:16:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-13 08:16:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e546862b341428cf2f906d7f6f9d
+[2026-12-13 08:16:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-13 08:16:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e546862b341428cf2f906d7f6f9d
+[2026-12-13 08:16:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-13 08:16:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e546918024b05b0ee8125d797877
+[2026-12-13 08:16:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Czech mission’s rediscovery of two Saqqara tombs among top 10 archaeol
+[2026-12-13 08:16:41 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
