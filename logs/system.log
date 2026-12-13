@@ -37938,3 +37938,8 @@
 [2026-12-13 03:29:50 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-13 03:30:06 AM] [DRAMAS_BOT] [SUCCESS] Published: Everything to Know About Hide and See!: Turkish Series Adapted From Hikmet Hükümenoğlu’s Novel Releasing on December 17
 [2026-12-13 03:30:06 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1539 in / 515 out tokens
+[2026-12-13 03:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e113f9e824b2bacd5a6cb96d1983
+[2026-12-13 03:30:07 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 128/400 chars, resolved=True): Ireland refused 79% of Palestinian student visa applications in 2026, 
+[2026-12-13 03:30:09 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 03:30:25 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Romania Government Scholarships for Pakistani Students
+[2026-12-13 03:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 982 in / 447 out tokens
