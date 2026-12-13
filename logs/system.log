@@ -38099,3 +38099,7 @@
 [2026-12-13 08:16:41 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
 [2026-12-13 11:30:48 AM] [NEWS_BOT] [SUCCESS] Published: At Milan roadshow, Privatisation Commission seeks interest in outsourcing of Islamabad International Airport
 [2026-12-13 11:30:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 810 in / 418 out tokens
+[2026-12-13 11:30:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e81e916264af09bbeb56a6a98a8e
+[2026-12-13 11:30:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 174/400 chars, resolved=True): Mumbai 3.0: Raigad Pen City to attract USD 9 bn investment, generate 2
+[2026-12-13 11:31:12 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Government Jobs Merit Recruitment Update
+[2026-12-13 11:31:12 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1672 in / 408 out tokens
