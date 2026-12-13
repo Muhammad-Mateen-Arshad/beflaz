@@ -38181,3 +38181,9 @@
 [2026-12-13 11:31:13 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-13 11:31:56 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s Mind-Bending Sci-Fi Series Officially Returns After a 2-Year Wait
 [2026-12-13 11:31:57 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1622 in / 549 out tokens
+[2026-12-13 11:31:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Vadodara Class 6 student turned an idea about electronic waste into 
+[2026-12-13 11:31:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f2aeec6d2435dafb3afbe152c699
+[2026-12-13 11:31:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Punjab CM approves Honhaar Scholarships for 178,000 studentsPublished 
+[2026-12-13 11:31:59 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-13 11:32:27 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Al-Azhar University Scholarships for Pakistani Students
+[2026-12-13 11:32:28 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1496 in / 348 out tokens
