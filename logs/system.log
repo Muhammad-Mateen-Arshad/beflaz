@@ -38050,3 +38050,18 @@
 [2026-12-13 08:15:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e543df0f04e3ba39d595948be9f3
 [2026-12-13 08:15:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
 [2026-12-13 08:15:57 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
+[2026-12-13 08:16:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-13 08:16:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-13 08:16:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5441a73c476eb82b34d16963569
+[2026-12-13 08:16:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-13 08:16:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5441a73c476eb82b34d16963569
+[2026-12-13 08:16:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-13 08:16:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e544177a142479a6217c3ce70e56
+[2026-12-13 08:16:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): Netflix Is About To Bring a New Kind of Squid Game Series Very Soon
+[2026-12-13 08:16:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e544177a142479a6217c3ce70e56
+[2026-12-13 08:16:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 124/300 chars, resolved=True): What the real JonBenét Ramsey's family has said about Netflix's contro
+[2026-12-13 08:16:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e544177a142479a6217c3ce70e56
+[2026-12-13 08:16:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 54/300 chars, resolved=True): Netflix's first-ever release of horror hit celebrates almost 10B minut
+[2026-12-13 08:16:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5442b6df46228523a4ddd7e34ae
+[2026-12-13 08:16:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Einstein' Trailer: Matthew Gray Gubler and Melissa Fumero Solve Cases
+[2026-12-13 08:16:02 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 9}
