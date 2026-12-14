@@ -38264,3 +38264,17 @@
 [2026-12-14 03:29:27 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-14 03:30:02 AM] [NEWS_BOT] [SUCCESS] Published: Wapda eyes another $500m bond for key dam
 [2026-12-14 03:30:03 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1672 in / 583 out tokens
+[2026-12-14 03:30:05 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 03:30:20 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Building a business ready Pakistan
+[2026-12-14 03:30:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f62bbe99a476a8eda64b6ea0f052
+[2026-12-14 03:30:21 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): NCCIA arrests over 100 suspects, busts 4 illegal call centres
+[2026-12-14 03:30:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f62cd11884fcdb13b61949bbec51
+[2026-12-14 03:30:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-14 03:30:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f62cd11884fcdb13b61949bbec51
+[2026-12-14 03:30:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-14 03:30:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f62cd11884fcdb13b61949bbec51
+[2026-12-14 03:30:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 12, 2026
+[2026-12-14 03:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f62ce4a02429a91e30fcc6cf1c0a
+[2026-12-14 03:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 124/400 chars, resolved=True): UP freed from stigma of curfews, riots and violence: CM Yogi
+[2026-12-14 03:30:45 AM] [JOBS_BOT] [SUCCESS] Published: Wapda Union Demands Recruitment for Vacant Posts
+[2026-12-14 03:30:46 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2593 in / 933 out tokens
