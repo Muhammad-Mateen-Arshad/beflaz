@@ -38348,3 +38348,5 @@
 [2026-12-14 07:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9b1042da4e34aaa18cda80a199e
 [2026-12-14 07:30:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 118/300 chars, resolved=True): New OTT releases (December 14-December 20): 13 new movies & shows arri
 [2026-12-14 07:30:25 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-14 07:30:56 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Global Youth Convention 2027 Scholarships in Germany
+[2026-12-14 07:30:57 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1565 in / 619 out tokens
