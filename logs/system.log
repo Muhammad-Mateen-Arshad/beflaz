@@ -38450,3 +38450,6 @@
 [2026-12-14 11:59:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fda2b6c534dcda74b5a1a58a3385
 [2026-12-14 11:59:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Czech mission’s rediscovery of two Saqqara tombs among top 10 archaeol
 [2026-12-14 11:59:40 AM] [HISTORY_BOT] [ERROR] Nothing published. Last error: RemoteProtocolError: Server disconnected without sending a response.
+[2026-12-14 07:29:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-14 07:29:57 PM] [NEWS_BOT] [SUCCESS] Published: CDF Munir stresses need for 'synergy' between army and LEAs in fight against terrorism: ISPR
+[2026-12-14 07:29:59 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 872 in / 546 out tokens
