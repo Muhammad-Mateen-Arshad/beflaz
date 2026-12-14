@@ -38293,3 +38293,6 @@
 [2026-12-14 03:30:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f62ea15344c19ad28df164c284bb
 [2026-12-14 03:30:50 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 124/300 chars, resolved=True): What the real JonBenét Ramsey's family has said about Netflix's contro
 [2026-12-14 03:30:50 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-14 03:30:52 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 03:31:13 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Build Dakota Scholarship Expansion: Full Tuition Guide
+[2026-12-14 03:31:15 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1601 in / 582 out tokens
