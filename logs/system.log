@@ -38523,3 +38523,22 @@
 [2026-12-14 08:11:20 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 261/400 chars, resolved=True): FG, Google announce 100,000 AI, tech scholarships under 3MTT from Janu
 [2026-12-14 08:11:56 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: DCU Empower PhD Scholarships 2027: How to Apply
 [2026-12-14 08:11:57 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1436 in / 590 out tokens
+[2026-12-14 08:11:57 PM] [HEALTH_BOT] [WARN] Feed HTTP 429: https://www.nih.gov/news-releases/feed.xml
+[2026-12-14 08:11:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-14 08:11:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-14 08:11:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b204d8e49b64291ac17af4133210d2
+[2026-12-14 08:11:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 113/800 chars, resolved=True): Products registered dietitians recommend for anyone starting a GLP-1 m
+[2026-12-14 08:11:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b204d8e49b64291ac17af4133210d2
+[2026-12-14 08:11:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-14 08:11:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b204d8e49b64291ac17af4133210d2
+[2026-12-14 08:11:59 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-14 08:11:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b204d8f02d4440bb050e369c305ba3
+[2026-12-14 08:11:59 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): New study highlights the risks of excessive supplement use among older
+[2026-12-14 08:11:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b204d8f02d4440bb050e369c305ba3
+[2026-12-14 08:11:59 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-14 08:12:00 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 08:12:09 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-14 08:12:19 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-14 08:12:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-14 08:14:20 PM] [HEALTH_BOT] [SUCCESS] Published: Ministry strengthens healthcare policies to promote healthy ageing
+[2026-12-14 08:14:21 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 858 in / 495 out tokens
