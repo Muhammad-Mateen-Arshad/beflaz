@@ -38360,3 +38360,7 @@
 [2026-12-14 07:31:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
 [2026-12-14 07:31:16 AM] [HEALTH_BOT] [SUCCESS] Published: Cryptoxanthin Market
 [2026-12-14 07:31:17 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1608 in / 472 out tokens
+[2026-12-14 07:31:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9b4584dd42c391116001c163e7d
+[2026-12-14 07:31:18 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Fossils collected in the Gobi Desert in the 1920s just revealed three 
+[2026-12-14 07:31:38 AM] [HISTORY_BOT] [SUCCESS] Published: Dinosaurs return to Inverlock park redevelopment plan
+[2026-12-14 07:31:38 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 739 in / 495 out tokens
