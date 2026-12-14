@@ -38241,3 +38241,16 @@
 [2026-12-14 02:45:32 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): MOL Pakistan signs MoU with NUST for scholarship programme
 [2026-12-14 02:45:51 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: MOL Pakistan NUST E&P Scholarship Program Launched
 [2026-12-14 02:45:52 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 959 in / 457 out tokens
+[2026-12-14 02:45:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-14 02:45:53 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-14 02:45:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f586194f14c4cb91ef3eea8119c5
+[2026-12-14 02:45:54 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-14 02:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f586194f14c4cb91ef3eea8119c5
+[2026-12-14 02:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-14 02:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f586194f14c4cb91ef3eea8119c5
+[2026-12-14 02:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-14 02:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f58716a144fcea1a5c8e29233878
+[2026-12-14 02:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-14 02:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f58716a144fcea1a5c8e29233878
+[2026-12-14 02:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-14 02:46:09 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
