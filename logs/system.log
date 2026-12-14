@@ -38309,3 +38309,10 @@
 [2026-12-14 03:31:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f6315fc274ddaad6754b8d3e2b98
 [2026-12-14 03:31:33 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-14 03:31:33 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-14 03:31:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f63163f394471a531e8f6ef8e87b
+[2026-12-14 03:31:34 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Fossils collected in the Gobi Desert in the 1920s just revealed three 
+[2026-12-14 03:31:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f63163f394471a531e8f6ef8e87b
+[2026-12-14 03:31:34 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): When crocodiles roamed Idaho: CEI professor reveals new fossil finding
+[2026-12-14 03:31:36 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 03:32:09 AM] [HISTORY_BOT] [SUCCESS] Published: The Fascinating Science Museum In Maryland That Makes For The Most Delightful Day Trip Ever
+[2026-12-14 03:32:09 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1546 in / 444 out tokens
