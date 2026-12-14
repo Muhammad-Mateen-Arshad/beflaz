@@ -38254,3 +38254,10 @@
 [2026-12-14 02:46:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f58716a144fcea1a5c8e29233878
 [2026-12-14 02:46:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-14 02:46:09 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-14 02:46:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f5872fcc244f0b63811ecb5491f9
+[2026-12-14 02:46:10 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Fossils collected in the Gobi Desert in the 1920s just revealed three 
+[2026-12-14 02:46:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f5872fcc244f0b63811ecb5491f9
+[2026-12-14 02:46:10 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): When crocodiles roamed Idaho: CEI professor reveals new fossil finding
+[2026-12-14 02:46:11 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 02:46:28 AM] [HISTORY_BOT] [SUCCESS] Published: A century-old fossil offers a glimpse of life before the dinosaurs
+[2026-12-14 02:46:29 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 938 in / 496 out tokens
