@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:8dffabd574e9b812": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Pakistan plans Karachi apparel hub targeting $2.2 billion in annual exports",
-   "at": "2026-09-25T16:06:09+00:00"
-  },
-  "t:ae20fa7a75a737de": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "As Pakistanis head to Gulf jobs, private firms step in to teach culture and conduct",
-   "at": "2026-09-25T16:06:10+00:00"
-  },
   "u:d323721668e039b2": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "A 21ft-long Stegosaurus fossil could fetch $9m at auction this month",
    "at": "2026-12-14T19:35:19+00:00"
+  },
+  "t:54536dd0675f8673": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
+   "at": "2026-12-14T20:09:25+00:00"
+  },
+  "u:2f4f6f853eb62ac6": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
+   "at": "2026-12-14T20:09:25+00:00"
   }
  }
 }
