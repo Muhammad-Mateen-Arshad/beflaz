@@ -38376,3 +38376,20 @@
 [2026-12-14 11:37:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-14 11:38:03 AM] [NEWS_BOT] [SUCCESS] Published: State Bank of Pakistan keeps policy rate unchanged at 12pc
 [2026-12-14 11:38:03 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1421 in / 615 out tokens
+[2026-12-14 11:38:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51c135548a8b1c5fb89904ec75
+[2026-12-14 11:38:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan's Gwadar port faces setback as Chinese operator moves key man
+[2026-12-14 11:38:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51c135548a8b1c5fb89904ec75
+[2026-12-14 11:38:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's Gwadar port in deep trouble as Chinese operators shift base
+[2026-12-14 11:38:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51c135548a8b1c5fb89904ec75
+[2026-12-14 11:38:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): NCCIA arrests over 100 suspects, busts 4 illegal call centres
+[2026-12-14 11:38:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51e1af24ed8a3a515f7388c4b8
+[2026-12-14 11:38:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-14 11:38:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51e1af24ed8a3a515f7388c4b8
+[2026-12-14 11:38:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 12, 2026
+[2026-12-14 11:38:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51e1af24ed8a3a515f7388c4b8
+[2026-12-14 11:38:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 12, 2026
+[2026-12-14 11:38:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51fd2c3465bbfc594935939833
+[2026-12-14 11:38:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan's Gwadar port faces setback as Chinese operator moves key man
+[2026-12-14 11:38:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51fd2c3465bbfc594935939833
+[2026-12-14 11:38:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's Gwadar port in deep trouble as Chinese operators shift base
+[2026-12-14 11:38:07 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
