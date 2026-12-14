@@ -38393,3 +38393,16 @@
 [2026-12-14 11:38:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd51fd2c3465bbfc594935939833
 [2026-12-14 11:38:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's Gwadar port in deep trouble as Chinese operators shift base
 [2026-12-14 11:38:07 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-14 11:38:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-14 11:38:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd5207dad49a895937d6f0a1ad64
+[2026-12-14 11:38:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Jim Osman
+[2026-12-14 11:38:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-14 11:41:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-14 11:41:55 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-14 11:42:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-14 11:42:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-14 11:42:51 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-14 11:43:18 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:44:23 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:45:27 AM] [DRAMAS_BOT] [SUCCESS] Published: Automobilista 2’s fundamental 1.7 update split into five parts
+[2026-12-14 11:45:28 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1706 in / 658 out tokens
