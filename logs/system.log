@@ -38565,3 +38565,16 @@
 [2026-12-14 11:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207bfd386940d0a66a2b8b75f1305
 [2026-12-14 11:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 14, 2026
 [2026-12-14 11:30:05 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-14 11:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-14 11:30:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-14 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c0038524efe971242d0655643e
+[2026-12-14 11:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-14 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c0096df455f87e8226e1e8a29f
+[2026-12-14 11:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 100/300 chars, resolved=True): Netflix’s new true-crime series becomes No. 1 worldwide just 3 days af
+[2026-12-14 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c0096df455f87e8226e1e8a29f
+[2026-12-14 11:30:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): ‘Wednesday’ Season 3’s Release Date Fixes Netflix’s Season 2 Decision
+[2026-12-14 11:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c0096df455f87e8226e1e8a29f
+[2026-12-14 11:30:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 132/300 chars, resolved=True): New on Netflix this week: All the new releases you can stream (Dec. 14
+[2026-12-14 11:30:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 11:30:43 PM] [DRAMAS_BOT] [SUCCESS] Published: What’s Coming to Netflix This Week: December 14 to 20, 2026
+[2026-12-14 11:30:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1724 in / 599 out tokens
