@@ -38406,3 +38406,18 @@
 [2026-12-14 11:44:23 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-14 11:45:27 AM] [DRAMAS_BOT] [SUCCESS] Published: Automobilista 2’s fundamental 1.7 update split into five parts
 [2026-12-14 11:45:28 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1706 in / 658 out tokens
+[2026-12-14 11:45:30 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-14 11:45:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-14 11:45:54 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-14 11:46:09 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 11:46:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-14 11:48:11 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:48:59 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:49:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:50:09 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:51:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:51:58 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:52:31 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:53:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:54:43 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: David Sainsbury International MSc Scholarship 2027 at UEA
+[2026-12-14 11:54:43 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1643 in / 740 out tokens
