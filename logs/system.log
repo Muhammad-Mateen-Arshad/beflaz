@@ -38318,3 +38318,18 @@
 [2026-12-14 03:32:09 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1546 in / 444 out tokens
 [2026-12-14 07:29:56 AM] [NEWS_BOT] [SUCCESS] Published: 5.4-magnitude earthquake in northwestern China kills 61, injures 121
 [2026-12-14 07:29:57 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1422 in / 572 out tokens
+[2026-12-14 07:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9af66c404416be67f2429039612
+[2026-12-14 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): NCCIA arrests over 100 suspects, busts 4 illegal call centres
+[2026-12-14 07:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9af78e3f423abe9defa7b7e1363
+[2026-12-14 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-14 07:30:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9af702a4496ba96a80b842dd12a
+[2026-12-14 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 124/400 chars, resolved=True): UP freed from stigma of curfews, riots and violence: CM Yogi
+[2026-12-14 07:30:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9af702a4496ba96a80b842dd12a
+[2026-12-14 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): India and Canada Successfully Conclude India-Canada CEPA Negotiations
+[2026-12-14 07:30:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9af702a4496ba96a80b842dd12a
+[2026-12-14 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Liberation War gave us the right to live with dignity: FF Monirul
+[2026-12-14 07:30:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f9af702a4496ba96a80b842dd12a
+[2026-12-14 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): J and K: Apni Party's Altaf Bukhari says he will contest Srinagar LS b
+[2026-12-14 07:30:02 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 07:30:20 AM] [JOBS_BOT] [SUCCESS] Published: WAPDA Union Demands Hiring for 90,000 Vacant Posts
+[2026-12-14 07:30:21 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 967 in / 467 out tokens
