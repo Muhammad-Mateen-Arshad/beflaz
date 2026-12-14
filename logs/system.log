@@ -38421,3 +38421,16 @@
 [2026-12-14 11:53:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-14 11:54:43 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: David Sainsbury International MSc Scholarship 2027 at UEA
 [2026-12-14 11:54:43 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1643 in / 740 out tokens
+[2026-12-14 11:54:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-14 11:54:45 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-14 11:55:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd905a4d3424ba884adeaffed577
+[2026-12-14 11:55:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 136/800 chars, resolved=True): Which Ultra-Processed Foods Speed Up Aging? Which Slow Aging Down?
+[2026-12-14 11:55:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd905a4d3424ba884adeaffed577
+[2026-12-14 11:55:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-14 11:55:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd905a4d3424ba884adeaffed577
+[2026-12-14 11:55:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-14 11:55:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd915f68c4ba485614c8739960f8
+[2026-12-14 11:55:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-14 11:55:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd915f68c4ba485614c8739960f8
+[2026-12-14 11:55:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-14 11:55:01 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
