@@ -38542,3 +38542,6 @@
 [2026-12-14 08:12:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-12-14 08:14:20 PM] [HEALTH_BOT] [SUCCESS] Published: Ministry strengthens healthcare policies to promote healthy ageing
 [2026-12-14 08:14:21 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 858 in / 495 out tokens
+[2026-12-14 08:14:23 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 08:15:27 PM] [HISTORY_BOT] [SUCCESS] Published: New horse-sized dinosaur had silly short arms like ‘T. rex’
+[2026-12-14 08:15:28 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1134 in / 534 out tokens
