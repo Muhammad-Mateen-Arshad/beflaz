@@ -38520,3 +38520,6 @@
 [2026-12-14 08:10:06 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-14 08:11:17 PM] [DRAMAS_BOT] [SUCCESS] Published: U.S. escalates pressure on Cuban leadership: Accept exile or risk invasion
 [2026-12-14 08:11:18 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1524 in / 476 out tokens
+[2026-12-14 08:11:20 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 261/400 chars, resolved=True): FG, Google announce 100,000 AI, tech scholarships under 3MTT from Janu
+[2026-12-14 08:11:56 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: DCU Empower PhD Scholarships 2027: How to Apply
+[2026-12-14 08:11:57 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1436 in / 590 out tokens
