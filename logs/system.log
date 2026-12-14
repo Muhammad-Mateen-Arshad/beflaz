@@ -38487,3 +38487,9 @@
 [2026-12-14 07:30:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-14 07:32:19 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Deakin University Fully Funded PhD Scholarship 2026
 [2026-12-14 07:32:20 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1498 in / 521 out tokens
+[2026-12-14 07:32:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-14 07:32:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-14 07:32:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2044465863486ca032a4ab85a9d9a
+[2026-12-14 07:32:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 113/800 chars, resolved=True): Products registered dietitians recommend for anyone starting a GLP-1 m
+[2026-12-14 07:33:38 PM] [HEALTH_BOT] [SUCCESS] Published: Biohacking Market Forecast to Grow from $2.06 Billion (2026) to $7.98 Billion by 2032, Profiling Oura, WHOOP, Garmin & 22 Other Key Players
+[2026-12-14 07:33:40 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1696 in / 543 out tokens
