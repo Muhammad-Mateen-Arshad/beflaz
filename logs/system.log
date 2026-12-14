@@ -38218,3 +38218,18 @@
 [2026-12-14 02:45:08 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1482 in / 480 out tokens
 [2026-12-14 02:45:27 AM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Mining Project Employment and Job Details
 [2026-12-14 02:45:27 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1548 in / 487 out tokens
+[2026-12-14 02:45:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-14 02:45:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f5848bffe4c3c85e501f9c6b92c1
+[2026-12-14 02:45:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Jim Osman
+[2026-12-14 02:45:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-14 02:45:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f584911f242d7916c0f660e2605a
+[2026-12-14 02:45:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-14 02:45:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f584911f242d7916c0f660e2605a
+[2026-12-14 02:45:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-14 02:45:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f584911f242d7916c0f660e2605a
+[2026-12-14 02:45:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): 84th Golden Globes: Christopher Nolan’s ‘The Odyssey’ leads with 9 nom
+[2026-12-14 02:45:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f58491c384664b587381af6a5aed
+[2026-12-14 02:45:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 45/300 chars, resolved=True): Where to watch Season 4 of ‘From’: Netflix/MGM+ streaming info
+[2026-12-14 02:45:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f58491c384664b587381af6a5aed
+[2026-12-14 02:45:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 147/300 chars, resolved=True): New Episodes of The Breakdown Now Streaming on Netflix with Two Season
+[2026-12-14 02:45:30 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
