@@ -38582,3 +38582,17 @@
 [2026-12-14 11:30:45 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-14 11:31:20 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Affluenz Top 25 African Philanthropists List 2026
 [2026-12-14 11:31:20 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1535 in / 606 out tokens
+[2026-12-14 11:31:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-14 11:31:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-14 11:31:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c4a294c403cb8ffd5e08fd3d09
+[2026-12-14 11:31:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 113/800 chars, resolved=True): Products registered dietitians recommend for anyone starting a GLP-1 m
+[2026-12-14 11:31:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c4a294c403cb8ffd5e08fd3d09
+[2026-12-14 11:31:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-14 11:31:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c4a294c403cb8ffd5e08fd3d09
+[2026-12-14 11:31:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-14 11:31:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c4ac4e4420fac352b48b4e8346
+[2026-12-14 11:31:23 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 88/800 chars, resolved=True): Nearly half of chronically lonely older adults developed dementia in a
+[2026-12-14 11:31:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b207c4ac4e4420fac352b48b4e8346
+[2026-12-14 11:31:23 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-14 11:31:23 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 292/800 chars, resolved=True): Healthy Living: A local guide to aging well in and around Petaluma
+[2026-12-14 11:31:23 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
