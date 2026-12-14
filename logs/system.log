@@ -38578,3 +38578,7 @@
 [2026-12-14 11:30:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-14 11:30:43 PM] [DRAMAS_BOT] [SUCCESS] Published: What’s Coming to Netflix This Week: December 14 to 20, 2026
 [2026-12-14 11:30:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1724 in / 599 out tokens
+[2026-12-14 11:30:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 261/400 chars, resolved=True): FG, Google announce 100,000 AI, tech scholarships under 3MTT from Janu
+[2026-12-14 11:30:45 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 11:31:20 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Affluenz Top 25 African Philanthropists List 2026
+[2026-12-14 11:31:20 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1535 in / 606 out tokens
