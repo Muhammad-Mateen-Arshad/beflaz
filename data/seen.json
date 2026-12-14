@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:74352867193eddc1": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Explainer: Why jobseekers are protesting results of a major civil service exam",
-   "at": "2026-09-25T15:16:57+00:00"
-  },
-  "t:e3519763cc09dcc6": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "SPSC moves FCC against SHC recruitment order",
-   "at": "2026-09-25T15:16:58+00:00"
-  },
   "u:69ee51f654d85d73": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "A century-old fossil offers a glimpse of life before the dinosaurs",
    "at": "2026-12-14T02:46:28+00:00"
+  },
+  "t:2af23d4aa6e10c48": {
+   "s": "posted",
+   "n": "news",
+   "t": "Wapda eyes another $500m bond for key dam",
+   "at": "2026-12-14T03:30:02+00:00"
+  },
+  "u:ddc286bc2f086fd1": {
+   "s": "posted",
+   "n": "news",
+   "t": "Wapda eyes another $500m bond for key dam",
+   "at": "2026-12-14T03:30:02+00:00"
   }
  }
 }
