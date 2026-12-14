@@ -38364,3 +38364,15 @@
 [2026-12-14 07:31:18 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Fossils collected in the Gobi Desert in the 1920s just revealed three 
 [2026-12-14 07:31:38 AM] [HISTORY_BOT] [SUCCESS] Published: Dinosaurs return to Inverlock park redevelopment plan
 [2026-12-14 07:31:38 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 739 in / 495 out tokens
+[2026-12-14 11:29:58 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-14 11:30:22 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-14 11:30:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-14 11:32:31 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-14 11:33:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-14 11:34:06 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:34:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:35:24 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:36:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:37:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-14 11:38:03 AM] [NEWS_BOT] [SUCCESS] Published: State Bank of Pakistan keeps policy rate unchanged at 12pc
+[2026-12-14 11:38:03 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1421 in / 615 out tokens
