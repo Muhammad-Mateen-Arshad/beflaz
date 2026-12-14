@@ -38233,3 +38233,11 @@
 [2026-12-14 02:45:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f58491c384664b587381af6a5aed
 [2026-12-14 02:45:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 147/300 chars, resolved=True): New Episodes of The Breakdown Now Streaming on Netflix with Two Season
 [2026-12-14 02:45:30 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-14 02:45:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f584a108e4f60b1786a3099d6690
+[2026-12-14 02:45:31 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Vadodara Class 6 Student's E-Waste Mission Wins Him a Fully Funded Tri
+[2026-12-14 02:45:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f584b4dc64948a865793109a85b0
+[2026-12-14 02:45:31 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Punjab CM approves Honhaar Scholarships for 178,000 studentsPublished 
+[2026-12-14 02:45:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f584b4dc64948a865793109a85b0
+[2026-12-14 02:45:32 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): MOL Pakistan signs MoU with NUST for scholarship programme
+[2026-12-14 02:45:51 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: MOL Pakistan NUST E&P Scholarship Program Launched
+[2026-12-14 02:45:52 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 959 in / 457 out tokens
