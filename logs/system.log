@@ -38434,3 +38434,19 @@
 [2026-12-14 11:55:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd915f68c4ba485614c8739960f8
 [2026-12-14 11:55:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
 [2026-12-14 11:55:01 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-14 11:59:38 AM] [HISTORY_BOT] [ERROR] A 21ft-long Stegosaurus fossil could fetch $9m at auction this month -> RemoteProtocolError: Server disconnected without sending a response.
+[2026-12-14 11:59:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd916901d4487869d06a49177c41
+[2026-12-14 11:59:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Fossils collected in the Gobi Desert in the 1920s just revealed three 
+[2026-12-14 11:59:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fd916901d4487869d06a49177c41
+[2026-12-14 11:59:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Diluvicursor pickeringi: Fossil reveals distinct body types; powerful 
+[2026-12-14 11:59:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fda2ad4e64716ba5ca595688eace
+[2026-12-14 11:59:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-14 11:59:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fda2ad4e64716ba5ca595688eace
+[2026-12-14 11:59:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-14 11:59:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fda2ad4e64716ba5ca595688eace
+[2026-12-14 11:59:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Kinder Joy brings Jurassic World x Funko POP! collection to Delhi Comi
+[2026-12-14 11:59:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fda2b6c534dcda74b5a1a58a3385
+[2026-12-14 11:59:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-14 11:59:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fda2b6c534dcda74b5a1a58a3385
+[2026-12-14 11:59:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Czech mission’s rediscovery of two Saqqara tombs among top 10 archaeol
+[2026-12-14 11:59:40 AM] [HISTORY_BOT] [ERROR] Nothing published. Last error: RemoteProtocolError: Server disconnected without sending a response.
