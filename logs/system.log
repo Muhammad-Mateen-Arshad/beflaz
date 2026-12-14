@@ -38470,3 +38470,17 @@
 [2026-12-14 07:30:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2043ba49e3423ca3a9a6af40d4478
 [2026-12-14 07:30:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Securing Pakistan's mineral future
 [2026-12-14 07:30:03 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-14 07:30:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2043bb85c04f8388233d29e6a91b1
+[2026-12-14 07:30:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Jim Osman
+[2026-12-14 07:30:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-14 07:30:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-14 07:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2043bda51b4dfc8c7e2d18c76462d
+[2026-12-14 07:30:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Inva
+[2026-12-14 07:30:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2043bda51b4dfc8c7e2d18c76462d
+[2026-12-14 07:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
+[2026-12-14 07:30:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2043be628846eeba00562bcbfd00b
+[2026-12-14 07:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 132/300 chars, resolved=True): New on Netflix this week: All the new releases you can stream (Dec. 14
+[2026-12-14 07:30:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2043be628846eeba00562bcbfd00b
+[2026-12-14 07:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Netflix sets January 6 release date for new crime series Pushpak Vimaa
+[2026-12-14 07:30:45 PM] [DRAMAS_BOT] [SUCCESS] Published: New OTT releases to watch this week: 9 new movies and shows on SonyLIV, Netflix, JioHotstar, Prime Video and more
+[2026-12-14 07:30:48 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 394 in / 353 out tokens
