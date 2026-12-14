@@ -38484,3 +38484,6 @@
 [2026-12-14 07:30:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Netflix sets January 6 release date for new crime series Pushpak Vimaa
 [2026-12-14 07:30:45 PM] [DRAMAS_BOT] [SUCCESS] Published: New OTT releases to watch this week: 9 new movies and shows on SonyLIV, Netflix, JioHotstar, Prime Video and more
 [2026-12-14 07:30:48 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 394 in / 353 out tokens
+[2026-12-14 07:30:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-14 07:32:19 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Deakin University Fully Funded PhD Scholarship 2026
+[2026-12-14 07:32:20 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1498 in / 521 out tokens
