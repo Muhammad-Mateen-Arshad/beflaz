@@ -38647,3 +38647,11 @@
 [2026-12-15 03:31:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1527 in / 576 out tokens
 [2026-12-15 07:30:22 AM] [NEWS_BOT] [SUCCESS] Published: Asif stresses steps to alter administrative, constitutional structure ‘should not be transactional’
 [2026-12-15 07:30:23 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1341 in / 541 out tokens
+[2026-12-15 07:30:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20ec90fcb448ddad92568348527e1
+[2026-12-15 07:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan's Gwadar port faces setback as Chinese operator moves key man
+[2026-12-15 07:30:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20ec90fcb448ddad92568348527e1
+[2026-12-15 07:30:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's Gwadar port in deep trouble as Chinese operators shift base
+[2026-12-15 07:30:26 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 07:30:28 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-15 07:33:51 AM] [JOBS_BOT] [SUCCESS] Published: Gwadar Port CPEC Employment Updates: Key Details and Overview
+[2026-12-15 07:33:52 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1795 in / 483 out tokens
