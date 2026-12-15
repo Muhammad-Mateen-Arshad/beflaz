@@ -38687,3 +38687,8 @@
 [2026-12-15 07:35:27 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
 [2026-12-15 07:36:06 AM] [HISTORY_BOT] [SUCCESS] Published: New Short-Armed Dinosaur is Rewriting What We Know About the Evolution of Birds
 [2026-12-15 07:36:07 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 867 in / 551 out tokens
+[2026-12-15 11:31:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-15 11:31:32 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-15 11:31:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-15 11:32:54 AM] [NEWS_BOT] [SUCCESS] Published: Asif urges against politicising debate on provinces, says maintaining status quo could be ‘very disruptive’
+[2026-12-15 11:32:55 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1351 in / 467 out tokens
