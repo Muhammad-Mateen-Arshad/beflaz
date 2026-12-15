@@ -38793,3 +38793,5 @@
 [2026-12-15 04:09:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-15 04:12:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-15 04:12:48 PM] [DRAMAS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-15 04:16:12 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Lund University PhD Position in Political Science 2027
+[2026-12-15 04:16:12 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1514 in / 614 out tokens

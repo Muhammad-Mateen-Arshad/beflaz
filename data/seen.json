@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:95fd3eb0a80b44cf": {
-   "s": "thin",
-   "n": "health",
-   "t": "Sodium Carbonate | Na2CO3 | CID 10340",
-   "at": "2026-09-25T22:54:04+00:00"
-  },
-  "t:b13751161d6532c5": {
-   "s": "thin",
-   "n": "history",
-   "t": "New Dinosaur with Huge Claws and ‘Bizarre’ Features Discovered in China",
-   "at": "2026-09-25T22:54:07+00:00"
-  },
   "u:9f32132e4f18215f": {
    "s": "thin",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
    "at": "2026-12-15T11:39:41+00:00"
+  },
+  "t:287430fb542e9dd1": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Lund University Fully Funded PhD Position in Political Science 2027, Sweden",
+   "at": "2026-12-15T16:16:11+00:00"
+  },
+  "u:59301e3fea5c4ad6": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Lund University Fully Funded PhD Position in Political Science 2027, Sweden",
+   "at": "2026-12-15T16:16:11+00:00"
   }
  }
 }
