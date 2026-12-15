@@ -38744,3 +38744,18 @@
 [2026-12-15 11:38:02 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-15 11:39:41 AM] [HISTORY_BOT] [SUCCESS] Published: In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact
 [2026-12-15 11:39:41 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1587 in / 577 out tokens
+[2026-12-15 03:29:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-15 03:29:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-15 03:30:06 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-15 03:35:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-15 03:35:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-15 03:36:10 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:43:34 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:44:08 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:49:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:50:19 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:50:49 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:51:19 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 03:51:24 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:52:37 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 03:53:07 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
