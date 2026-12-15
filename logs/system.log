@@ -38838,3 +38838,8 @@
 [2026-12-15 05:17:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 48/300 chars, resolved=True): The Sticks trailer, photos, release date, and everything you need to k
 [2026-12-15 05:18:36 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s ‘Friday Night Lights’ Replacement Gets a Trailer and Release Date
 [2026-12-15 05:18:39 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1529 in / 485 out tokens
+[2026-12-15 05:18:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21766fafda4cfa820f37cd4d9636e
+[2026-12-15 05:18:40 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UK rejoins Erasmus+ in 2027: How Kenyan students, teachers can apply f
+[2026-12-15 05:18:41 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 05:19:23 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Nigeria Google 100,000 Digital Skills Scholarships
+[2026-12-15 05:19:24 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1155 in / 589 out tokens
