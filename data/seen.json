@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:369fd117eee3a4fc": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "‘Girl must be beautiful; that’s how this business works’: Cambodia agent recruiting Indian",
-   "at": "2026-09-26T02:13:06+00:00"
-  },
-  "t:b597033d0a5e5d33": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "Google’s Pakistan push: 960,000 jobs and counting",
-   "at": "2026-09-26T02:13:10+00:00"
-  },
   "u:9ccd862c96b505a8": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Ancient Temple Discovered on Saudi Arabian Islands Once Guarded by Roman Soldiers",
    "at": "2026-12-15T17:20:17+00:00"
+  },
+  "t:de1b0125369be627": {
+   "s": "posted",
+   "n": "news",
+   "t": "10 civilians martyred, 6 terrorists killed as clearance operation launched in Balochistan'",
+   "at": "2026-12-15T19:30:11+00:00"
+  },
+  "u:82a94276315bd1ea": {
+   "s": "posted",
+   "n": "news",
+   "t": "10 civilians martyred, 6 terrorists killed as clearance operation launched in Balochistan'",
+   "at": "2026-12-15T19:30:11+00:00"
   }
  }
 }
