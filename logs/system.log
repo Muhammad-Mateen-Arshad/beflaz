@@ -38795,3 +38795,20 @@
 [2026-12-15 04:12:48 PM] [DRAMAS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
 [2026-12-15 04:16:12 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Lund University PhD Position in Political Science 2027
 [2026-12-15 04:16:12 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1514 in / 614 out tokens
+[2026-12-15 04:16:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-15 04:16:14 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-15 04:16:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167ce4d644df5acffdd582caac29
+[2026-12-15 04:16:14 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 113/800 chars, resolved=True): Products registered dietitians recommend for anyone starting a GLP-1 m
+[2026-12-15 04:16:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167ce4d644df5acffdd582caac29
+[2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-15 04:16:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167ce4d644df5acffdd582caac29
+[2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): 5 longevity lessons from Japan where more people live to 100 than anyw
+[2026-12-15 04:16:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167ce4d644df5acffdd582caac29
+[2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Beauty and Longevity, at Your Convenience
+[2026-12-15 04:16:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167cf39434a5d9af04f383a64c9c
+[2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-15 04:16:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167cf39434a5d9af04f383a64c9c
+[2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-15 04:16:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167cf39434a5d9af04f383a64c9c
+[2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
