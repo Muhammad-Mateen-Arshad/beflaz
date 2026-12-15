@@ -38944,3 +38944,9 @@
 [2026-12-15 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd827dad49a78cdf8f40b4c45aa
 [2026-12-15 11:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Separatist Militants Kill 10 Civilians, Soldier in Pakistan Days After
 [2026-12-15 11:30:25 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
+[2026-12-15 11:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd927bdd4ca09ef6468511e34eb
+[2026-12-15 11:30:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-15 11:30:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-15 11:30:27 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 11:30:47 PM] [DRAMAS_BOT] [SUCCESS] Published: Dr Mehmet Oz Net Worth
+[2026-12-15 11:30:48 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1883 in / 557 out tokens
