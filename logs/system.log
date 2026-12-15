@@ -38967,3 +38967,10 @@
 [2026-12-15 11:31:11 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-15 11:31:33 PM] [HEALTH_BOT] [SUCCESS] Published: A field guide to horse supplements
 [2026-12-15 11:31:34 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1572 in / 482 out tokens
+[2026-12-15 11:31:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cdd7b53744cd92c3c95012e3212
+[2026-12-15 11:31:35 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): 90-million-year-old horse-sized dinosaur with surprisingly short arms 
+[2026-12-15 11:31:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cdd7b53744cd92c3c95012e3212
+[2026-12-15 11:31:35 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): New dinosaur species with 'unexpectedly short arms' discovered
+[2026-12-15 11:31:36 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 11:31:56 PM] [HISTORY_BOT] [SUCCESS] Published: Where dinosaurs roamed, solar energy plan raises preservation questions
+[2026-12-15 11:31:57 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1180 in / 502 out tokens
