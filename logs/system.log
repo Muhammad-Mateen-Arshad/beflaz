@@ -38683,3 +38683,7 @@
 [2026-12-15 07:35:25 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): New study highlights the risks of excessive supplement use among older
 [2026-12-15 07:35:26 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 292/800 chars, resolved=True): Healthy Living: A local guide to aging well in and around Petaluma
 [2026-12-15 07:35:26 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-15 07:35:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20edbee32a4a3dae3dc2a364b9f22
+[2026-12-15 07:35:27 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
+[2026-12-15 07:36:06 AM] [HISTORY_BOT] [SUCCESS] Published: New Short-Armed Dinosaur is Rewriting What We Know About the Evolution of Birds
+[2026-12-15 07:36:07 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 867 in / 551 out tokens
