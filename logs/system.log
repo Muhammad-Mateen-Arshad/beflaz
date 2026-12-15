@@ -38603,3 +38603,6 @@
 [2026-12-14 11:31:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-14 11:32:12 PM] [HISTORY_BOT] [SUCCESS] Published: Fossil of 100-Million-Year-Old 'Short-Armed' Carnivorous Dinosaur Unearthed in Mongolia—Could Rewrite the Path of Avian Evolution
 [2026-12-14 11:32:13 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1292 in / 533 out tokens
+[2026-12-15 03:29:35 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 03:29:53 AM] [NEWS_BOT] [SUCCESS] Published: Apex body set to disband KP peace committees
+[2026-12-15 03:29:54 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1416 in / 466 out tokens
