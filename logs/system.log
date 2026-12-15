@@ -38722,3 +38722,18 @@
 [2026-12-15 11:34:54 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 269/400 chars, resolved=True): FG, Google announce 100,000 AI, tech scholarships under 3MTT from Janu
 [2026-12-15 11:37:55 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Oxford-Foster Graduate Scholarships at Mansfield College
 [2026-12-15 11:37:56 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1779 in / 420 out tokens
+[2026-12-15 11:37:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-15 11:37:57 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-15 11:37:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21269555144aeaae5aba3b2116b1c
+[2026-12-15 11:37:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Top 5 nutritionists transforming health and wellness in 2026
+[2026-12-15 11:37:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21269555144aeaae5aba3b2116b1c
+[2026-12-15 11:37:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 113/800 chars, resolved=True): Products registered dietitians recommend for anyone starting a GLP-1 m
+[2026-12-15 11:37:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21269555144aeaae5aba3b2116b1c
+[2026-12-15 11:37:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-15 11:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21269624754747bc7a701a4145688
+[2026-12-15 11:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-15 11:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21269624754747bc7a701a4145688
+[2026-12-15 11:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-15 11:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21269624754747bc7a701a4145688
+[2026-12-15 11:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-15 11:37:59 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
