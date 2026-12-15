@@ -38901,3 +38901,8 @@
 [2026-12-15 07:32:11 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UK rejoins Erasmus+ in 2027: How Kenyan students, teachers can apply f
 [2026-12-15 07:32:55 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: SysIN Secures $110,000 Funding for Economic Data
 [2026-12-15 07:32:55 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 856 in / 503 out tokens
+[2026-12-15 07:32:56 PM] [HEALTH_BOT] [WARN] Feed HTTP 429: https://www.nih.gov/news-releases/feed.xml
+[2026-12-15 07:32:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-15 07:32:56 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-15 07:33:53 PM] [HEALTH_BOT] [SUCCESS] Published: Mount Sinai Researchers Study Functional Medicine Approach to Fall Reduction
+[2026-12-15 07:33:54 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1177 in / 495 out tokens
