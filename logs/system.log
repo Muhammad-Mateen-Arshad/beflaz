@@ -38959,3 +38959,11 @@
 [2026-12-15 11:30:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-15 11:31:09 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UNESCO China Great Wall Fellowship 2027-2028 Guide
 [2026-12-15 11:31:10 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1049 in / 620 out tokens
+[2026-12-15 11:31:10 PM] [HEALTH_BOT] [WARN] Feed HTTP 429: https://www.nih.gov/news-releases/feed.xml
+[2026-12-15 11:31:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-15 11:31:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-15 11:31:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cdbf967544cbb3554f313f96a29
+[2026-12-15 11:31:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 94/800 chars, resolved=True): Chipotle to remove nonstick grill surfaces after backlash
+[2026-12-15 11:31:11 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 11:31:33 PM] [HEALTH_BOT] [SUCCESS] Published: A field guide to horse supplements
+[2026-12-15 11:31:34 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1572 in / 482 out tokens
