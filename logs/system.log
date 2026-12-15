@@ -38620,3 +38620,8 @@
 [2026-12-15 03:30:37 AM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (100 words, need 150)): ‘Coming to America’ to ‘The Avengers’: 25 films added to US National F
 [2026-12-15 03:30:55 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s New True-Crime Series Becomes No. 1 Worldwide Just 3 Days After Release
 [2026-12-15 03:30:56 AM] [DRAMAS_BOT] [INFO] AI usage: 2 calls, 1363 in / 679 out tokens
+[2026-12-15 03:30:57 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 261/400 chars, resolved=True): FG, Google announce 100,000 AI, tech scholarships under 3MTT from Janu
+[2026-12-15 03:30:58 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 03:31:01 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-15 03:31:25 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Nelly Black and White Ball Scholarships Overview
+[2026-12-15 03:31:25 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1680 in / 476 out tokens
