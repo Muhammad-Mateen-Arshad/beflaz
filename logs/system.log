@@ -38877,3 +38877,15 @@
 [2026-12-15 05:20:18 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1439 in / 527 out tokens
 [2026-12-15 07:30:11 PM] [NEWS_BOT] [SUCCESS] Published: 10 civilians martyred, 6 terrorists killed as clearance operation launched in Balochistan's Pasni: ISPR
 [2026-12-15 07:30:12 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1591 in / 503 out tokens
+[2026-12-15 07:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b219545298949e486a7d0b0a43e277
+[2026-12-15 07:30:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): I’m a carer from Pakistan – indefinite leave to remain changes threate
+[2026-12-15 07:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b219545298949e486a7d0b0a43e277
+[2026-12-15 07:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-15 07:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b219546d58a45b4b911f499b9909a2
+[2026-12-15 07:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-15 07:30:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b219546d58a45b4b911f499b9909a2
+[2026-12-15 07:30:15 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 115/400 chars, resolved=True): Newspaper - Karachi - December 15, 2026
+[2026-12-15 07:30:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b219546d58a45b4b911f499b9909a2
+[2026-12-15 07:30:15 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Newspaper - Front Page - December 15, 2026
+[2026-12-15 07:31:12 PM] [JOBS_BOT] [SUCCESS] Published: Fake Job Call Centre Busted in Delhi: 7 Arrested
+[2026-12-15 07:31:13 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1226 in / 555 out tokens
