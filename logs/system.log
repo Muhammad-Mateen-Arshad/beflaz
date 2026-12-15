@@ -38709,3 +38709,11 @@
 [2026-12-15 11:32:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212569e2e74a39b27ab233d87055e
 [2026-12-15 11:32:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 15, 2026
 [2026-12-15 11:32:58 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-15 11:32:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21256b361c45d498f4f2981484af2
+[2026-12-15 11:32:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-15 11:33:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-15 11:33:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-15 11:33:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21256d179e46988901d816e482c9e
+[2026-12-15 11:33:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): ‘Wednesday’ Season 3’s Release Date Fixes Netflix’s Season 2 Decision
+[2026-12-15 11:34:51 AM] [DRAMAS_BOT] [SUCCESS] Published: JonBenet Ramsey’s Family Breaks Silence on New Netflix Limited Series
+[2026-12-15 11:34:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 968 in / 506 out tokens
