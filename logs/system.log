@@ -38897,3 +38897,7 @@
 [2026-12-15 07:31:15 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 48/300 chars, resolved=True): The Sticks trailer, photos, release date, and everything you need to k
 [2026-12-15 07:32:09 PM] [DRAMAS_BOT] [SUCCESS] Published: JonBenét Ramsey’s family speak out against series after Netflix 'refused demand' before release
 [2026-12-15 07:32:10 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1356 in / 489 out tokens
+[2026-12-15 07:32:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2195bbf4d5481a9d5015e3b4e550e
+[2026-12-15 07:32:11 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UK rejoins Erasmus+ in 2027: How Kenyan students, teachers can apply f
+[2026-12-15 07:32:55 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: SysIN Secures $110,000 Funding for Economic Data
+[2026-12-15 07:32:55 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 856 in / 503 out tokens
