@@ -38664,3 +38664,8 @@
 [2026-12-15 07:34:32 AM] [DRAMAS_BOT] [SUCCESS] Published: 3 Elite Netflix Series to Binge This Week (Dec 14-18)
 [2026-12-15 07:34:51 AM] [DRAMAS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
 [2026-12-15 07:34:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1061 in / 511 out tokens
+[2026-12-15 07:34:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20ed9c224f4da69acecb83ff6673e
+[2026-12-15 07:34:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UK rejoins Erasmus+ in 2027: How Kenyan students, teachers can apply f
+[2026-12-15 07:34:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 279/400 chars, resolved=True): FG, Google announce 100,000 AI, tech scholarships under 3MTT from Janu
+[2026-12-15 07:35:21 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Allama Iqbal Scholarship Relief for Afghan Students
+[2026-12-15 07:35:22 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1077 in / 506 out tokens
