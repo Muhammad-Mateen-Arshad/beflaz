@@ -38717,3 +38717,8 @@
 [2026-12-15 11:33:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): ‘Wednesday’ Season 3’s Release Date Fixes Netflix’s Season 2 Decision
 [2026-12-15 11:34:51 AM] [DRAMAS_BOT] [SUCCESS] Published: JonBenet Ramsey’s Family Breaks Silence on New Netflix Limited Series
 [2026-12-15 11:34:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 968 in / 506 out tokens
+[2026-12-15 11:34:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2125dd46e540aaac9e8c7d7eabe23
+[2026-12-15 11:34:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UK rejoins Erasmus+ in 2027: How Kenyan students, teachers can apply f
+[2026-12-15 11:34:54 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 269/400 chars, resolved=True): FG, Google announce 100,000 AI, tech scholarships under 3MTT from Janu
+[2026-12-15 11:37:55 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Oxford-Foster Graduate Scholarships at Mansfield College
+[2026-12-15 11:37:56 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1779 in / 420 out tokens
