@@ -38692,3 +38692,20 @@
 [2026-12-15 11:31:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-15 11:32:54 AM] [NEWS_BOT] [SUCCESS] Published: Asif urges against politicising debate on provinces, says maintaining status quo could be ‘very disruptive’
 [2026-12-15 11:32:55 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1351 in / 467 out tokens
+[2026-12-15 11:32:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2125682bad40fd8091767d8b1b93f
+[2026-12-15 11:32:56 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan's Gwadar port faces setback as Chinese operator moves key man
+[2026-12-15 11:32:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2125682bad40fd8091767d8b1b93f
+[2026-12-15 11:32:56 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): I’m a carer from Pakistan – indefinite leave to remain changes threate
+[2026-12-15 11:32:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21256877924af1b4216c47321a688
+[2026-12-15 11:32:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-15 11:32:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2125699819496b9260c84b85e988e
+[2026-12-15 11:32:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan's Gwadar port faces setback as Chinese operator moves key man
+[2026-12-15 11:32:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2125699819496b9260c84b85e988e
+[2026-12-15 11:32:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Securing Pakistan's mineral future
+[2026-12-15 11:32:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212569e2e74a39b27ab233d87055e
+[2026-12-15 11:32:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-15 11:32:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212569e2e74a39b27ab233d87055e
+[2026-12-15 11:32:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Newspaper - Front Page - December 15, 2026
+[2026-12-15 11:32:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212569e2e74a39b27ab233d87055e
+[2026-12-15 11:32:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 15, 2026
+[2026-12-15 11:32:58 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
