@@ -38822,3 +38822,11 @@
 [2026-12-15 04:18:33 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 835 in / 476 out tokens
 [2026-12-15 05:16:15 PM] [NEWS_BOT] [SUCCESS] Published: Govt cuts diesel rate by Rs4 per litre, petrol price unchanged
 [2026-12-15 05:16:16 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1058 in / 675 out tokens
+[2026-12-15 05:16:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2175e0adcd4c70840c59bb620be73
+[2026-12-15 05:16:17 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): I’m a carer from Pakistan – indefinite leave to remain changes threate
+[2026-12-15 05:16:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2175e0adcd4c70840c59bb620be73
+[2026-12-15 05:16:18 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-15 05:16:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2175e26a04449cb1ab8c1af1c9de0
+[2026-12-15 05:16:18 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-15 05:17:04 PM] [JOBS_BOT] [SUCCESS] Published: Army Windsurfing Manager Role and Programme Overview
+[2026-12-15 05:17:06 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1930 in / 608 out tokens
