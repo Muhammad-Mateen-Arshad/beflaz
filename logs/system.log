@@ -38950,3 +38950,12 @@
 [2026-12-15 11:30:27 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-15 11:30:47 PM] [DRAMAS_BOT] [SUCCESS] Published: Dr Mehmet Oz Net Worth
 [2026-12-15 11:30:48 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1883 in / 557 out tokens
+[2026-12-15 11:30:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cda83d7544a18a195333299c495
+[2026-12-15 11:30:49 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): San Diego Squared Launches $20 Million Endowment Campaign with Dollar-
+[2026-12-15 11:30:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cda83d7544a18a195333299c495
+[2026-12-15 11:30:49 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UK rejoins Erasmus+ in 2027: How Kenyan students, teachers can apply f
+[2026-12-15 11:30:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cda83d7544a18a195333299c495
+[2026-12-15 11:30:49 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): FG, Google offer 100,000 digital skills scholarships to Nigerians
+[2026-12-15 11:30:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 11:31:09 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UNESCO China Great Wall Fellowship 2027-2028 Guide
+[2026-12-15 11:31:10 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1049 in / 620 out tokens
