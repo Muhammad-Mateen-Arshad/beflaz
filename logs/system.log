@@ -38775,3 +38775,21 @@
 [2026-12-15 03:53:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b216268cc9b44438a0c3eae0049698
 [2026-12-15 03:53:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Newspaper - Front Page - December 15, 2026
 [2026-12-15 03:53:13 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-15 03:53:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2162693d994c2393b1ef3e26f0315
+[2026-12-15 03:53:14 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-15 03:53:14 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-15 03:53:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-15 03:53:20 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 03:53:23 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-15 03:55:55 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-15 03:59:39 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-15 04:00:22 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:01:41 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:02:11 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:02:43 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:08:05 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:08:37 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:09:07 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:09:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:12:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-15 04:12:48 PM] [DRAMAS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
