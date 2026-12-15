@@ -38830,3 +38830,11 @@
 [2026-12-15 05:16:18 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-15 05:17:04 PM] [JOBS_BOT] [SUCCESS] Published: Army Windsurfing Manager Role and Programme Overview
 [2026-12-15 05:17:06 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1930 in / 608 out tokens
+[2026-12-15 05:17:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21761223d94fb7a0ebe3247c881fd
+[2026-12-15 05:17:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-15 05:17:07 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-15 05:17:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-15 05:17:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176144b294e5cbb83266c1ce5b19
+[2026-12-15 05:17:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 48/300 chars, resolved=True): The Sticks trailer, photos, release date, and everything you need to k
+[2026-12-15 05:18:36 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s ‘Friday Night Lights’ Replacement Gets a Trailer and Release Date
+[2026-12-15 05:18:39 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1529 in / 485 out tokens
