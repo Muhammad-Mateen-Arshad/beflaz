@@ -38737,3 +38737,10 @@
 [2026-12-15 11:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21269624754747bc7a701a4145688
 [2026-12-15 11:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
 [2026-12-15 11:37:59 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-15 11:38:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212697d4fc4b3c87803a864700821
+[2026-12-15 11:38:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
+[2026-12-15 11:38:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212697d4fc4b3c87803a864700821
+[2026-12-15 11:38:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Which dinosaurs roamed Texas? Meet 10 iconic species
+[2026-12-15 11:38:02 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-15 11:39:41 AM] [HISTORY_BOT] [SUCCESS] Published: In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact
+[2026-12-15 11:39:41 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1587 in / 577 out tokens
