@@ -38906,3 +38906,20 @@
 [2026-12-15 07:32:56 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-15 07:33:53 PM] [HEALTH_BOT] [SUCCESS] Published: Mount Sinai Researchers Study Functional Medicine Approach to Fall Reduction
 [2026-12-15 07:33:54 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1177 in / 495 out tokens
+[2026-12-15 07:33:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196226a514af8b58fc92573be2b1
+[2026-12-15 07:33:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
+[2026-12-15 07:33:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196226a514af8b58fc92573be2b1
+[2026-12-15 07:33:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): New dinosaur species with 'unexpectedly short arms' discovered
+[2026-12-15 07:33:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196226a514af8b58fc92573be2b1
+[2026-12-15 07:33:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Meet 10 Iconic Dinosaurs That Once Roamed Texas
+[2026-12-15 07:33:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21962351fb4534866e6ea67a8ecf7
+[2026-12-15 07:33:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-15 07:33:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21962351fb4534866e6ea67a8ecf7
+[2026-12-15 07:33:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-15 07:33:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21962351fb4534866e6ea67a8ecf7
+[2026-12-15 07:33:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
+[2026-12-15 07:33:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21962351fb4534866e6ea67a8ecf7
+[2026-12-15 07:33:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
+[2026-12-15 07:33:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2196243b58454aad00ba6ce27da91
+[2026-12-15 07:33:56 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-15 07:33:56 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
