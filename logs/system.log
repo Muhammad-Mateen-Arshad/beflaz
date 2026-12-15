@@ -38812,3 +38812,11 @@
 [2026-12-15 04:16:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167cf39434a5d9af04f383a64c9c
 [2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
 [2026-12-15 04:16:15 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-15 04:16:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167d0b9e64995b353ffed8b5d572
+[2026-12-15 04:16:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
+[2026-12-15 04:16:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2167d0b9e64995b353ffed8b5d572
+[2026-12-15 04:16:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): New dinosaur species with 'unexpectedly short arms' discovered
+[2026-12-15 04:16:17 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 04:16:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-15 04:18:31 PM] [HISTORY_BOT] [SUCCESS] Published: Inverloch’s Rainbow Park set for major dinosaur makeover
+[2026-12-15 04:18:33 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 835 in / 476 out tokens
