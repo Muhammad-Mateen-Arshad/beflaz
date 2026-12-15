@@ -38606,3 +38606,10 @@
 [2026-12-15 03:29:35 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-15 03:29:53 AM] [NEWS_BOT] [SUCCESS] Published: Apex body set to disband KP peace committees
 [2026-12-15 03:29:54 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1416 in / 466 out tokens
+[2026-12-15 03:29:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b433646c4b84bd8accb40766824
+[2026-12-15 03:29:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan's Gwadar port faces setback as Chinese operator moves key man
+[2026-12-15 03:29:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b433646c4b84bd8accb40766824
+[2026-12-15 03:29:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's Gwadar port in deep trouble as Chinese operators shift base
+[2026-12-15 03:29:56 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 03:30:21 AM] [JOBS_BOT] [SUCCESS] Published: IWork4Sindh Platform Global Job Opportunities 2026
+[2026-12-15 03:30:21 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 907 in / 551 out tokens
