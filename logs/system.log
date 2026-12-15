@@ -38928,3 +38928,19 @@
 [2026-12-15 11:29:49 PM] [NEWS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 500): Russia and Ukraine begin largest prisoner exchange of the war
 [2026-12-15 11:30:06 PM] [NEWS_BOT] [SUCCESS] Published: Trump agrees to answer questions under oath in BBC defamation lawsuit
 [2026-12-15 11:30:08 PM] [NEWS_BOT] [INFO] AI usage: 2 calls, 2075 in / 980 out tokens
+[2026-12-15 11:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd80302b4510912c284ef7f3d5f
+[2026-12-15 11:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): I’m a carer from Pakistan – indefinite leave to remain changes threate
+[2026-12-15 11:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd80302b4510912c284ef7f3d5f
+[2026-12-15 11:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-15 11:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd80302b4510912c284ef7f3d5f
+[2026-12-15 11:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-15 11:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd81969c49c69c5453ecfecf9bd
+[2026-12-15 11:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Newspaper - Front Page - December 15, 2026
+[2026-12-15 11:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd81969c49c69c5453ecfecf9bd
+[2026-12-15 11:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-15 11:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 311/400 chars, resolved=True): India-Pakistan Tensions
+[2026-12-15 11:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd81969c49c69c5453ecfecf9bd
+[2026-12-15 11:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Newspaper - Karachi - December 14, 2026
+[2026-12-15 11:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21cd827dad49a78cdf8f40b4c45aa
+[2026-12-15 11:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Separatist Militants Kill 10 Civilians, Soldier in Pakistan Days After
+[2026-12-15 11:30:25 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
