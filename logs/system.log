@@ -38860,3 +38860,18 @@
 [2026-12-15 05:19:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176a06cb64d33b100f228e96825d
 [2026-12-15 05:19:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-15 05:19:28 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-15 05:19:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176a142ae4ac3a856303867d02cf
+[2026-12-15 05:19:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
+[2026-12-15 05:19:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176a142ae4ac3a856303867d02cf
+[2026-12-15 05:19:30 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): New dinosaur species with 'unexpectedly short arms' discovered
+[2026-12-15 05:19:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176a142ae4ac3a856303867d02cf
+[2026-12-15 05:19:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): Scientists identify horse-sized dinosaur with stubby arms that lived 1
+[2026-12-15 05:19:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176a3ae724e6f9eef0e307871e05
+[2026-12-15 05:19:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-15 05:19:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176a3ae724e6f9eef0e307871e05
+[2026-12-15 05:19:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-15 05:19:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2176a3ae724e6f9eef0e307871e05
+[2026-12-15 05:19:32 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
+[2026-12-15 05:19:33 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-15 05:20:17 PM] [HISTORY_BOT] [SUCCESS] Published: Ancient Temple Discovered on Saudi Arabian Islands Once Guarded by Roman Soldiers
+[2026-12-15 05:20:18 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1439 in / 527 out tokens
