@@ -38977,3 +38977,20 @@
 [2026-12-16 03:29:28 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-16 03:29:53 AM] [NEWS_BOT] [SUCCESS] Published: Bilawal set to raise issue with PM
 [2026-12-16 03:29:54 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1627 in / 458 out tokens
+[2026-12-16 03:29:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b31eaf46a5a9f7089f5e5163d
+[2026-12-16 03:29:55 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Rights groups urge Pakistan province to pass sanitation workers’ bill
+[2026-12-16 03:29:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b31eaf46a5a9f7089f5e5163d
+[2026-12-16 03:29:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-16 03:29:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b31eaf46a5a9f7089f5e5163d
+[2026-12-16 03:29:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): I’m a carer from Pakistan – indefinite leave to remain changes threate
+[2026-12-16 03:29:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b31eaf46a5a9f7089f5e5163d
+[2026-12-16 03:29:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-16 03:29:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b59c804d02886a1af08e77903
+[2026-12-16 03:29:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-16 03:29:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b59c804d02886a1af08e77903
+[2026-12-16 03:29:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 115/400 chars, resolved=True): Newspaper - Karachi - December 15, 2026
+[2026-12-16 03:29:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b59c804d02886a1af08e77903
+[2026-12-16 03:29:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Newspaper - Front Page - December 15, 2026
+[2026-12-16 03:30:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2205b67d4345fea60286fc4f6cb4c
+[2026-12-16 03:30:13 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Separatist Militants Kill 10 Civilians, Soldier in Pakistan Days After
+[2026-12-16 03:30:14 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
