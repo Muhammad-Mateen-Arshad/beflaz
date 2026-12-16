@@ -39392,3 +39392,11 @@
 [2026-12-16 11:31:29 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-16 11:32:41 PM] [DRAMAS_BOT] [SUCCESS] Published: Prime Video Unveils Official Trailer for Norse Historical Drama 'Bloodaxe'
 [2026-12-16 11:32:42 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 770 in / 466 out tokens
+[2026-12-16 11:32:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b231f9a858144708c1e284058d7d46
+[2026-12-16 11:32:43 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Filipinos flock to China as 2026 tourism booms
+[2026-12-16 11:32:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b231f9baeed44fc9148b8b1b2f2f05
+[2026-12-16 11:32:43 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): PM announces 25,000 chromebooks, scholarships for AJK youthPublished o
+[2026-12-16 11:36:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 11:36:22 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 11:36:51 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC University Recognition Alert for Pakistani Students
+[2026-12-16 11:36:52 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 931 in / 525 out tokens
