@@ -39232,3 +39232,5 @@
 [2026-12-16 11:40:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2278c38eb94b67a983026dc25cae1
 [2026-12-16 11:40:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
 [2026-12-16 11:40:51 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-16 03:30:20 PM] [NEWS_BOT] [SUCCESS] Published: Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces
+[2026-12-16 03:30:21 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1637 in / 462 out tokens
