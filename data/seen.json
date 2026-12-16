@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:3b67ceae5797af0e": {
-   "s": "thin",
-   "n": "scholarships",
-   "t": "Swiss Government Scholarships 2027",
-   "at": "2026-09-26T15:13:35+00:00"
-  },
-  "t:54fc1ba7cdfd11bd": {
-   "s": "thin",
-   "n": "scholarships",
-   "t": "Fulbright U.S. Student Program 2027–2028: Fully Funded Graduate Study and Research Opportu",
-   "at": "2026-09-26T15:13:37+00:00"
-  },
   "u:491f4a1d3d0fc24f": {
    "s": "thin",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "India steps up cultural diplomacy through Kenyan universities, theatre",
    "at": "2026-12-16T15:39:22+00:00"
+  },
+  "t:0aa58a15b807e349": {
+   "s": "posted",
+   "n": "history",
+   "t": "New dinosaur discovery challenges the traditional theory of how birds evolved",
+   "at": "2026-12-16T15:42:55+00:00"
+  },
+  "u:51efd7a60be40f22": {
+   "s": "posted",
+   "n": "history",
+   "t": "New dinosaur discovery challenges the traditional theory of how birds evolved",
+   "at": "2026-12-16T15:42:55+00:00"
   }
  }
 }

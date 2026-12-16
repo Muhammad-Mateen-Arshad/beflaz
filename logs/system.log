@@ -39280,3 +39280,6 @@
 [2026-12-16 03:39:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0aeb48c497d9cf5edca9da374b
 [2026-12-16 03:39:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
 [2026-12-16 03:39:26 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-16 03:41:36 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 03:42:55 PM] [HISTORY_BOT] [SUCCESS] Published: New dinosaur discovery challenges the traditional theory of how birds evolved
+[2026-12-16 03:42:56 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 997 in / 574 out tokens
