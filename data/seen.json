@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:491f4a1d3d0fc24f": {
-   "s": "thin",
-   "n": "scholarships",
-   "t": "Fulbright U.S. Student Program 2027–2028: Fully Funded Graduate Study and Research Opportu",
-   "at": "2026-09-26T15:13:37+00:00"
-  },
-  "t:cac2456bfc00c32d": {
-   "s": "thin",
-   "n": "history",
-   "t": "Adaptations: Australia’s ancient animals",
-   "at": "2026-09-26T15:13:43+00:00"
-  },
   "u:15c02190734237af": {
    "s": "thin",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "New dinosaur discovery challenges the traditional theory of how birds evolved",
    "at": "2026-12-16T15:42:55+00:00"
+  },
+  "t:59dc5af7d078281a": {
+   "s": "posted",
+   "n": "news",
+   "t": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures",
+   "at": "2026-12-16T19:30:25+00:00"
+  },
+  "u:43a5b4fdb1485370": {
+   "s": "posted",
+   "n": "news",
+   "t": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures",
+   "at": "2026-12-16T19:30:25+00:00"
   }
  }
 }
