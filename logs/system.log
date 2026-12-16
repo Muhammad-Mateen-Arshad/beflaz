@@ -39360,3 +39360,10 @@
 [2026-12-16 08:35:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
 [2026-12-16 08:35:48 PM] [HEALTH_BOT] [SUCCESS] Published: Plant protein isn’t always better than animal protein for our guts
 [2026-12-16 08:35:48 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1466 in / 575 out tokens
+[2026-12-16 08:35:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f625cc664a92ae344f72de96ecd
+[2026-12-16 08:35:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): 'Pit bull' dinosaur's face revealed by new fossils
+[2026-12-16 08:35:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f625cc664a92ae344f72de96ecd
+[2026-12-16 08:35:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): 90-million-year-old horse-sized dinosaur with surprisingly short arms 
+[2026-12-16 08:35:52 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 08:36:27 PM] [HISTORY_BOT] [SUCCESS] Published: Scientists Discovered That Spinosaurus Had a Nasty Habit of Biting Other Dinosaurs in the Face
+[2026-12-16 08:36:27 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 844 in / 433 out tokens
