@@ -39263,3 +39263,20 @@
 [2026-12-16 03:38:36 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): San Diego Squared Launches $20 Million Endowment Campaign with Dollar-
 [2026-12-16 03:39:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: India-Africa Maitri Scholarship 2026: Details and Benefits
 [2026-12-16 03:39:23 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1386 in / 452 out tokens
+[2026-12-16 03:39:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-16 03:39:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-16 03:39:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0ac9df2473e9c05b5af9554e70
+[2026-12-16 03:39:25 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Drinking tea this way could cancel out its health benefits
+[2026-12-16 03:39:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0ac9df2473e9c05b5af9554e70
+[2026-12-16 03:39:25 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 94/800 chars, resolved=True): Chipotle to remove nonstick grill surfaces after backlash
+[2026-12-16 03:39:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0ac9df2473e9c05b5af9554e70
+[2026-12-16 03:39:25 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 160/800 chars, resolved=True): Too little fruit, too much salt: Lancet study shows India’s changing d
+[2026-12-16 03:39:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0ac9df2473e9c05b5af9554e70
+[2026-12-16 03:39:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-16 03:39:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0aeb48c497d9cf5edca9da374b
+[2026-12-16 03:39:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-16 03:39:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0aeb48c497d9cf5edca9da374b
+[2026-12-16 03:39:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 198/800 chars, resolved=True): Study links age-related muscle decline to multitasking difficulties in
+[2026-12-16 03:39:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22b0aeb48c497d9cf5edca9da374b
+[2026-12-16 03:39:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-16 03:39:26 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
