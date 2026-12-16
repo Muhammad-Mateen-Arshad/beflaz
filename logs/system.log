@@ -39091,3 +39091,11 @@
 [2026-12-16 07:34:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223ee8b0cf4a9eb3becd308152b7d
 [2026-12-16 07:34:01 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Low Daytime Activity Combined With Irregular Sleep Nearly Doubles Deme
 [2026-12-16 07:34:01 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-16 07:34:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223ee99e24448687f6a5c520534f5
+[2026-12-16 07:34:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): 90-million-year-old horse-sized dinosaur with surprisingly short arms 
+[2026-12-16 07:34:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223ee99e24448687f6a5c520534f5
+[2026-12-16 07:34:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): New dinosaur species with 'unexpectedly short arms' discovered
+[2026-12-16 07:34:03 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 07:34:05 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-16 07:35:12 AM] [HISTORY_BOT] [SUCCESS] Published: World’s oldest saltwater crocodile fossil found in Taiwan
+[2026-12-16 07:35:13 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 878 in / 508 out tokens
