@@ -39317,3 +39317,8 @@
 [2026-12-16 07:36:56 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-16 07:37:55 PM] [HEALTH_BOT] [SUCCESS] Published: Expansive blueprint of neuronal circuitry reveals hidden rules of brain architecture
 [2026-12-16 07:37:56 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1449 in / 531 out tokens
+[2026-12-16 07:37:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22e89527a24ceb9740a303d3e7481
+[2026-12-16 07:37:57 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): 90-million-year-old horse-sized dinosaur with surprisingly short arms 
+[2026-12-16 07:37:58 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 07:39:05 PM] [HISTORY_BOT] [SUCCESS] Published: Rare fossils of 'pit bull among raptors' found in southern Alberta
+[2026-12-16 07:39:07 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1244 in / 528 out tokens
