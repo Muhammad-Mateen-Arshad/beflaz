@@ -39162,3 +39162,6 @@
 [2026-12-16 09:05:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254444b9542c8a4539792e09dce8
 [2026-12-16 09:05:09 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Archaeologists found a 3,500-year-old tomb near Hatshepsut’s temple wi
 [2026-12-16 09:05:09 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-16 11:29:47 AM] [NEWS_BOT] [SUCCESS] Published: Security forces kill 11 terrorists in North Waziristan, 'dislodge prevailing threat': ISPR
+[2026-12-16 11:30:02 AM] [NEWS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
+[2026-12-16 11:30:03 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1609 in / 493 out tokens
