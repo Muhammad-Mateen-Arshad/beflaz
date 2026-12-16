@@ -39145,3 +39145,20 @@
 [2026-12-16 09:05:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254421f014fe1bb5797a7992ac84
 [2026-12-16 09:05:07 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
 [2026-12-16 09:05:07 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
+[2026-12-16 09:05:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225443467a498b9fb5abfd7049181
+[2026-12-16 09:05:07 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): 90-million-year-old horse-sized dinosaur with surprisingly short arms 
+[2026-12-16 09:05:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225443467a498b9fb5abfd7049181
+[2026-12-16 09:05:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): New dinosaur species with 'unexpectedly short arms' discovered
+[2026-12-16 09:05:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254446bfb4ded8a05b296f6fd267
+[2026-12-16 09:05:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-16 09:05:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254446bfb4ded8a05b296f6fd267
+[2026-12-16 09:05:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-16 09:05:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254446bfb4ded8a05b296f6fd267
+[2026-12-16 09:05:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
+[2026-12-16 09:05:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254446bfb4ded8a05b296f6fd267
+[2026-12-16 09:05:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Dinosaur with tiny arms and exceptionally preserved claws reveals unex
+[2026-12-16 09:05:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254444b9542c8a4539792e09dce8
+[2026-12-16 09:05:09 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-16 09:05:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254444b9542c8a4539792e09dce8
+[2026-12-16 09:05:09 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Archaeologists found a 3,500-year-old tomb near Hatshepsut’s temple wi
+[2026-12-16 09:05:09 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
