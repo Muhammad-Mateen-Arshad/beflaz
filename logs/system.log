@@ -39056,3 +39056,13 @@
 [2026-12-16 07:32:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-16 07:32:56 AM] [JOBS_BOT] [SUCCESS] Published: FPSC Grade 19 Principal Architect Recruitment Update
 [2026-12-16 07:32:57 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 762 in / 470 out tokens
+[2026-12-16 07:32:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223ea9df7343df883e0ce2298a8ce
+[2026-12-16 07:32:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-16 07:32:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-16 07:32:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-16 07:33:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223eac46964036883f5f20c10e238
+[2026-12-16 07:33:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Netflix OTT releases: 10 new movies and web series to watch from Decem
+[2026-12-16 07:33:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223eac46964036883f5f20c10e238
+[2026-12-16 07:33:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): South OTT Releases This Week: 8 Movies and Series on Netflix, JioHotst
+[2026-12-16 07:33:25 AM] [DRAMAS_BOT] [SUCCESS] Published: Major Shonen Jump Series Sets U.S. Netflix Release Date for New Episodes With Big Update
+[2026-12-16 07:33:26 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1271 in / 521 out tokens
