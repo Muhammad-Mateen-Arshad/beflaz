@@ -39116,3 +39116,13 @@
 [2026-12-16 09:01:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 293/400 chars, resolved=True): Shehbaz announces 25,000 Chromebooks, major education package for AJK 
 [2026-12-16 09:03:08 AM] [JOBS_BOT] [SUCCESS] Published: Gwadar Port CPEC Employment Status and Updates
 [2026-12-16 09:03:09 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1428 in / 405 out tokens
+[2026-12-16 09:03:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253cda91d4bd0af23ec9f1427671
+[2026-12-16 09:03:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-16 09:03:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-16 09:03:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-16 09:03:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253cf111a4bceb067866ab0dd711
+[2026-12-16 09:03:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Netflix OTT releases: 10 new movies and web series to watch from Decem
+[2026-12-16 09:03:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253cf111a4bceb067866ab0dd711
+[2026-12-16 09:03:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): South OTT Releases This Week: 8 Movies and Series on Netflix, JioHotst
+[2026-12-16 09:03:46 AM] [DRAMAS_BOT] [SUCCESS] Published: Your Winter Break Watchlist: What Arrives Dec. 18 to Jan. 3
+[2026-12-16 09:03:47 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1556 in / 675 out tokens
