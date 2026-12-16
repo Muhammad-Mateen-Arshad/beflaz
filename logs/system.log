@@ -39044,3 +39044,15 @@
 [2026-12-16 07:29:48 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-16 07:32:11 AM] [NEWS_BOT] [SUCCESS] Published: On APS’s 12th anniversary, Pakistan seeks ‘collective response’ to global threat of terrorism
 [2026-12-16 07:32:12 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1527 in / 472 out tokens
+[2026-12-16 07:32:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223e7c53174b5084e9944c53b74cc
+[2026-12-16 07:32:13 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Punjab CM announces Rs 1bn grant for GC, scholarships for studentsPubl
+[2026-12-16 07:32:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223e7c53174b5084e9944c53b74cc
+[2026-12-16 07:32:13 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-16 07:32:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223e7c53174b5084e9944c53b74cc
+[2026-12-16 07:32:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-16 07:32:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223e7c53174b5084e9944c53b74cc
+[2026-12-16 07:32:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): I’m a carer from Pakistan – indefinite leave to remain changes threate
+[2026-12-16 07:32:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223e7c53174b5084e9944c53b74cc
+[2026-12-16 07:32:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-16 07:32:56 AM] [JOBS_BOT] [SUCCESS] Published: FPSC Grade 19 Principal Architect Recruitment Update
+[2026-12-16 07:32:57 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 762 in / 470 out tokens
