@@ -39310,3 +39310,7 @@
 [2026-12-16 07:33:19 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-16 07:35:33 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘The Lincoln Lawyer’ Season 5 Sets Earlier Than Expected Netflix Release Date
 [2026-12-16 07:35:34 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1400 in / 606 out tokens
+[2026-12-16 07:35:36 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 07:35:39 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-16 07:36:54 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: MEXT Teacher Training Scholarship 2027 for Pakistanis
+[2026-12-16 07:36:55 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1133 in / 672 out tokens
