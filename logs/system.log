@@ -39324,3 +39324,13 @@
 [2026-12-16 07:39:07 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1244 in / 528 out tokens
 [2026-12-16 08:31:42 PM] [NEWS_BOT] [SUCCESS] Published: Govt slashes petrol by Rs5 per litre, diesel by Rs4 per litre
 [2026-12-16 08:31:42 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1078 in / 622 out tokens
+[2026-12-16 08:31:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f52faec34dbbb04b125d5097377
+[2026-12-16 08:31:44 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Rights groups urge Pakistan province to pass sanitation workers’ bill
+[2026-12-16 08:31:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f52faec34dbbb04b125d5097377
+[2026-12-16 08:31:44 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-16 08:31:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f52faec34dbbb04b125d5097377
+[2026-12-16 08:31:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Stakeholders seek comprehensive aviation policy at CCP roundtable
+[2026-12-16 08:31:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): UNGA adopts Pakistan-led resolution reaffirming right to self-determin
+[2026-12-16 08:31:58 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 08:33:07 PM] [JOBS_BOT] [SUCCESS] Published: India-EU FTA Job Opportunities and Manufacturing Growth
+[2026-12-16 08:33:08 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1316 in / 542 out tokens
