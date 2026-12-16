@@ -39285,3 +39285,17 @@
 [2026-12-16 03:42:56 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 997 in / 574 out tokens
 [2026-12-16 07:30:25 PM] [NEWS_BOT] [SUCCESS] Published: IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures
 [2026-12-16 07:30:27 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 823 in / 528 out tokens
+[2026-12-16 07:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22e6d33e804a368b46ddd701d1471
+[2026-12-16 07:30:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Rights groups urge Pakistan province to pass sanitation workers’ bill
+[2026-12-16 07:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22e6d33e804a368b46ddd701d1471
+[2026-12-16 07:30:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-16 07:30:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22e6d33e804a368b46ddd701d1471
+[2026-12-16 07:30:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-16 07:30:58 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 07:32:18 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Vijay Divas 2026: 5 Lesser-Known Facts About India's Historic Victory 
+[2026-12-16 07:32:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22e742266a415780d59b26fb25330
+[2026-12-16 07:32:18 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-16 07:32:19 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 295/400 chars, resolved=True): Shehbaz announces 25,000 Chromebooks, major education package for AJK 
+[2026-12-16 07:32:20 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 07:33:14 PM] [JOBS_BOT] [SUCCESS] Published: EDDU Islamabad Recruitment: Around 100 Posts Planned
+[2026-12-16 07:33:15 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2568 in / 1130 out tokens
