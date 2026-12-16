@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:2618f0c07151450f": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "India news: New Delhi, Islamabad trade accusations at UN General Assembly",
-   "at": "2026-09-26T15:13:12+00:00"
-  },
-  "t:3c57ae8a96e407d8": {
-   "s": "thin",
-   "n": "jobs",
-   "t": "\"Same old speech for domestic audience\": Foreign affairs expert Robinder Sachdev slams She",
-   "at": "2026-09-26T15:13:14+00:00"
-  },
   "u:908496354c245cce": {
    "s": "thin",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "World’s oldest saltwater crocodile fossil found in Taiwan",
    "at": "2026-12-16T07:35:12+00:00"
+  },
+  "t:10b9caca8469df4e": {
+   "s": "posted",
+   "n": "news",
+   "t": "Lawmakers urge govt to issue clear policy statement on suspension of UBL operations in UAE",
+   "at": "2026-12-16T09:01:22+00:00"
+  },
+  "u:8f36fc620c161637": {
+   "s": "posted",
+   "n": "news",
+   "t": "Lawmakers urge govt to issue clear policy statement on suspension of UBL operations in UAE",
+   "at": "2026-12-16T09:01:22+00:00"
   }
  }
 }
