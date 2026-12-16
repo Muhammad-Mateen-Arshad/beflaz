@@ -39250,3 +39250,12 @@
 [2026-12-16 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae9151f74ffe8218911aeb90e5e
 [2026-12-16 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Criminal case against nuclear physicist sparks outcry in Pakistan: Rep
 [2026-12-16 03:30:25 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
+[2026-12-16 03:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae92c8164ae19e2469efc4d9c4b
+[2026-12-16 03:30:26 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-16 03:30:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-16 03:30:28 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-16 03:30:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae9475f64246bbbb0aa41cbe89e
+[2026-12-16 03:30:28 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Netflix OTT releases: 10 new movies and web series to watch from Decem
+[2026-12-16 03:32:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 03:38:33 PM] [DRAMAS_BOT] [SUCCESS] Published: Harlan Coben's The Woods gets a Netflix release window and first look
+[2026-12-16 03:38:34 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1118 in / 497 out tokens
