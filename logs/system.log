@@ -39066,3 +39066,11 @@
 [2026-12-16 07:33:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): South OTT Releases This Week: 8 Movies and Series on Netflix, JioHotst
 [2026-12-16 07:33:25 AM] [DRAMAS_BOT] [SUCCESS] Published: Major Shonen Jump Series Sets U.S. Netflix Release Date for New Episodes With Big Update
 [2026-12-16 07:33:26 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1271 in / 521 out tokens
+[2026-12-16 07:33:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223ec60ad741788e558dd35ac84c0
+[2026-12-16 07:33:27 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UK rejoins Erasmus+ in 2027: How Kenyan students, teachers can apply f
+[2026-12-16 07:33:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223ec60ad741788e558dd35ac84c0
+[2026-12-16 07:33:27 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): FG, Google offer 100,000 digital skills scholarships to Nigerians
+[2026-12-16 07:33:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b223ec7110848ed951af44f3f47c0c
+[2026-12-16 07:33:27 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): PM announces 25,000 chromebooks, scholarships for AJK youthPublished o
+[2026-12-16 07:33:57 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: 25,000 Chromebooks and Scholarships for AJK Students
+[2026-12-16 07:33:57 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1137 in / 519 out tokens
