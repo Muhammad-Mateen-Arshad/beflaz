@@ -39234,3 +39234,19 @@
 [2026-12-16 11:40:51 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
 [2026-12-16 03:30:20 PM] [NEWS_BOT] [SUCCESS] Published: Bilawal, PM Shehbaz discuss national, political matters amid raging debate on new provinces
 [2026-12-16 03:30:21 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1637 in / 462 out tokens
+[2026-12-16 03:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae8ebfbf4fb2ba7e21b746a1c0c
+[2026-12-16 03:30:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Rights groups urge Pakistan province to pass sanitation workers’ bill
+[2026-12-16 03:30:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae8ebfbf4fb2ba7e21b746a1c0c
+[2026-12-16 03:30:23 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-16 03:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae8ebfbf4fb2ba7e21b746a1c0c
+[2026-12-16 03:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-16 03:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae8ebfbf4fb2ba7e21b746a1c0c
+[2026-12-16 03:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-16 03:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae9060464d3080e231825e5cf82
+[2026-12-16 03:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-16 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 273/400 chars, resolved=True): Shehbaz announces 25,000 Chromebooks, major education package for AJK 
+[2026-12-16 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae9151f74ffe8218911aeb90e5e
+[2026-12-16 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): BREAKING NEWS LIVE: Anyone who does not bow down to Adani is ‘dimagi N
+[2026-12-16 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22ae9151f74ffe8218911aeb90e5e
+[2026-12-16 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Criminal case against nuclear physicist sparks outcry in Pakistan: Rep
+[2026-12-16 03:30:25 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
