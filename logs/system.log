@@ -39334,3 +39334,15 @@
 [2026-12-16 08:31:58 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-16 08:33:07 PM] [JOBS_BOT] [SUCCESS] Published: India-EU FTA Job Opportunities and Manufacturing Growth
 [2026-12-16 08:33:08 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1316 in / 542 out tokens
+[2026-12-16 08:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f584db8a40e8b835c26d33da06d
+[2026-12-16 08:33:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-16 08:33:10 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-16 08:33:10 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-16 08:33:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f58748ec4ee4aabb4bb35a31805
+[2026-12-16 08:33:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Netflix OTT releases: 10 new movies and web series to watch from Decem
+[2026-12-16 08:33:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f58748ec4ee4aabb4bb35a31805
+[2026-12-16 08:33:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 119/300 chars, resolved=True): Netflix releases first trailer for hockey drama The Sticks starring Mi
+[2026-12-16 08:33:12 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 08:33:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-16 08:34:17 PM] [DRAMAS_BOT] [SUCCESS] Published: Harlan Coben’s ‘The Woods’ Eyes April 2027 Netflix Release as First Look Photos Land
+[2026-12-16 08:34:17 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1377 in / 541 out tokens
