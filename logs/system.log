@@ -39181,3 +39181,19 @@
 [2026-12-16 11:30:14 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-16 11:31:18 AM] [JOBS_BOT] [SUCCESS] Published: South Africa vs England Test Series Information
 [2026-12-16 11:31:18 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1331 in / 449 out tokens
+[2026-12-16 11:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227687c4cc49bab418fd102890226
+[2026-12-16 11:31:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-16 11:31:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-16 11:31:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-16 11:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227689530a4862b24d47b6aeb7776
+[2026-12-16 11:31:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New Friday OTT Releases (December 18, 2026): 7 New Movies, Shows To Wa
+[2026-12-16 11:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b227689530a4862b24d47b6aeb7776
+[2026-12-16 11:31:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Netflix OTT releases: 10 new movies and web series to watch from Decem
+[2026-12-16 11:31:30 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 11:32:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-16 11:33:12 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-16 11:34:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-16 11:34:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-16 11:35:58 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-16 11:40:01 AM] [DRAMAS_BOT] [SUCCESS] Published: Johnny Depp Sets New 4-Part Netflix Series After Hollywood Return
+[2026-12-16 11:40:02 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 884 in / 549 out tokens
