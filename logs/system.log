@@ -39412,3 +39412,12 @@
 [2026-12-16 11:36:57 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-16 11:43:56 PM] [HEALTH_BOT] [SUCCESS] Published: The FDA Just Approved the First Multi-Cancer Blood Test
 [2026-12-16 11:43:56 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1693 in / 527 out tokens
+[2026-12-16 11:43:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23223d518145688da8d6ec081bcd9
+[2026-12-16 11:43:57 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Atrociraptor, Velociraptor's beefy Canadian cousin, actually looked li
+[2026-12-16 11:43:58 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 381/400 chars, resolved=True): Researchers uncovered a giant fish fossil in Queensland in 2014 and af
+[2026-12-16 11:43:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23223e8f004d829990a739e3f452b
+[2026-12-16 11:43:58 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-16 11:44:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 11:44:08 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 11:45:14 PM] [HISTORY_BOT] [SUCCESS] Published: From Picasso To Power Serves And Foo Fighters; Auckland Turns Up The Heat This Summer
+[2026-12-16 11:45:14 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1811 in / 383 out tokens
