@@ -39101,3 +39101,18 @@
 [2026-12-16 07:35:13 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 878 in / 508 out tokens
 [2026-12-16 09:01:22 AM] [NEWS_BOT] [SUCCESS] Published: Lawmakers urge govt to issue clear policy statement on suspension of UBL operations in UAE
 [2026-12-16 09:01:23 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1531 in / 536 out tokens
+[2026-12-16 09:01:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253630bdb4d099a2cb3cd0dc9252
+[2026-12-16 09:01:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Rights groups urge Pakistan province to pass sanitation workers’ bill
+[2026-12-16 09:01:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253630bdb4d099a2cb3cd0dc9252
+[2026-12-16 09:01:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): I’m a carer from Pakistan – indefinite leave to remain changes threate
+[2026-12-16 09:01:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253630bdb4d099a2cb3cd0dc9252
+[2026-12-16 09:01:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): Maryam Nawaz announces Rs1bn grant for GC Lahore
+[2026-12-16 09:01:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253630bdb4d099a2cb3cd0dc9252
+[2026-12-16 09:01:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-16 09:01:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2253630bdb4d099a2cb3cd0dc9252
+[2026-12-16 09:01:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-16 09:01:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225366c0ee46548c71d457fffa6a4
+[2026-12-16 09:01:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-16 09:01:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 293/400 chars, resolved=True): Shehbaz announces 25,000 Chromebooks, major education package for AJK 
+[2026-12-16 09:03:08 AM] [JOBS_BOT] [SUCCESS] Published: Gwadar Port CPEC Employment Status and Updates
+[2026-12-16 09:03:09 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1428 in / 405 out tokens
