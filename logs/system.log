@@ -39014,3 +39014,20 @@
 [2026-12-16 03:32:00 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): San Diego Squared Launches $20 Million Endowment Campaign with Dollar-
 [2026-12-16 03:32:30 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Honhaar Scholarship Program for Intermediate Students
 [2026-12-16 03:32:31 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 864 in / 463 out tokens
+[2026-12-16 03:32:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-16 03:32:33 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-16 03:32:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b220651182a4442ab362f4f81462bd
+[2026-12-16 03:32:33 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 160/800 chars, resolved=True): Too little fruit, too much salt: Lancet study shows India’s changing d
+[2026-12-16 03:32:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b220651182a4442ab362f4f81462bd
+[2026-12-16 03:32:33 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 94/800 chars, resolved=True): Chipotle to remove nonstick grill surfaces after backlash
+[2026-12-16 03:32:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b220651182a4442ab362f4f81462bd
+[2026-12-16 03:32:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 113/800 chars, resolved=True): Products registered dietitians recommend for anyone starting a GLP-1 m
+[2026-12-16 03:32:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2206528cef4f75bcc6ca61dae96d3
+[2026-12-16 03:32:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-16 03:32:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2206528cef4f75bcc6ca61dae96d3
+[2026-12-16 03:32:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-16 03:32:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2206528cef4f75bcc6ca61dae96d3
+[2026-12-16 03:32:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-16 03:32:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2206528cef4f75bcc6ca61dae96d3
+[2026-12-16 03:32:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): 5 At-Home Exercises To Help You Rebuild Leg Strength After 60
+[2026-12-16 03:32:35 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
