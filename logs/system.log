@@ -39128,3 +39128,20 @@
 [2026-12-16 09:03:47 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1556 in / 675 out tokens
 [2026-12-16 09:05:03 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Global Scholarships and Fellowships Opportunity Guide
 [2026-12-16 09:05:03 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1771 in / 698 out tokens
+[2026-12-16 09:05:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-16 09:05:05 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-16 09:05:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225441ae4c424997641be7cb8c29c
+[2026-12-16 09:05:05 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 94/800 chars, resolved=True): Chipotle to remove nonstick grill surfaces after backlash
+[2026-12-16 09:05:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225441ae4c424997641be7cb8c29c
+[2026-12-16 09:05:06 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 160/800 chars, resolved=True): Too little fruit, too much salt: Lancet study shows India’s changing d
+[2026-12-16 09:05:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225441ae4c424997641be7cb8c29c
+[2026-12-16 09:05:06 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 113/800 chars, resolved=True): Products registered dietitians recommend for anyone starting a GLP-1 m
+[2026-12-16 09:05:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225441ae4c424997641be7cb8c29c
+[2026-12-16 09:05:06 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-16 09:05:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254421f014fe1bb5797a7992ac84
+[2026-12-16 09:05:06 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-16 09:05:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254421f014fe1bb5797a7992ac84
+[2026-12-16 09:05:06 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
+[2026-12-16 09:05:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2254421f014fe1bb5797a7992ac84
+[2026-12-16 09:05:07 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-16 09:05:07 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
