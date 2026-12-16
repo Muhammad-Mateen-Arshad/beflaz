@@ -39040,3 +39040,7 @@
 [2026-12-16 03:32:36 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-16 03:33:19 AM] [HISTORY_BOT] [SUCCESS] Published: This Weird Arizona Attraction Is So Wonderfully Bizarre That Visitors Can’t Stop Laughing About It
 [2026-12-16 03:33:20 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1587 in / 429 out tokens
+[2026-12-16 07:29:43 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-16 07:29:48 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 07:32:11 AM] [NEWS_BOT] [SUCCESS] Published: On APS’s 12th anniversary, Pakistan seeks ‘collective response’ to global threat of terrorism
+[2026-12-16 07:32:12 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1527 in / 472 out tokens
