@@ -39031,3 +39031,12 @@
 [2026-12-16 03:32:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2206528cef4f75bcc6ca61dae96d3
 [2026-12-16 03:32:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): 5 At-Home Exercises To Help You Rebuild Leg Strength After 60
 [2026-12-16 03:32:35 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-16 03:32:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b220653306445b38bf6823b8f1fec3
+[2026-12-16 03:32:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): 90-million-year-old horse-sized dinosaur with surprisingly short arms 
+[2026-12-16 03:32:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b220653306445b38bf6823b8f1fec3
+[2026-12-16 03:32:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): New dinosaur species with 'unexpectedly short arms' discovered
+[2026-12-16 03:32:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b220653306445b38bf6823b8f1fec3
+[2026-12-16 03:32:36 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Meet 10 Iconic Dinosaurs That Once Roamed Texas
+[2026-12-16 03:32:36 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-16 03:33:19 AM] [HISTORY_BOT] [SUCCESS] Published: This Weird Arizona Attraction Is So Wonderfully Bizarre That Visitors Can’t Stop Laughing About It
+[2026-12-16 03:33:20 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1587 in / 429 out tokens
