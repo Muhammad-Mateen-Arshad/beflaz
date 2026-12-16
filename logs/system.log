@@ -39349,3 +39349,14 @@
 [2026-12-16 08:34:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-16 08:35:10 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Japan MEXT Japanese Studies Scholarship 2027 Guide
 [2026-12-16 08:35:11 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1561 in / 630 out tokens
+[2026-12-16 08:35:11 PM] [HEALTH_BOT] [WARN] Feed HTTP 403: https://www.nih.gov/news-releases/feed.xml
+[2026-12-16 08:35:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-16 08:35:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-16 08:35:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f6009fb04b70b78ce1d140390c1
+[2026-12-16 08:35:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Apple’s ‘Health Age’ concept falls flat
+[2026-12-16 08:35:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f6009fb04b70b78ce1d140390c1
+[2026-12-16 08:35:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 94/800 chars, resolved=True): Chipotle to remove nonstick grill surfaces after backlash
+[2026-12-16 08:35:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22f6009fb04b70b78ce1d140390c1
+[2026-12-16 08:35:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-16 08:35:48 PM] [HEALTH_BOT] [SUCCESS] Published: Plant protein isn’t always better than animal protein for our guts
+[2026-12-16 08:35:48 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1466 in / 575 out tokens
