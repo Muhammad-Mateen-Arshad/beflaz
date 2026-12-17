@@ -39699,3 +39699,15 @@
 [2026-12-17 11:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f66bcc485ca9637493456853c
 [2026-12-17 11:31:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Militants kill 10 civilians, soldier in Pakistan after Barrick mine at
 [2026-12-17 11:31:02 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
+[2026-12-17 11:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f6ec2f4df58f6017ec31f911b
+[2026-12-17 11:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-17 11:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-17 11:31:04 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-17 11:31:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f8ddca4ce8ad98d79b255596c
+[2026-12-17 11:31:04 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 100/300 chars, resolved=True): New Netflix Harlan Coben thriller officially confirms release window w
+[2026-12-17 11:31:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f8ddca4ce8ad98d79b255596c
+[2026-12-17 11:31:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 138/300 chars, resolved=True): Harlan Coben’s next Netflix thriller unveiled with 2027 release window
+[2026-12-17 11:31:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 11:33:31 AM] [DRAMAS_BOT] [SUCCESS] Published: Guillermo del Toro's Near-Perfect Fantasy Movie Officially Confirms New Netflix Release 1 Year Later
+[2026-12-17 11:33:50 AM] [DRAMAS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
+[2026-12-17 11:33:50 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 974 in / 490 out tokens
