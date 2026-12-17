@@ -39917,3 +39917,16 @@
 [2026-12-17 11:36:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-17 11:38:14 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mental Health Workforce Training: Residency Overview
 [2026-12-17 11:38:15 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1730 in / 537 out tokens
+[2026-12-17 11:38:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-17 11:38:16 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-17 11:38:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2472680e344201a60f7fbfd7dc082
+[2026-12-17 11:38:17 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-17 11:38:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2472680e344201a60f7fbfd7dc082
+[2026-12-17 11:38:17 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-17 11:38:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2472680e344201a60f7fbfd7dc082
+[2026-12-17 11:38:17 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Drinking tea this way could cancel out its health benefits
+[2026-12-17 11:38:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b247269ba974832bf67f85c4ba5ca6
+[2026-12-17 11:38:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-17 11:38:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b247269ba974832bf67f85c4ba5ca6
+[2026-12-17 11:38:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
+[2026-12-17 11:38:18 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
