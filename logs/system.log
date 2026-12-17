@@ -39625,3 +39625,13 @@
 [2026-12-17 10:41:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-17 10:50:28 AM] [NEWS_BOT] [SUCCESS] Published: FCC suspends ECP schedule for local govt polls in 21 districts of Punjab
 [2026-12-17 10:50:29 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1641 in / 624 out tokens
+[2026-12-17 10:50:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23be7519b44775b3aea221dd104e5
+[2026-12-17 10:50:31 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-17 10:50:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23be7519b44775b3aea221dd104e5
+[2026-12-17 10:50:31 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-17 10:50:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23be7519b44775b3aea221dd104e5
+[2026-12-17 10:50:31 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Speakers urge funded pathways for nurses, allied health professionals 
+[2026-12-17 10:50:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23be7519b44775b3aea221dd104e5
+[2026-12-17 10:50:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 10:56:03 AM] [JOBS_BOT] [SUCCESS] Published: Ministry Halts FPSC Teacher Recruitment in Islamabad
+[2026-12-17 10:56:04 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1124 in / 651 out tokens
