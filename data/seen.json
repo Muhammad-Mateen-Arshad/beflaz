@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:9e282feb7d19196e": {
-   "s": "posted",
-   "n": "news",
-   "t": "Newly inducted Hangor-class submarine conducts maiden live weapon firing in Arabian Sea: I",
-   "at": "2026-09-27T09:35:32+00:00"
-  },
-  "u:6b4acb98d22b61ea": {
-   "s": "posted",
-   "n": "news",
-   "t": "Newly inducted Hangor-class submarine conducts maiden live weapon firing in Arabian Sea: I",
-   "at": "2026-09-27T09:35:32+00:00"
-  },
   "t:5d5781f9dcbd1040": {
    "s": "rejected",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "In Memoriam 2026: Around the City",
    "at": "2026-12-17T11:35:54+00:00"
+  },
+  "t:c97e5536c434723a": {
+   "s": "posted",
+   "n": "news",
+   "t": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "at": "2026-12-17T17:28:34+00:00"
+  },
+  "u:8265865313ca5d94": {
+   "s": "posted",
+   "n": "news",
+   "t": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "at": "2026-12-17T17:28:34+00:00"
   }
  }
 }

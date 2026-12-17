@@ -39748,3 +39748,6 @@
 [2026-12-17 11:36:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c920ec204cdb9a5ef8078aabbf5
 [2026-12-17 11:36:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 115/400 chars, resolved=True): A Paleontologist Was Digging in Crumbling Indian Rock When a 66-Millio
 [2026-12-17 11:36:01 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-17 05:23:05 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-17 05:28:34 PM] [NEWS_BOT] [SUCCESS] Published: Sara Duterte ousted as Philippines vice-president and banned from politics
+[2026-12-17 05:28:34 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1462 in / 515 out tokens
