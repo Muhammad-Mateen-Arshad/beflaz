@@ -39542,3 +39542,6 @@
 [2026-12-17 03:42:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b235a2e3d70460da917ab72e1c8e3f
 [2026-12-17 03:42:39 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
 [2026-12-17 03:42:39 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-17 03:42:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 381/400 chars, resolved=True): Researchers uncovered a giant fish fossil in Queensland in 2014 and af
+[2026-12-17 03:43:36 AM] [HISTORY_BOT] [SUCCESS] Published: Sighting Dragons in the Field — Christmas Fun Day
+[2026-12-17 03:43:36 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1682 in / 484 out tokens
