@@ -39547,3 +39547,11 @@
 [2026-12-17 03:43:36 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1682 in / 484 out tokens
 [2026-12-17 07:31:45 AM] [NEWS_BOT] [SUCCESS] Published: FCC suspends ECP schedule for Punjab local govt polls
 [2026-12-17 07:31:46 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 697 in / 355 out tokens
+[2026-12-17 07:31:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b238fe25429481fae2a48e986917a2
+[2026-12-17 07:31:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-17 07:31:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b238fe25429481fae2a48e986917a2
+[2026-12-17 07:31:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Speakers urge funded pathways for nurses, allied health professionals 
+[2026-12-17 07:31:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b238fe25429481fae2a48e986917a2
+[2026-12-17 07:31:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 07:32:52 AM] [JOBS_BOT] [SUCCESS] Published: PPSC Results and Revised Merit Lists Out for Various Posts
+[2026-12-17 07:32:53 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 738 in / 543 out tokens
