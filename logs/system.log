@@ -39711,3 +39711,6 @@
 [2026-12-17 11:33:31 AM] [DRAMAS_BOT] [SUCCESS] Published: Guillermo del Toro's Near-Perfect Fantasy Movie Officially Confirms New Netflix Release 1 Year Later
 [2026-12-17 11:33:50 AM] [DRAMAS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
 [2026-12-17 11:33:50 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 974 in / 490 out tokens
+[2026-12-17 11:33:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-17 11:35:54 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: In Memoriam 2026: City Leaders and Community Role Models
+[2026-12-17 11:35:56 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1795 in / 500 out tokens
