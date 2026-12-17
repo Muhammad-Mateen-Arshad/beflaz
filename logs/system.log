@@ -39841,3 +39841,12 @@
 [2026-12-17 08:02:29 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1550 in / 547 out tokens
 [2026-12-17 11:18:10 PM] [NEWS_BOT] [SUCCESS] Published: Govt cuts petrol price by Rs5 per litre, diesel by Re1 per litre
 [2026-12-17 11:18:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1067 in / 618 out tokens
+[2026-12-17 11:18:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246db325814aa9a83c4a2d5f99732
+[2026-12-17 11:18:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Reko Diq mine delay could cost Pakistan’s Balochistan $1 billion annua
+[2026-12-17 11:18:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246db325814aa9a83c4a2d5f99732
+[2026-12-17 11:18:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-17 11:18:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246db325814aa9a83c4a2d5f99732
+[2026-12-17 11:18:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-17 11:18:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): Reko Diq delay may cost Balochistan $1b annually, minister warns
+[2026-12-17 11:20:56 PM] [JOBS_BOT] [SUCCESS] Published: DPT vs Pharm-D vs Nursing in Pakistan 2027 Guide
+[2026-12-17 11:20:56 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1804 in / 695 out tokens
