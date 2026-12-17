@@ -39471,3 +39471,20 @@
 [2026-12-17 03:36:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-17 03:38:26 AM] [HEALTH_BOT] [SUCCESS] Published: Kirin invests in Irish firm FoodMarble, maker of digestive breath tester
 [2026-12-17 03:38:27 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1150 in / 540 out tokens
+[2026-12-17 03:38:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359343251478b890e386e1876f9b
+[2026-12-17 03:38:28 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): 'Pit bull' dinosaur's face revealed by new fossils
+[2026-12-17 03:38:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359343251478b890e386e1876f9b
+[2026-12-17 03:38:28 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Paleontologists discover three new species of Velociraptor that lived 
+[2026-12-17 03:38:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23593420194bd28757bd926ab39da
+[2026-12-17 03:38:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-17 03:38:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23593420194bd28757bd926ab39da
+[2026-12-17 03:38:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-17 03:38:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b235935bd6b474abe2a61bd8c721cb
+[2026-12-17 03:38:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-17 03:38:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b235935bd6b474abe2a61bd8c721cb
+[2026-12-17 03:38:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Archaeologists found a 3,500-year-old tomb near Hatshepsut’s temple wi
+[2026-12-17 03:38:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 03:38:33 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-17 03:38:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-17 03:39:36 AM] [HISTORY_BOT] [SUCCESS] Published: How I created a winter feast using the foraging techniques of ancient humans
+[2026-12-17 03:39:37 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1559 in / 489 out tokens
