@@ -39599,3 +39599,19 @@
 [2026-12-17 07:33:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239050b95440fdaedc653324e0c76
 [2026-12-17 07:33:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
 [2026-12-17 07:33:37 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-17 07:33:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239051e3104044b52415d6670cea9
+[2026-12-17 07:33:37 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 173/400 chars, resolved=True): 200 million years ago, this young dinosaur was already 400 kg. Here’s 
+[2026-12-17 07:33:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239051e3104044b52415d6670cea9
+[2026-12-17 07:33:37 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Atrociraptor, Velociraptor's beefy Canadian cousin, actually looked li
+[2026-12-17 07:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 381/400 chars, resolved=True): Researchers uncovered a giant fish fossil in Queensland in 2014 and af
+[2026-12-17 07:33:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239052c159411c849c04179eb834e
+[2026-12-17 07:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-17 07:33:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239052c159411c849c04179eb834e
+[2026-12-17 07:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 129/400 chars, resolved=True): 8 movies from 1993 that all 1980s kids still love today
+[2026-12-17 07:33:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2390524816448186e29313b067b14
+[2026-12-17 07:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-17 07:33:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2390524816448186e29313b067b14
+[2026-12-17 07:33:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Archaeologists found a 3,500-year-old tomb near Hatshepsut’s temple wi
+[2026-12-17 07:33:40 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 07:34:25 AM] [HISTORY_BOT] [SUCCESS] Published: Coffee-table-sized scorpion roamed Earth before trees appeared
+[2026-12-17 07:34:26 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1431 in / 552 out tokens
