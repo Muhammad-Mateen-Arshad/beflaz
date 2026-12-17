@@ -39817,3 +39817,7 @@
 [2026-12-17 07:45:25 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-17 07:52:36 PM] [DRAMAS_BOT] [SUCCESS] Published: Will 'Harry Potter' magic outshine Netflix’s NFL games this Christmas?
 [2026-12-17 07:52:38 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 824 in / 501 out tokens
+[2026-12-17 07:52:41 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-17 07:52:46 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 08:00:28 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: King's College London PhD Scholarships in Medical Imaging 2027
+[2026-12-17 08:00:29 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1596 in / 614 out tokens
