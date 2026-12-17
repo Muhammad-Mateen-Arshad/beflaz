@@ -39461,3 +39461,13 @@
 [2026-12-17 03:35:15 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): PM announces 25,000 chromebooks, scholarships for AJK youthPublished o
 [2026-12-17 03:36:18 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Honhaar Scholarship Extension for Intermediate Students
 [2026-12-17 03:36:19 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 779 in / 446 out tokens
+[2026-12-17 03:36:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-17 03:36:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-17 03:36:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2358b57ff548648ee7779c6f5481a
+[2026-12-17 03:36:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-17 03:36:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2358b57ff548648ee7779c6f5481a
+[2026-12-17 03:36:21 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Apple’s ‘Health Age’ concept falls flat
+[2026-12-17 03:36:24 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 03:36:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-17 03:38:26 AM] [HEALTH_BOT] [SUCCESS] Published: Kirin invests in Irish firm FoodMarble, maker of digestive breath tester
+[2026-12-17 03:38:27 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1150 in / 540 out tokens
