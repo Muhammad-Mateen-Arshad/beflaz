@@ -39635,3 +39635,20 @@
 [2026-12-17 10:50:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-17 10:56:03 AM] [JOBS_BOT] [SUCCESS] Published: Ministry Halts FPSC Teacher Recruitment in Islamabad
 [2026-12-17 10:56:04 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1124 in / 651 out tokens
+[2026-12-17 10:56:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23bfc5e4e745268fa09b00bb7f694
+[2026-12-17 10:56:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-17 10:56:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-17 10:56:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-17 10:56:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23bfc78b664aaa90351f997fb6a47
+[2026-12-17 10:56:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Friday OTT Releases: Movies and Shows Arriving on Netflix, JioHotstar 
+[2026-12-17 10:56:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23bfc78b664aaa90351f997fb6a47
+[2026-12-17 10:56:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 100/300 chars, resolved=True): New Netflix Harlan Coben thriller officially confirms release window w
+[2026-12-17 10:56:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23bfc78b664aaa90351f997fb6a47
+[2026-12-17 10:56:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 138/300 chars, resolved=True): Harlan Coben’s next Netflix thriller unveiled with 2027 release window
+[2026-12-17 10:56:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-17 10:56:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-17 10:56:37 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-17 10:57:00 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-17 10:57:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-17 10:59:52 AM] [DRAMAS_BOT] [SUCCESS] Published: Harlan Coben’s Next Netflix Thriller Officially Sets Release Window With First Look
+[2026-12-17 10:59:53 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1673 in / 481 out tokens
