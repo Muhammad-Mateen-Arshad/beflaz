@@ -39795,3 +39795,7 @@
 [2026-12-17 05:35:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Scientists find bones of dinosaur made famous by Jurassic World films
 [2026-12-17 05:36:34 PM] [HISTORY_BOT] [SUCCESS] Published: Scientists Solve 150-Year-Old Fossil Mystery Involving A Gigantic Scorpion That Predates The Dinosaurs
 [2026-12-17 05:36:34 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 945 in / 481 out tokens
+[2026-12-17 07:34:39 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-17 07:34:45 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 07:40:49 PM] [NEWS_BOT] [SUCCESS] Published: PPP, PML-N agreed mutual understanding ‘need of the hour’, PM says after meeting with Bilawal
+[2026-12-17 07:40:50 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1654 in / 440 out tokens
