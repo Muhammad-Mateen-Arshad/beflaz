@@ -39863,3 +39863,8 @@
 [2026-12-17 11:22:11 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-17 11:26:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: DCU Empower PhD Scholarship Programme 2027 in Ireland
 [2026-12-17 11:26:22 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1480 in / 595 out tokens
+[2026-12-17 11:26:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-17 11:26:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-17 11:26:24 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 11:27:04 PM] [HEALTH_BOT] [SUCCESS] Published: Finding balance: 3 simple exercises to steady your steps
+[2026-12-17 11:27:05 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1353 in / 514 out tokens
