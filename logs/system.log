@@ -39836,3 +39836,6 @@
 [2026-12-17 08:00:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b243f5fa51346ee97cd39775f432b3
 [2026-12-17 08:00:32 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): 5 At-Home Exercises To Help You Rebuild Leg Strength After 60
 [2026-12-17 08:00:32 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-17 08:00:33 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 08:02:28 PM] [HISTORY_BOT] [SUCCESS] Published: Ankylosaurus, the Smithsonian’s Newest Dinosaur Fossil, Is a Scientific Present Paleontologists Can’t Wait to Unwrap
+[2026-12-17 08:02:29 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1550 in / 547 out tokens
