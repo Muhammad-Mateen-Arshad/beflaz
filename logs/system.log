@@ -39570,3 +39570,15 @@
 [2026-12-17 07:32:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239028d0ee4b8eaa029d27f46ae99
 [2026-12-17 07:32:56 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
 [2026-12-17 07:32:56 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 8}
+[2026-12-17 07:32:57 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 157/400 chars, resolved=True): Bogor, Darmaga: IPB Tuition Priced Per Semester, Not Per Year
+[2026-12-17 07:32:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239028e96f453898d8626418b57c2
+[2026-12-17 07:32:57 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Filipinos flock to China as 2026 tourism booms
+[2026-12-17 07:32:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23902970ab478d881046555b7cd3e
+[2026-12-17 07:32:58 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): PM announces 25,000 chromebooks, scholarships for AJK youthPublished o
+[2026-12-17 07:33:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23902970ab478d881046555b7cd3e
+[2026-12-17 07:33:01 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Afghan medical student welcomes Pakistan court verdict striking down d
+[2026-12-17 07:33:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23902dd7234a3fb82917d6158e41a
+[2026-12-17 07:33:01 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): 2,568 Pakistani scholars went abroad on HEC scholarships between 2016 
+[2026-12-17 07:33:05 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 07:33:33 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC University Student Scholarship Policy Initiative
+[2026-12-17 07:33:34 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 826 in / 404 out tokens
