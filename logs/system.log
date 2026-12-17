@@ -39455,3 +39455,9 @@
 [2026-12-17 03:35:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23587230704273a6e76a18561266e
 [2026-12-17 03:35:14 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): The History Behind Netflix's K-Drama Tantara
 [2026-12-17 03:35:14 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 11}
+[2026-12-17 03:35:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23587202b045c7aa38e2477e381aa
+[2026-12-17 03:35:15 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Filipinos flock to China as 2026 tourism booms
+[2026-12-17 03:35:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2358739cbe4252ae766d6459cd0cd
+[2026-12-17 03:35:15 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): PM announces 25,000 chromebooks, scholarships for AJK youthPublished o
+[2026-12-17 03:36:18 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Honhaar Scholarship Extension for Intermediate Students
+[2026-12-17 03:36:19 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 779 in / 446 out tokens
