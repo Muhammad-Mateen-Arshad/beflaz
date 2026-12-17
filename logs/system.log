@@ -39868,3 +39868,20 @@
 [2026-12-17 11:26:24 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-17 11:27:04 PM] [HEALTH_BOT] [SUCCESS] Published: Finding balance: 3 simple exercises to steady your steps
 [2026-12-17 11:27:05 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1353 in / 514 out tokens
+[2026-12-17 11:27:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246fc98cab471ea15152844354f72
+[2026-12-17 11:27:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): 200-million-year-old marine reptile fossil saved, hiding another prehi
+[2026-12-17 11:27:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246fc98cab471ea15152844354f72
+[2026-12-17 11:27:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Fossil burrow in Germany yields nearly complete tetrapod skeleton from
+[2026-12-17 11:27:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246fc98cab471ea15152844354f72
+[2026-12-17 11:27:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): These giant, sail-backed dinosaurs bit each other on the face
+[2026-12-17 11:27:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246fc98cab471ea15152844354f72
+[2026-12-17 11:27:06 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-17 11:27:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246fca3d7541358d9916c3562a1fd
+[2026-12-17 11:27:07 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-17 11:27:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246fcb3b284d9e9be9ed9bc7c4b0c
+[2026-12-17 11:27:07 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-17 11:27:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246fcb3b284d9e9be9ed9bc7c4b0c
+[2026-12-17 11:27:07 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): A stone unearthed in Tennessee seemed to suggest ancient contact betwe
+[2026-12-17 11:27:08 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 11:27:39 PM] [HISTORY_BOT] [SUCCESS] Published: A Hattusa Cemetery Older Than the City Walls Prompts a New Look at a 1952 Theory
+[2026-12-17 11:27:40 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1710 in / 555 out tokens
