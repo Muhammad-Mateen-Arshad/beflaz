@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:99bbd8ed0f5eda61": {
-   "s": "posted",
-   "n": "health",
-   "t": "Modified HIV drug reverses vision loss and paralysis in multiple sclerosis model",
-   "at": "2026-09-26T22:16:12+00:00"
-  },
-  "u:cd722872eb5cf774": {
-   "s": "posted",
-   "n": "health",
-   "t": "Modified HIV drug reverses vision loss and paralysis in multiple sclerosis model",
-   "at": "2026-09-26T22:16:12+00:00"
-  },
   "t:f3c517f84fb3d5eb": {
    "s": "posted",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Coffee-table-sized scorpion roamed Earth before trees appeared",
    "at": "2026-12-17T07:34:25+00:00"
+  },
+  "t:bba819ed4a6ed736": {
+   "s": "posted",
+   "n": "news",
+   "t": "FCC suspends ECP schedule for local govt polls in 21 districts of Punjab",
+   "at": "2026-12-17T10:50:28+00:00"
+  },
+  "u:ef6cb7046baf8b9e": {
+   "s": "posted",
+   "n": "news",
+   "t": "FCC suspends ECP schedule for local govt polls in 21 districts of Punjab",
+   "at": "2026-12-17T10:50:28+00:00"
   }
  }
 }
