@@ -39860,3 +39860,6 @@
 [2026-12-17 11:20:59 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 95/300 chars, resolved=True): Netflix's 'The Sticks' faces petition demanding cancellation amid Humb
 [2026-12-17 11:22:08 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Free Bert’: Netflix Comedy Series Unveils Season 2 Trailer & Photos
 [2026-12-17 11:22:09 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 902 in / 506 out tokens
+[2026-12-17 11:22:11 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 11:26:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: DCU Empower PhD Scholarship Programme 2027 in Ireland
+[2026-12-17 11:26:22 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1480 in / 595 out tokens
