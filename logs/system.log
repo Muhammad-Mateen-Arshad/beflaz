@@ -39789,3 +39789,9 @@
 [2026-12-17 05:34:41 PM] [HEALTH_BOT] [INFO] Rejected by quality gate (risky health claim wording): Lifting weights could help keep your brain healthy as you age
 [2026-12-17 05:35:29 PM] [HEALTH_BOT] [SUCCESS] Published: Exercise reminders had little effect on heart risk in nearly 50,000 older women
 [2026-12-17 05:35:30 PM] [HEALTH_BOT] [INFO] AI usage: 3 calls, 4634 in / 1517 out tokens
+[2026-12-17 05:35:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241d63a222474cbfa09614b01cfbf
+[2026-12-17 05:35:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 173/400 chars, resolved=True): 200 million years ago, this young dinosaur was already 400 kg. Here’s 
+[2026-12-17 05:35:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241d63a222474cbfa09614b01cfbf
+[2026-12-17 05:35:31 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Scientists find bones of dinosaur made famous by Jurassic World films
+[2026-12-17 05:36:34 PM] [HISTORY_BOT] [SUCCESS] Published: Scientists Solve 150-Year-Old Fossil Mystery Involving A Gigantic Scorpion That Predates The Dinosaurs
+[2026-12-17 05:36:34 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 945 in / 481 out tokens
