@@ -39799,3 +39799,12 @@
 [2026-12-17 07:34:45 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-17 07:40:49 PM] [NEWS_BOT] [SUCCESS] Published: PPP, PML-N agreed mutual understanding ‘need of the hour’, PM says after meeting with Bilawal
 [2026-12-17 07:40:50 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1654 in / 440 out tokens
+[2026-12-17 07:40:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b243ac21f654f7da77102196107dab
+[2026-12-17 07:40:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Reko Diq mine delay could cost Pakistan’s Balochistan $1 billion annua
+[2026-12-17 07:40:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b243ac21f654f7da77102196107dab
+[2026-12-17 07:40:52 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-17 07:40:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b243ac21f654f7da77102196107dab
+[2026-12-17 07:40:52 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-17 07:40:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 07:45:21 PM] [JOBS_BOT] [SUCCESS] Published: Himachal Pradesh 5 Lakh Government Jobs Promise Update
+[2026-12-17 07:45:21 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1825 in / 400 out tokens
