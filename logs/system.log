@@ -39423,3 +39423,20 @@
 [2026-12-16 11:45:14 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1811 in / 383 out tokens
 [2026-12-17 03:30:48 AM] [NEWS_BOT] [SUCCESS] Published: IMF says no talks with govt on new provinces
 [2026-12-17 03:30:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1497 in / 622 out tokens
+[2026-12-17 03:30:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23576a9d3d449090251e9e163c915
+[2026-12-17 03:30:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): He Was Killed in the Strait of Hormuz. His Family’s Nightmare Had Just
+[2026-12-17 03:30:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23576a9d3d449090251e9e163c915
+[2026-12-17 03:30:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Speakers urge funded pathways for nurses, allied health professionals 
+[2026-12-17 03:30:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23576a9d3d449090251e9e163c915
+[2026-12-17 03:30:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-17 03:30:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23576b60cc4e388277bb22b1837cd
+[2026-12-17 03:30:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 03:30:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): Shehbaz announces 25,000 Chromebooks, major education package for AJK 
+[2026-12-17 03:30:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23576c8faf4717b0dfd1da40676ef
+[2026-12-17 03:30:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): India and EU Sign Historic Free Trade Agreement and Key Accords
+[2026-12-17 03:30:53 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 03:35:10 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Divya Khurana
+[2026-12-17 03:35:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23576c8faf4717b0dfd1da40676ef
+[2026-12-17 03:35:11 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): IPL 2027 auction: List of all players up for bidding, set by set
+[2026-12-17 03:35:11 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 766 in / 408 out tokens
+[2026-12-17 03:35:11 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'already_seen': 3, 'rejected': 1}
