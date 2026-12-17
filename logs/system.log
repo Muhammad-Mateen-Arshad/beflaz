@@ -39490,3 +39490,19 @@
 [2026-12-17 03:39:37 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1559 in / 489 out tokens
 [2026-12-17 03:41:15 AM] [NEWS_BOT] [SUCCESS] Published: R4+E4 moot to renew push for US-Iran peace process revival
 [2026-12-17 03:41:16 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1539 in / 488 out tokens
+[2026-12-17 03:41:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359dd773c4e61a2ce305261783a4
+[2026-12-17 03:41:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): He Was Killed in the Strait of Hormuz. His Family’s Nightmare Had Just
+[2026-12-17 03:41:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359dd773c4e61a2ce305261783a4
+[2026-12-17 03:41:18 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-17 03:41:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359dd773c4e61a2ce305261783a4
+[2026-12-17 03:41:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Speakers urge funded pathways for nurses, allied health professionals 
+[2026-12-17 03:41:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): UNGA adopts Pakistan-led resolution reaffirming right to self-determin
+[2026-12-17 03:41:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e0fdb3464f9f027df383af263
+[2026-12-17 03:41:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 16, 2026
+[2026-12-17 03:41:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e0fdb3464f9f027df383af263
+[2026-12-17 03:41:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 03:41:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e0d70f405e9c8796af569ae39
+[2026-12-17 03:41:21 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Forgot after 1971: The Bengalis in Pakistan
+[2026-12-17 03:41:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e0d70f405e9c8796af569ae39
+[2026-12-17 03:41:21 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 03:41:21 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
