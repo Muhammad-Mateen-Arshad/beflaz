@@ -39914,3 +39914,6 @@
 [2026-12-17 11:32:42 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 95/300 chars, resolved=True): Netflix's 'The Sticks' faces petition demanding cancellation amid Humb
 [2026-12-17 11:36:50 PM] [DRAMAS_BOT] [SUCCESS] Published: Julia Chan, Blake DeLong, and John Ales Set for Roles in Netflix’s ‘The Beast in Me’ Season 2
 [2026-12-17 11:36:50 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1118 in / 565 out tokens
+[2026-12-17 11:36:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 11:38:14 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Mental Health Workforce Training: Residency Overview
+[2026-12-17 11:38:15 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1730 in / 537 out tokens
