@@ -39850,3 +39850,13 @@
 [2026-12-17 11:18:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): Reko Diq delay may cost Balochistan $1b annually, minister warns
 [2026-12-17 11:20:56 PM] [JOBS_BOT] [SUCCESS] Published: DPT vs Pharm-D vs Nursing in Pakistan 2027 Guide
 [2026-12-17 11:20:56 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1804 in / 695 out tokens
+[2026-12-17 11:20:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246e59cd0d4f9ba30b9d484b943c4
+[2026-12-17 11:20:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-17 11:20:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-17 11:20:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-17 11:20:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246e5ad2554977870d68e3d41be00
+[2026-12-17 11:20:59 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): OTT releases: New films, series and documentaries arrive; Netflix and 
+[2026-12-17 11:20:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b246e5ad2554977870d68e3d41be00
+[2026-12-17 11:20:59 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 95/300 chars, resolved=True): Netflix's 'The Sticks' faces petition demanding cancellation amid Humb
+[2026-12-17 11:22:08 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Free Bert’: Netflix Comedy Series Unveils Season 2 Trailer & Photos
+[2026-12-17 11:22:09 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 902 in / 506 out tokens
