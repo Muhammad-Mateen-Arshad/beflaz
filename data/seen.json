@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "t:d4b13abd65ef7e68": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Pakistan-supported armed groups heavily defeated in Nuristan’s Kamdesh: MoD",
-   "at": "2026-09-27T19:22:13+00:00"
-  },
-  "u:a11107a290802e01": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Pakistan-supported armed groups heavily defeated in Nuristan’s Kamdesh: MoD",
-   "at": "2026-09-27T19:22:13+00:00"
-  },
   "t:3aea543b235086a8": {
    "s": "posted",
    "n": "dramas",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Ankylosaurus, the Smithsonian’s Newest Dinosaur Fossil, Is a Scientific Present Paleontolo",
    "at": "2026-12-17T20:02:28+00:00"
+  },
+  "t:cd2c5326d6aad518": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts petrol price by Rs5 per litre, diesel by Re1 per litre",
+   "at": "2026-12-17T23:18:09+00:00"
+  },
+  "u:784827aec62bd95c": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts petrol price by Rs5 per litre, diesel by Re1 per litre",
+   "at": "2026-12-17T23:18:09+00:00"
   }
  }
 }
