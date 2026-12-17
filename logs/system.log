@@ -39772,3 +39772,20 @@
 [2026-12-17 05:30:28 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-17 05:31:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Rhodes Scholarship at Oxford for West Africa Applicants
 [2026-12-17 05:31:23 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1373 in / 451 out tokens
+[2026-12-17 05:31:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-17 05:31:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-17 05:31:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241c6c6d0241389a4a228f70ed7c5
+[2026-12-17 05:31:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-17 05:31:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241c6c6d0241389a4a228f70ed7c5
+[2026-12-17 05:31:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Apple’s ‘Health Age’ concept falls flat
+[2026-12-17 05:31:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241c6c6d0241389a4a228f70ed7c5
+[2026-12-17 05:31:24 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 172/800 chars, resolved=True): 5 Bed Exercises a Trainer Recommends for Better Balance After 60
+[2026-12-17 05:32:20 PM] [HEALTH_BOT] [INFO] Rejected by quality gate (risky health claim wording): AI-Based Microbiome Platforms Market Report 2026-2031 | Cloud-Based an
+[2026-12-17 05:32:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241ca4827e4b789fc075ff90d0cc8
+[2026-12-17 05:32:20 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-17 05:32:20 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-17 05:32:26 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 05:32:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-17 05:34:41 PM] [HEALTH_BOT] [INFO] Rejected by quality gate (risky health claim wording): Lifting weights could help keep your brain healthy as you age
+[2026-12-17 05:35:29 PM] [HEALTH_BOT] [SUCCESS] Published: Exercise reminders had little effect on heart risk in nearly 50,000 older women
+[2026-12-17 05:35:30 PM] [HEALTH_BOT] [INFO] AI usage: 3 calls, 4634 in / 1517 out tokens
