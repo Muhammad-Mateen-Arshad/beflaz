@@ -39506,3 +39506,18 @@
 [2026-12-17 03:41:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e0d70f405e9c8796af569ae39
 [2026-12-17 03:41:21 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-17 03:41:21 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-17 03:41:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e137874c7abb02c08f3611ac8
+[2026-12-17 03:41:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-17 03:41:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-17 03:41:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-17 03:41:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e30fc8498a8b9e7125cc30693
+[2026-12-17 03:41:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Netflix OTT releases: 10 new movies and web series to watch from Decem
+[2026-12-17 03:41:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e30fc8498a8b9e7125cc30693
+[2026-12-17 03:41:24 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New Friday OTT Releases (December 18, 2026): 7 New Movies, Shows To Wa
+[2026-12-17 03:41:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e30fc8498a8b9e7125cc30693
+[2026-12-17 03:41:24 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Harlan Coben’s Next Netflix Thriller Officially Sets Release Window Wi
+[2026-12-17 03:41:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e4c1934db5a1eb8444a0d3971
+[2026-12-17 03:41:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
+[2026-12-17 03:41:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2359e4c1934db5a1eb8444a0d3971
+[2026-12-17 03:41:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 97/300 chars, resolved=True): The History Behind Netflix's K-Drama Tantara
+[2026-12-17 03:41:26 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 10}
