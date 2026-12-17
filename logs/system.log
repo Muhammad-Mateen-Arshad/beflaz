@@ -39731,3 +39731,20 @@
 [2026-12-17 11:35:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c91e293f461fb05187ac89f05ef
 [2026-12-17 11:35:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): 5 At-Home Exercises To Help You Rebuild Leg Strength After 60
 [2026-12-17 11:35:58 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-17 11:35:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c91f10b44fe58031e6d2fcb4d3a
+[2026-12-17 11:35:59 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 173/400 chars, resolved=True): 200 million years ago, this young dinosaur was already 400 kg. Here’s 
+[2026-12-17 11:35:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c91f10b44fe58031e6d2fcb4d3a
+[2026-12-17 11:35:59 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Paleontologists discover three new species of Velociraptor that lived 
+[2026-12-17 11:35:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c91f10b44fe58031e6d2fcb4d3a
+[2026-12-17 11:35:59 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Recategorizing a boomerang-headed amphibian from fast predator to prey
+[2026-12-17 11:36:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c91fd5774cdab75a45c9d0ca13b
+[2026-12-17 11:36:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-17 11:36:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c91fd5774cdab75a45c9d0ca13b
+[2026-12-17 11:36:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
+[2026-12-17 11:36:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c920446c4acfa80e465f6032a16
+[2026-12-17 11:36:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-17 11:36:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c920446c4acfa80e465f6032a16
+[2026-12-17 11:36:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Archaeologists found a 3,500-year-old tomb near Hatshepsut’s temple wi
+[2026-12-17 11:36:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c920ec204cdb9a5ef8078aabbf5
+[2026-12-17 11:36:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 115/400 chars, resolved=True): A Paleontologist Was Digging in Crumbling Indian Rock When a 66-Millio
+[2026-12-17 11:36:01 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
