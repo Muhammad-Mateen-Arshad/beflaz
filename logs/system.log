@@ -39555,3 +39555,18 @@
 [2026-12-17 07:31:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-17 07:32:52 AM] [JOBS_BOT] [SUCCESS] Published: PPSC Results and Revised Merit Lists Out for Various Posts
 [2026-12-17 07:32:53 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 738 in / 543 out tokens
+[2026-12-17 07:32:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239025fda84b7d915967308a04c6f
+[2026-12-17 07:32:53 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-17 07:32:54 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-17 07:32:54 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-17 07:32:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239027ecd74cb587daa068c4f9497
+[2026-12-17 07:32:55 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 100/300 chars, resolved=True): New Netflix Harlan Coben thriller officially confirms release window w
+[2026-12-17 07:32:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239027ecd74cb587daa068c4f9497
+[2026-12-17 07:32:55 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New Friday OTT Releases (December 18, 2026): 7 New Movies, Shows To Wa
+[2026-12-17 07:32:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239027ecd74cb587daa068c4f9497
+[2026-12-17 07:32:55 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): South OTT releases this week: Chiranjeevi's Megaverse, O.M: Operation 
+[2026-12-17 07:32:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239027ecd74cb587daa068c4f9497
+[2026-12-17 07:32:56 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Harlan Coben’s Next Netflix Thriller Officially Sets Release Window Wi
+[2026-12-17 07:32:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b239028d0ee4b8eaa029d27f46ae99
+[2026-12-17 07:32:56 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
+[2026-12-17 07:32:56 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 8}
