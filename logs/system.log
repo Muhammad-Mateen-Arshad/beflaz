@@ -39930,3 +39930,20 @@
 [2026-12-17 11:38:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b247269ba974832bf67f85c4ba5ca6
 [2026-12-17 11:38:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): Doctor shares 9 overlooked aging mistakes that go far beyond diet and 
 [2026-12-17 11:38:18 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-17 11:38:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726abf404964ae5573572f05aa2
+[2026-12-17 11:38:19 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): 200-million-year-old marine reptile fossil saved, hiding another prehi
+[2026-12-17 11:38:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726abf404964ae5573572f05aa2
+[2026-12-17 11:38:19 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Fossil burrow in Germany yields nearly complete tetrapod skeleton from
+[2026-12-17 11:38:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726abf404964ae5573572f05aa2
+[2026-12-17 11:38:19 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): These giant, sail-backed dinosaurs bit each other on the face
+[2026-12-17 11:38:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726abf404964ae5573572f05aa2
+[2026-12-17 11:38:19 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-17 11:38:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726ba4af416799906b2f204a90c
+[2026-12-17 11:38:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-17 11:38:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726cd82e4212a237a58e07c5d79
+[2026-12-17 11:38:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-17 11:38:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726cd82e4212a237a58e07c5d79
+[2026-12-17 11:38:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): A stone unearthed in Tennessee seemed to suggest ancient contact betwe
+[2026-12-17 11:38:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726c3cea4dbba349d187e2cfbf5
+[2026-12-17 11:38:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-17 11:38:20 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
