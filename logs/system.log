@@ -39888,3 +39888,19 @@
 [2026-12-17 11:29:30 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-17 11:32:33 PM] [NEWS_BOT] [SUCCESS] Published: Hyderabad Kingsmen owner Fawad Sarwar confirms Mitchell Marsh’s $8.4m deal, says contract paid in full
 [2026-12-17 11:32:33 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1615 in / 492 out tokens
+[2026-12-17 11:32:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2471129e8f4f2393207d5daacf26c
+[2026-12-17 11:32:35 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Reko Diq mine delay could cost Pakistan’s Balochistan $1 billion annua
+[2026-12-17 11:32:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2471129e8f4f2393207d5daacf26c
+[2026-12-17 11:32:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-17 11:32:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2471129e8f4f2393207d5daacf26c
+[2026-12-17 11:32:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-17 11:32:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): Reko Diq delay may cost Balochistan $1b annually, minister warns
+[2026-12-17 11:32:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b247116bd504cdcb360e9dc1d4731a
+[2026-12-17 11:32:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Bigg Boss 20: Journalist claims receiving death, rape threats after qu
+[2026-12-17 11:32:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b247116bd504cdcb360e9dc1d4731a
+[2026-12-17 11:32:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Reko Diq mine delay could cost Pakistan’s Balochistan $1 billion annua
+[2026-12-17 11:32:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2471169c674bbfaad986b189c72a8
+[2026-12-17 11:32:39 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 16, 2026
+[2026-12-17 11:32:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2471169c674bbfaad986b189c72a8
+[2026-12-17 11:32:39 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 11:32:39 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 8}
