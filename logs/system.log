@@ -39683,3 +39683,19 @@
 [2026-12-17 11:02:18 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1466 in / 509 out tokens
 [2026-12-17 11:30:56 AM] [NEWS_BOT] [SUCCESS] Published: Pakistan stands ready to provide further assistance, PM tells Maldives president in wake of Cyclone Kaani
 [2026-12-17 11:30:58 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1439 in / 494 out tokens
+[2026-12-17 11:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f306f446c1b31705022cdedc3
+[2026-12-17 11:31:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-17 11:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f306f446c1b31705022cdedc3
+[2026-12-17 11:31:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Speakers urge funded pathways for nurses, allied health professionals 
+[2026-12-17 11:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f306f446c1b31705022cdedc3
+[2026-12-17 11:31:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): CM Maryam announces Rs1b grant for GC, scholarships for intermediate s
+[2026-12-17 11:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f306f446c1b31705022cdedc3
+[2026-12-17 11:31:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 11:31:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f44ec34d8f815f299a8367db4
+[2026-12-17 11:31:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-17 11:31:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): UNGA adopts Pakistan-led resolution reaffirming right to self-determin
+[2026-12-17 11:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f66bcc485ca9637493456853c
+[2026-12-17 11:31:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Bigg Boss 20: Journalist claims receiving death, rape threats after qu
+[2026-12-17 11:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c7f66bcc485ca9637493456853c
+[2026-12-17 11:31:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Militants kill 10 civilians, soldier in Pakistan after Barrick mine at
+[2026-12-17 11:31:02 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
