@@ -39765,3 +39765,10 @@
 [2026-12-17 05:29:38 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Meryl Streep’s voice as Aslan in new Netflix Narnia trailer divides fa
 [2026-12-17 05:30:24 PM] [DRAMAS_BOT] [SUCCESS] Published: 6 Netflix Crime Miniseries That Are Perfect for a Saturday Night Binge
 [2026-12-17 05:30:24 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1524 in / 482 out tokens
+[2026-12-17 05:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241c31a246452da0340502e99f95a
+[2026-12-17 05:30:25 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 152/400 chars, resolved=True): King’s College London Fully Funded PhD Scholarships in Medical Imaging
+[2026-12-17 05:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b241c31a246452da0340502e99f95a
+[2026-12-17 05:30:26 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 157/400 chars, resolved=True): DCU Empower PhD Scholarships 2027 in Ireland: Fully Funded Doctoral Op
+[2026-12-17 05:30:28 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-17 05:31:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Rhodes Scholarship at Oxford for West Africa Applicants
+[2026-12-17 05:31:23 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1373 in / 451 out tokens
