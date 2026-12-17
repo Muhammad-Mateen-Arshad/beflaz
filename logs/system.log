@@ -39671,3 +39671,13 @@
 [2026-12-17 11:01:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c0f99a684b929f82efacd1ab163
 [2026-12-17 11:01:14 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 140/800 chars, resolved=True): The best exercise for people over 60 that isn't walking or running, it
 [2026-12-17 11:01:14 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-17 11:01:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c0fb4e8a43e89ec2b6447ed8340
+[2026-12-17 11:01:15 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-17 11:01:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c0fb4e8a43e89ec2b6447ed8340
+[2026-12-17 11:01:16 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
+[2026-12-17 11:01:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c0fcb0ec4e349aec7ddce8187e0
+[2026-12-17 11:01:16 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-17 11:01:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23c0fcb0ec4e349aec7ddce8187e0
+[2026-12-17 11:01:16 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Archaeologists found a 3,500-year-old tomb near Hatshepsut’s temple wi
+[2026-12-17 11:02:16 AM] [HISTORY_BOT] [SUCCESS] Published: A scorpion the size of a coffee table roamed Earth before trees existed
+[2026-12-17 11:02:18 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1466 in / 509 out tokens
