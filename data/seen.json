@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:0b9ba1cf240811ad": {
-   "s": "posted",
-   "n": "news",
-   "t": "Govt reduces petrol price by Rs2.27 per litre, high-speed diesel rate by Rs3.56",
-   "at": "2026-09-29T00:00:42+00:00"
-  },
-  "t:3d937b4e64be7af3": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "LPU founder Mittal targeted for switching sides, alleges Opposition in Punjab",
-   "at": "2026-09-29T00:00:57+00:00"
-  },
   "u:08af8170c8add4af": {
    "s": "rejected",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "jobs",
    "t": "Interior minister envisions shifting Nadra services in Pakistan online",
    "at": "2026-12-18T10:12:00+00:00"
+  },
+  "t:e6bc3c256e061786": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Prime Minister flags Sri Lanka's 0.1% GDP research spend as budget rises to Rs. 23.8 billi",
+   "at": "2026-12-18T10:12:46+00:00"
+  },
+  "u:1f897237c20d892c": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Prime Minister flags Sri Lanka's 0.1% GDP research spend as budget rises to Rs. 23.8 billi",
+   "at": "2026-12-18T10:12:46+00:00"
   }
  }
 }

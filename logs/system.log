@@ -40104,3 +40104,5 @@
 [2026-12-18 10:12:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2506f3acb2402d9a7b181eda192b1
 [2026-12-18 10:12:04 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
 [2026-12-18 10:12:04 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 11}
+[2026-12-18 10:12:46 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Canada Job Openings and News Updates: Overview
+[2026-12-18 10:12:47 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 640 in / 408 out tokens
