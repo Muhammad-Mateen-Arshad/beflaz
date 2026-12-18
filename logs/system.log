@@ -40368,3 +40368,22 @@
 [2026-12-18 11:29:31 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-18 11:31:47 PM] [NEWS_BOT] [SUCCESS] Published: FO calls on world to move from concern to 'concrete action' against Afghan terror threat
 [2026-12-18 11:31:48 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1453 in / 506 out tokens
+[2026-12-18 11:31:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c265161b460b8029e9450721e43
+[2026-12-18 11:31:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Girls' education - a hidden casualty of Mideast turmoil
+[2026-12-18 11:31:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c265161b460b8029e9450721e43
+[2026-12-18 11:31:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): CM Naidu prioritises tech, jobs and poverty reduction in Andhra's grow
+[2026-12-18 11:31:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c265161b460b8029e9450721e43
+[2026-12-18 11:31:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-18 11:31:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c265741b4d0788d61a477750566
+[2026-12-18 11:31:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 11:31:55 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-18 11:32:42 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-18 11:34:53 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): US President Donald Trump calls for defence bill to "finish the job" w
+[2026-12-18 11:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c265b2ef4161892d45f73ff501e
+[2026-12-18 11:34:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): Contribution Of Bengali Guerrillas To The Liberation Of Bangladesh – A
+[2026-12-18 11:34:57 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-18 11:35:02 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 11:35:08 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-18 11:35:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-18 11:38:08 PM] [JOBS_BOT] [SUCCESS] Published: US Government Security Clearance Notice: FBI Deadline
+[2026-12-18 11:38:08 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 3075 in / 930 out tokens
