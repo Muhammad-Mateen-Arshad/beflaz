@@ -40261,3 +40261,12 @@
 [2026-12-18 05:01:22 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): US diplomat unveils Liberty Bell replica at NIT, highlights $5m schola
 [2026-12-18 05:02:27 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Study in China Scholarships for Pakistani Students Overview
 [2026-12-18 05:02:28 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1252 in / 489 out tokens
+[2026-12-18 05:02:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-18 05:02:29 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-18 05:02:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b256725f14b49708a36d5776fde25d
+[2026-12-18 05:02:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-18 05:02:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25672664e841e8917d2621c362525
+[2026-12-18 05:02:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-18 05:02:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25672664e841e8917d2621c362525
+[2026-12-18 05:02:31 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): 10 things older adults say make a home easier to live in after 70
+[2026-12-18 05:02:31 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
