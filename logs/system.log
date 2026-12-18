@@ -40038,3 +40038,10 @@
 [2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
 [2026-12-18 07:30:14 AM] [NEWS_BOT] [SUCCESS] Published: Govt announces new financial assistance policy for victims of terrorism
 [2026-12-18 07:30:15 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1554 in / 491 out tokens
+[2026-12-18 07:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24e1085fbf43ec9f56499d5118232
+[2026-12-18 07:30:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-18 07:30:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24e1085fbf43ec9f56499d5118232
+[2026-12-18 07:30:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-18 07:30:19 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 07:32:37 AM] [JOBS_BOT] [SUCCESS] Published: Punjab AI Jobs and Digital Training Vision 2029
+[2026-12-18 07:32:38 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1623 in / 590 out tokens
