@@ -40387,3 +40387,14 @@
 [2026-12-18 11:35:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-12-18 11:38:08 PM] [JOBS_BOT] [SUCCESS] Published: US Government Security Clearance Notice: FBI Deadline
 [2026-12-18 11:38:08 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 3075 in / 930 out tokens
+[2026-12-18 11:38:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c3e131ba4d2aa9237f3ed84bf0e
+[2026-12-18 11:38:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-18 11:38:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-18 11:38:10 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-18 11:38:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c3e23e84456fa00daaf13104b46
+[2026-12-18 11:38:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Explore Nick Cannon's new reality show 'Raising the Cannons' and other
+[2026-12-18 11:38:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c3e23e84456fa00daaf13104b46
+[2026-12-18 11:38:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Lock Upp season 2 set to return on Netflix with exciting new teaser
+[2026-12-18 11:38:12 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 11:41:35 PM] [DRAMAS_BOT] [SUCCESS] Published: Johnny Depp Officially Returns to Netflix With New Series
+[2026-12-18 11:41:36 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1333 in / 498 out tokens
