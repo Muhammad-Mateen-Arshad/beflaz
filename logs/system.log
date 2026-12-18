@@ -40106,3 +40106,7 @@
 [2026-12-18 10:12:04 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 11}
 [2026-12-18 10:12:46 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Canada Job Openings and News Updates: Overview
 [2026-12-18 10:12:47 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 640 in / 408 out tokens
+[2026-12-18 10:12:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-18 10:12:49 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-18 10:18:41 AM] [HEALTH_BOT] [SUCCESS] Published: Herbalife India Signs MoU with NIFTEM-K to Upskill Distributor Community in Science of Nutrition
+[2026-12-18 10:18:42 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1006 in / 488 out tokens
