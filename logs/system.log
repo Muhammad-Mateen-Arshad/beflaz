@@ -40091,3 +40091,16 @@
 [2026-12-18 10:08:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-18 10:12:00 AM] [JOBS_BOT] [SUCCESS] Published: Nadra Online Passport Services Launch in Pakistan
 [2026-12-18 10:12:01 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1542 in / 442 out tokens
+[2026-12-18 10:12:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2506f1b51a40dcac23d6d504bdd00
+[2026-12-18 10:12:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-18 10:12:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-18 10:12:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-18 10:12:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2506f308fd4e5fba8753d218672a5
+[2026-12-18 10:12:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): OTT releases: New films, series and documentaries arrive; Netflix and 
+[2026-12-18 10:12:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2506f308fd4e5fba8753d218672a5
+[2026-12-18 10:12:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): New OTT Releases Today (December 18, 2026) Aakasamlo Oka Tara, OM, Udt
+[2026-12-18 10:12:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2506f308fd4e5fba8753d218672a5
+[2026-12-18 10:12:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): The Hunger Games meets Squid Game in Netflix's new 8-part dystopian sc
+[2026-12-18 10:12:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2506f3acb2402d9a7b181eda192b1
+[2026-12-18 10:12:04 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
+[2026-12-18 10:12:04 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 11}
