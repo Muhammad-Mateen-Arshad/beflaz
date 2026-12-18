@@ -40245,3 +40245,11 @@
 [2026-12-18 05:00:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
 [2026-12-18 05:00:48 PM] [JOBS_BOT] [SUCCESS] Published: US Army Raytheon Qatar Patriot Depot Support Contract
 [2026-12-18 05:00:48 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 778 in / 522 out tokens
+[2026-12-18 05:00:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2566c1bb45430e8e789f8e2167ca5
+[2026-12-18 05:00:49 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-18 05:00:49 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-18 05:00:50 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-18 05:00:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2566c2cf894892bccaf7ae5d24f43
+[2026-12-18 05:00:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): OTT releases: New films, series and documentaries arrive; Netflix and 
+[2026-12-18 05:01:19 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Period Drama Series ‘The December Breeze’ Renewed for Season 2
+[2026-12-18 05:01:20 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1196 in / 594 out tokens
