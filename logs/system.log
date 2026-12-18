@@ -40015,3 +40015,8 @@
 [2026-12-18 03:33:27 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 856 in / 478 out tokens
 [2026-12-18 03:34:34 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Meta Data Center Scholarships for Richland Parish Graduates
 [2026-12-18 03:34:34 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1244 in / 405 out tokens
+[2026-12-18 03:34:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-18 03:34:36 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-18 03:34:37 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 03:36:31 AM] [HEALTH_BOT] [SUCCESS] Published: Want more happiness? Try this
+[2026-12-18 03:36:32 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1243 in / 628 out tokens
