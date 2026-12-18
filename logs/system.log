@@ -40152,3 +40152,10 @@
 [2026-12-18 11:33:50 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1754 in / 614 out tokens
 [2026-12-18 11:35:26 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Three International Scholarships for Kenyan Graduates
 [2026-12-18 11:35:26 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 609 in / 326 out tokens
+[2026-12-18 11:35:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-18 11:35:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-18 11:35:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b251a8012a24699a2fad2f3cb5fadd
+[2026-12-18 11:35:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-18 11:35:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-18 11:36:21 AM] [HEALTH_BOT] [SUCCESS] Published: 5 Doctors Share Their Best Tips on Fighting the Flu
+[2026-12-18 11:36:21 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1618 in / 520 out tokens
