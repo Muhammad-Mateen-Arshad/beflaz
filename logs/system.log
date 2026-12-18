@@ -39987,3 +39987,17 @@
 [2026-12-18 03:29:47 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-18 03:30:55 AM] [NEWS_BOT] [SUCCESS] Published: Pakistan, China agree to deepen maritime cooperation
 [2026-12-18 03:30:56 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1313 in / 459 out tokens
+[2026-12-18 03:31:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a8f14e464f75afb7f4b65914b3a
+[2026-12-18 03:31:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-18 03:31:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a8f14e464f75afb7f4b65914b3a
+[2026-12-18 03:31:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-18 03:31:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a8f592c849f58901056518bd1d0
+[2026-12-18 03:31:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 03:31:01 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): UNGA adopts Pakistan-led resolution reaffirming right to self-determin
+[2026-12-18 03:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a8f5e5334e29b8e58e0ae7ca3ca
+[2026-12-18 03:31:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Bigg Boss 20: Journalist claims receiving death, rape threats after qu
+[2026-12-18 03:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a8f5e5334e29b8e58e0ae7ca3ca
+[2026-12-18 03:31:02 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan’s CPEC to Kenya’s LAPSSET: Security protects corridors, but l
+[2026-12-18 03:31:03 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 03:32:21 AM] [JOBS_BOT] [SUCCESS] Published: Ludhiana MC Data Entry Operator Role and Work Issue
+[2026-12-18 03:32:22 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1115 in / 506 out tokens
