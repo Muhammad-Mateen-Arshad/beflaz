@@ -39975,3 +39975,9 @@
 [2026-12-18 03:24:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-18 03:25:24 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Roskilde University Scholarships 2027 in Denmark
 [2026-12-18 03:25:25 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1663 in / 626 out tokens
+[2026-12-18 03:25:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-18 03:25:26 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-18 03:25:27 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 03:25:29 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-18 03:27:06 AM] [HEALTH_BOT] [SUCCESS] Published: Extreme heat: Staying safe if you have health issues
+[2026-12-18 03:27:07 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1434 in / 519 out tokens
