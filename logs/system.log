@@ -40203,3 +40203,11 @@
 [2026-12-18 03:57:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-18 04:00:55 PM] [DRAMAS_BOT] [SUCCESS] Published: New Constitution Draft Faces Lack of Political Consensus in Parliament
 [2026-12-18 04:00:57 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1454 in / 503 out tokens
+[2026-12-18 04:00:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2558b9252c4124894bc13b2420511
+[2026-12-18 04:00:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): IIT Delhi, University of Queensland open joint PhD admissions; check e
+[2026-12-18 04:00:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2558ba08f14edba242fb0f0ab4f52
+[2026-12-18 04:00:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's envoy to US visits UMT, discusses educational cooperationPu
+[2026-12-18 04:01:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2558ba08f14edba242fb0f0ab4f52
+[2026-12-18 04:01:00 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): US diplomat unveils Liberty Bell replica at NIT, highlights $5m schola
+[2026-12-18 04:04:54 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Management and Technology Scholarships
+[2026-12-18 04:04:56 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1242 in / 550 out tokens
