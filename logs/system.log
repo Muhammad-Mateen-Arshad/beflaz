@@ -40082,3 +40082,12 @@
 [2026-12-18 07:40:13 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
 [2026-12-18 10:08:30 AM] [NEWS_BOT] [SUCCESS] Published: ‘Keep it sport’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars
 [2026-12-18 10:08:31 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 965 in / 520 out tokens
+[2026-12-18 10:08:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25061f184b4638ad0ce249ba3b619
+[2026-12-18 10:08:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-18 10:08:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25061f184b4638ad0ce249ba3b619
+[2026-12-18 10:08:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-18 10:08:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 286/400 chars, resolved=True): Reko Diq delay may cost Balochistan $1b annually, minister warns
+[2026-12-18 10:08:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2506217412416a8ca1a5dae8701a4
+[2026-12-18 10:08:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 10:12:00 AM] [JOBS_BOT] [SUCCESS] Published: Nadra Online Passport Services Launch in Pakistan
+[2026-12-18 10:12:01 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1542 in / 442 out tokens
