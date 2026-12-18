@@ -40305,3 +40305,15 @@
 [2026-12-18 07:33:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9f17934ed7a6c1d6ba8d69003
 [2026-12-18 07:33:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): PPSC defers senior assistant exam for third time, aspirants protest
 [2026-12-18 07:33:52 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
+[2026-12-18 07:33:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258aa09e5f454d866893a5a67b805
+[2026-12-18 07:33:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-18 07:33:53 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-18 07:33:54 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-18 07:33:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258aa21c11453bbfea5f4f131fa29
+[2026-12-18 07:33:54 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Explore Nick Cannon's new reality show 'Raising the Cannons' and other
+[2026-12-18 07:33:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258aa21c11453bbfea5f4f131fa29
+[2026-12-18 07:33:54 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): OTT releases: New films, series and documentaries arrive; Netflix and 
+[2026-12-18 07:33:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258aa21c11453bbfea5f4f131fa29
+[2026-12-18 07:33:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 121/300 chars, resolved=True): Blue Eye Samurai Season 2: Release Date, Cast, Trailer and How to Watc
+[2026-12-18 07:35:21 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Leanne’ Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons
+[2026-12-18 07:35:22 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1700 in / 482 out tokens
