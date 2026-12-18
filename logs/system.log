@@ -39947,3 +39947,7 @@
 [2026-12-17 11:38:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24726c3cea4dbba349d187e2cfbf5
 [2026-12-17 11:38:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
 [2026-12-17 11:38:20 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
+[2026-12-18 02:54:38 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 02:54:41 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-18 03:00:16 AM] [NEWS_BOT] [SUCCESS] Published: DPM Dar, Ed Miliband discuss next UN chief selection
+[2026-12-18 03:00:17 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1477 in / 509 out tokens
