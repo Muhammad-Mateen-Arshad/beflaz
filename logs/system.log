@@ -40219,3 +40219,16 @@
 [2026-12-18 04:04:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Apple’s ‘Health Age’ concept falls flat
 [2026-12-18 04:08:37 PM] [HEALTH_BOT] [SUCCESS] Published: A Bowstring Can’t Stay Drawn: Stress, Recovery and the Teams Men Lead
 [2026-12-18 04:08:39 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1652 in / 515 out tokens
+[2026-12-18 04:08:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255a8704d346bda9f510517ff2f1a
+[2026-12-18 04:08:40 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): 100-million-year-old US fossils reveal three-foot land hunter and 23-f
+[2026-12-18 04:08:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255a8704d346bda9f510517ff2f1a
+[2026-12-18 04:08:40 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): 200-Million-Year-Old Marine Reptile Fossil Saved, Hiding Another Prehi
+[2026-12-18 04:08:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255a8704d346bda9f510517ff2f1a
+[2026-12-18 04:08:40 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): These giant, sail-backed dinosaurs bit each other on the face
+[2026-12-18 04:08:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255a8884ea4d48ae2317f26079f64
+[2026-12-18 04:08:40 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-18 04:08:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255a8884ea4d48ae2317f26079f64
+[2026-12-18 04:08:41 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
+[2026-12-18 04:08:42 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-18 04:10:04 PM] [HISTORY_BOT] [SUCCESS] Published: These 2026 Discoveries Shed New Light on the Bible
+[2026-12-18 04:10:06 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1571 in / 511 out tokens
