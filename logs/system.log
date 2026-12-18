@@ -40234,3 +40234,14 @@
 [2026-12-18 04:10:06 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1571 in / 511 out tokens
 [2026-12-18 05:00:09 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dialogue, coordination to promote regional stability
 [2026-12-18 05:00:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1534 in / 506 out tokens
+[2026-12-18 05:00:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25669a38b142c78896f8e1bb07fd4
+[2026-12-18 05:00:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Transcript of the Press Briefing by the Spokesperson on Friday 18th De
+[2026-12-18 05:00:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25669a38b142c78896f8e1bb07fd4
+[2026-12-18 05:00:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-18 05:00:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25669a38b142c78896f8e1bb07fd4
+[2026-12-18 05:00:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): CM Naidu prioritises tech, jobs and poverty reduction in Andhra's grow
+[2026-12-18 05:00:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 215/400 chars, resolved=True): R4 countries vow closer coordination to promote regional peace, stabil
+[2026-12-18 05:00:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25669dd2b74516a437d67023647a2
+[2026-12-18 05:00:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-18 05:00:48 PM] [JOBS_BOT] [SUCCESS] Published: US Army Raytheon Qatar Patriot Depot Support Contract
+[2026-12-18 05:00:48 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 778 in / 522 out tokens
