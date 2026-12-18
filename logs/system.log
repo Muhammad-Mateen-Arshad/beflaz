@@ -40317,3 +40317,7 @@
 [2026-12-18 07:33:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 121/300 chars, resolved=True): Blue Eye Samurai Season 2: Release Date, Cast, Trailer and How to Watc
 [2026-12-18 07:35:21 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Leanne’ Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons
 [2026-12-18 07:35:22 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1700 in / 482 out tokens
+[2026-12-18 07:35:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258afbe0674fc2b1e8cb7b1f6e9a7
+[2026-12-18 07:35:23 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): 56 American Students Have Been Named Marshall Scholars For 2027
+[2026-12-18 07:36:54 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: KSU Fully Funded UPSC Coaching Scholarship for Khasi Youths
+[2026-12-18 07:36:55 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 813 in / 504 out tokens
