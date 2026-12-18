@@ -40020,3 +40020,19 @@
 [2026-12-18 03:34:37 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-18 03:36:31 AM] [HEALTH_BOT] [SUCCESS] Published: Want more happiness? Try this
 [2026-12-18 03:36:32 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1243 in / 628 out tokens
+[2026-12-18 03:36:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa4092e44a29bd51c704d6fddd1
+[2026-12-18 03:36:33 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-18 03:36:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa4092e44a29bd51c704d6fddd1
+[2026-12-18 03:36:33 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 173/400 chars, resolved=True): 200 million years ago, this young dinosaur was already 400 kg. Here’s 
+[2026-12-18 03:36:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa4092e44a29bd51c704d6fddd1
+[2026-12-18 03:36:34 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): 200-Million-Year-Old Marine Reptile Fossil Saved, Hiding Another Prehi
+[2026-12-18 03:36:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa429ec34a47b27ef173a46f6ca
+[2026-12-18 03:36:34 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Ancient bones reveal a story of compassion and survival in pre-Hispani
+[2026-12-18 03:36:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa4222994cc281d1a01b4a0dae8
+[2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-18 03:36:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa4222994cc281d1a01b4a0dae8
+[2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Archaeologists found a 3,500-year-old tomb near Hatshepsut’s temple wi
+[2026-12-18 03:36:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa438b1246c59538ae05591e9df
+[2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
