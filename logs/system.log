@@ -40179,3 +40179,21 @@
 [2026-12-18 03:45:17 PM] [NEWS_BOT] [ERROR] Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dia -> RemoteProtocolError: Server disconnected without sending a response.
 [2026-12-18 03:46:25 PM] [NEWS_BOT] [SUCCESS] Published: Minister says Islamabad will become an 'independent' administrative unit 'very soon'
 [2026-12-18 03:46:26 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1499 in / 437 out tokens
+[2026-12-18 03:46:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255553e5794f01a5247e3a8949a78
+[2026-12-18 03:46:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-18 03:46:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255553e5794f01a5247e3a8949a78
+[2026-12-18 03:46:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 03:46:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2555537b534479800139dfdc7e190
+[2026-12-18 03:46:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 03:46:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2555543a06489aa3c9770aeb10635
+[2026-12-18 03:46:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 03:46:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25555437b84cd99565c573d9b9bf2
+[2026-12-18 03:46:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 03:46:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255554292942e6add463496417343
+[2026-12-18 03:46:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Last date to apply for specialist officer posts at Punjab & Sind Bank 
+[2026-12-18 03:46:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255554292942e6add463496417343
+[2026-12-18 03:46:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Punjab & Sind Bank recruitment 2026: Apply for 171 manager and senior 
+[2026-12-18 03:48:31 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-18 03:48:39 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-18 03:57:16 PM] [JOBS_BOT] [SUCCESS] Published: Afghanistan Polio Vaccination Health Worker Jobs Update
+[2026-12-18 03:57:17 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1654 in / 516 out tokens
