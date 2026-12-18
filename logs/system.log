@@ -40211,3 +40211,11 @@
 [2026-12-18 04:01:00 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): US diplomat unveils Liberty Bell replica at NIT, highlights $5m schola
 [2026-12-18 04:04:54 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Management and Technology Scholarships
 [2026-12-18 04:04:56 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1242 in / 550 out tokens
+[2026-12-18 04:04:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-18 04:04:57 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-18 04:04:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559a963204518a955ff8bf73e49f
+[2026-12-18 04:04:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-18 04:04:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559a963204518a955ff8bf73e49f
+[2026-12-18 04:04:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Apple’s ‘Health Age’ concept falls flat
+[2026-12-18 04:08:37 PM] [HEALTH_BOT] [SUCCESS] Published: A Bowstring Can’t Stay Drawn: Stress, Recovery and the Teams Men Lead
+[2026-12-18 04:08:39 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1652 in / 515 out tokens
