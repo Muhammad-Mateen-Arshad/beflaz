@@ -40418,3 +40418,8 @@
 [2026-12-18 11:43:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c5194c3f40e98dcfff32dc5ade0
 [2026-12-18 11:43:21 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-18 11:43:21 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-18 11:43:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25c519b42b4fc8be47a42cb49e9c9
+[2026-12-18 11:43:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-18 11:43:23 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 11:45:10 PM] [HISTORY_BOT] [SUCCESS] Published: Scientists discover fossils of the ‘grandfather’ of dinosaurs in La Rioja
+[2026-12-18 11:45:10 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1160 in / 540 out tokens
