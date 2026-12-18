@@ -40080,3 +40080,5 @@
 [2026-12-18 07:40:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24e35c716f42dfbacfabdb05d69cf
 [2026-12-18 07:40:13 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
 [2026-12-18 07:40:13 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
+[2026-12-18 10:08:30 AM] [NEWS_BOT] [SUCCESS] Published: ‘Keep it sport’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars
+[2026-12-18 10:08:31 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 965 in / 520 out tokens

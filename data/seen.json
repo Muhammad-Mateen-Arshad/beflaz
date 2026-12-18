@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:45efdfcde8c6ba84": {
-   "s": "posted",
-   "n": "scholarships",
-   "t": "3 Fully Funded PhD Scholarships in the US Close September 30",
-   "at": "2026-09-28T19:05:57+00:00"
-  },
-  "t:06833e066f136a8b": {
-   "s": "posted",
-   "n": "health",
-   "t": "Improving Disability Wellness With Nutrition Research and Adaptive Apparel at The Center F",
-   "at": "2026-09-28T19:11:36+00:00"
-  },
   "u:78b40996267693c3": {
    "s": "posted",
    "n": "health",
@@ -36008,6 +35996,18 @@
    "n": "health",
    "t": "Preventing falls in older adults: Multiple strategies are better",
    "at": "2026-12-18T07:40:09+00:00"
+  },
+  "t:c27e507ba8b481d3": {
+   "s": "posted",
+   "n": "news",
+   "t": "‘Keep it sport’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars",
+   "at": "2026-12-18T10:08:29+00:00"
+  },
+  "u:64c4f5e41e8cbe54": {
+   "s": "posted",
+   "n": "news",
+   "t": "‘Keep it sport’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars",
+   "at": "2026-12-18T10:08:29+00:00"
   }
  }
 }
