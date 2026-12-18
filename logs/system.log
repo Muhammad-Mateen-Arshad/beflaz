@@ -40348,3 +40348,9 @@
 [2026-12-18 11:16:51 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-18 11:19:37 PM] [DRAMAS_BOT] [SUCCESS] Published: New shows & movies to watch this weekend: Netflix’s ‘Ray Gunn’ and more
 [2026-12-18 11:19:38 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1376 in / 648 out tokens
+[2026-12-18 11:19:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25bf8b39cb4008acc61fe8b49ce78
+[2026-12-18 11:19:39 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): 56 American Students Have Been Named Marshall Scholars For 2027
+[2026-12-18 11:19:41 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 11:20:00 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-18 11:23:35 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistani Universities Financial Crises and Enrolment Issue
+[2026-12-18 11:23:36 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1495 in / 460 out tokens
