@@ -40253,3 +40253,11 @@
 [2026-12-18 05:00:51 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): OTT releases: New films, series and documentaries arrive; Netflix and 
 [2026-12-18 05:01:19 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Period Drama Series ‘The December Breeze’ Renewed for Season 2
 [2026-12-18 05:01:20 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1196 in / 594 out tokens
+[2026-12-18 05:01:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2566e091794b82913f52ef4f8be20
+[2026-12-18 05:01:21 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): IIT Delhi, University of Queensland open joint PhD admissions; check e
+[2026-12-18 05:01:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2566e133bd44118f5885578d659cc
+[2026-12-18 05:01:21 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's envoy to US visits UMT, discusses educational cooperationPu
+[2026-12-18 05:01:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2566e133bd44118f5885578d659cc
+[2026-12-18 05:01:22 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): US diplomat unveils Liberty Bell replica at NIT, highlights $5m schola
+[2026-12-18 05:02:27 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Study in China Scholarships for Pakistani Students Overview
+[2026-12-18 05:02:28 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1252 in / 489 out tokens
