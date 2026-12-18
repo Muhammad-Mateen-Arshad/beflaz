@@ -40288,3 +40288,20 @@
 [2026-12-18 05:02:34 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
 [2026-12-18 07:33:48 PM] [NEWS_BOT] [SUCCESS] Published: R4 bloc, European powers call for end to attacks on commercial shipping in Berlin talks
 [2026-12-18 07:33:49 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1494 in / 586 out tokens
+[2026-12-18 07:33:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9ea15645de972cd87000e5685
+[2026-12-18 07:33:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-18 07:33:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9ea15645de972cd87000e5685
+[2026-12-18 07:33:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): CM Naidu prioritises tech, jobs and poverty reduction in Andhra's grow
+[2026-12-18 07:33:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9ea15645de972cd87000e5685
+[2026-12-18 07:33:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-18 07:33:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9eae8541a88e0a92ab1cdea38
+[2026-12-18 07:33:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 07:33:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9eeb0e4d7a8f5632373f41d5b
+[2026-12-18 07:33:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-18 07:33:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9fd33a480f831d2df8cd8cb6c
+[2026-12-18 07:33:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 07:33:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9f32924457abe58ac743173ee
+[2026-12-18 07:33:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-18 07:33:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b258a9f17934ed7a6c1d6ba8d69003
+[2026-12-18 07:33:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): PPSC defers senior assistant exam for third time, aspirants protest
+[2026-12-18 07:33:52 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
