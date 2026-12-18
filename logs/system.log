@@ -40332,3 +40332,12 @@
 [2026-12-18 07:42:53 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1581 in / 534 out tokens
 [2026-12-18 11:15:41 PM] [NEWS_BOT] [SUCCESS] Published: Govt keeps petrol. diesel prices unchanged
 [2026-12-18 11:15:42 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1044 in / 644 out tokens
+[2026-12-18 11:15:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25be9f9f094630b4f78bfeed0c1de
+[2026-12-18 11:15:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-18 11:15:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25be9f9f094630b4f78bfeed0c1de
+[2026-12-18 11:15:43 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): CM Naidu prioritises tech, jobs and poverty reduction in Andhra's grow
+[2026-12-18 11:15:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25be9f9f094630b4f78bfeed0c1de
+[2026-12-18 11:15:44 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-18 11:15:44 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 11:16:47 PM] [JOBS_BOT] [SUCCESS] Published: Azam Khan Remarks on Employment and Job Opportunities
+[2026-12-18 11:16:48 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1674 in / 441 out tokens
