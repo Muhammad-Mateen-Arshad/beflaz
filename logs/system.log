@@ -40110,3 +40110,19 @@
 [2026-12-18 10:12:49 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
 [2026-12-18 10:18:41 AM] [HEALTH_BOT] [SUCCESS] Published: Herbalife India Signs MoU with NIFTEM-K to Upskill Distributor Community in Science of Nutrition
 [2026-12-18 10:18:42 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1006 in / 488 out tokens
+[2026-12-18 10:18:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b250883112a4a88b8238e16ac639f2
+[2026-12-18 10:18:43 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-18 10:18:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b250883112a4a88b8238e16ac639f2
+[2026-12-18 10:18:43 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 75/400 chars, resolved=True): Scientists find bones of dinosaur made famous by Jurassic World films
+[2026-12-18 10:18:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b250883112a4a88b8238e16ac639f2
+[2026-12-18 10:18:43 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): These giant, sail-backed dinosaurs bit each other on the face
+[2026-12-18 10:18:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2508832eca43a89a021e57b0ff7c7
+[2026-12-18 10:18:44 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-18 10:18:44 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Ancient bones reveal a story of compassion and survival in pre-Hispani
+[2026-12-18 10:18:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25088443654f3ebef716219536f03
+[2026-12-18 10:18:44 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): A stone unearthed in Tennessee seemed to suggest ancient contact betwe
+[2026-12-18 10:18:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b250884a7be40cbaf22f387fd40c71
+[2026-12-18 10:18:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-18 10:18:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b250884a7be40cbaf22f387fd40c71
+[2026-12-18 10:18:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
+[2026-12-18 10:18:45 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
