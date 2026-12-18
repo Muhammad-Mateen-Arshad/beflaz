@@ -39951,3 +39951,10 @@
 [2026-12-18 02:54:41 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-18 03:00:16 AM] [NEWS_BOT] [SUCCESS] Published: DPM Dar, Ed Miliband discuss next UN chief selection
 [2026-12-18 03:00:17 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1477 in / 509 out tokens
+[2026-12-18 03:00:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a1c16726471abdfbd3bad2cb06c
+[2026-12-18 03:00:18 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Pakistan: 12 of 16 police officers from Punjab, Sindh refuse Balochist
+[2026-12-18 03:00:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a1c16726471abdfbd3bad2cb06c
+[2026-12-18 03:00:18 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Gas wars hit Asia
+[2026-12-18 03:00:19 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 03:00:55 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Jail Dept Warder and Matron Appointments
+[2026-12-18 03:00:56 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1636 in / 405 out tokens
