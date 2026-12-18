@@ -39958,3 +39958,17 @@
 [2026-12-18 03:00:19 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-18 03:00:55 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Jail Dept Warder and Matron Appointments
 [2026-12-18 03:00:56 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1636 in / 405 out tokens
+[2026-12-18 03:00:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a1e85f234b168ed2a9b5ce6594f
+[2026-12-18 03:00:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-18 03:00:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-18 03:00:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-18 03:00:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a1ea802a4a0093c96c5ea8f3f12
+[2026-12-18 03:00:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): OTT releases: New films, series and documentaries arrive; Netflix and 
+[2026-12-18 03:00:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a1ea802a4a0093c96c5ea8f3f12
+[2026-12-18 03:00:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 139/300 chars, resolved=True): The Hunger Games meets Squid Game in Netflix's new 8-part dystopian sc
+[2026-12-18 03:00:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24a1ea802a4a0093c96c5ea8f3f12
+[2026-12-18 03:00:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): New OTT Releases (December 17-20): Movies and Shows Arriving on Netfli
+[2026-12-18 03:00:59 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 03:21:00 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-18 03:24:18 AM] [DRAMAS_BOT] [SUCCESS] Published: Turkey's public broadcaster accused of using popular Black Sea drama to promote mining expansion
+[2026-12-18 03:24:18 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1513 in / 516 out tokens
