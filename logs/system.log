@@ -40175,3 +40175,7 @@
 [2026-12-18 11:36:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b251ab70923431f91424e70ee714ec
 [2026-12-18 11:36:23 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Brand new T.rex-like ‘horse’ dino identified — after immaculate ‘killi
 [2026-12-18 11:36:23 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
+[2026-12-18 03:29:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-18 03:45:17 PM] [NEWS_BOT] [ERROR] Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dia -> RemoteProtocolError: Server disconnected without sending a response.
+[2026-12-18 03:46:25 PM] [NEWS_BOT] [SUCCESS] Published: Minister says Islamabad will become an 'independent' administrative unit 'very soon'
+[2026-12-18 03:46:26 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1499 in / 437 out tokens
