@@ -39972,3 +39972,6 @@
 [2026-12-18 03:21:00 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-18 03:24:18 AM] [DRAMAS_BOT] [SUCCESS] Published: Turkey's public broadcaster accused of using popular Black Sea drama to promote mining expansion
 [2026-12-18 03:24:18 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1513 in / 516 out tokens
+[2026-12-18 03:24:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-18 03:25:24 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Roskilde University Scholarships 2027 in Denmark
+[2026-12-18 03:25:25 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1663 in / 626 out tokens
