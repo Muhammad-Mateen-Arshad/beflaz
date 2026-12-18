@@ -40036,3 +40036,5 @@
 [2026-12-18 03:36:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24aa438b1246c59538ae05591e9df
 [2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
 [2026-12-18 03:36:35 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
+[2026-12-18 07:30:14 AM] [NEWS_BOT] [SUCCESS] Published: Govt announces new financial assistance policy for victims of terrorism
+[2026-12-18 07:30:15 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1554 in / 491 out tokens
