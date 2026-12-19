@@ -40925,3 +40925,20 @@
 [2026-12-19 10:47:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-19 10:49:51 PM] [HEALTH_BOT] [SUCCESS] Published: You’re Probably Getting Plenty of Calcium—And Not From Where You Think
 [2026-12-19 10:49:52 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1680 in / 576 out tokens
+[2026-12-19 10:49:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a11648b4446b56b6b713c50a1a
+[2026-12-19 10:49:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 43/400 chars, resolved=True): 7 dinosaurs scientists got hilariously wrong for more than a century
+[2026-12-19 10:49:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a11648b4446b56b6b713c50a1a
+[2026-12-19 10:49:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Thanos, the dinosaur named after a Marvel villain
+[2026-12-19 10:49:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a11648b4446b56b6b713c50a1a
+[2026-12-19 10:49:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 121/400 chars, resolved=True): A Major Ebola Outbreak is Racing Toward a Global Megacity. If Only We 
+[2026-12-19 10:49:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a113540439eade2c455df5979b
+[2026-12-19 10:49:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-19 10:49:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a1132c442788dd8fce4db81b01
+[2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
+[2026-12-19 10:49:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a1132c442788dd8fce4db81b01
+[2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Judea Belongs in Jewish History, Not in Political Fiction
+[2026-12-19 10:49:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a12c063463ba24acfad3d6637a
+[2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 10:49:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a12c063463ba24acfad3d6637a
+[2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 10}
