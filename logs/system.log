@@ -40633,3 +40633,20 @@
 [2026-12-19 07:53:30 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1323 in / 520 out tokens
 [2026-12-19 09:44:50 AM] [NEWS_BOT] [SUCCESS] Published: Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin
 [2026-12-19 09:44:51 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1572 in / 538 out tokens
+[2026-12-19 09:44:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b265214bd7c4f1db5d1d0626373e45
+[2026-12-19 09:44:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-19 09:44:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b265214bd7c4f1db5d1d0626373e45
+[2026-12-19 09:44:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-19 09:44:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b265214bd7c4f1db5d1d0626373e45
+[2026-12-19 09:44:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): CM Naidu prioritises tech, jobs and poverty reduction in Andhra's grow
+[2026-12-19 09:44:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b265214bd7c4f1db5d1d0626373e45
+[2026-12-19 09:44:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 09:44:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26521538474b83985d6792d0ef2af
+[2026-12-19 09:44:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 09:44:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26521630ff4228ba72181c4120e65
+[2026-12-19 09:44:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 09:44:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2652167ff44b49a45180bfe1c5a53
+[2026-12-19 09:44:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 09:44:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2652168615411cb257ab1a333736a
+[2026-12-19 09:44:54 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 09:44:55 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
