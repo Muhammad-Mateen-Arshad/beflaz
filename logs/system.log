@@ -40700,3 +40700,15 @@
 [2026-12-19 11:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b4761bc4263a00a79863706ecb
 [2026-12-19 11:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-19 11:32:23 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
+[2026-12-19 11:32:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b4839de4919954e28c12f5ca3e
+[2026-12-19 11:32:24 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-19 11:32:24 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-19 11:32:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-19 11:32:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b49ff9e47ee88e0d1f1c800c25
+[2026-12-19 11:32:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-19 11:32:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b494e4649e0b7ea5a57ddf5814
+[2026-12-19 11:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Explore Nick Cannon's new reality show 'Raising the Cannons' and other
+[2026-12-19 11:32:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b494e4649e0b7ea5a57ddf5814
+[2026-12-19 11:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Warcraft TV series in development at Xbox and Skydance with Fallout an
+[2026-12-19 11:34:31 AM] [DRAMAS_BOT] [SUCCESS] Published: Black Doves season 3's new update hints at a different kind of season and Netflix return
+[2026-12-19 11:34:33 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1441 in / 480 out tokens
