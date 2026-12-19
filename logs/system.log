@@ -40678,3 +40678,7 @@
 [2026-12-19 09:46:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b265285c2ca426b8c2fcf8a98b8ec9
 [2026-12-19 09:46:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-19 09:46:46 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-19 09:46:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2652868d174ef7b11f8e70286c7e9
+[2026-12-19 09:46:46 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 09:49:43 AM] [HISTORY_BOT] [SUCCESS] Published: Bones show dinosaur Atrociraptor was a ‘pit bull’ among raptors
+[2026-12-19 09:49:44 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 571 in / 380 out tokens
