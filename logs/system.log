@@ -40800,3 +40800,18 @@
 [2026-12-19 04:10:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
 [2026-12-19 04:12:13 PM] [JOBS_BOT] [SUCCESS] Published: Rochdale Grooming Gang Ringleader Deportation Update
 [2026-12-19 04:12:14 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 982 in / 429 out tokens
+[2026-12-19 04:12:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26acdf82cb4fe48a0e920fb5c4340
+[2026-12-19 04:12:15 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-19 04:12:16 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-19 04:12:16 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-19 04:12:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ace04e6d4728ae74cff0a25aef0
+[2026-12-19 04:12:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-19 04:12:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ace04e6d4728ae74cff0a25aef0
+[2026-12-19 04:12:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 142/300 chars, resolved=True): Netflix’s 12-Part Historical Epic Makes ‘Game of Thrones’ Feel Small
+[2026-12-19 04:12:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ace1d8d54434aca71264cb533c9
+[2026-12-19 04:12:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Explore Nick Cannon's new reality show 'Raising the Cannons' and other
+[2026-12-19 04:12:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ace1d8d54434aca71264cb533c9
+[2026-12-19 04:12:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Warcraft TV series in development at Xbox and Skydance with Fallout an
+[2026-12-19 04:12:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ace1d8d54434aca71264cb533c9
+[2026-12-19 04:12:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 145/300 chars, resolved=True): 8 new TV shows to watch this weekend on Netflix, Prime Video, and Para
+[2026-12-19 04:12:18 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
