@@ -40455,3 +40455,18 @@
 [2026-12-19 02:52:51 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Explore Nick Cannon's new reality show 'Raising the Cannons' and other
 [2026-12-19 02:54:03 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Cancels 'Leanne' After 2 Seasons, But CBS May Revive It Amid Licensing Issues
 [2026-12-19 02:54:04 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 921 in / 468 out tokens
+[2026-12-19 02:54:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f1cca97b40ab92b660366eed415
+[2026-12-19 02:54:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): 56 American Students Have Been Named Marshall Scholars For 2027
+[2026-12-19 02:54:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Chang Gung University 2027: A Hospital-Born University in Taoyuan, Pri
+[2026-12-19 02:54:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f1cca97b40ab92b660366eed415
+[2026-12-19 02:54:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): IIT Delhi, University of Queensland open joint PhD admissions; check e
+[2026-12-19 02:54:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f1cda00a49b5acaa943f43dc983
+[2026-12-19 02:54:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's envoy to US visits UMT, discusses educational cooperationPu
+[2026-12-19 02:54:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f1cda00a49b5acaa943f43dc983
+[2026-12-19 02:54:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): US diplomat unveils Liberty Bell replica at NIT, highlights $5m schola
+[2026-12-19 02:54:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f1cda00a49b5acaa943f43dc983
+[2026-12-19 02:54:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): How Afghan women are resisting the medical school ban
+[2026-12-19 02:54:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f1ce7e07486bb56deda99c765a7
+[2026-12-19 02:54:07 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Afghan medical student welcomes Pakistan court verdict striking down d
+[2026-12-19 02:58:03 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Romania Pakistan Education Agreement and Scholarships
+[2026-12-19 02:58:03 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 814 in / 455 out tokens
