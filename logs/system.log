@@ -40911,3 +40911,8 @@
 [2026-12-19 10:41:08 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): Our Films Adapted from Works Published Between 1922–1962*
 [2026-12-19 10:45:14 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix releases new adaptation of ‘Pride and Prejudice’
 [2026-12-19 10:45:14 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1170 in / 551 out tokens
+[2026-12-19 10:45:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2708fbd3464cec959fa470dd037ac
+[2026-12-19 10:45:16 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Antetokounmpo Family Expands Chicago Real Estate Portfolio with $17.6M
+[2026-12-19 10:45:16 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): NUST Islamabad in 2027: Merit-Only Seats, PKR National Fees and a USD 
+[2026-12-19 10:47:50 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Free MacBook Scheme: Application and Merit Rules
+[2026-12-19 10:47:50 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1259 in / 566 out tokens
