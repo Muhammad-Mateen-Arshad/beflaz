@@ -40426,3 +40426,20 @@
 [2026-12-19 02:50:58 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-19 02:52:44 AM] [NEWS_BOT] [SUCCESS] Published: Pakistan agrees to five new IMF benchmarks
 [2026-12-19 02:52:45 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1406 in / 516 out tokens
+[2026-12-19 02:52:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f17eff8d4f659d8c08a3dedf2ef
+[2026-12-19 02:52:46 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-19 02:52:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f17eff8d4f659d8c08a3dedf2ef
+[2026-12-19 02:52:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Girls' education - a hidden casualty of Mideast turmoil
+[2026-12-19 02:52:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f17eff8d4f659d8c08a3dedf2ef
+[2026-12-19 02:52:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 02:52:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f17f7523489e9221b8536fde60e
+[2026-12-19 02:52:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 02:52:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f17f7e77432bb18a2db030c938d
+[2026-12-19 02:52:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 02:52:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f17f60cb40f8a852411dd121748
+[2026-12-19 02:52:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 02:52:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f17f275247f885590add70c65b6
+[2026-12-19 02:52:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 02:52:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f18097244e929b8e6a7caa74cff
+[2026-12-19 02:52:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): PPSC defers senior assistant exam for third time, aspirants protest
+[2026-12-19 02:52:48 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 10}
