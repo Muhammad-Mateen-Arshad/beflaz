@@ -40665,3 +40665,5 @@
 [2026-12-19 09:44:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26521abd684ef2bf0c7e17ba1788d
 [2026-12-19 09:44:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
 [2026-12-19 09:44:58 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-19 09:46:42 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Leeds PhD Excellence Scholarships 2027/28
+[2026-12-19 09:46:43 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1567 in / 631 out tokens
