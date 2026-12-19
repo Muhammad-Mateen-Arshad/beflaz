@@ -40599,3 +40599,18 @@
 [2026-12-19 07:31:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-19 07:36:00 AM] [DRAMAS_BOT] [SUCCESS] Published: 'Emily in Paris' Season 6: Release date, plot, cast and what to expect from the final season
 [2026-12-19 07:36:00 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1176 in / 573 out tokens
+[2026-12-19 07:36:02 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-19 07:51:36 AM] [SCHOLARSHIPS_BOT] [ERROR] University of Leeds PhD Excellence Scholarships 2027/28 in the UK: Ful -> RemoteProtocolError: Server disconnected without sending a response.
+[2026-12-19 07:51:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2633e1d99f444b926a6f440efd1c7
+[2026-12-19 07:51:36 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): 56 American Students Have Been Named Marshall Scholars For 2027
+[2026-12-19 07:51:36 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Shekels by the regulation, dollars by the semester: funding the Negev 
+[2026-12-19 07:51:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b263788504f4887931f5bc0060cabb
+[2026-12-19 07:51:37 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's envoy to US visits UMT, discusses educational cooperationPu
+[2026-12-19 07:51:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b263788504f4887931f5bc0060cabb
+[2026-12-19 07:51:37 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): US diplomat unveils Liberty Bell replica at NIT, highlights $5m schola
+[2026-12-19 07:51:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b263788504f4887931f5bc0060cabb
+[2026-12-19 07:51:37 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Secret Studies, Fleeing Abroad: How Afghan Women Are Resisting Medical
+[2026-12-19 07:51:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b263789d961447190f5006bf5b000d
+[2026-12-19 07:51:38 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Afghan medical student welcomes Pakistan court verdict striking down d
+[2026-12-19 07:51:38 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 293/400 chars, resolved=True): University of Peshawar 2027 Guide: Fees, Admissions and Costs
+[2026-12-19 07:51:38 AM] [SCHOLARSHIPS_BOT] [ERROR] Nothing published. Last error: RemoteProtocolError: Server disconnected without sending a response.
