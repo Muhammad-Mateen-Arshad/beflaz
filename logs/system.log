@@ -40771,3 +40771,20 @@
 [2026-12-19 03:37:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d6ec934f318b99fd424ea8091
 [2026-12-19 03:37:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-19 03:37:58 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-19 03:37:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d7eaac4d819a847fe6ce4c3d9
+[2026-12-19 03:37:59 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Thanos, the dinosaur named after a Marvel villain
+[2026-12-19 03:37:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d7eaac4d819a847fe6ce4c3d9
+[2026-12-19 03:37:59 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 03:37:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d7eaac4d819a847fe6ce4c3d9
+[2026-12-19 03:37:59 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 121/400 chars, resolved=True): A Major Ebola Outbreak is Racing Toward a Global Megacity. If Only We 
+[2026-12-19 03:38:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d8bc81493abceae062a93e88a
+[2026-12-19 03:38:00 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
+[2026-12-19 03:38:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d8bc81493abceae062a93e88a
+[2026-12-19 03:38:00 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Judea Belongs in Jewish History, Not in Political Fiction
+[2026-12-19 03:38:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d8bc81493abceae062a93e88a
+[2026-12-19 03:38:00 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists discovered 2,500-year-old settlements beneath the Amazo
+[2026-12-19 03:38:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d8a28647bab5a2a0a3d5d16c5
+[2026-12-19 03:38:01 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 03:38:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a4d8a28647bab5a2a0a3d5d16c5
+[2026-12-19 03:38:01 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-19 03:38:01 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
