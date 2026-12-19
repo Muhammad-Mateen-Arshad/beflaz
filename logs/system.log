@@ -40729,3 +40729,7 @@
 [2026-12-19 11:36:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266c56908e486480aa8d1191bbf2d
 [2026-12-19 11:36:55 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-19 11:36:55 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-19 11:36:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266c572b124f68a33a38a6e8eec28
+[2026-12-19 11:36:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 11:38:57 AM] [HISTORY_BOT] [SUCCESS] Published: Pier-2 Art Center hosts dinosaur exhibition from 31 December
+[2026-12-19 11:38:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 964 in / 491 out tokens
