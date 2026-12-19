@@ -40790,3 +40790,13 @@
 [2026-12-19 03:38:01 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
 [2026-12-19 04:10:46 PM] [NEWS_BOT] [SUCCESS] Published: Bilawal says 'conspiracies' afoot to divide Sindh
 [2026-12-19 04:10:48 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1620 in / 479 out tokens
+[2026-12-19 04:10:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ac88393749f3a1fb39fe7a0a0a2
+[2026-12-19 04:10:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-19 04:10:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ac88393749f3a1fb39fe7a0a0a2
+[2026-12-19 04:10:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Poverty rate in Pakistan surges to 28.9%, over 72 million below the po
+[2026-12-19 04:10:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ac88393749f3a1fb39fe7a0a0a2
+[2026-12-19 04:10:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-19 04:10:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26ac88393749f3a1fb39fe7a0a0a2
+[2026-12-19 04:10:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-19 04:12:13 PM] [JOBS_BOT] [SUCCESS] Published: Rochdale Grooming Gang Ringleader Deportation Update
+[2026-12-19 04:12:14 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 982 in / 429 out tokens
