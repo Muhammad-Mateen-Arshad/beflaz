@@ -40515,3 +40515,18 @@
 [2026-12-19 03:32:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac8f5cc41a9aa313ecfc9015e0
 [2026-12-19 03:32:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-19 03:32:24 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-19 03:32:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac88928415fb517d016c8b8164
+[2026-12-19 03:32:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-19 03:32:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-19 03:32:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-19 03:32:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac99d5d4d63ba48be0eb12a166
+[2026-12-19 03:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-19 03:32:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facac25d41b18a0af37a3b7e7f7
+[2026-12-19 03:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Explore Nick Cannon's new reality show 'Raising the Cannons' and other
+[2026-12-19 03:32:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facac25d41b18a0af37a3b7e7f7
+[2026-12-19 03:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 136/300 chars, resolved=True): 5 best new movies and shows to stream this weekend on Netflix, Prime V
+[2026-12-19 03:32:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facac25d41b18a0af37a3b7e7f7
+[2026-12-19 03:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 164/300 chars, resolved=True): After The Body, Netflix’s Next 8-Part Sports Tragedy Faces Cancelation
+[2026-12-19 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25faca0f7148549d763ae4fd01af5
+[2026-12-19 03:32:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
+[2026-12-19 03:32:27 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
