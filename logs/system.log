@@ -40557,3 +40557,11 @@
 [2026-12-19 03:33:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fb1445af4962b73373835e12c7d
 [2026-12-19 03:33:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-19 03:33:40 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-19 03:33:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fb15868e453498555a1843030f7
+[2026-12-19 03:33:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 03:33:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fb15868e453498555a1843030f7
+[2026-12-19 03:33:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 121/400 chars, resolved=True): A Major Ebola Outbreak is Racing Toward a Global Megacity. If Only We 
+[2026-12-19 03:33:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-19 03:33:45 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-19 03:36:24 AM] [HISTORY_BOT] [SUCCESS] Published: The arduous process of bringing Rexy home to PIT’s new terminal
+[2026-12-19 03:36:24 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1463 in / 573 out tokens
