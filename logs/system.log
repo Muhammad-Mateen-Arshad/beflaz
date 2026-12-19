@@ -40684,3 +40684,19 @@
 [2026-12-19 09:49:44 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 571 in / 380 out tokens
 [2026-12-19 11:32:18 AM] [NEWS_BOT] [SUCCESS] Published: 'Unsubstantiated allegations': FO condemns 'unprovoked' firing by India's BSF that killed Pakistani farmer
 [2026-12-19 11:32:19 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1479 in / 471 out tokens
+[2026-12-19 11:32:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b44349b48a7bb90b7ee5ae8080
+[2026-12-19 11:32:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Poverty rate in Pakistan surges to 28.9%, over 72 million below the po
+[2026-12-19 11:32:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b44349b48a7bb90b7ee5ae8080
+[2026-12-19 11:32:21 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-19 11:32:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b44349b48a7bb90b7ee5ae8080
+[2026-12-19 11:32:21 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-19 11:32:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b44349b48a7bb90b7ee5ae8080
+[2026-12-19 11:32:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 11:32:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b468fb24cae8d39fb2a3c9efd7
+[2026-12-19 11:32:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 11:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 241/400 chars, resolved=True): PM targets Rs2tr in SME loans by June 2028
+[2026-12-19 11:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b4730454d07aaea5da9d305dcc
+[2026-12-19 11:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 11:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266b4761bc4263a00a79863706ecb
+[2026-12-19 11:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 11:32:23 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
