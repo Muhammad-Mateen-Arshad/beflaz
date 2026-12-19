@@ -40625,3 +40625,9 @@
 [2026-12-19 07:51:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26378d4bbd4976b2bcbc0fc3990dc
 [2026-12-19 07:51:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-19 07:51:41 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-19 07:51:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26378e443e4486af8eea1cdea5311
+[2026-12-19 07:51:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 07:51:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26378e443e4486af8eea1cdea5311
+[2026-12-19 07:51:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): T rex returns to Pittsburgh International Airport
+[2026-12-19 07:53:28 AM] [HISTORY_BOT] [SUCCESS] Published: Montana dinosaur skull goes on display at Smithsonian
+[2026-12-19 07:53:30 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1323 in / 520 out tokens
