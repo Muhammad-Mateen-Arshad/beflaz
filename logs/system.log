@@ -40585,3 +40585,17 @@
 [2026-12-19 07:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c7495d44cf85481c82592e6ba
 [2026-12-19 07:31:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-19 07:31:20 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
+[2026-12-19 07:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c8a4154c798be29876a257ce5
+[2026-12-19 07:31:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-19 07:31:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-19 07:31:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-19 07:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c9b18f49eea6800d9e7f2065d
+[2026-12-19 07:31:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-19 07:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632ca9ea74a9697890f9f437d872
+[2026-12-19 07:31:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 141/300 chars, resolved=True): Explore Nick Cannon's new reality show 'Raising the Cannons' and other
+[2026-12-19 07:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632ca9ea74a9697890f9f437d872
+[2026-12-19 07:31:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): Five new movies and web series released on OTT platforms
+[2026-12-19 07:31:23 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-19 07:31:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-19 07:36:00 AM] [DRAMAS_BOT] [SUCCESS] Published: 'Emily in Paris' Season 6: Release date, plot, cast and what to expect from the final season
+[2026-12-19 07:36:00 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1176 in / 573 out tokens
