@@ -40843,3 +40843,7 @@
 [2026-12-19 04:17:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1579 in / 492 out tokens
 [2026-12-19 07:30:50 PM] [NEWS_BOT] [SUCCESS] Published: Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh
 [2026-12-19 07:30:50 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 846 in / 504 out tokens
+[2026-12-19 07:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26db6b17fb484f891fcba5f23c9ef
+[2026-12-19 07:30:52 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-19 07:33:00 PM] [JOBS_BOT] [SUCCESS] Published: Saudi Arabia Domestic Jobs via OEC Pakistan 2026
+[2026-12-19 07:33:01 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1090 in / 579 out tokens
