@@ -40847,3 +40847,13 @@
 [2026-12-19 07:30:52 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
 [2026-12-19 07:33:00 PM] [JOBS_BOT] [SUCCESS] Published: Saudi Arabia Domestic Jobs via OEC Pakistan 2026
 [2026-12-19 07:33:01 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1090 in / 579 out tokens
+[2026-12-19 07:33:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dbee9d0a4d1e8b209c5d2084590
+[2026-12-19 07:33:02 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-19 07:33:02 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-19 07:33:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-19 07:33:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dbef59f44f1cbd17c54b53b180f
+[2026-12-19 07:33:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 182/300 chars, resolved=True): 20 of the best movies set in winter
+[2026-12-19 07:33:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dbef59f44f1cbd17c54b53b180f
+[2026-12-19 07:33:19 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): Our Films Adapted from Works Published Between 1922–1962*
+[2026-12-19 07:34:07 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week and Top 10 Movies & Series: December 19, 2026
+[2026-12-19 07:34:08 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1910 in / 485 out tokens
