@@ -40470,3 +40470,13 @@
 [2026-12-19 02:54:07 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Afghan medical student welcomes Pakistan court verdict striking down d
 [2026-12-19 02:58:03 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Romania Pakistan Education Agreement and Scholarships
 [2026-12-19 02:58:03 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 814 in / 455 out tokens
+[2026-12-19 02:58:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-19 02:58:04 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-19 02:58:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f2bc2af6463080cde1ddcc2fe6c
+[2026-12-19 02:58:05 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-19 02:58:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f2bc2af6463080cde1ddcc2fe6c
+[2026-12-19 02:58:05 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 98/800 chars, resolved=True): The iPhone’s Health App Has Been Overhauled to Focus on Longevity. I P
+[2026-12-19 02:58:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-19 02:58:11 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-19 02:59:46 AM] [HEALTH_BOT] [SUCCESS] Published: Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice
+[2026-12-19 02:59:47 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1593 in / 561 out tokens
