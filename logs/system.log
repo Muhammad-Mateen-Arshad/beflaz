@@ -40530,3 +40530,19 @@
 [2026-12-19 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25faca0f7148549d763ae4fd01af5
 [2026-12-19 03:32:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
 [2026-12-19 03:32:27 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-19 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facbe76d42459c27ff2164ea3f5
+[2026-12-19 03:32:28 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): 56 American Students Have Been Named Marshall Scholars For 2027
+[2026-12-19 03:32:28 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): Chang Gung University 2027: A Hospital-Born University in Taoyuan, Pri
+[2026-12-19 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facbe76d42459c27ff2164ea3f5
+[2026-12-19 03:32:28 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): IIT Delhi, University of Queensland open joint PhD admissions; check e
+[2026-12-19 03:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facc1e494d22a596ca8537b6e3a
+[2026-12-19 03:32:29 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan's envoy to US visits UMT, discusses educational cooperationPu
+[2026-12-19 03:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facc1e494d22a596ca8537b6e3a
+[2026-12-19 03:32:29 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): US diplomat unveils Liberty Bell replica at NIT, highlights $5m schola
+[2026-12-19 03:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facc1e494d22a596ca8537b6e3a
+[2026-12-19 03:32:29 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Secret Studies, Fleeing Abroad: How Afghan Women Are Resisting Medical
+[2026-12-19 03:32:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25facd295941e39bad0b9c50dd879
+[2026-12-19 03:32:30 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Afghan medical student welcomes Pakistan court verdict striking down d
+[2026-12-19 03:32:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-19 03:33:37 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Balochistan Higher Education Scholarship Programmes
+[2026-12-19 03:33:38 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1427 in / 533 out tokens
