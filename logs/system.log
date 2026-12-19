@@ -40568,3 +40568,20 @@
 [2026-12-19 07:29:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-19 07:31:16 AM] [NEWS_BOT] [SUCCESS] Published: Lahore once again ranks as world's most polluted major city as AQI crosses 400
 [2026-12-19 07:31:17 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1636 in / 600 out tokens
+[2026-12-19 07:31:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c5e5a74c83be52eae07ccd9e2
+[2026-12-19 07:31:18 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-19 07:31:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c5e5a74c83be52eae07ccd9e2
+[2026-12-19 07:31:18 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-19 07:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c5e5a74c83be52eae07ccd9e2
+[2026-12-19 07:31:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): CM Naidu prioritises tech, jobs and poverty reduction in Andhra's grow
+[2026-12-19 07:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c5e5a74c83be52eae07ccd9e2
+[2026-12-19 07:31:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 07:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c7718047aaa9f420b29b4ad33
+[2026-12-19 07:31:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 07:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c7714848f28e61ddd39c52e24
+[2026-12-19 07:31:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Axar is 'not ahead', but for how long? The battle threatening Jadeja’s
+[2026-12-19 07:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c7714848f28e61ddd39c52e24
+[2026-12-19 07:31:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 07:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2632c7495d44cf85481c82592e6ba
+[2026-12-19 07:31:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 07:31:20 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
