@@ -40834,3 +40834,10 @@
 [2026-12-19 04:17:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfdb2e24649b28903e2f1f471f
 [2026-12-19 04:17:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-19 04:17:01 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-19 04:17:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfee15149d78a6ce9fea4ed859
+[2026-12-19 04:17:02 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 43/400 chars, resolved=True): 7 dinosaurs scientists got hilariously wrong for more than a century
+[2026-12-19 04:17:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfee15149d78a6ce9fea4ed859
+[2026-12-19 04:17:02 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 04:17:04 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-19 04:17:56 PM] [HISTORY_BOT] [SUCCESS] Published: Into the Ancient Wild
+[2026-12-19 04:17:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1579 in / 492 out tokens
