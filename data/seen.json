@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:a564c5dd92985f98": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "HEC Announces Jobs With 6-Figure Salaries",
-   "at": "2026-10-01T10:33:38+00:00"
-  },
-  "t:56b817fa71a6c567": {
-   "s": "posted",
-   "n": "dramas",
-   "t": "Propaganda Kultural Turki: Glorifikasi Utsmani dan Pengaruhnya di Asia Selatan",
-   "at": "2026-10-01T10:34:03+00:00"
-  },
   "u:75efe0680e1ecece": {
    "s": "posted",
    "n": "dramas",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "The arduous process of bringing Rexy home to PIT’s new terminal",
    "at": "2026-12-19T03:36:24+00:00"
+  },
+  "t:34a34051b1658afa": {
+   "s": "posted",
+   "n": "news",
+   "t": "Lahore once again ranks as world's most polluted major city as AQI crosses 400",
+   "at": "2026-12-19T07:31:16+00:00"
+  },
+  "u:d197a0e6991eb0d7": {
+   "s": "posted",
+   "n": "news",
+   "t": "Lahore once again ranks as world's most polluted major city as AQI crosses 400",
+   "at": "2026-12-19T07:31:16+00:00"
   }
  }
 }
