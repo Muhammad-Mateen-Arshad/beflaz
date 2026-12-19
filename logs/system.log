@@ -40819,3 +40819,18 @@
 [2026-12-19 04:12:18 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Antetokounmpo Family Expands Chicago Real Estate Portfolio with $17.6M
 [2026-12-19 04:16:57 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Sindh Medical Education Scholarships and MDCAT 2026 Updates
 [2026-12-19 04:16:58 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1274 in / 552 out tokens
+[2026-12-19 04:16:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-19 04:16:59 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-19 04:17:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfbf5874754b75f1bffd136dd0
+[2026-12-19 04:17:00 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The best breakfast to eat before a workout, according to science
+[2026-12-19 04:17:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfbf5874754b75f1bffd136dd0
+[2026-12-19 04:17:00 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-19 04:17:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfbf5874754b75f1bffd136dd0
+[2026-12-19 04:17:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Do the Anti-Vax Influencers Feel Bad Now?
+[2026-12-19 04:17:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfbf5874754b75f1bffd136dd0
+[2026-12-19 04:17:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 98/800 chars, resolved=True): The iPhone’s Health App Has Been Overhauled to Focus on Longevity. I P
+[2026-12-19 04:17:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfdb2e24649b28903e2f1f471f
+[2026-12-19 04:17:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-19 04:17:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26adfdb2e24649b28903e2f1f471f
+[2026-12-19 04:17:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-19 04:17:01 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
