@@ -40712,3 +40712,7 @@
 [2026-12-19 11:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Warcraft TV series in development at Xbox and Skydance with Fallout an
 [2026-12-19 11:34:31 AM] [DRAMAS_BOT] [SUCCESS] Published: Black Doves season 3's new update hints at a different kind of season and Netflix return
 [2026-12-19 11:34:33 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1441 in / 480 out tokens
+[2026-12-19 11:34:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266bc938c94d63b61249a27ec46ea
+[2026-12-19 11:34:33 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 169/400 chars, resolved=True): 56 American Students Have Been Named Marshall Scholars For 2027
+[2026-12-19 11:36:52 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Ministry of Minority Affairs Scholarships Guide
+[2026-12-19 11:36:52 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1572 in / 537 out tokens
