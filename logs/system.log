@@ -40735,3 +40735,14 @@
 [2026-12-19 11:38:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 964 in / 491 out tokens
 [2026-12-19 03:31:25 PM] [NEWS_BOT] [SUCCESS] Published: PM's fuel scheme to conclude on Dec 20 after providing Rs80bn in relief
 [2026-12-19 03:31:26 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1077 in / 538 out tokens
+[2026-12-19 03:31:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a34f6fe5412abf13e447f62c2e3
+[2026-12-19 03:31:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-19 03:31:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a34f6fe5412abf13e447f62c2e3
+[2026-12-19 03:31:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Poverty rate in Pakistan surges to 28.9%, over 72 million below the po
+[2026-12-19 03:31:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a34f6fe5412abf13e447f62c2e3
+[2026-12-19 03:31:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-19 03:31:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26a34f6fe5412abf13e447f62c2e3
+[2026-12-19 03:31:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-19 03:33:55 PM] [JOBS_BOT] [SUCCESS] Published: Punjab Government Jobs and Free UPSC Coaching Scheme
+[2026-12-19 03:33:55 PM] [JOBS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
+[2026-12-19 03:33:56 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1767 in / 390 out tokens
