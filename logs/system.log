@@ -40480,3 +40480,19 @@
 [2026-12-19 02:58:11 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-19 02:59:46 AM] [HEALTH_BOT] [SUCCESS] Published: Why More and More Women Are Turning to Creatine, the Gym Bro’s Supplement of Choice
 [2026-12-19 02:59:47 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1593 in / 561 out tokens
+[2026-12-19 02:59:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f3235707459babf9a12544a6e39
+[2026-12-19 02:59:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 02:59:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f3235707459babf9a12544a6e39
+[2026-12-19 02:59:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): 100-million-year-old US fossils reveal three-foot land hunter and 23-f
+[2026-12-19 02:59:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f3235707459babf9a12544a6e39
+[2026-12-19 02:59:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 121/400 chars, resolved=True): A Major Ebola Outbreak is Racing Toward a Global Megacity. If Only We 
+[2026-12-19 02:59:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f32453574262966a1daa13101ac
+[2026-12-19 02:59:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Dinosaur-themed holiday light show returns to Montville for second sea
+[2026-12-19 02:59:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f3242800472bb8b95ef231fad0b
+[2026-12-19 02:59:48 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): A stone unearthed in Tennessee seemed to suggest ancient contact betwe
+[2026-12-19 02:59:49 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 235/400 chars, resolved=True): Ancient bones reveal a story of compassion and survival in pre-Hispani
+[2026-12-19 02:59:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f32581a7479a92cd82727a93a15
+[2026-12-19 02:59:49 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-19 02:59:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25f32581a7479a92cd82727a93a15
+[2026-12-19 02:59:49 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-19 02:59:49 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
