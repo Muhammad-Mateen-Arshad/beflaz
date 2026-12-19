@@ -40916,3 +40916,12 @@
 [2026-12-19 10:45:16 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): NUST Islamabad in 2027: Merit-Only Seats, PKR National Fees and a USD 
 [2026-12-19 10:47:50 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Free MacBook Scheme: Application and Merit Rules
 [2026-12-19 10:47:50 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1259 in / 566 out tokens
+[2026-12-19 10:47:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-19 10:47:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-19 10:47:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270998c0014dd0a516a605862f5f9
+[2026-12-19 10:47:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-19 10:47:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270998c0014dd0a516a605862f5f9
+[2026-12-19 10:47:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The best breakfast to eat before a workout, according to science
+[2026-12-19 10:47:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-19 10:49:51 PM] [HEALTH_BOT] [SUCCESS] Published: You’re Probably Getting Plenty of Calcium—And Not From Where You Think
+[2026-12-19 10:49:52 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1680 in / 576 out tokens
