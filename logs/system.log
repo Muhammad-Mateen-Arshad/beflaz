@@ -40499,3 +40499,19 @@
 [2026-12-19 03:29:39 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-19 03:32:19 AM] [NEWS_BOT] [SUCCESS] Published: Pakistan’s first Internet of Things low-power WAN launched
 [2026-12-19 03:32:20 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 887 in / 423 out tokens
+[2026-12-19 03:32:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac5369d48a198589defd7fe635
+[2026-12-19 03:32:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-19 03:32:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac5369d48a198589defd7fe635
+[2026-12-19 03:32:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Marxism made a vital contribution to South Asian cinema
+[2026-12-19 03:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac5369d48a198589defd7fe635
+[2026-12-19 03:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Girls' education - a hidden casualty of Mideast turmoil
+[2026-12-19 03:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac5369d48a198589defd7fe635
+[2026-12-19 03:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 03:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac7e9f24e22be5cf33eb360757
+[2026-12-19 03:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 03:32:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 300/400 chars, resolved=True): Axar Patel is 'not ahead', but for how long? The battle threatening Ra
+[2026-12-19 03:32:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac73cb343edbf055431bf85798
+[2026-12-19 03:32:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Big headache for Asim Munir as Pakistan's prized mining asset faces in
+[2026-12-19 03:32:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b25fac8f5cc41a9aa313ecfc9015e0
+[2026-12-19 03:32:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 03:32:24 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
