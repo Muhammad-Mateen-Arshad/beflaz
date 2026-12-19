@@ -40884,3 +40884,20 @@
 [2026-12-19 07:37:49 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1655 in / 487 out tokens
 [2026-12-19 10:40:46 PM] [NEWS_BOT] [SUCCESS] Published: Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy
 [2026-12-19 10:40:46 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1599 in / 516 out tokens
+[2026-12-19 10:40:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707ef83b94beebbd35241a70057e
+[2026-12-19 10:40:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-19 10:40:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707ef83b94beebbd35241a70057e
+[2026-12-19 10:40:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Poverty rate in Pakistan surges to 28.9%, over 72 million below the po
+[2026-12-19 10:40:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707ef83b94beebbd35241a70057e
+[2026-12-19 10:40:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-19 10:40:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707ef83b94beebbd35241a70057e
+[2026-12-19 10:40:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s S
+[2026-12-19 10:40:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707f1c99f4bc4b49d6caf09ce3e4
+[2026-12-19 10:40:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-19 10:40:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707f2d2e3445aa24c2c159b90d64
+[2026-12-19 10:40:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s S
+[2026-12-19 10:40:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707f2d2e3445aa24c2c159b90d64
+[2026-12-19 10:40:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): World Live Updates: 5 killed, many hurt after Bangladesh security forc
+[2026-12-19 10:40:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2707f2803e4e3eb0d49505d8221d0
+[2026-12-19 10:40:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): Unscheduled power outages disrupt daily life, businesses in Shangla
+[2026-12-19 10:40:50 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
