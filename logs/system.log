@@ -40859,3 +40859,20 @@
 [2026-12-19 07:34:08 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1910 in / 485 out tokens
 [2026-12-19 07:35:25 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: South African Youth Bursaries and Internships 2027
 [2026-12-19 07:35:26 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1489 in / 620 out tokens
+[2026-12-19 07:35:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-19 07:35:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-19 07:35:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dc80a80445db91ad32d9f9edd79
+[2026-12-19 07:35:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The best breakfast to eat before a workout, according to science
+[2026-12-19 07:35:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dc80a80445db91ad32d9f9edd79
+[2026-12-19 07:35:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-19 07:35:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dc80a80445db91ad32d9f9edd79
+[2026-12-19 07:35:29 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Do the Anti-Vax Influencers Feel Bad Now?
+[2026-12-19 07:35:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dc80a80445db91ad32d9f9edd79
+[2026-12-19 07:35:29 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 98/800 chars, resolved=True): The iPhone’s Health App Has Been Overhauled to Focus on Longevity. I P
+[2026-12-19 07:35:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dc81652e41b297a664dae049771
+[2026-12-19 07:35:29 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-19 07:35:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dc81652e41b297a664dae049771
+[2026-12-19 07:35:29 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-19 07:35:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26dc81652e41b297a664dae049771
+[2026-12-19 07:35:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 201/800 chars, resolved=True): California’s new Medi-Cal limits could force older adults to drain the
+[2026-12-19 07:35:30 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
