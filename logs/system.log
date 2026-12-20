@@ -41236,3 +41236,6 @@
 [2026-12-20 11:58:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2eb9b184bb8af50b3a6c830010
 [2026-12-20 11:58:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
 [2026-12-20 11:58:35 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 8}
+[2026-12-20 03:29:39 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-20 03:30:12 PM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz to embark on 2-day Oman visit on Monday
+[2026-12-20 03:30:13 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1412 in / 484 out tokens
