@@ -41368,3 +41368,9 @@
 [2026-12-20 07:33:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-20 07:37:14 PM] [JOBS_BOT] [SUCCESS] Published: Black Women Unemployment Trends: US Job Market Data
 [2026-12-20 07:37:15 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1908 in / 532 out tokens
+[2026-12-20 07:37:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282e6ca7a5410b9d8dabb2fc51db0
+[2026-12-20 07:37:16 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-20 07:37:16 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-20 07:37:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-20 07:39:43 PM] [DRAMAS_BOT] [SUCCESS] Published: One Piece Season 3: Expected Netflix Release Date & Everything We Know
+[2026-12-20 07:39:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1782 in / 498 out tokens
