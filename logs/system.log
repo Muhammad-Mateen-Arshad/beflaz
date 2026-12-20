@@ -41478,3 +41478,17 @@
 [2026-12-20 11:29:40 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-20 11:32:16 PM] [NEWS_BOT] [SUCCESS] Published: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut
 [2026-12-20 11:32:17 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1369 in / 565 out tokens
+[2026-12-20 11:32:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28658269fd41ca8ff03767014b01c
+[2026-12-20 11:32:19 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-20 11:32:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b286583fbd84fd99bd6e2f23009de9
+[2026-12-20 11:32:19 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-20 11:32:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b286583fbd84fd99bd6e2f23009de9
+[2026-12-20 11:32:20 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Balochistan Police Jobs 2027 for Constable & Lady Constable (BPS-07) R
+[2026-12-20 11:32:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b286583fbd84fd99bd6e2f23009de9
+[2026-12-20 11:32:20 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 173/400 chars, resolved=True): Sindh Wildlife Department Jobs 2026–2027 for Wildlife Watchers, Driver
+[2026-12-20 11:32:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b286583fbd84fd99bd6e2f23009de9
+[2026-12-20 11:32:20 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-20 11:32:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b286583fbd84fd99bd6e2f23009de9
+[2026-12-20 11:32:20 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Newspaper - Karachi - December 20, 2026
+[2026-12-20 11:32:39 PM] [JOBS_BOT] [SUCCESS] Published: England Test Match Update: Eligibility and Key Details
+[2026-12-20 11:32:40 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1883 in / 372 out tokens
