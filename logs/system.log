@@ -41269,3 +41269,16 @@
 [2026-12-20 03:31:04 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 354/400 chars, resolved=True): Azadi Avenue and Kish Island: Sharif, the Hardest Door in Iranian Engi
 [2026-12-20 03:31:43 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship 2027-28 in Hungary
 [2026-12-20 03:31:43 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 938 in / 548 out tokens
+[2026-12-20 03:31:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-20 03:31:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-20 03:31:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e1342b4e698d5a461f41ec2a8
+[2026-12-20 03:31:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-20 03:31:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e1342b4e698d5a461f41ec2a8
+[2026-12-20 03:31:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The best breakfast to eat before a workout, according to science
+[2026-12-20 03:31:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e1b28942629c9789a7ed87f16
+[2026-12-20 03:31:45 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-20 03:31:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e1b28942629c9789a7ed87f16
+[2026-12-20 03:31:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-20 03:31:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e1b28942629c9789a7ed87f16
+[2026-12-20 03:31:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-20 03:31:46 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
