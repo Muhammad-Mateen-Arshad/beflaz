@@ -40942,3 +40942,5 @@
 [2026-12-19 10:49:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b270a12c063463ba24acfad3d6637a
 [2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
 [2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 10}
+[2026-12-20 02:39:15 AM] [NEWS_BOT] [SUCCESS] Published: Food exports surge 23.96pc
+[2026-12-20 02:39:16 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1811 in / 629 out tokens
