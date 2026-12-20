@@ -41506,3 +41506,12 @@
 [2026-12-20 11:33:47 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-20 11:34:15 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship Programme 2027-28
 [2026-12-20 11:34:16 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 873 in / 661 out tokens
+[2026-12-20 11:34:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-20 11:34:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-20 11:34:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2865fa64f44522aa958e914bda980
+[2026-12-20 11:34:19 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-20 11:34:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2865fa64f44522aa958e914bda980
+[2026-12-20 11:34:19 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The best breakfast to eat before a workout, according to science
+[2026-12-20 11:34:20 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 11:34:47 PM] [HEALTH_BOT] [SUCCESS] Published: Experts worried by easy access to weight-loss drugs
+[2026-12-20 11:34:48 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1553 in / 506 out tokens
