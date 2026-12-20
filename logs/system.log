@@ -41262,3 +41262,10 @@
 [2026-12-20 03:30:19 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-20 03:31:02 PM] [DRAMAS_BOT] [SUCCESS] Published: OTT Releases This Week (Dec 21-27): Brad Pitt, Emily in Paris Finale and Harry Potter Land for Christmas
 [2026-12-20 03:31:03 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1326 in / 720 out tokens
+[2026-12-20 03:31:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4b7b933431cb42945b420e4756
+[2026-12-20 03:31:04 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): N500,000 grants, N20,000 monthly allowance, scholarships: 5 FG schemes
+[2026-12-20 03:31:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4b7b933431cb42945b420e4756
+[2026-12-20 03:31:04 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 20 to December 26, 2026): Get your weekly rea
+[2026-12-20 03:31:04 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 354/400 chars, resolved=True): Azadi Avenue and Kish Island: Sharif, the Hardest Door in Iranian Engi
+[2026-12-20 03:31:43 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship 2027-28 in Hungary
+[2026-12-20 03:31:43 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 938 in / 548 out tokens
