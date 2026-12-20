@@ -41014,3 +41014,16 @@
 [2026-12-20 03:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf4bf4d4d4d8c6195391768614
 [2026-12-20 03:31:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s S
 [2026-12-20 03:31:00 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
+[2026-12-20 03:31:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf4867d43faab32c48ebe9a180
+[2026-12-20 03:31:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-20 03:31:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-20 03:31:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-20 03:31:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf66ffe47578ad7d12e3a6b976
+[2026-12-20 03:31:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-20 03:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf6b3784b899f5d31d855905d1
+[2026-12-20 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): Five new movies and web series released on OTT platforms
+[2026-12-20 03:31:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf6b3784b899f5d31d855905d1
+[2026-12-20 03:31:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): Warcraft TV series in development at Xbox and Skydance with Fallout an
+[2026-12-20 03:31:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 03:32:15 AM] [DRAMAS_BOT] [SUCCESS] Published: EŞREF TEK (2026) TV Show Trailer: Çağatay Ulusoy Rises in the Criminal Underworld [Prime Video]
+[2026-12-20 03:32:16 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 809 in / 498 out tokens
