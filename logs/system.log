@@ -40987,3 +40987,12 @@
 [2026-12-20 02:50:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274288b3894f9494ecfe7e97a1da2
 [2026-12-20 02:50:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-20 02:50:48 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-20 02:50:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27428990274f40987b68fb67adce2
+[2026-12-20 02:50:49 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 43/400 chars, resolved=True): 7 dinosaurs scientists got hilariously wrong for more than a century
+[2026-12-20 02:50:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27428990274f40987b68fb67adce2
+[2026-12-20 02:50:49 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Thanos, the dinosaur named after a Marvel villain
+[2026-12-20 02:50:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27428990274f40987b68fb67adce2
+[2026-12-20 02:50:49 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 86/400 chars, resolved=True): What was the first animal on Earth? The 800-million-year-old mystery d
+[2026-12-20 02:50:51 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 03:01:18 AM] [HISTORY_BOT] [SUCCESS] Published: 90 People Share Absolute Units That Make Everything Around Them Look Like Miniature Versions
+[2026-12-20 03:01:19 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1275 in / 467 out tokens
