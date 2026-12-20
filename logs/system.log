@@ -41148,3 +41148,11 @@
 [2026-12-20 09:58:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 132/400 chars, resolved=True): Three trade deals push India from middle power to aspiring great power
 [2026-12-20 09:59:25 AM] [JOBS_BOT] [SUCCESS] Published: Doha Tattoo 2026 Military Music Festival Overview
 [2026-12-20 09:59:26 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1591 in / 496 out tokens
+[2026-12-20 09:59:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a6ff078c446b8ec3229824ad999
+[2026-12-20 09:59:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-20 09:59:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-20 09:59:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-20 09:59:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a70162d74eae99691168ed624be
+[2026-12-20 09:59:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-20 09:59:57 AM] [DRAMAS_BOT] [SUCCESS] Published: Jane Austen’s 10/10 Miniseries Is a Prime Video Hit as Netflix’s Version Soars
+[2026-12-20 09:59:58 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 846 in / 488 out tokens
