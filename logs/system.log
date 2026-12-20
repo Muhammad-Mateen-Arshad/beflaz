@@ -41312,3 +41312,12 @@
 [2026-12-20 04:28:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): Our Films Adapted from Works Published Between 1922–1962*
 [2026-12-20 04:28:40 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s 5-Part Nordic Noir Thriller Is About To Get Even Better In Season 2
 [2026-12-20 04:28:40 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1129 in / 442 out tokens
+[2026-12-20 04:28:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280239a93340478ff1f120dd3f8c2
+[2026-12-20 04:28:41 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 20 to December 26, 2026): Get your weekly rea
+[2026-12-20 04:28:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280239a93340478ff1f120dd3f8c2
+[2026-12-20 04:28:41 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): N500,000 grants, N20,000 monthly allowance, scholarships: 5 FG schemes
+[2026-12-20 04:28:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280239a93340478ff1f120dd3f8c2
+[2026-12-20 04:28:42 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 182/400 chars, resolved=True): Protect College Sports Act Changes Oregon Ducks in Four Big Ways
+[2026-12-20 04:28:43 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 04:32:00 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UN Graduate Study Programme 2027 for Pakistani Students
+[2026-12-20 04:32:01 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1080 in / 641 out tokens
