@@ -41400,3 +41400,15 @@
 [2026-12-20 07:40:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f249449445fa6a35ea9d9a307e
 [2026-12-20 07:40:21 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-20 07:40:21 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-20 07:40:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f25ebc640b2b17a53021bb4232
+[2026-12-20 07:40:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists found mysterious symbols right beside these dinosaur fo
+[2026-12-20 07:40:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f25ebc640b2b17a53021bb4232
+[2026-12-20 07:40:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Fossil hunters uncover Japan's oldest known mammal relative
+[2026-12-20 07:40:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f25ebc640b2b17a53021bb4232
+[2026-12-20 07:40:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Thousands of Unusual Fossils Reveal How Life Recovered From The Worst 
+[2026-12-20 07:40:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f25ebc640b2b17a53021bb4232
+[2026-12-20 07:40:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 101/400 chars, resolved=True): It's 180 million years old, outlived the dinosaurs, is the size of New
+[2026-12-20 07:40:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f2638654cb5a4f705fad94a956
+[2026-12-20 07:40:23 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-20 07:42:37 PM] [HISTORY_BOT] [SUCCESS] Published: Ancient and Modern Greek Count as One Language, and the Written Evidence Starts With Linear B
+[2026-12-20 07:42:38 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1646 in / 531 out tokens
