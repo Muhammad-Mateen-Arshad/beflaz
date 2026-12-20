@@ -41135,3 +41135,16 @@
 [2026-12-20 07:33:29 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 739 in / 295 out tokens
 [2026-12-20 09:58:48 AM] [NEWS_BOT] [SUCCESS] Published: FO summons New Delhi diplomat to lodge protest over Pakistani farmer's killing by Indian force
 [2026-12-20 09:58:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1416 in / 489 out tokens
+[2026-12-20 09:58:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a6d9b5da435c8e76d789ff863aa
+[2026-12-20 09:58:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-20 09:58:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a6db00674c8ead51a07b1fa1709
+[2026-12-20 09:58:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-20 09:58:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a6db00674c8ead51a07b1fa1709
+[2026-12-20 09:58:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-20 09:58:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a6db00674c8ead51a07b1fa1709
+[2026-12-20 09:58:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): Newspaper - Karachi - December 19, 2026
+[2026-12-20 09:58:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 295/400 chars, resolved=True): PM’s fuel relief scheme ends after Rs80b disbursement to cushion price
+[2026-12-20 09:58:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a6dd79984a33a2370980ea4e4ad
+[2026-12-20 09:58:53 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 132/400 chars, resolved=True): Three trade deals push India from middle power to aspiring great power
+[2026-12-20 09:59:25 AM] [JOBS_BOT] [SUCCESS] Published: Doha Tattoo 2026 Military Music Festival Overview
+[2026-12-20 09:59:26 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1591 in / 496 out tokens
