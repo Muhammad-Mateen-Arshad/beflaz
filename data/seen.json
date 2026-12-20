@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:4791559f41b73105": {
-   "s": "posted",
-   "n": "scholarships",
-   "t": "Supporting local Veteran students with scholarships",
-   "at": "2026-10-02T17:15:45+00:00"
-  },
-  "t:ada0fbdda77b728e": {
-   "s": "posted",
-   "n": "health",
-   "t": "Protein and Healthy Aging: Could Less Be More?",
-   "at": "2026-10-02T17:18:10+00:00"
-  },
   "u:193557529e3dcff7": {
    "s": "posted",
    "n": "health",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Research Fellowships and Scholarships",
    "at": "2026-12-20T03:33:32+00:00"
+  },
+  "t:0b062dd66111c4ec": {
+   "s": "posted",
+   "n": "news",
+   "t": "Fuel subsidy ends today; funds held for future shocks",
+   "at": "2026-12-20T07:30:42+00:00"
+  },
+  "u:fdc221f6df7b08c3": {
+   "s": "posted",
+   "n": "news",
+   "t": "Fuel subsidy ends today; funds held for future shocks",
+   "at": "2026-12-20T07:30:42+00:00"
   }
  }
 }
