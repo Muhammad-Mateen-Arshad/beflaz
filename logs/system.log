@@ -41219,3 +41219,20 @@
 [2026-12-20 11:57:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-20 11:58:27 AM] [HEALTH_BOT] [SUCCESS] Published: The Spanish Olive Oil With a Laboratory Certificate and WorldTour Ambitions
 [2026-12-20 11:58:32 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1586 in / 524 out tokens
+[2026-12-20 11:58:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2e97eb245be9e72607d5812b5b
+[2026-12-20 11:58:33 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Thousands of Unusual Fossils Reveal How Life Recovered From The Worst 
+[2026-12-20 11:58:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2e97eb245be9e72607d5812b5b
+[2026-12-20 11:58:34 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 43/400 chars, resolved=True): 7 dinosaurs scientists got hilariously wrong for more than a century
+[2026-12-20 11:58:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2e97eb245be9e72607d5812b5b
+[2026-12-20 11:58:34 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 101/400 chars, resolved=True): It's 180 million years old, outlived the dinosaurs, is the size of New
+[2026-12-20 11:58:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2e97eb245be9e72607d5812b5b
+[2026-12-20 11:58:34 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 86/400 chars, resolved=True): What was the first animal on Earth? The 800-million-year-old mystery d
+[2026-12-20 11:58:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2ea426245248d3d2c912fae1fb
+[2026-12-20 11:58:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-20 11:58:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2ebd4ea452c80aed84c4a4db11
+[2026-12-20 11:58:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
+[2026-12-20 11:58:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2ebd4ea452c80aed84c4a4db11
+[2026-12-20 11:58:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 105/400 chars, resolved=True): Mysterious 500-year-old map hints at an advanced civilization lost to 
+[2026-12-20 11:58:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27c2eb9b184bb8af50b3a6c830010
+[2026-12-20 11:58:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-20 11:58:35 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 8}
