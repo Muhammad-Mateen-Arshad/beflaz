@@ -41374,3 +41374,14 @@
 [2026-12-20 07:37:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-20 07:39:43 PM] [DRAMAS_BOT] [SUCCESS] Published: One Piece Season 3: Expected Netflix Release Date & Everything We Know
 [2026-12-20 07:39:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1782 in / 498 out tokens
+[2026-12-20 07:39:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Protect College Sports Act Changes Oregon Ducks in Four Big Ways
+[2026-12-20 07:39:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f0081074145831060f585c60a2
+[2026-12-20 07:39:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): N500,000 grants, N20,000 monthly allowance, scholarships: 5 FG schemes
+[2026-12-20 07:39:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f0081074145831060f585c60a2
+[2026-12-20 07:39:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 20 to December 26, 2026): Get your weekly rea
+[2026-12-20 07:39:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b282f01587d4709b211a308ff79837
+[2026-12-20 07:39:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistani student’s battery research sets new record at Tianjin Univer
+[2026-12-20 07:39:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-20 07:39:52 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 07:40:18 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Medical Education Assistance in Sindh: 2026 Status Update
+[2026-12-20 07:40:18 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1038 in / 588 out tokens
