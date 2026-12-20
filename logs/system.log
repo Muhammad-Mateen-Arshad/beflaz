@@ -41299,3 +41299,8 @@
 [2026-12-20 03:31:48 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 11}
 [2026-12-20 04:27:08 PM] [NEWS_BOT] [SUCCESS] Published: 4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO
 [2026-12-20 04:27:09 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 775 in / 336 out tokens
+[2026-12-20 04:27:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2801de16fc421dbce9bc718c21006
+[2026-12-20 04:27:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-20 04:27:12 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-20 04:27:48 PM] [JOBS_BOT] [SUCCESS] Published: PCP Philanthropy Study on Household Giving in Pakistan
+[2026-12-20 04:27:48 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1726 in / 460 out tokens
