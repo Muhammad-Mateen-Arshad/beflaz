@@ -41321,3 +41321,18 @@
 [2026-12-20 04:28:43 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-20 04:32:00 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UN Graduate Study Programme 2027 for Pakistani Students
 [2026-12-20 04:32:01 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1080 in / 641 out tokens
+[2026-12-20 04:32:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-20 04:32:02 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-20 04:32:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280302a47848b1a645d0a1586ca47
+[2026-12-20 04:32:03 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-20 04:32:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280302a47848b1a645d0a1586ca47
+[2026-12-20 04:32:03 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The best breakfast to eat before a workout, according to science
+[2026-12-20 04:32:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280302a47848b1a645d0a1586ca47
+[2026-12-20 04:32:03 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 98/800 chars, resolved=True): The iPhone’s Health App Has Been Overhauled to Focus on Longevity. I P
+[2026-12-20 04:32:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280303789b4018b854254f976d79f
+[2026-12-20 04:32:03 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-20 04:32:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280303789b4018b854254f976d79f
+[2026-12-20 04:32:03 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-20 04:32:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280303789b4018b854254f976d79f
+[2026-12-20 04:32:04 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
+[2026-12-20 04:32:04 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
