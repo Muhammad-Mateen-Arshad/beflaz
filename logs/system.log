@@ -41412,3 +41412,6 @@
 [2026-12-20 07:40:23 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
 [2026-12-20 07:42:37 PM] [HISTORY_BOT] [SUCCESS] Published: Ancient and Modern Greek Count as One Language, and the Written Evidence Starts With Linear B
 [2026-12-20 07:42:38 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1646 in / 531 out tokens
+[2026-12-20 10:55:18 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 10:55:40 PM] [NEWS_BOT] [SUCCESS] Published: Quaid-i-Azam University disputes reports on campus clash, blames students
+[2026-12-20 10:55:40 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 843 in / 499 out tokens
