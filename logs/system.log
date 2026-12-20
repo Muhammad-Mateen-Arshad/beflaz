@@ -41108,3 +41108,12 @@
 [2026-12-20 07:31:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27846566f54021a3adcf21387afc9
 [2026-12-20 07:31:49 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): Vince Gilligan’s New Sci-Fi Drama Pluribus Releases Fresh Trailer
 [2026-12-20 07:31:49 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 10}
+[2026-12-20 07:31:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b278466a9fe4f27bd0c033b02a836f
+[2026-12-20 07:31:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): N500,000 grants, N20,000 monthly allowance, scholarships: 5 FG schemes
+[2026-12-20 07:31:51 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 349/400 chars, resolved=True): Azadi Avenue and Kish Island: Sharif, the Hardest Door in Iranian Engi
+[2026-12-20 07:31:51 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Amherst and Buffalo: SUNY Residency Decides the Price
+[2026-12-20 07:31:52 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 07:31:54 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-20 07:32:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-20 07:32:58 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistani Student Sets Battery Research Record in China
+[2026-12-20 07:32:59 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1069 in / 518 out tokens
