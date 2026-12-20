@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:387381e47731d94e": {
-   "s": "posted",
-   "n": "news",
-   "t": "Govt raises petrol price by Rs2.10 per litre, high-speed diesel by Re0.30 per litre",
-   "at": "2026-10-02T21:32:50+00:00"
-  },
-  "t:dc81ed41b5ed63d8": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Pakistani Entrepreneur Builds AI-Powered Search Tool for All Govt Services",
-   "at": "2026-10-02T21:34:27+00:00"
-  },
   "u:ebda2423244d892c": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Pakistani student’s battery research sets new record",
    "at": "2026-12-20T07:32:58+00:00"
+  },
+  "t:b98a8e15fecc7dfd": {
+   "s": "posted",
+   "n": "history",
+   "t": "A 245-million-year-old fossil revealed a previously unknown marine reptile",
+   "at": "2026-12-20T07:33:28+00:00"
+  },
+  "u:56e86a90ff76635a": {
+   "s": "posted",
+   "n": "history",
+   "t": "A 245-million-year-old fossil revealed a previously unknown marine reptile",
+   "at": "2026-12-20T07:33:28+00:00"
   }
  }
 }

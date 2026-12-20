@@ -41130,3 +41130,6 @@
 [2026-12-20 07:33:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2784ae6a9f475e9731954a76ffba6
 [2026-12-20 07:33:03 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-20 07:33:03 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-20 07:33:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 07:33:28 AM] [HISTORY_BOT] [SUCCESS] Published: A 245-million-year-old fossil revealed a previously unknown marine reptile
+[2026-12-20 07:33:29 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 739 in / 295 out tokens
