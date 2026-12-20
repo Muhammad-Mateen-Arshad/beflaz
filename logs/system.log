@@ -41156,3 +41156,6 @@
 [2026-12-20 09:59:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
 [2026-12-20 09:59:57 AM] [DRAMAS_BOT] [SUCCESS] Published: Jane Austen’s 10/10 Miniseries Is a Prime Video Hit as Netflix’s Version Soars
 [2026-12-20 09:59:58 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 846 in / 488 out tokens
+[2026-12-20 10:00:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-20 10:00:36 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: NC State University Graduate Assistantships 2027
+[2026-12-20 10:00:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1535 in / 649 out tokens
