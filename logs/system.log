@@ -41304,3 +41304,11 @@
 [2026-12-20 04:27:12 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-20 04:27:48 PM] [JOBS_BOT] [SUCCESS] Published: PCP Philanthropy Study on Household Giving in Pakistan
 [2026-12-20 04:27:48 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1726 in / 460 out tokens
+[2026-12-20 04:27:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2802048a11423a9b9d823481ef24e
+[2026-12-20 04:27:49 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-20 04:27:49 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-20 04:27:50 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-20 04:28:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b280206fb12435e8a4cb420e7bcbad
+[2026-12-20 04:28:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): Our Films Adapted from Works Published Between 1922–1962*
+[2026-12-20 04:28:40 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s 5-Part Nordic Noir Thriller Is About To Get Even Better In Season 2
+[2026-12-20 04:28:40 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1129 in / 442 out tokens
