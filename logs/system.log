@@ -41207,3 +41207,5 @@
 [2026-12-20 11:44:34 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): New OTT releases this week: Here's the platform-wise look
 [2026-12-20 11:57:08 AM] [DRAMAS_BOT] [SUCCESS] Published: New and returning TV shows in 2027: dates by month and service
 [2026-12-20 11:57:09 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1418 in / 539 out tokens
+[2026-12-20 11:57:39 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Queen's University Belfast PhD Scholarships 2027
+[2026-12-20 11:57:40 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1644 in / 695 out tokens
