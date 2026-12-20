@@ -41433,3 +41433,14 @@
 [2026-12-20 10:56:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Newspaper - Karachi - December 20, 2026
 [2026-12-20 10:56:11 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1889 in / 559 out tokens
 [2026-12-20 10:56:11 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'rejected': 1, 'thin': 7}
+[2026-12-20 10:56:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b285d0c038d4cd5afa41965b61cf13
+[2026-12-20 10:56:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-20 10:56:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-20 10:56:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-20 10:56:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b285d0ddcd3434a92ec316f2d19cfa
+[2026-12-20 10:56:14 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 128/300 chars, resolved=True): Disney+'s hit fantasy adventure series is officially leaving Netflix a
+[2026-12-20 10:56:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b285d0ddcd3434a92ec316f2d19cfa
+[2026-12-20 10:56:14 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 117/300 chars, resolved=True): Brad Pitt’s Huge Sequel, Emily in Paris & More Netflix Releases This W
+[2026-12-20 10:56:15 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 10:56:43 PM] [DRAMAS_BOT] [SUCCESS] Published: One Piece Film: God Valley Announces Release Date With Brand-New Lore Additions From Eiichiro Oda
+[2026-12-20 10:56:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1850 in / 544 out tokens
