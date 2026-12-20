@@ -41498,3 +41498,11 @@
 [2026-12-20 11:32:42 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-20 11:33:43 PM] [DRAMAS_BOT] [SUCCESS] Published: 7 Near-Perfect Netflix Thriller Series With Less Than 10 Episodes
 [2026-12-20 11:33:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1505 in / 430 out tokens
+[2026-12-20 11:33:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Protect College Sports Act Changes Oregon Ducks in Four Big Ways
+[2026-12-20 11:33:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2865d8b9464628a74f29dc439d34c
+[2026-12-20 11:33:45 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): N500,000 grants, N20,000 monthly allowance, scholarships: 5 FG schemes
+[2026-12-20 11:33:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2865d8b9464628a74f29dc439d34c
+[2026-12-20 11:33:46 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 20 to December 26, 2026): Get your weekly rea
+[2026-12-20 11:33:47 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 11:34:15 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship Programme 2027-28
+[2026-12-20 11:34:16 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 873 in / 661 out tokens
