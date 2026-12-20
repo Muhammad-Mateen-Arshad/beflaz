@@ -40998,3 +40998,19 @@
 [2026-12-20 03:01:19 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1275 in / 467 out tokens
 [2026-12-20 03:30:53 AM] [NEWS_BOT] [SUCCESS] Published: Pakistan eyes stronger trade ties with Russia, Tatarstan
 [2026-12-20 03:30:54 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1191 in / 518 out tokens
+[2026-12-20 03:30:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bef1eb941aaa24b5b6b85a2d25
+[2026-12-20 03:30:56 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-20 03:30:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bef1eb941aaa24b5b6b85a2d25
+[2026-12-20 03:30:56 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Poverty rate in Pakistan surges to 28.9%, over 72 million below the po
+[2026-12-20 03:30:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bef1eb941aaa24b5b6b85a2d25
+[2026-12-20 03:30:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s S
+[2026-12-20 03:30:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf1de69481781eceff6ca7b278
+[2026-12-20 03:30:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-20 03:30:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf1de69481781eceff6ca7b278
+[2026-12-20 03:30:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-20 03:30:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf1de69481781eceff6ca7b278
+[2026-12-20 03:30:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): Newspaper - Karachi - December 19, 2026
+[2026-12-20 03:31:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 295/400 chars, resolved=True): PM’s fuel relief scheme ends after Rs80b disbursement to cushion price
+[2026-12-20 03:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274bf4bf4d4d4d8c6195391768614
+[2026-12-20 03:31:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s S
+[2026-12-20 03:31:00 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
