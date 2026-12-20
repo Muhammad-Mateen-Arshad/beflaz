@@ -41027,3 +41027,16 @@
 [2026-12-20 03:31:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-20 03:32:15 AM] [DRAMAS_BOT] [SUCCESS] Published: EŞREF TEK (2026) TV Show Trailer: Çağatay Ulusoy Rises in the Criminal Underworld [Prime Video]
 [2026-12-20 03:32:16 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 809 in / 498 out tokens
+[2026-12-20 03:32:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274c41b94343f88b8510fa6f6896d
+[2026-12-20 03:32:17 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Antetokounmpo Family Expands Chicago Real Estate Portfolio with $17.6M
+[2026-12-20 03:32:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274c41b94343f88b8510fa6f6896d
+[2026-12-20 03:32:19 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Macharia Njeru Highlights Student Struggles During Laikipia Engagement
+[2026-12-20 03:32:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274c4367f74cdd8a066e631ac2a44
+[2026-12-20 03:32:20 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Pakistani student’s battery research sets new record at Tianjin Univer
+[2026-12-20 03:32:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274c4462db44ab91cd26163c81212
+[2026-12-20 03:32:21 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Afghan medical student welcomes Pakistan court verdict striking down d
+[2026-12-20 03:32:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b274c4569fd46f896ea3ef452626a8
+[2026-12-20 03:32:21 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Global scholarships: Funding guide for Indian grad students
+[2026-12-20 03:32:22 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 03:33:32 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: EPA Research Fellowships and Student Scholarships
+[2026-12-20 03:33:34 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1322 in / 683 out tokens
