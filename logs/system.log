@@ -41182,3 +41182,6 @@
 [2026-12-20 10:00:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-20 10:01:32 AM] [HISTORY_BOT] [SUCCESS] Published: 120,000-year-old hippo discovery beneath historic castle is one of UK's biggest finds
 [2026-12-20 10:01:32 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 982 in / 501 out tokens
+[2026-12-20 11:29:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-20 11:30:29 AM] [NEWS_BOT] [SUCCESS] Published: FO summons New Delhi diplomat, lodges protest over Pakistani farmer's killing by Indian force
+[2026-12-20 11:30:30 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1416 in / 465 out tokens
