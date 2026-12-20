@@ -40966,3 +40966,9 @@
 [2026-12-20 02:42:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-20 02:47:04 AM] [DRAMAS_BOT] [SUCCESS] Published: 20 of the best movies set in winter
 [2026-12-20 02:47:05 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1689 in / 539 out tokens
+[2026-12-20 02:47:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2741a93bff4b52b71d342f6294fca
+[2026-12-20 02:47:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Antetokounmpo Family Expands Chicago Real Estate Portfolio with $17.6M
+[2026-12-20 02:47:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2741a93bff4b52b71d342f6294fca
+[2026-12-20 02:47:07 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Macharia Njeru Highlights Student Struggles During Laikipia Engagement
+[2026-12-20 02:50:45 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Allama Iqbal Scholarship for Afghan Medical Students
+[2026-12-20 02:50:45 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1125 in / 601 out tokens
