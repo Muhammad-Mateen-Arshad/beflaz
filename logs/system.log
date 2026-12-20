@@ -40944,3 +40944,18 @@
 [2026-12-19 10:49:54 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 10}
 [2026-12-20 02:39:15 AM] [NEWS_BOT] [SUCCESS] Published: Food exports surge 23.96pc
 [2026-12-20 02:39:16 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1811 in / 629 out tokens
+[2026-12-20 02:39:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273fd53da54c29a4f64c40982c139
+[2026-12-20 02:39:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-20 02:39:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273fd53da54c29a4f64c40982c139
+[2026-12-20 02:39:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Poverty rate in Pakistan surges to 28.9%, over 72 million below the po
+[2026-12-20 02:39:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273fd53da54c29a4f64c40982c139
+[2026-12-20 02:39:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s S
+[2026-12-20 02:39:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273fd59e684defaf7779dbff8503a
+[2026-12-20 02:39:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-20 02:39:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273fd59e684defaf7779dbff8503a
+[2026-12-20 02:39:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-20 02:39:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273fd7b73040ba988e4f94c224ee2
+[2026-12-20 02:39:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s S
+[2026-12-20 02:39:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 02:42:28 AM] [JOBS_BOT] [SUCCESS] Published: Data Analyst Training Programs to Consider in 2027
+[2026-12-20 02:42:28 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1754 in / 629 out tokens
