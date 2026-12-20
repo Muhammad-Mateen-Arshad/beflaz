@@ -41172,3 +41172,13 @@
 [2026-12-20 10:00:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a74717994744b0f9bd3c5ca0e31
 [2026-12-20 10:00:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-20 10:00:40 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-20 10:00:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a748dca7446e9342f5ec83729c6
+[2026-12-20 10:00:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 43/400 chars, resolved=True): 7 dinosaurs scientists got hilariously wrong for more than a century
+[2026-12-20 10:00:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a748dca7446e9342f5ec83729c6
+[2026-12-20 10:00:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Thanos, the dinosaur named after a Marvel villain
+[2026-12-20 10:00:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a748dca7446e9342f5ec83729c6
+[2026-12-20 10:00:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Dinosaur tracks turn Abbott ranch renovation into a journey through an
+[2026-12-20 10:00:43 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-20 10:00:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-20 10:01:32 AM] [HISTORY_BOT] [SUCCESS] Published: 120,000-year-old hippo discovery beneath historic castle is one of UK's biggest finds
+[2026-12-20 10:01:32 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 982 in / 501 out tokens
