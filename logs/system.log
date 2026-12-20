@@ -41093,3 +41093,18 @@
 [2026-12-20 07:31:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 132/400 chars, resolved=True): Three trade deals push India from middle power to aspiring great power
 [2026-12-20 07:31:30 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1684 in / 399 out tokens
 [2026-12-20 07:31:30 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'rejected': 1, 'already_seen': 2}
+[2026-12-20 07:31:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b278452f5f64c0ba3a4021c18113c2
+[2026-12-20 07:31:31 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-20 07:31:31 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-20 07:31:32 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-20 07:31:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b278455f9164ae3974f29163115526
+[2026-12-20 07:31:48 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): Our Films Adapted from Works Published Between 1922–1962*
+[2026-12-20 07:31:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2784647f8e4640b524d71a04613f3
+[2026-12-20 07:31:48 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 77/300 chars, resolved=True): All 4 upcoming Harlan Coben thriller series
+[2026-12-20 07:31:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2784647f8e4640b524d71a04613f3
+[2026-12-20 07:31:49 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): New OTT releases this week: Here's the platform-wise look
+[2026-12-20 07:31:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27846566f54021a3adcf21387afc9
+[2026-12-20 07:31:49 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): Afra Saraçoğlu in new Disney+ series 'Pera: Gör Beni' sets January 28 
+[2026-12-20 07:31:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27846566f54021a3adcf21387afc9
+[2026-12-20 07:31:49 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): Vince Gilligan’s New Sci-Fi Drama Pluribus Releases Fresh Trailer
+[2026-12-20 07:31:49 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 10}
