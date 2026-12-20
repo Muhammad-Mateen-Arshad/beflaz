@@ -41282,3 +41282,18 @@
 [2026-12-20 03:31:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e1b28942629c9789a7ed87f16
 [2026-12-20 03:31:46 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-20 03:31:46 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-20 03:31:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e235bf42649c4246e9328817a
+[2026-12-20 03:31:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Fossil hunters uncover Japan's oldest known mammal relative
+[2026-12-20 03:31:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e235bf42649c4246e9328817a
+[2026-12-20 03:31:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists found mysterious symbols right beside these dinosaur fo
+[2026-12-20 03:31:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e3c6444dd38ae700b98d37be8
+[2026-12-20 03:31:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-20 03:31:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e3da1a43cf9d9bb42b3d2beeb
+[2026-12-20 03:31:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
+[2026-12-20 03:31:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e3da1a43cf9d9bb42b3d2beeb
+[2026-12-20 03:31:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 105/400 chars, resolved=True): Mysterious 500-year-old map hints at an advanced civilization lost to 
+[2026-12-20 03:31:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e359e541b7974d010aa89c42b
+[2026-12-20 03:31:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Two dinosaurs trapped in mud 200 million years ago reveal new prehisto
+[2026-12-20 03:31:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27f4e359e541b7974d010aa89c42b
+[2026-12-20 03:31:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
+[2026-12-20 03:31:48 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 11}
