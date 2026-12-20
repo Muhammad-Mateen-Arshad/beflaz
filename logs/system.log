@@ -41185,3 +41185,18 @@
 [2026-12-20 11:29:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-20 11:30:29 AM] [NEWS_BOT] [SUCCESS] Published: FO summons New Delhi diplomat, lodges protest over Pakistani farmer's killing by Indian force
 [2026-12-20 11:30:30 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1416 in / 465 out tokens
+[2026-12-20 11:30:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27bc562cd744d3b3fdc818991fa74
+[2026-12-20 11:30:31 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-20 11:30:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27bc57a12f44d4afd70bc95a83cd9
+[2026-12-20 11:30:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-20 11:30:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27bc57a12f44d4afd70bc95a83cd9
+[2026-12-20 11:30:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-20 11:30:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27bc57a12f44d4afd70bc95a83cd9
+[2026-12-20 11:30:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): Newspaper - Karachi - December 19, 2026
+[2026-12-20 11:30:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 295/400 chars, resolved=True): PM’s fuel relief scheme ends after Rs80b disbursement to cushion price
+[2026-12-20 11:30:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27bc592d034bcebdb82684c61498a
+[2026-12-20 11:30:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 132/400 chars, resolved=True): Three trade deals push India from middle power to aspiring great power
+[2026-12-20 11:34:52 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): BlackRock sees opportunities beyond AI buildout as electrification gai
+[2026-12-20 11:44:31 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too short (130 words, need 150); too many 'not specified' (source too thin)): Rights row resolved, Moosewala’s ‘Phantom Ferrari’ out
+[2026-12-20 11:44:31 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2459 in / 782 out tokens
+[2026-12-20 11:44:31 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 6, 'already_seen': 4, 'rejected': 2}
