@@ -41075,3 +41075,21 @@
 [2026-12-20 07:29:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-20 07:30:42 AM] [NEWS_BOT] [SUCCESS] Published: Fuel subsidy ends today; funds held for future shocks
 [2026-12-20 07:30:43 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1547 in / 560 out tokens
+[2026-12-20 07:30:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b278424693346afb93e8fa7a9632b3
+[2026-12-20 07:30:44 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan opens recruitment channel for domestic workers seeking jobs i
+[2026-12-20 07:30:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-20 07:30:53 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-20 07:31:27 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Politics of aspiration
+[2026-12-20 07:31:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b278424693346afb93e8fa7a9632b3
+[2026-12-20 07:31:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Poverty rate in Pakistan surges to 28.9%, over 72 million below the po
+[2026-12-20 07:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27844f46e44379a0fd9730edb1a71
+[2026-12-20 07:31:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): Sindh’s Rural-Urban Divide
+[2026-12-20 07:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27844f46e44379a0fd9730edb1a71
+[2026-12-20 07:31:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-20 07:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27844f46e44379a0fd9730edb1a71
+[2026-12-20 07:31:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): Newspaper - Karachi - December 19, 2026
+[2026-12-20 07:31:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 295/400 chars, resolved=True): PM’s fuel relief scheme ends after Rs80b disbursement to cushion price
+[2026-12-20 07:31:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27845265e34d2d807d181cc862023
+[2026-12-20 07:31:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 132/400 chars, resolved=True): Three trade deals push India from middle power to aspiring great power
+[2026-12-20 07:31:30 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1684 in / 399 out tokens
+[2026-12-20 07:31:30 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'rejected': 1, 'already_seen': 2}
