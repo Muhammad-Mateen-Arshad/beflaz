@@ -41607,3 +41607,6 @@
 [2026-12-21 02:53:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c58fc349a8887e9f8be43344c
 [2026-12-21 02:53:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Judea Belongs in Jewish History, Not in Political Fiction
 [2026-12-21 02:53:57 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-21 03:29:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 03:30:03 AM] [NEWS_BOT] [SUCCESS] Published: IMF pushes govt for sweeping tax reforms
+[2026-12-21 03:30:04 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1417 in / 496 out tokens
