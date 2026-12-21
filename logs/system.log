@@ -41721,3 +41721,7 @@
 [2026-12-21 07:33:08 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 758 in / 318 out tokens
 [2026-12-21 11:17:48 AM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz, Oman’s sultan hold delegation-level meeting at presidential palace in Muscat
 [2026-12-21 11:17:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1664 in / 482 out tokens
+[2026-12-21 11:17:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290add3bc1427691e4886e47c2ee2
+[2026-12-21 11:17:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Punjab’s AI Moment
+[2026-12-21 11:18:16 AM] [JOBS_BOT] [SUCCESS] Published: KP Police Personnel Dismissal and Disciplinary Update
+[2026-12-21 11:18:17 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1090 in / 630 out tokens
