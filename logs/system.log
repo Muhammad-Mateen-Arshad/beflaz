@@ -41725,3 +41725,15 @@
 [2026-12-21 11:17:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Punjab’s AI Moment
 [2026-12-21 11:18:16 AM] [JOBS_BOT] [SUCCESS] Published: KP Police Personnel Dismissal and Disciplinary Update
 [2026-12-21 11:18:17 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1090 in / 630 out tokens
+[2026-12-21 11:18:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290af945634a51b0445c0cec6d2ab
+[2026-12-21 11:18:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-21 11:18:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290afaa1774b4295398838fdc0afb
+[2026-12-21 11:18:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-21 11:18:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290afaafdd4975b0316482b119865
+[2026-12-21 11:18:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 204/300 chars, resolved=True): OTT releases this week: Emily in Paris season 6, Harry Potter and the 
+[2026-12-21 11:18:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290afaafdd4975b0316482b119865
+[2026-12-21 11:18:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 128/300 chars, resolved=True): Disney+'s hit fantasy adventure series is officially leaving Netflix a
+[2026-12-21 11:18:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290afaafdd4975b0316482b119865
+[2026-12-21 11:18:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 117/300 chars, resolved=True): Brad Pitt’s Huge Sequel, Emily in Paris & More Netflix Releases This W
+[2026-12-21 11:18:52 AM] [DRAMAS_BOT] [SUCCESS] Published: Emily in Paris season 6 to release this week: Date, cast, plot and more details
+[2026-12-21 11:18:53 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1053 in / 432 out tokens
