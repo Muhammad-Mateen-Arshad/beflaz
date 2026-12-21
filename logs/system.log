@@ -41921,3 +41921,7 @@
 [2026-12-21 07:30:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-21 07:30:27 PM] [JOBS_BOT] [SUCCESS] Published: US Air Force Cybersecurity Update on Cloud One Breach
 [2026-12-21 07:30:28 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1702 in / 441 out tokens
+[2026-12-21 07:30:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297e55fb414f7db915fa1ccd4fbf5
+[2026-12-21 07:30:29 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-21 07:31:09 PM] [DRAMAS_BOT] [SUCCESS] Published: Here’s Everything Coming to Netflix in January 2027
+[2026-12-21 07:31:10 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1402 in / 590 out tokens
