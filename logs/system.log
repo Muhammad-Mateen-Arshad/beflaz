@@ -41752,3 +41752,20 @@
 [2026-12-21 11:19:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b3435144af2aca06b8844dda20
 [2026-12-21 11:19:17 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-21 11:19:17 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-21 11:19:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b359b9840e59731f0f368d3845
+[2026-12-21 11:19:18 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists found mysterious symbols right beside these dinosaur fo
+[2026-12-21 11:19:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b359b9840e59731f0f368d3845
+[2026-12-21 11:19:18 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Fossil hunters uncover Japan's oldest known mammal relative
+[2026-12-21 11:19:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b359b9840e59731f0f368d3845
+[2026-12-21 11:19:18 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Dinosaur fossil that changed how scientists reconstruct dinosaurs
+[2026-12-21 11:19:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b359b9840e59731f0f368d3845
+[2026-12-21 11:19:18 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 110/400 chars, resolved=True): From poisoned arrowheads to ancient tools: 7 archaeological finds of 2
+[2026-12-21 11:19:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b36d65142879ead54937dc6e88
+[2026-12-21 11:19:19 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-21 11:19:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b371a994ceba7af069769db19d
+[2026-12-21 11:19:19 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 194/400 chars, resolved=True): Civilization was once thought to be 6,000 years old – a discovery in T
+[2026-12-21 11:19:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b371a994ceba7af069769db19d
+[2026-12-21 11:19:19 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
+[2026-12-21 11:19:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b371a994ceba7af069769db19d
+[2026-12-21 11:19:19 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
+[2026-12-21 11:19:20 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
