@@ -41916,3 +41916,8 @@
 [2026-12-21 03:38:16 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 944 in / 511 out tokens
 [2026-12-21 07:30:06 PM] [NEWS_BOT] [SUCCESS] Published: Govt cuts diesel price by Re1, keeps petrol rate unchanged
 [2026-12-21 07:30:08 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1055 in / 655 out tokens
+[2026-12-21 07:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297e400e0947b085a09edcc0e8e38
+[2026-12-21 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Punjab’s AI moment
+[2026-12-21 07:30:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 07:30:27 PM] [JOBS_BOT] [SUCCESS] Published: US Air Force Cybersecurity Update on Cloud One Breach
+[2026-12-21 07:30:28 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1702 in / 441 out tokens
