@@ -42041,3 +42041,7 @@
 [2026-12-21 08:37:42 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-21 08:37:57 PM] [HISTORY_BOT] [SUCCESS] Published: Mysterious group of dinosaur-era birds more widespread than thought
 [2026-12-21 08:37:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1229 in / 529 out tokens
+[2026-12-21 11:29:49 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-21 11:29:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 11:31:01 PM] [NEWS_BOT] [SUCCESS] Published: US Congress passes AI chip export restrictions in wake of Nvidia scandal
+[2026-12-21 11:31:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1396 in / 488 out tokens

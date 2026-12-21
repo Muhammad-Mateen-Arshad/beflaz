@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:1cfe18a9fe327903": {
-   "s": "posted",
-   "n": "history",
-   "t": "The 9 Cheapest Road Trip Destinations In Indiana That Will Make Your Wallet Do A Happy Dan",
-   "at": "2026-10-04T03:31:30+00:00"
-  },
-  "t:48e4329faf816668": {
-   "s": "posted",
-   "n": "news",
-   "t": "4 injured Pakistanis rescued from vessel hijacked in Somalia head to Karachi with remains ",
-   "at": "2026-10-04T07:29:54+00:00"
-  },
   "u:a8981250c3b79b2a": {
    "s": "posted",
    "n": "news",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Mysterious group of dinosaur-era birds more widespread than thought",
    "at": "2026-12-21T20:37:57+00:00"
+  },
+  "t:703868843da02598": {
+   "s": "posted",
+   "n": "news",
+   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "at": "2026-12-21T23:31:01+00:00"
+  },
+  "u:1ee2b4c97a5c567d": {
+   "s": "posted",
+   "n": "news",
+   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "at": "2026-12-21T23:31:01+00:00"
   }
  }
 }
