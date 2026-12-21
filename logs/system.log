@@ -42038,3 +42038,6 @@
 [2026-12-21 08:37:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e14042a4a3d809e425bd9a73ba
 [2026-12-21 08:37:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-21 08:37:41 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-21 08:37:42 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 08:37:57 PM] [HISTORY_BOT] [SUCCESS] Published: Mysterious group of dinosaur-era birds more widespread than thought
+[2026-12-21 08:37:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1229 in / 529 out tokens
