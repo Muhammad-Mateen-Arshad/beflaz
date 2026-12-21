@@ -41983,3 +41983,18 @@
 [2026-12-21 08:33:57 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-21 08:34:50 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-21 08:35:20 PM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-21 08:35:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298d893fde472ead1dd861c926207
+[2026-12-21 08:35:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Punjab’s AI Moment
+[2026-12-21 08:35:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298d99a7d94b0fb32761214a9b402
+[2026-12-21 08:35:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-21 08:35:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298d99a7d94b0fb32761214a9b402
+[2026-12-21 08:35:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Newspaper - Karachi - December 21, 2026
+[2026-12-21 08:35:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298d99a7d94b0fb32761214a9b402
+[2026-12-21 08:35:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 120/400 chars, resolved=True): Newspaper - Front Page - December 20, 2026
+[2026-12-21 08:37:20 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): 1971: abandonment continues
+[2026-12-21 08:37:20 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 208/400 chars, resolved=True): Taliban Announce Recruitment of 2,040 New Army Personnel
+[2026-12-21 08:37:21 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): What Does the Taliban’s 16-Page Booklet Say About Yalda Night?
+[2026-12-21 08:37:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298d991c3243219a0bb69253e7e70
+[2026-12-21 08:37:21 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Geopolitical Risks Global Businesses Will Have To Navigate In 2027
+[2026-12-21 08:37:21 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1727 in / 385 out tokens
+[2026-12-21 08:37:21 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 7, 'rejected': 1}
