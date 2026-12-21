@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:0941e401efead271": {
-   "s": "posted",
-   "n": "history",
-   "t": "Study finds some dinosaurs snacked on seaweed washed ashore",
-   "at": "2026-10-03T20:53:50+00:00"
-  },
-  "t:0330c347791f2884": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Jobs Listing",
-   "at": "2026-10-03T21:20:15+00:00"
-  },
   "u:6f37a66172839d7f": {
    "s": "rejected",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "PM Shehbaz departs for Oman on 2-day official visit",
    "at": "2026-12-21T07:29:59+00:00"
+  },
+  "t:e9c264d55157eafb": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "Government prepares bill to tighten civil servants promotion rules",
+   "at": "2026-12-21T07:30:30+00:00"
+  },
+  "u:4caac86cc8e4fdf4": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "Government prepares bill to tighten civil servants promotion rules",
+   "at": "2026-12-21T07:30:30+00:00"
   }
  }
 }
