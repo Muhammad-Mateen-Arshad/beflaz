@@ -41769,3 +41769,18 @@
 [2026-12-21 11:19:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b290b371a994ceba7af069769db19d
 [2026-12-21 11:19:19 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
 [2026-12-21 11:19:20 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
+[2026-12-21 11:29:40 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-21 11:29:45 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-21 11:30:39 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-21 11:31:02 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-21 11:31:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-21 11:32:13 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:32:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:33:24 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:33:58 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:35:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:35:39 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:36:09 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:36:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:37:12 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 11:37:14 AM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
