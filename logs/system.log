@@ -42056,3 +42056,8 @@
 [2026-12-21 11:31:43 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-21 11:31:59 PM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Project Update: Balochistan Economic and Job Impact
 [2026-12-21 11:32:00 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 1706 in / 879 out tokens
+[2026-12-21 11:32:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b6f09dbb468598c6ea22e2875b0
+[2026-12-21 11:32:00 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-21 11:32:01 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 11:32:27 PM] [DRAMAS_BOT] [SUCCESS] Published: What’s Coming to Netflix This Week – December 21 to 27, 2026
+[2026-12-21 11:32:28 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1786 in / 554 out tokens
