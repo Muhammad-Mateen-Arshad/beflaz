@@ -41806,3 +41806,20 @@
 [2026-12-21 11:44:13 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-21 11:44:45 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-21 11:45:15 AM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-21 11:45:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29114d5dc642afad097c26fd19a5e
+[2026-12-21 11:45:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-21 11:45:19 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 11:45:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-21 11:45:31 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-21 11:45:47 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-21 11:46:08 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-21 11:46:33 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:47:11 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:47:41 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:48:19 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:48:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:49:19 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:49:49 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-21 11:51:12 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:55:11 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 11:55:41 AM] [DRAMAS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
