@@ -41912,3 +41912,5 @@
 [2026-12-21 03:37:30 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
 [2026-12-21 03:37:30 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1567 in / 582 out tokens
 [2026-12-21 03:37:30 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'tried': 8, 'rejected': 1, 'already_seen': 11, 'thin': 7}
+[2026-12-21 03:38:14 PM] [HISTORY_BOT] [SUCCESS] Published: How owls ended up with feathered legs like some dinosaurs
+[2026-12-21 03:38:16 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 944 in / 511 out tokens
