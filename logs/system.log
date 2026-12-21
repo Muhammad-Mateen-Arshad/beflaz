@@ -41914,3 +41914,5 @@
 [2026-12-21 03:37:30 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'tried': 8, 'rejected': 1, 'already_seen': 11, 'thin': 7}
 [2026-12-21 03:38:14 PM] [HISTORY_BOT] [SUCCESS] Published: How owls ended up with feathered legs like some dinosaurs
 [2026-12-21 03:38:16 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 944 in / 511 out tokens
+[2026-12-21 07:30:06 PM] [NEWS_BOT] [SUCCESS] Published: Govt cuts diesel price by Re1, keeps petrol rate unchanged
+[2026-12-21 07:30:08 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1055 in / 655 out tokens

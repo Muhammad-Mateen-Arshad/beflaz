@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:79d8eb473fdfb0d5": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "‘Xi’s Huge Health Scare’: 5-hour Rest Break Inside Private WH Room, Lunch With Trump Cance",
-   "at": "2026-10-04T03:04:29+00:00"
-  },
-  "t:f2caaba98b8088b9": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Pakistan Railways is Hiring Retired Employees",
-   "at": "2026-10-04T03:04:48+00:00"
-  },
   "u:aecc5b53819a6dc7": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "How owls ended up with feathered legs like some dinosaurs",
    "at": "2026-12-21T15:38:14+00:00"
+  },
+  "t:e9455f6f79edaf65": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
+   "at": "2026-12-21T19:30:06+00:00"
+  },
+  "u:e879c189e15ce649": {
+   "s": "posted",
+   "n": "news",
+   "t": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
+   "at": "2026-12-21T19:30:06+00:00"
   }
  }
 }
