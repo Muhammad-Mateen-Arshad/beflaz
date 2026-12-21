@@ -41590,3 +41590,20 @@
 [2026-12-21 02:53:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c314c940719e79693780c741c
 [2026-12-21 02:53:55 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 122/800 chars, resolved=True): GetSetUp’s 2026 Active Aging Report Identifies Key New Trends Across A
 [2026-12-21 02:53:55 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-21 02:53:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c4f20841e1a91fd72ea98808a
+[2026-12-21 02:53:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists found mysterious symbols right beside these dinosaur fo
+[2026-12-21 02:53:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c4f20841e1a91fd72ea98808a
+[2026-12-21 02:53:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Fossil hunters uncover Japan's oldest known mammal relative
+[2026-12-21 02:53:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c4f20841e1a91fd72ea98808a
+[2026-12-21 02:53:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Dinosaur fossil that changed how scientists reconstruct dinosaurs
+[2026-12-21 02:53:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c4f20841e1a91fd72ea98808a
+[2026-12-21 02:53:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Thousands of Unusual Fossils Reveal How Life Recovered From The Worst 
+[2026-12-21 02:53:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c4f20841e1a91fd72ea98808a
+[2026-12-21 02:53:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Scientists installed 20 cages on the seabed off California and fed sea
+[2026-12-21 02:53:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c57a1441ed93b164d86f29720
+[2026-12-21 02:53:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-21 02:53:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c58fc349a8887e9f8be43344c
+[2026-12-21 02:53:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
+[2026-12-21 02:53:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894c58fc349a8887e9f8be43344c
+[2026-12-21 02:53:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Judea Belongs in Jewish History, Not in Political Fiction
+[2026-12-21 02:53:57 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
