@@ -41935,3 +41935,20 @@
 [2026-12-21 07:31:15 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-21 07:31:48 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: KP Primary School Outsourcing Initiative Details
 [2026-12-21 07:31:49 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1316 in / 624 out tokens
+[2026-12-21 07:31:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-21 07:31:50 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-21 07:31:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297ea642a24651a5c904f504b2893
+[2026-12-21 07:31:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-21 07:31:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297ea642a24651a5c904f504b2893
+[2026-12-21 07:31:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 167/800 chars, resolved=True): Nuts like walnuts and almonds may lower diabetes risk, 30-year study f
+[2026-12-21 07:31:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297ea642a24651a5c904f504b2893
+[2026-12-21 07:31:51 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The best breakfast to eat before a workout, according to science
+[2026-12-21 07:31:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297ea761444232a512ccbeeaa7695
+[2026-12-21 07:31:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-21 07:31:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297ea761444232a512ccbeeaa7695
+[2026-12-21 07:31:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-21 07:31:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b297ea761444232a512ccbeeaa7695
+[2026-12-21 07:31:52 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-21 07:31:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 07:32:15 PM] [HEALTH_BOT] [SUCCESS] Published: Massive Study of 50,000 Women Challenges Assumptions About Exercise and Heart Health
+[2026-12-21 07:32:17 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1033 in / 577 out tokens
