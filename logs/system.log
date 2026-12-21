@@ -42061,3 +42061,13 @@
 [2026-12-21 11:32:01 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-21 11:32:27 PM] [DRAMAS_BOT] [SUCCESS] Published: What’s Coming to Netflix This Week – December 21 to 27, 2026
 [2026-12-21 11:32:28 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1786 in / 554 out tokens
+[2026-12-21 11:32:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b70ccf0d427199dc31d5a2c8692
+[2026-12-21 11:32:28 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): 56 US Leaders Awarded Marshall Scholarships to Study in UK
+[2026-12-21 11:32:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b70ccf0d427199dc31d5a2c8692
+[2026-12-21 11:32:28 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 183/400 chars, resolved=True): Enrollment Is Not Revenue: The Financial And Leadership Challenge Faci
+[2026-12-21 11:32:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b70ccf0d427199dc31d5a2c8692
+[2026-12-21 11:32:29 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 157/400 chars, resolved=True): Deadline of 4 scholarships approaching that can help Indian students s
+[2026-12-21 11:32:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29b70da2c84b64ae6af9f131821bf
+[2026-12-21 11:32:29 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 86/400 chars, resolved=True): Pakistan’s medical education system leaves Sindh students behind amid 
+[2026-12-21 11:33:14 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Ministry Scholarships for Non-Muslim Students Guide
+[2026-12-21 11:33:15 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1655 in / 390 out tokens
