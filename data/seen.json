@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:1d494e3f672d45f3": {
-   "s": "posted",
-   "n": "health",
-   "t": "Taking care of older persons",
-   "at": "2026-10-03T23:31:44+00:00"
-  },
-  "t:29df855d9d026fcb": {
-   "s": "posted",
-   "n": "news",
-   "t": "Sanaa, Riyadh rattled by strikes as war widens",
-   "at": "2026-10-04T03:04:18+00:00"
-  },
   "u:262e67dc88ddd615": {
    "s": "posted",
    "n": "news",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "University of Cambridge Harding Distinguished Postgraduate Scholarships 2027–2028 – Fully ",
    "at": "2026-12-21T15:36:30+00:00"
+  },
+  "t:2aa62e3d9e4e9acb": {
+   "s": "rejected",
+   "n": "health",
+   "t": "NIH begins first large U.S. trial of potential Long COVID treatment in youth",
+   "at": "2026-12-21T15:37:27+00:00"
+  },
+  "u:e4822b1feb72c5b0": {
+   "s": "rejected",
+   "n": "health",
+   "t": "NIH begins first large U.S. trial of potential Long COVID treatment in youth",
+   "at": "2026-12-21T15:37:27+00:00"
   }
  }
 }
