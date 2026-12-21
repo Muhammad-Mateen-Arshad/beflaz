@@ -42004,3 +42004,20 @@
 [2026-12-21 08:37:22 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-21 08:37:36 PM] [DRAMAS_BOT] [SUCCESS] Published: Not a Stranger ending explained: why Netflix’s nanny thriller leaves Funda outside
 [2026-12-21 08:37:36 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1655 in / 540 out tokens
+[2026-12-21 08:37:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e11d6b44862b04bb140b41ac7d
+[2026-12-21 08:37:37 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): 56 US Leaders Awarded Marshall Scholarships to Study in UK
+[2026-12-21 08:37:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e11d6b44862b04bb140b41ac7d
+[2026-12-21 08:37:37 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 183/400 chars, resolved=True): Enrollment Is Not Revenue: The Financial And Leadership Challenge Faci
+[2026-12-21 08:37:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e11d6b44862b04bb140b41ac7d
+[2026-12-21 08:37:37 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 157/400 chars, resolved=True): Deadline of 4 scholarships approaching that can help Indian students s
+[2026-12-21 08:37:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e118b5548a1befdd0ef87b7d91
+[2026-12-21 08:37:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 86/400 chars, resolved=True): Pakistan’s medical education system leaves Sindh students behind amid 
+[2026-12-21 08:37:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e118b5548a1befdd0ef87b7d91
+[2026-12-21 08:37:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 159/400 chars, resolved=True): Zunaira Qayyum And The Promise Of Balochistan’s Youth – OpEd
+[2026-12-21 08:37:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e118b5548a1befdd0ef87b7d91
+[2026-12-21 08:37:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Financial aid for minority students in Punjab to be digitalised
+[2026-12-21 08:37:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e12ed784ddda03a776739696f1
+[2026-12-21 08:37:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Global scholarships: Funding guide for Indian grad students
+[2026-12-21 08:37:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b298e12ed784ddda03a776739696f1
+[2026-12-21 08:37:38 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Binghamton University Scholarships
+[2026-12-21 08:37:38 PM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
