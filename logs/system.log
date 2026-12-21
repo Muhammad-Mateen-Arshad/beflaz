@@ -41890,3 +41890,6 @@
 [2026-12-21 03:35:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
 [2026-12-21 03:35:42 PM] [DRAMAS_BOT] [SUCCESS] Published: The Walking Dead Universe Begins Hitting Netflix in 2027: Every Release Date Confirmed So Far
 [2026-12-21 03:35:43 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1230 in / 604 out tokens
+[2026-12-21 03:35:45 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 03:36:30 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Cambridge Harding Postgraduate Scholarships 2027-2028
+[2026-12-21 03:36:32 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1562 in / 689 out tokens
