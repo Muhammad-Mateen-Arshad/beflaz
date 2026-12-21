@@ -41562,3 +41562,18 @@
 [2026-12-21 02:52:53 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-21 02:53:16 AM] [DRAMAS_BOT] [SUCCESS] Published: 2 new Harlan Coben shows are coming to Netflix in 2027
 [2026-12-21 02:53:17 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1263 in / 496 out tokens
+[2026-12-21 02:53:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28949dbcb944ef82cfe09fb107381
+[2026-12-21 02:53:18 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): N500,000 grants, N20,000 monthly allowance, scholarships: 5 FG schemes
+[2026-12-21 02:53:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28949dbcb944ef82cfe09fb107381
+[2026-12-21 02:53:18 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 20 to December 26, 2026): Get your weekly rea
+[2026-12-21 02:53:18 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Protect College Sports Act Changes Oregon Ducks in Four Big Ways
+[2026-12-21 02:53:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28949ea1a64beabed3e7b0d55a391
+[2026-12-21 02:53:18 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistani student’s battery research sets new record at Tianjin Univer
+[2026-12-21 02:53:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28949f87024a09af2c1b2e325ceaf
+[2026-12-21 02:53:19 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Global scholarships: Funding guide for Indian grad students
+[2026-12-21 02:53:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28949f87024a09af2c1b2e325ceaf
+[2026-12-21 02:53:19 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Binghamton University Scholarships
+[2026-12-21 02:53:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 02:53:22 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-21 02:53:53 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: SMART Portal Maintenance Notice: Downtime Dates and Details
+[2026-12-21 02:53:54 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 612 in / 337 out tokens
