@@ -41690,3 +41690,15 @@
 [2026-12-21 07:30:34 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-21 07:32:21 AM] [DRAMAS_BOT] [SUCCESS] Published: New OTT Releases This Week (December 21-27, 2026): 12 New Shows And Movies On Netflix, JioHotstar And More
 [2026-12-21 07:32:22 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1155 in / 805 out tokens
+[2026-12-21 07:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28d606e2cd45b0b80f1dc7568a0aa
+[2026-12-21 07:32:23 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 157/400 chars, resolved=True): Deadline of 4 scholarships approaching that can help Indian students s
+[2026-12-21 07:32:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28d606e2cd45b0b80f1dc7568a0aa
+[2026-12-21 07:32:23 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Shelley Hall named 2027 Emma Coombes Leadership Scholarship recipient
+[2026-12-21 07:32:24 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Protect College Sports Act Changes Oregon Ducks in Four Big Ways
+[2026-12-21 07:32:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28d60862b240edaad94a640afd99e
+[2026-12-21 07:32:24 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistani student’s battery research sets new record at Tianjin Univer
+[2026-12-21 07:32:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28d609bd9d4bd3a92f88a20ccabc0
+[2026-12-21 07:32:25 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Global scholarships: Funding guide for Indian grad students
+[2026-12-21 07:32:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28d609bd9d4bd3a92f88a20ccabc0
+[2026-12-21 07:32:25 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Binghamton University Scholarships
+[2026-12-21 07:32:25 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 14}
