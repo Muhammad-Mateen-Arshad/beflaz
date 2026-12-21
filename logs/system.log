@@ -41610,3 +41610,19 @@
 [2026-12-21 03:29:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-21 03:30:03 AM] [NEWS_BOT] [SUCCESS] Published: IMF pushes govt for sweeping tax reforms
 [2026-12-21 03:30:04 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1417 in / 496 out tokens
+[2026-12-21 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289d3dea124c81984232ff363c23a
+[2026-12-21 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Punjab’s AI Moment
+[2026-12-21 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289d3dea124c81984232ff363c23a
+[2026-12-21 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-21 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289d3e6b804d92bb9dea0d7a20225
+[2026-12-21 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-21 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289d3e6b804d92bb9dea0d7a20225
+[2026-12-21 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Newspaper - Karachi - December 20, 2026
+[2026-12-21 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289d3e6b804d92bb9dea0d7a20225
+[2026-12-21 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 120/400 chars, resolved=True): Newspaper - Front Page - December 20, 2026
+[2026-12-21 03:30:07 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 03:30:10 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-21 03:30:14 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-21 03:31:31 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): This week in history: December 21-27
+[2026-12-21 03:32:00 AM] [JOBS_BOT] [SUCCESS] Published: Chandigarh Clerk and Steno Recruitment Rules 2026 Quashed
+[2026-12-21 03:32:01 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2848 in / 1058 out tokens
