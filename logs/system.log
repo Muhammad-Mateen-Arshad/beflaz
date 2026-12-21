@@ -41866,3 +41866,17 @@
 [2026-12-21 11:55:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2913c4b5394262ae4098b54c7661a
 [2026-12-21 11:55:49 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Walking through the ancient ruins where Chinese civilization began
 [2026-12-21 11:55:49 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
+[2026-12-21 03:29:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-21 03:29:49 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-21 03:30:00 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 03:30:06 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-21 03:30:28 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-21 03:31:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 03:32:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 03:32:51 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-21 03:32:54 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 03:33:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 03:33:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 03:34:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-21 03:35:08 PM] [NEWS_BOT] [SUCCESS] Published: ‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack
+[2026-12-21 03:35:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1578 in / 480 out tokens
