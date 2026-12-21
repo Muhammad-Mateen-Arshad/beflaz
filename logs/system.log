@@ -41626,3 +41626,12 @@
 [2026-12-21 03:31:31 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): This week in history: December 21-27
 [2026-12-21 03:32:00 AM] [JOBS_BOT] [SUCCESS] Published: Chandigarh Clerk and Steno Recruitment Rules 2026 Quashed
 [2026-12-21 03:32:01 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2848 in / 1058 out tokens
+[2026-12-21 03:32:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289db1b1b24f6d839a9ec49089547
+[2026-12-21 03:32:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): Jim Osman
+[2026-12-21 03:32:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Alya Al-Sultani
+[2026-12-21 03:32:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-21 03:32:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289db31ba946e3bd091ac46f6e3ce
+[2026-12-21 03:32:03 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-21 03:32:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 03:32:47 AM] [DRAMAS_BOT] [SUCCESS] Published: 8 Netflix Thriller Shows That Are Better Than Most Hollywood Thrillers
+[2026-12-21 03:32:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1464 in / 529 out tokens
