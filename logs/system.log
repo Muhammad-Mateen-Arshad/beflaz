@@ -41532,3 +41532,7 @@
 [2026-12-20 11:34:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28661a5bdf4af4909caa99c3f5805
 [2026-12-20 11:34:51 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Judea Belongs in Jewish History, Not in Political Fiction
 [2026-12-20 11:34:51 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-21 02:51:28 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-21 02:51:28 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 02:51:52 AM] [NEWS_BOT] [SUCCESS] Published: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+[2026-12-21 02:51:52 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1110 in / 537 out tokens
