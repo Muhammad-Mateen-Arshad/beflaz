@@ -41536,3 +41536,21 @@
 [2026-12-21 02:51:28 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-21 02:51:52 AM] [NEWS_BOT] [SUCCESS] Published: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
 [2026-12-21 02:51:52 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1110 in / 537 out tokens
+[2026-12-21 02:52:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28944924e445a8a1064af77ecd162
+[2026-12-21 02:52:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Punjab’s AI Moment
+[2026-12-21 02:52:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28944924e445a8a1064af77ecd162
+[2026-12-21 02:52:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-21 02:52:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894588cd24dc9bb78e296a6d4eb5
+[2026-12-21 02:52:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-21 02:52:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894588cd24dc9bb78e296a6d4eb5
+[2026-12-21 02:52:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Newspaper - Karachi - December 20, 2026
+[2026-12-21 02:52:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894596ac24a8ca926df3ba495552
+[2026-12-21 02:52:09 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-21 02:52:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894596ac24a8ca926df3ba495552
+[2026-12-21 02:52:09 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 118/400 chars, resolved=True): Newspaper - Karachi - December 20, 2026
+[2026-12-21 02:52:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2894596ac24a8ca926df3ba495552
+[2026-12-21 02:52:09 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 120/400 chars, resolved=True): Newspaper - Front Page - December 20, 2026
+[2026-12-21 02:52:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-21 02:52:15 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-21 02:52:48 AM] [JOBS_BOT] [SUCCESS] Published: PakID Mobile App Passport Reprint Application Guide
+[2026-12-21 02:52:48 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 656 in / 387 out tokens
