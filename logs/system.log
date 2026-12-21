@@ -41635,3 +41635,15 @@
 [2026-12-21 03:32:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-21 03:32:47 AM] [DRAMAS_BOT] [SUCCESS] Published: 8 Netflix Thriller Shows That Are Better Than Most Hollywood Thrillers
 [2026-12-21 03:32:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1464 in / 529 out tokens
+[2026-12-21 03:32:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289de17844418d9c1b05cf9521cd1
+[2026-12-21 03:32:49 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): N500,000 grants, N20,000 monthly allowance, scholarships: 5 FG schemes
+[2026-12-21 03:32:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289de17844418d9c1b05cf9521cd1
+[2026-12-21 03:32:49 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Angel forecast (December 20 to December 26, 2026): Get your weekly rea
+[2026-12-21 03:32:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Protect College Sports Act Changes Oregon Ducks in Four Big Ways
+[2026-12-21 03:32:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289de225544582b4599edb5ca4353
+[2026-12-21 03:32:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistani student’s battery research sets new record at Tianjin Univer
+[2026-12-21 03:32:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289de22a414940b5c4831166aace4
+[2026-12-21 03:32:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Global scholarships: Funding guide for Indian grad students
+[2026-12-21 03:32:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b289de22a414940b5c4831166aace4
+[2026-12-21 03:32:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Binghamton University Scholarships
+[2026-12-21 03:32:50 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
