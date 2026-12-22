@@ -42595,3 +42595,13 @@
 [2026-12-22 07:49:07 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-12-22 07:51:52 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal School Voucher Program in New Jersey Overview
 [2026-12-22 07:51:53 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1302 in / 406 out tokens
+[2026-12-22 07:51:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-22 07:51:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-22 07:51:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad4daf5c246668b9533978f44c3b
+[2026-12-22 07:51:55 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-22 07:51:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad4daf5c246668b9533978f44c3b
+[2026-12-22 07:51:55 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-22 07:51:55 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 07:51:58 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-22 07:54:42 PM] [HEALTH_BOT] [SUCCESS] Published: Green Tea Market Forecast to Grow from $18.0 Billion (2025) to $29.8 Billion by 2034, Profiling ITO EN, Coca-Cola, Kirin & 18 Other Key Players
+[2026-12-22 07:54:43 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1611 in / 501 out tokens
