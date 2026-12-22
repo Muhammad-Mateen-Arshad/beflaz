@@ -42407,3 +42407,8 @@
 [2026-12-22 11:33:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a602511e741ee906fe2dbb346231
 [2026-12-22 11:33:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 201/800 chars, resolved=True): Declining Activity and Rising Frailty Track Multimorbidity Risk in Old
 [2026-12-22 11:33:58 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-22 11:34:16 AM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (107 words, need 150)): Crews digging in Thornton, Colorado, uncovered dinosaur bones in 2017;
+[2026-12-22 11:34:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a602610554a5e97a096550ebf55e
+[2026-12-22 11:34:16 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Scientists discover new dinosaur species in Mongolia with short arms, 
+[2026-12-22 11:34:59 AM] [HISTORY_BOT] [SUCCESS] Published: Man finds dinosaur tracks on newly-bought Texas ranch
+[2026-12-22 11:35:00 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 1493 in / 666 out tokens
