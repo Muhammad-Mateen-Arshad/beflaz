@@ -42210,3 +42210,12 @@
 [2026-12-22 04:38:54 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-22 04:39:08 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Engineering Sector Roles: Public Project Insights
 [2026-12-22 04:39:09 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1695 in / 442 out tokens
+[2026-12-22 04:39:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29feedb6e34dfb8d8fcf5eb7e7b00
+[2026-12-22 04:39:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-22 04:39:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29feee55914a5ba041b882d695f22
+[2026-12-22 04:39:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 121/300 chars, resolved=True): Culinary Class Wars Season 3 on Netflix: Release Date, Trailer and New
+[2026-12-22 04:39:12 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 04:39:15 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-22 04:39:17 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-22 04:39:34 AM] [DRAMAS_BOT] [SUCCESS] Published: Hide and See! ending explained: who killed Sedef in Netflix’s Turkish finale
+[2026-12-22 04:39:34 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1751 in / 542 out tokens
