@@ -42657,3 +42657,19 @@
 [2026-12-22 09:14:59 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
 [2026-12-22 11:30:08 PM] [NEWS_BOT] [SUCCESS] Published: Reko Diq attack: Asif says Pakistan reserves the right to respond, with both military and diplomatic options available
 [2026-12-22 11:30:08 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1541 in / 483 out tokens
+[2026-12-22 11:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0801f71242e18261c9070078c15
+[2026-12-22 11:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 11:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0801c73846afa61c8a60d4fcb5a
+[2026-12-22 11:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 11:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 213/400 chars, resolved=True): Taliban Will Face Consequences Over Alleged Support for Terrorism, Say
+[2026-12-22 11:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0802735048209a0558fa02c5259
+[2026-12-22 11:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): Push for 28th amendment final step in formalising military supremacy i
+[2026-12-22 11:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0802735048209a0558fa02c5259
+[2026-12-22 11:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): GL Bajaj Participates in ASSOCHAM UP EduCon 2.0 to Explore the Future 
+[2026-12-22 11:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0802735048209a0558fa02c5259
+[2026-12-22 11:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): India Finalises 10 Trade Deals Linking Businesses to Markets Worth 60T
+[2026-12-22 11:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0802735048209a0558fa02c5259
+[2026-12-22 11:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Mulberry Creek brings months of volunteer work to Salvation Army kettl
+[2026-12-22 11:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0804efcd42a0b73189c56cd7362
+[2026-12-22 11:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 11:30:12 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
