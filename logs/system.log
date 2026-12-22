@@ -42197,3 +42197,16 @@
 [2026-12-22 04:37:55 AM] [AI_BOT] [INFO] Switched to Gemini key 5 of 5
 [2026-12-22 04:38:46 AM] [NEWS_BOT] [SUCCESS] Published: PPP, JUI-F oppose defence production authority bill in National Assembly
 [2026-12-22 04:38:47 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1631 in / 646 out tokens
+[2026-12-22 04:38:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29fed813ef44fd906304ed19b7e36
+[2026-12-22 04:38:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 04:38:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29fed8ba154f469ce4ac4ef091afe
+[2026-12-22 04:38:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 04:38:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29fed8ba154f469ce4ac4ef091afe
+[2026-12-22 04:38:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 116/400 chars, resolved=True): Newspaper - Karachi - December 21, 2026
+[2026-12-22 04:38:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29fed8ba154f469ce4ac4ef091afe
+[2026-12-22 04:38:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 21, 2026
+[2026-12-22 04:38:50 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 04:38:52 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-22 04:38:54 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-22 04:39:08 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Engineering Sector Roles: Public Project Insights
+[2026-12-22 04:39:09 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1695 in / 442 out tokens
