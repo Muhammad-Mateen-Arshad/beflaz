@@ -42707,3 +42707,7 @@
 [2026-12-22 11:31:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b084531274d1cb4e48a611fd2f40
 [2026-12-22 11:31:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
 [2026-12-22 11:31:18 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-22 11:31:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 11:31:23 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-22 11:32:06 PM] [HISTORY_BOT] [SUCCESS] Published: Man Purchased 193-Acre Ranch Then Discovered Prehistoric Dinosaur Tracks. Now It’s on Sale for $2.9M
+[2026-12-22 11:32:06 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1140 in / 474 out tokens
