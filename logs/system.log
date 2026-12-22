@@ -42655,3 +42655,5 @@
 [2026-12-22 09:14:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ae85092b24088bb786c3f1c693fb
 [2026-12-22 09:14:59 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
 [2026-12-22 09:14:59 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-22 11:30:08 PM] [NEWS_BOT] [SUCCESS] Published: Reko Diq attack: Asif says Pakistan reserves the right to respond, with both military and diplomatic options available
+[2026-12-22 11:30:08 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1541 in / 483 out tokens
