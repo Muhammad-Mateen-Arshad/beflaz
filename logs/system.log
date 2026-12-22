@@ -42219,3 +42219,16 @@
 [2026-12-22 04:39:17 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-22 04:39:34 AM] [DRAMAS_BOT] [SUCCESS] Published: Hide and See! ending explained: who killed Sedef in Netflix’s Turkish finale
 [2026-12-22 04:39:34 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1751 in / 542 out tokens
+[2026-12-22 04:39:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff07a8444d518288e6baf841c1d
+[2026-12-22 04:39:35 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): 56 US Leaders Awarded Marshall Scholarships to Study in UK
+[2026-12-22 04:39:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff07a8444d518288e6baf841c1d
+[2026-12-22 04:39:35 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 157/400 chars, resolved=True): Deadline of 4 scholarships approaching that can help Indian students s
+[2026-12-22 04:39:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff07a8444d518288e6baf841c1d
+[2026-12-22 04:39:35 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 183/400 chars, resolved=True): Enrollment Is Not Revenue: The Financial And Leadership Challenge Faci
+[2026-12-22 04:39:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff07a1e94f8ca60ef93bc706ef7
+[2026-12-22 04:39:36 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 86/400 chars, resolved=True): Pakistan’s medical education system leaves Sindh students behind amid 
+[2026-12-22 04:39:38 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 04:39:40 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-22 04:39:42 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-22 04:39:58 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Zunaira Qayyum and Youth Opportunities in Balochistan
+[2026-12-22 04:39:59 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1599 in / 482 out tokens
