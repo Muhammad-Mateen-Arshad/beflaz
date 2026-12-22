@@ -42379,3 +42379,7 @@
 [2026-12-22 11:33:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Scindia to Launch New Telecom Manufacturing Zone in Gwalior Soon
 [2026-12-22 11:33:21 AM] [JOBS_BOT] [SUCCESS] Published: Haryana HTET Mandatory Test for Teachers 2028 Deadline
 [2026-12-22 11:33:21 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1451 in / 578 out tokens
+[2026-12-22 11:33:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a6001ba734e5d922c1b0cd8212a9
+[2026-12-22 11:33:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-22 11:33:36 AM] [DRAMAS_BOT] [SUCCESS] Published: Culture roundup—Dec. 21–27: Istanbul stages Christmas week
+[2026-12-22 11:33:36 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1948 in / 745 out tokens
