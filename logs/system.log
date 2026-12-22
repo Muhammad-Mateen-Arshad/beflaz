@@ -42132,3 +42132,14 @@
 [2026-12-22 03:39:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-22 03:40:23 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-22 03:40:53 AM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-22 03:40:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f14681534704860f9c0707c62ac
+[2026-12-22 03:40:55 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-22 03:40:56 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 03:40:58 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-22 03:41:00 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-22 03:41:31 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-22 03:41:51 AM] [AI_BOT] [INFO] Switched to Gemini key 5 of 5
+[2026-12-22 03:42:09 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-22 03:43:32 AM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (131 words, need 150)): Latest OTT releases this week (December 21 - December 27): 9 new shows
+[2026-12-22 03:45:54 AM] [DRAMAS_BOT] [SUCCESS] Published: Jo Nesbø’s Detective Hole Season 2 Officially Confirmed at Netflix: The Redeemer Adaptation Films Summer 2027
+[2026-12-22 03:45:55 AM] [DRAMAS_BOT] [INFO] AI usage: 2 calls, 1776 in / 811 out tokens
