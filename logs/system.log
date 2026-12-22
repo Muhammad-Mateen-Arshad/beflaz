@@ -42475,3 +42475,9 @@
 [2026-12-22 03:27:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f7ce5f46c0b0554dc7bf2a92f
 [2026-12-22 03:27:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
 [2026-12-22 03:27:54 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-22 03:29:47 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-22 03:29:49 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-22 03:29:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 03:29:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-22 03:30:53 PM] [NEWS_BOT] [SUCCESS] Published: Serbia blast death toll rises to 20 as Russia continues to deny involvement
+[2026-12-22 03:30:54 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1197 in / 499 out tokens
