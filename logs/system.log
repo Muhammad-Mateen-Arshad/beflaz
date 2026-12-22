@@ -42551,3 +42551,18 @@
 [2026-12-22 07:30:09 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-12-22 07:35:57 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir
 [2026-12-22 07:35:58 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1534 in / 544 out tokens
+[2026-12-22 07:35:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad11f69cd4263a0d27bcdad3cfdb
+[2026-12-22 07:35:59 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Musk, SpaceX begin distributing shares to millions of Trump Accounts
+[2026-12-22 07:35:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad11f69cd4263a0d27bcdad3cfdb
+[2026-12-22 07:35:59 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 07:35:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad11f8c794374be27f13adc92a53
+[2026-12-22 07:35:59 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 07:36:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad11f8c794374be27f13adc92a53
+[2026-12-22 07:36:00 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 116/400 chars, resolved=True): Newspaper - Karachi - December 21, 2026
+[2026-12-22 07:36:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad11f8c794374be27f13adc92a53
+[2026-12-22 07:36:00 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 21, 2026
+[2026-12-22 07:36:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 213/400 chars, resolved=True): Taliban Will Face Consequences Over Alleged Support for Terrorism, Say
+[2026-12-22 07:36:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 138/400 chars, resolved=True): Taliban Expect Türkiye to Formally Recognise Their Government, Says Mu
+[2026-12-22 07:36:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad12160204ab395a419d4619c017
+[2026-12-22 07:36:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 07:36:01 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
