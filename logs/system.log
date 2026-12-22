@@ -42481,3 +42481,19 @@
 [2026-12-22 03:29:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-22 03:30:53 PM] [NEWS_BOT] [SUCCESS] Published: Serbia blast death toll rises to 20 as Russia continues to deny involvement
 [2026-12-22 03:30:54 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1197 in / 499 out tokens
+[2026-12-22 03:31:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97af9424495f9eb92fe01547af3
+[2026-12-22 03:31:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Musk, SpaceX begin distributing shares to millions of Trump Accounts
+[2026-12-22 03:31:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97af9424495f9eb92fe01547af3
+[2026-12-22 03:31:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 03:31:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cdae4d4b9a804e0ec6dd248e5
+[2026-12-22 03:31:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 03:31:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cdae4d4b9a804e0ec6dd248e5
+[2026-12-22 03:31:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 116/400 chars, resolved=True): Newspaper - Karachi - December 21, 2026
+[2026-12-22 03:31:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cdae4d4b9a804e0ec6dd248e5
+[2026-12-22 03:31:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 21, 2026
+[2026-12-22 03:31:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Reko Diq Attack Was Directed From Afghanistan, Says Pakistan
+[2026-12-22 03:31:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cd5a9d44aa82d133426c16a42
+[2026-12-22 03:31:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): India's PLI Schemes Drive Exports of Rs 15.89 Lakh Crore and Jobs
+[2026-12-22 03:31:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97ce3170454f88e8d3efb7abfea
+[2026-12-22 03:31:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 03:31:26 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
