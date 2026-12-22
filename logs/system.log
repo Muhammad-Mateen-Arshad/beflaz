@@ -42430,3 +42430,16 @@
 [2026-12-22 03:23:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): India's PLI Schemes Drive Exports of Rs 15.89 Lakh Crore and Jobs
 [2026-12-22 03:24:36 PM] [JOBS_BOT] [SUCCESS] Published: Ukraine Diplomatic Envoy Appointment and Vacancy Details
 [2026-12-22 03:24:38 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1536 in / 408 out tokens
+[2026-12-22 03:24:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9636f5624cbdbabbbe622d23120
+[2026-12-22 03:24:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-22 03:24:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96372411470db98ce10ec1dbfe8
+[2026-12-22 03:24:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 102/300 chars, resolved=True): 20 baby names inspired by the heroines, heiresses, and dreamers of 'Th
+[2026-12-22 03:24:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9637d62748b58def1bdb390afc4
+[2026-12-22 03:24:40 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): New OTT releases this week: Tantara 3 to Lockbox - 10 movies and serie
+[2026-12-22 03:24:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9637d62748b58def1bdb390afc4
+[2026-12-22 03:24:40 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): 6 new movies and shows arriving on Netflix to watch this week (Decembe
+[2026-12-22 03:24:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a9637d62748b58def1bdb390afc4
+[2026-12-22 03:24:41 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 121/300 chars, resolved=True): Culinary Class Wars Season 3 on Netflix: Release Date, Trailer and New
+[2026-12-22 03:24:42 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-22 03:25:53 PM] [DRAMAS_BOT] [SUCCESS] Published: 2027 Will Be Massive for Anime: Get the Inside Scoop on the 20 Biggest Releases
+[2026-12-22 03:25:56 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1638 in / 580 out tokens
