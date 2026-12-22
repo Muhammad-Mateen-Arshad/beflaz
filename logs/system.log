@@ -42673,3 +42673,12 @@
 [2026-12-22 11:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0804efcd42a0b73189c56cd7362
 [2026-12-22 11:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-22 11:30:12 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-22 11:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b080484a5499fa41e4c8772edc4e
+[2026-12-22 11:30:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Jim Osman
+[2026-12-22 11:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0805bfd64e82bc2603247c79562
+[2026-12-22 11:30:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): New OTT releases this week: Tantara 3 to Lockbox - 10 movies and serie
+[2026-12-22 11:30:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b0805bfd64e82bc2603247c79562
+[2026-12-22 11:30:15 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 121/300 chars, resolved=True): Culinary Class Wars Season 3 on Netflix: Release Date, Trailer and New
+[2026-12-22 11:30:16 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 11:30:42 PM] [DRAMAS_BOT] [SUCCESS] Published: Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours
+[2026-12-22 11:30:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 837 in / 523 out tokens
