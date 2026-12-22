@@ -42183,3 +42183,6 @@
 [2026-12-22 03:54:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29f48654004dfe9d2c56b7c530d56
 [2026-12-22 03:54:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
 [2026-12-22 03:54:46 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-22 03:54:48 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 03:57:58 AM] [HISTORY_BOT] [SUCCESS] Published: Cretaceous ‘mystery birds’ survived the asteroid that killed the dinosaurs
+[2026-12-22 03:57:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 986 in / 481 out tokens
