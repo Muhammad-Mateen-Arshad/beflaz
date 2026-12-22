@@ -42605,3 +42605,14 @@
 [2026-12-22 07:51:58 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-22 07:54:42 PM] [HEALTH_BOT] [SUCCESS] Published: Green Tea Market Forecast to Grow from $18.0 Billion (2025) to $29.8 Billion by 2034, Profiling ITO EN, Coca-Cola, Kirin & 18 Other Key Players
 [2026-12-22 07:54:43 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1611 in / 501 out tokens
+[2026-12-22 07:54:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad584083841a2a33966c82a34541
+[2026-12-22 07:54:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): 236-Million-Year-Old Reptile Fossil Could Be the Closest Known Relativ
+[2026-12-22 07:54:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad584083841a2a33966c82a34541
+[2026-12-22 07:54:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+[2026-12-22 07:54:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad584083841a2a33966c82a34541
+[2026-12-22 07:54:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): The dinosaur body plan began evolving before dinosaurs walked the Eart
+[2026-12-22 07:54:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad5852bd045158afdf8e5e7655d2
+[2026-12-22 07:54:45 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-22 07:54:46 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 07:55:27 PM] [HISTORY_BOT] [SUCCESS] Published: Even T. rex probably avoided the beefy Triceratops
+[2026-12-22 07:55:28 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 934 in / 500 out tokens
