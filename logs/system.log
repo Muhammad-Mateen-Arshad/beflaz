@@ -42624,3 +42624,9 @@
 [2026-12-22 09:09:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Jim Osman
 [2026-12-22 09:10:28 PM] [DRAMAS_BOT] [SUCCESS] Published: 5 best Netflix shows confirmed to be coming in 2027
 [2026-12-22 09:10:28 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1829 in / 521 out tokens
+[2026-12-22 09:10:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ae745d1804c78a10781aeb413cf9
+[2026-12-22 09:10:29 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Elimu Scholarship 2027 opens for 15,000 grade 10 learners, application
+[2026-12-22 09:10:31 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 340/400 chars, resolved=True): Bandari Maritime Academy scholarships open for young Kenyans
+[2026-12-22 09:10:32 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 09:14:08 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Israelyan Fellowship Overview: Benefits & Eligibility
+[2026-12-22 09:14:09 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1740 in / 508 out tokens
