@@ -42458,3 +42458,20 @@
 [2026-12-22 03:27:06 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1607 in / 372 out tokens
 [2026-12-22 03:27:48 PM] [HEALTH_BOT] [SUCCESS] Published: The standard of care in heart disease prediction may downplay risk among breast cancer survivors
 [2026-12-22 03:27:48 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1308 in / 517 out tokens
+[2026-12-22 03:27:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f5d9454e7eba861a583bff2f1
+[2026-12-22 03:27:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+[2026-12-22 03:27:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f659b34597960cdfdf773c059
+[2026-12-22 03:27:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-22 03:27:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f659b34597960cdfdf773c059
+[2026-12-22 03:27:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+[2026-12-22 03:27:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f659b34597960cdfdf773c059
+[2026-12-22 03:27:51 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Giant Triceratops skeleton reveals why a healthy adult could be danger
+[2026-12-22 03:27:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f7ce5f46c0b0554dc7bf2a92f
+[2026-12-22 03:27:51 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-22 03:27:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f7ce5f46c0b0554dc7bf2a92f
+[2026-12-22 03:27:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-22 03:27:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f7ce5f46c0b0554dc7bf2a92f
+[2026-12-22 03:27:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 194/400 chars, resolved=True): Civilization was once thought to be 6,000 years old – a discovery in T
+[2026-12-22 03:27:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a96f7ce5f46c0b0554dc7bf2a92f
+[2026-12-22 03:27:54 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
+[2026-12-22 03:27:54 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
