@@ -42583,3 +42583,15 @@
 [2026-12-22 07:48:00 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-22 07:48:02 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-22 07:48:32 PM] [DRAMAS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-22 07:48:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad4129e284bcd9277f141ee6efd8
+[2026-12-22 07:48:34 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Elimu Scholarship 2027 opens for 15,000 grade 10 learners, application
+[2026-12-22 07:48:35 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 340/400 chars, resolved=True): Bandari Maritime Academy scholarships open for young Kenyans
+[2026-12-22 07:48:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ad4129e284bcd9277f141ee6efd8
+[2026-12-22 07:48:36 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Inaugural Israelyan Fellowship Recipients Announced for Summer 2027
+[2026-12-22 07:48:36 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Two Price Lists, One Cork Campus: How EU Status Rewrites Your UCC Bill
+[2026-12-22 07:48:37 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 07:48:41 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-22 07:48:51 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-22 07:49:07 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-22 07:51:52 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal School Voucher Program in New Jersey Overview
+[2026-12-22 07:51:53 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1302 in / 406 out tokens
