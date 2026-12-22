@@ -42371,3 +42371,11 @@
 [2026-12-22 11:31:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
 [2026-12-22 11:33:04 AM] [NEWS_BOT] [SUCCESS] Published: Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict
 [2026-12-22 11:33:04 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1401 in / 560 out tokens
+[2026-12-22 11:33:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a5ff1eaa74a3bbb20b1b90bcb146
+[2026-12-22 11:33:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 11:33:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a5ff1b947431683c6dd22dfb0d52
+[2026-12-22 11:33:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 11:33:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a5ff1a5dd46d5898c9b44c7b56a4
+[2026-12-22 11:33:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Scindia to Launch New Telecom Manufacturing Zone in Gwalior Soon
+[2026-12-22 11:33:21 AM] [JOBS_BOT] [SUCCESS] Published: Haryana HTET Mandatory Test for Teachers 2028 Deadline
+[2026-12-22 11:33:21 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1451 in / 578 out tokens
