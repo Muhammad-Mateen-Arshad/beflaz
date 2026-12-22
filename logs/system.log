@@ -42186,3 +42186,14 @@
 [2026-12-22 03:54:48 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-22 03:57:58 AM] [HISTORY_BOT] [SUCCESS] Published: Cretaceous ‘mystery birds’ survived the asteroid that killed the dinosaurs
 [2026-12-22 03:57:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 986 in / 481 out tokens
+[2026-12-22 04:34:43 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 04:34:45 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-22 04:34:52 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-22 04:35:09 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-22 04:35:29 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-22 04:35:51 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-22 04:36:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-22 04:37:25 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-22 04:37:55 AM] [AI_BOT] [INFO] Switched to Gemini key 5 of 5
+[2026-12-22 04:38:46 AM] [NEWS_BOT] [SUCCESS] Published: PPP, JUI-F oppose defence production authority bill in National Assembly
+[2026-12-22 04:38:47 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1631 in / 646 out tokens
