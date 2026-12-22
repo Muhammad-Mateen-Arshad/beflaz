@@ -42497,3 +42497,14 @@
 [2026-12-22 03:31:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97ce3170454f88e8d3efb7abfea
 [2026-12-22 03:31:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-22 03:31:26 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 3}
+[2026-12-22 03:31:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cf205544e5b7db83aa89911ec
+[2026-12-22 03:31:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Jim Osman
+[2026-12-22 03:31:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cf50934683ab8cfb0e557ef89
+[2026-12-22 03:31:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): New OTT releases this week: Tantara 3 to Lockbox - 10 movies and serie
+[2026-12-22 03:31:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cf50934683ab8cfb0e557ef89
+[2026-12-22 03:31:27 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 134/300 chars, resolved=True): 6 new movies and shows arriving on Netflix to watch this week (Decembe
+[2026-12-22 03:31:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a97cf50934683ab8cfb0e557ef89
+[2026-12-22 03:31:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 121/300 chars, resolved=True): Culinary Class Wars Season 3 on Netflix: Release Date, Trailer and New
+[2026-12-22 03:31:58 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 03:35:51 PM] [DRAMAS_BOT] [SUCCESS] Published: South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More
+[2026-12-22 03:35:53 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1501 in / 621 out tokens
