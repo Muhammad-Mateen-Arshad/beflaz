@@ -42249,3 +42249,11 @@
 [2026-12-22 04:40:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff217cfb47de8c311c105279cb3
 [2026-12-22 04:40:02 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
 [2026-12-22 04:40:02 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-22 04:40:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff22bc78461abe807aa3af61db3
+[2026-12-22 04:40:03 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Mystery Prehistoric Birds More Widespread Than Thought
+[2026-12-22 04:40:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff23938c4734a39ff2851fce71a
+[2026-12-22 04:40:03 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-22 04:40:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29ff23938c4734a39ff2851fce71a
+[2026-12-22 04:40:03 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Giant Triceratops skeleton reveals why a healthy adult could be danger
+[2026-12-22 04:40:18 AM] [HISTORY_BOT] [SUCCESS] Published: The Top Ten Dinosaur Stories of 2026
+[2026-12-22 04:40:19 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1526 in / 522 out tokens
