@@ -42415,3 +42415,18 @@
 [2026-12-22 03:21:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-22 03:23:02 PM] [NEWS_BOT] [SUCCESS] Published: All those involved in Reko Diq attack will be 'fully accounted for', vows military’s top brass
 [2026-12-22 03:23:04 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1431 in / 504 out tokens
+[2026-12-22 03:23:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a95d810194e368554518def182dc
+[2026-12-22 03:23:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Musk, SpaceX begin distributing shares to millions of Trump Accounts
+[2026-12-22 03:23:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a95d810194e368554518def182dc
+[2026-12-22 03:23:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 03:23:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a95d91ed348bc94a8441db3f0500
+[2026-12-22 03:23:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-22 03:23:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a95d91ed348bc94a8441db3f0500
+[2026-12-22 03:23:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 116/400 chars, resolved=True): Newspaper - Karachi - December 21, 2026
+[2026-12-22 03:23:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a95d91ed348bc94a8441db3f0500
+[2026-12-22 03:23:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 117/400 chars, resolved=True): Newspaper - Front Page - December 21, 2026
+[2026-12-22 03:23:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Reko Diq Attack Was Directed From Afghanistan, Says Pakistan
+[2026-12-22 03:23:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a95da24804638ab28c603e8c3027
+[2026-12-22 03:23:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): India's PLI Schemes Drive Exports of Rs 15.89 Lakh Crore and Jobs
+[2026-12-22 03:24:36 PM] [JOBS_BOT] [SUCCESS] Published: Ukraine Diplomatic Envoy Appointment and Vacancy Details
+[2026-12-22 03:24:38 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1536 in / 408 out tokens
