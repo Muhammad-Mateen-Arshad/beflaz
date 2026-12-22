@@ -42508,3 +42508,19 @@
 [2026-12-22 03:31:58 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-22 03:35:51 PM] [DRAMAS_BOT] [SUCCESS] Published: South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More
 [2026-12-22 03:35:53 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1501 in / 621 out tokens
+[2026-12-22 03:35:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a98d9e8934d0db720ba7130952dc
+[2026-12-22 03:35:54 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Elimu Scholarship 2027 opens for 15,000 grade 10 learners, application
+[2026-12-22 03:35:54 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 340/400 chars, resolved=True): Bandari Maritime Academy scholarships open for young Kenyans
+[2026-12-22 03:35:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a98d9e8934d0db720ba7130952dc
+[2026-12-22 03:35:54 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): The new luxury is inner well-being: How Himalayan Siddhaa Akshar is ta
+[2026-12-22 03:35:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a98d9e8934d0db720ba7130952dc
+[2026-12-22 03:35:54 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Beyond the Mine: Gold Fields Foundation continued support for Damang S
+[2026-12-22 03:35:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a98dbcb544ccc8dd43d5b4ed437d
+[2026-12-22 03:35:55 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Watch Owaisi confronts BJP in Lok Sabha over minority scholarships and
+[2026-12-22 03:35:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a98dbcb544ccc8dd43d5b4ed437d
+[2026-12-22 03:35:55 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Lawyers protest at Ghazipur, Delhi-bound traffic affected. Check route
+[2026-12-22 03:35:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a98dbe82242e28f7dad7106f0c07
+[2026-12-22 03:35:56 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Binghamton University Scholarships
+[2026-12-22 03:35:57 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-22 03:36:38 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: After a Fully Funded Scholarship 2027: Career and Visa Guide
+[2026-12-22 03:36:39 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1712 in / 549 out tokens
