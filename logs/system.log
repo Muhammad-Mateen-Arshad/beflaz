@@ -43098,3 +43098,18 @@
 [2026-12-23 03:34:55 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 03:37:15 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Hungary Scholarship 2027-28: Deadline Extended
 [2026-12-23 03:37:15 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 999 in / 536 out tokens
+[2026-12-23 03:37:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-23 03:37:17 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-23 03:37:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2beaad74aa4385b478680c7954840
+[2026-12-23 03:37:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-23 03:37:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2beaad74aa4385b478680c7954840
+[2026-12-23 03:37:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-23 03:37:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2beaae8c9045b186be5ac7e1ba450
+[2026-12-23 03:37:18 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-23 03:37:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2beaae8c9045b186be5ac7e1ba450
+[2026-12-23 03:37:19 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Signs of depression to watch for in an older loved one
+[2026-12-23 03:37:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2beaae8c9045b186be5ac7e1ba450
+[2026-12-23 03:37:19 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-23 03:37:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2beaae8c9045b186be5ac7e1ba450
+[2026-12-23 03:37:20 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
+[2026-12-23 03:37:20 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
