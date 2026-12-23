@@ -42961,3 +42961,19 @@
 [2026-12-23 11:10:14 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-23 11:10:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-23 11:11:20 AM] [JOBS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-23 11:11:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bac5a9d2649dd900a3f47d9b1058
+[2026-12-23 11:11:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Jim Osman
+[2026-12-23 11:11:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bac5a07204975939d1e8654696e4
+[2026-12-23 11:11:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): Netflix cancels new 'Bourne meets Rocky' action thriller series despit
+[2026-12-23 11:11:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bac5a07204975939d1e8654696e4
+[2026-12-23 11:11:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): New OTT releases this week: Tantara 3 to Lockbox - 10 movies and serie
+[2026-12-23 11:11:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bac5a07204975939d1e8654696e4
+[2026-12-23 11:11:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): Lock Upp season 2 locks release date two days after Alliance season 2;
+[2026-12-23 11:11:58 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-23 11:12:03 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 11:12:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-23 11:13:12 AM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (135 words, need 150)): What To Watch Wednesday: Nocturne And 12 12 12 Finales, Cliff Booth On
+[2026-12-23 11:13:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bacc8f7434ec8931060daa7d8741
+[2026-12-23 11:13:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
+[2026-12-23 11:13:12 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 512 in / 282 out tokens
+[2026-12-23 11:13:12 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 5, 'already_seen': 11, 'rejected': 1}
