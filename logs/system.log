@@ -43032,3 +43032,7 @@
 [2026-12-23 11:31:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 11:31:43 AM] [DRAMAS_BOT] [SUCCESS] Published: Christmas OTT Releases 2026
 [2026-12-23 11:31:44 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1088 in / 624 out tokens
+[2026-12-23 11:31:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb120ee704c93ad77cf4b2940ad7
+[2026-12-23 11:31:45 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Elimu Scholarship 2027 opens for 15,000 grade 10 learners, application
+[2026-12-23 11:32:06 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: US Education Department Policy Updates and Overview
+[2026-12-23 11:32:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1653 in / 506 out tokens
