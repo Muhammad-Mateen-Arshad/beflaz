@@ -42773,3 +42773,7 @@
 [2026-12-23 03:33:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4112bdd444708af093a6d0f57e0
 [2026-12-23 03:33:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
 [2026-12-23 03:33:42 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
+[2026-12-23 03:48:00 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 03:48:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-23 03:49:27 AM] [NEWS_BOT] [SUCCESS] Published: Iran blames US, vows ‘revenge’ over killings in Iraq
+[2026-12-23 03:49:28 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1607 in / 493 out tokens
