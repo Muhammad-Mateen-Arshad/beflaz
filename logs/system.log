@@ -42757,3 +42757,19 @@
 [2026-12-23 03:33:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b410f91cc4808a00fe8f5f95c8da
 [2026-12-23 03:33:36 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
 [2026-12-23 03:33:36 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-23 03:33:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4110eef1426e9df0732f9b7a20d
+[2026-12-23 03:33:37 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): 236-Million-Year-Old Reptile Fossil Could Be the Closest Known Relativ
+[2026-12-23 03:33:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4110eef1426e9df0732f9b7a20d
+[2026-12-23 03:33:37 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+[2026-12-23 03:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 247/400 chars, resolved=True): Terrifying T. rex and gentle giant Titanosaurs - prehistoric discoveri
+[2026-12-23 03:33:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4110eef1426e9df0732f9b7a20d
+[2026-12-23 03:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): The dinosaur body plan began evolving before dinosaurs walked the Eart
+[2026-12-23 03:33:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b411206e243de8065bf27e991e3e
+[2026-12-23 03:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-23 03:33:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b411206e243de8065bf27e991e3e
+[2026-12-23 03:33:38 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Terrifying T. rex and gentle giant Titanosaurs - prehistoric discoveri
+[2026-12-23 03:33:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4112bdd444708af093a6d0f57e0
+[2026-12-23 03:33:39 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-23 03:33:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4112bdd444708af093a6d0f57e0
+[2026-12-23 03:33:42 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-23 03:33:42 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
