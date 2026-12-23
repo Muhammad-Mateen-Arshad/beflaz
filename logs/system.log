@@ -43280,3 +43280,12 @@
 [2026-12-23 11:54:01 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 11:54:28 PM] [JOBS_BOT] [SUCCESS] Published: Indian Army Clarification on Deceptive Job Offers in Russia
 [2026-12-23 11:54:28 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1046 in / 514 out tokens
+[2026-12-23 11:54:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f357c6140a79c451bc28ccc4ac
+[2026-12-23 11:54:29 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-23 11:54:30 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 263/300 chars, resolved=True): Super Cup Prize Money Could Help Lazio Unlock Transfer Market
+[2026-12-23 11:54:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f365e1e4c4885deab2899de637
+[2026-12-23 11:54:30 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 136/300 chars, resolved=True): Netflix's 6-episode thriller masterpiece deserves its status as one of
+[2026-12-23 11:54:31 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 11:54:33 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-23 11:54:59 PM] [DRAMAS_BOT] [SUCCESS] Published: Guillermo del Toro Gives Release Date Update for New Gory, NSFW Netflix Horror Movie
+[2026-12-23 11:55:00 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 880 in / 593 out tokens
