@@ -43136,3 +43136,19 @@
 [2026-12-23 06:24:46 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 06:25:58 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: American University in Cairo Actuarial Scholarships
 [2026-12-23 06:25:59 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1386 in / 357 out tokens
+[2026-12-23 06:26:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-23 06:26:00 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-23 06:26:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1238b7c64098bd5e1ccffa902b9
+[2026-12-23 06:26:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-23 06:26:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1238b7c64098bd5e1ccffa902b9
+[2026-12-23 06:26:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-23 06:26:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1238b7c64098bd5e1ccffa902b9
+[2026-12-23 06:26:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 98/800 chars, resolved=True): The iPhone’s Health App Has Been Overhauled to Focus on Longevity. I P
+[2026-12-23 06:26:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1239d6344f65ab9a952dc615d68
+[2026-12-23 06:26:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-23 06:26:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1239d6344f65ab9a952dc615d68
+[2026-12-23 06:26:02 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-23 06:26:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1239d6344f65ab9a952dc615d68
+[2026-12-23 06:26:02 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-23 06:27:13 PM] [HEALTH_BOT] [SUCCESS] Published: Poor sensory, motor function linked to greater mortality in older adults
+[2026-12-23 06:27:15 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1704 in / 480 out tokens
