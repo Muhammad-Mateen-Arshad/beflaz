@@ -43309,3 +43309,12 @@
 [2026-12-23 11:55:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f7c45214738be8a3f9993abb8e
 [2026-12-23 11:55:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-23 11:55:41 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-23 11:55:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f7d6cad409281b0b4ac287f6db
+[2026-12-23 11:55:42 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 97/400 chars, resolved=True): Prehistoric birds more widespread than thought
+[2026-12-23 11:55:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f7d6cad409281b0b4ac287f6db
+[2026-12-23 11:55:42 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): After 2 human skeletons, archaeologists find 30 burial urns at Tamil N
+[2026-12-23 11:55:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f7d6cad409281b0b4ac287f6db
+[2026-12-23 11:55:42 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): A black bear cub named Sally was found tied to a pickup truck in Louis
+[2026-12-23 11:55:42 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 11:56:16 PM] [HISTORY_BOT] [SUCCESS] Published: 5,000 Days on Mars: Curiosity Is Now the Longest-Operating Rover on the Red Planet
+[2026-12-23 11:56:17 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1528 in / 505 out tokens
