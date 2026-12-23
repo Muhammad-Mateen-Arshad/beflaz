@@ -43164,3 +43164,16 @@
 [2026-12-23 07:30:08 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 07:30:42 PM] [JOBS_BOT] [SUCCESS] Published: FBR Private Sector Jobs Drive for Balochistan Youth
 [2026-12-23 07:30:44 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1484 in / 696 out tokens
+[2026-12-23 07:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2164ee304f568364ea277db1526
+[2026-12-23 07:30:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Jim Osman
+[2026-12-23 07:30:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 263/300 chars, resolved=True): Super Cup Prize Money Could Help Lazio Unlock Transfer Market
+[2026-12-23 07:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2165c23e4656aa0d862d9ac9413
+[2026-12-23 07:30:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 40/300 chars, resolved=True): Netflix thriller hailed as "visually spectacular" unveils season 2 tra
+[2026-12-23 07:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2165c23e4656aa0d862d9ac9413
+[2026-12-23 07:30:46 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 136/300 chars, resolved=True): Netflix's 6-episode thriller masterpiece deserves its status as one of
+[2026-12-23 07:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2165c23e4656aa0d862d9ac9413
+[2026-12-23 07:30:46 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 163/300 chars, resolved=True): 3 Walking Dead shows are coming to Netflix UK next month, but not the 
+[2026-12-23 07:30:46 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 290/300 chars, resolved=True): Netflix’s 3 Body Problem Season 2: When will new season air? Here's re
+[2026-12-23 07:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2166173942329119ec888b84443
+[2026-12-23 07:30:46 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
+[2026-12-23 07:30:46 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 9}
