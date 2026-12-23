@@ -43257,3 +43257,8 @@
 [2026-12-23 11:31:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c59d97ef74e619d787531d71ba51
 [2026-12-23 11:31:39 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-23 11:31:39 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-23 11:31:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c59dbe37c4713a7f8d60a4b197b0
+[2026-12-23 11:31:40 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 97/400 chars, resolved=True): Prehistoric birds more widespread than thought
+[2026-12-23 11:31:41 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 11:32:07 PM] [HISTORY_BOT] [SUCCESS] Published: Fossils Reveal Pre-Dinosaur Predator Shared Hallmarks of Dinosaur Anatomy
+[2026-12-23 11:32:08 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1092 in / 472 out tokens
