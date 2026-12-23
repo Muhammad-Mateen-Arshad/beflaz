@@ -42927,3 +42927,8 @@
 [2026-12-23 07:47:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b7c7223bd40968af37585e44409f
 [2026-12-23 07:47:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
 [2026-12-23 07:47:01 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-23 11:00:24 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-23 11:02:11 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-23 11:02:18 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-23 11:02:52 AM] [NEWS_BOT] [SUCCESS] Published: Trump confirms deal to sell historic property near White House to his library foundation
+[2026-12-23 11:02:54 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1572 in / 527 out tokens
