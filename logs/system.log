@@ -42875,3 +42875,19 @@
 [2026-12-23 07:42:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-23 07:45:05 AM] [JOBS_BOT] [SUCCESS] Published: KP Teacher Recruitment Policy for BPS-12 to BPS-15
 [2026-12-23 07:45:05 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 836 in / 605 out tokens
+[2026-12-23 07:45:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b7c026cf541a3b222decc7ea87d8
+[2026-12-23 07:45:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Jim Osman
+[2026-12-23 07:45:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b7c02b11e48df959bbcf4c71e534
+[2026-12-23 07:45:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): Netflix cancels new 'Bourne meets Rocky' action thriller series despit
+[2026-12-23 07:45:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b7c02b11e48df959bbcf4c71e534
+[2026-12-23 07:45:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Weekend OTT Watchlist: 7 New Movies and Web Series to Watch on Netflix
+[2026-12-23 07:45:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b7c02b11e48df959bbcf4c71e534
+[2026-12-23 07:45:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): New OTT releases this week: Tantara 3 to Lockbox - 10 movies and serie
+[2026-12-23 07:45:08 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 07:45:10 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-23 07:45:12 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-23 07:46:02 AM] [DRAMAS_BOT] [INFO] Rejected by quality gate (too short (141 words, need 150)): Latest Malayalam OTT releases of the week: Cosmic Samson to Bachelor P
+[2026-12-23 07:46:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b7c3a71a2423c8a00516c4ab92e1
+[2026-12-23 07:46:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
+[2026-12-23 07:46:28 AM] [DRAMAS_BOT] [SUCCESS] Published: ️ Dune's last act, Avengers' record opening day
+[2026-12-23 07:46:29 AM] [DRAMAS_BOT] [INFO] AI usage: 2 calls, 2024 in / 640 out tokens
