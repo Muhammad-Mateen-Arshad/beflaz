@@ -42726,3 +42726,9 @@
 [2026-12-23 03:30:16 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 03:30:58 AM] [JOBS_BOT] [SUCCESS] Published: NADRA Overseas Pakistanis Helpline and Digital Services
 [2026-12-23 03:30:59 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 932 in / 522 out tokens
+[2026-12-23 03:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b40745b8845c193b3d8e14641ee3
+[2026-12-23 03:31:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Jim Osman
+[2026-12-23 03:31:01 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 03:31:04 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-23 03:33:01 AM] [DRAMAS_BOT] [SUCCESS] Published: 20 Baby Names Inspired by the Heroines, Heiresses, and Dreamers of ‘The Gilded Age’
+[2026-12-23 03:33:02 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1943 in / 530 out tokens
