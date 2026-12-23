@@ -43129,3 +43129,7 @@
 [2026-12-23 06:22:00 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 06:24:02 PM] [JOBS_BOT] [SUCCESS] Published: Ireland NSRA Report: Mass Job Losses Risk from AI
 [2026-12-23 06:24:03 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1047 in / 589 out tokens
+[2026-12-23 06:24:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c11c3e1a642acb6aec9100db725e
+[2026-12-23 06:24:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Jim Osman
+[2026-12-23 06:24:43 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s Next Harlan Coben Project Officially Arrives in January, But There’s a Catch
+[2026-12-23 06:24:44 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1417 in / 507 out tokens
