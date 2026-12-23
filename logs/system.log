@@ -43120,3 +43120,12 @@
 [2026-12-23 06:19:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-23 06:21:55 PM] [NEWS_BOT] [SUCCESS] Published: Govt raises petrol, diesel prices by Re1 per litre
 [2026-12-23 06:21:57 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1055 in / 545 out tokens
+[2026-12-23 06:21:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1145c7384b5c9aa8b4acf4188e1
+[2026-12-23 06:21:58 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-23 06:21:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1145c7384b5c9aa8b4acf4188e1
+[2026-12-23 06:21:58 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Entrapped, Extorted, Prosecuted: Pakistan's Blasphemy Laws As A Racket
+[2026-12-23 06:21:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1145c7384b5c9aa8b4acf4188e1
+[2026-12-23 06:21:59 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Sheikh Hasina leads a street movement as Bangladesh govt clings to its
+[2026-12-23 06:22:00 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 06:24:02 PM] [JOBS_BOT] [SUCCESS] Published: Ireland NSRA Report: Mass Job Losses Risk from AI
+[2026-12-23 06:24:03 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1047 in / 589 out tokens
