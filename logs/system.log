@@ -43152,3 +43152,8 @@
 [2026-12-23 06:26:02 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
 [2026-12-23 06:27:13 PM] [HEALTH_BOT] [SUCCESS] Published: Poor sensory, motor function linked to greater mortality in older adults
 [2026-12-23 06:27:15 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1704 in / 480 out tokens
+[2026-12-23 06:27:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1283dd1b4a22bfeca34b86a3faf
+[2026-12-23 06:27:16 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 97/400 chars, resolved=True): Prehistoric birds 'more widespread' than thought
+[2026-12-23 06:27:18 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 06:27:43 PM] [HISTORY_BOT] [SUCCESS] Published: Ancient teeth in southern China are from an unresolved hominin lineage
+[2026-12-23 06:27:46 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1565 in / 289 out tokens
