@@ -43265,3 +43265,18 @@
 [2026-12-23 11:53:23 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 11:53:51 PM] [NEWS_BOT] [SUCCESS] Published: NA voices concern as JUI-F secretary general Haideri held under MPO in Islamabad
 [2026-12-23 11:53:52 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1743 in / 579 out tokens
+[2026-12-23 11:53:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f1103fe4a69816c66356e52a04
+[2026-12-23 11:53:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Entrapped, Extorted, Prosecuted: Pakistan's Blasphemy Laws As A Racket
+[2026-12-23 11:53:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f1103fe4a69816c66356e52a04
+[2026-12-23 11:53:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-23 11:53:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f1103fe4a69816c66356e52a04
+[2026-12-23 11:53:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Sheikh Hasina leads a street movement as Bangladesh govt clings to its
+[2026-12-23 11:53:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f1103fe4a69816c66356e52a04
+[2026-12-23 11:53:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Asansol coal mine blast live: Rahul Gandhi alleges govt U-turn on ₹99 
+[2026-12-23 11:53:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5f12e9d041249c7595cd8b6c5b8
+[2026-12-23 11:53:54 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 11:53:55 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 280/400 chars, resolved=True): Pakistan, Sri Lanka move to deepen security cooperation, combat cross-
+[2026-12-23 11:53:56 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-23 11:54:01 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 11:54:28 PM] [JOBS_BOT] [SUCCESS] Published: Indian Army Clarification on Deceptive Job Offers in Russia
+[2026-12-23 11:54:28 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1046 in / 514 out tokens
