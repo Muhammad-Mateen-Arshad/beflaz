@@ -43070,3 +43070,21 @@
 [2026-12-23 11:32:15 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 8}
 [2026-12-23 03:30:09 PM] [NEWS_BOT] [SUCCESS] Published: Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR
 [2026-12-23 03:30:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1705 in / 553 out tokens
+[2026-12-23 03:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be9021b05499caecb951dac3a987
+[2026-12-23 03:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-23 03:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be9021b05499caecb951dac3a987
+[2026-12-23 03:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Entrapped, Extorted, Prosecuted: Pakistan's Blasphemy Laws As A Racket
+[2026-12-23 03:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be9021b05499caecb951dac3a987
+[2026-12-23 03:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Sheikh Hasina leads a street movement as Bangladesh govt clings to its
+[2026-12-23 03:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be9021b05499caecb951dac3a987
+[2026-12-23 03:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Asansol coal mine blast live: Rahul Gandhi alleges govt U-turn on ₹99 
+[2026-12-23 03:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be904123f4cb78d06debb1deee4c
+[2026-12-23 03:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 03:30:22 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-23 03:30:27 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 03:30:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-23 03:31:10 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): OPINION | The gathering storm: Fourteen strategic tests facing India i
+[2026-12-23 03:31:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be93e9d474075928735b20dde97d
+[2026-12-23 03:31:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 03:31:51 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan AI Training and Paid Internship Schemes
+[2026-12-23 03:31:52 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 3424 in / 1007 out tokens
