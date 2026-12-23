@@ -43068,3 +43068,5 @@
 [2026-12-23 11:32:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb13caf904baebf0c6ab5f061353
 [2026-12-23 11:32:15 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
 [2026-12-23 11:32:15 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 8}
+[2026-12-23 03:30:09 PM] [NEWS_BOT] [SUCCESS] Published: Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR
+[2026-12-23 03:30:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1705 in / 553 out tokens

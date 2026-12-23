@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:208c61b647d9872d": {
-   "s": "posted",
-   "n": "news",
-   "t": "Govt raises petrol price by Re0.88 per litre, reduces high-speed diesel rate by Rs1.88",
-   "at": "2026-10-06T01:00:51+00:00"
-  },
-  "t:db3e378db839580e": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Wounded US troops say Iran drone threat was underestimated - AP",
-   "at": "2026-10-06T01:01:40+00:00"
-  },
   "u:49bf8acf0e23d3a5": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Trump upended education in America. What can a new Congress do about it?",
    "at": "2026-12-23T11:32:06+00:00"
+  },
+  "t:99fb24b437e6c75e": {
+   "s": "posted",
+   "n": "news",
+   "t": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harna",
+   "at": "2026-12-23T15:30:09+00:00"
+  },
+  "u:69974e36b3e45861": {
+   "s": "posted",
+   "n": "news",
+   "t": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harna",
+   "at": "2026-12-23T15:30:09+00:00"
   }
  }
 }
