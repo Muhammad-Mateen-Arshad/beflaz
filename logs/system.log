@@ -43231,3 +43231,9 @@
 [2026-12-23 11:30:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5988469d478a95feeda65b5b7ad
 [2026-12-23 11:30:16 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-23 11:30:16 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
+[2026-12-23 11:30:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5989b8bf4430b8e01f2d0527137
+[2026-12-23 11:30:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Jim Osman
+[2026-12-23 11:30:18 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 263/300 chars, resolved=True): Super Cup Prize Money Could Help Lazio Unlock Transfer Market
+[2026-12-23 11:30:20 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 11:31:02 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s Has a New Harlan Coben Project, But There’s a Catch
+[2026-12-23 11:31:03 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1543 in / 531 out tokens
