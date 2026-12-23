@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:181aa92996f5fecd": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "ATP Tokyo, Alcaraz flies into final: Munar defeated in three sets",
-   "at": "2026-10-05T11:30:26+00:00"
-  },
-  "t:51a0a8a2d0e76881": {
-   "s": "posted",
-   "n": "scholarships",
-   "t": "National University of Singapore is Offering PhD Scholarships With S$2,200 Monthly Stipend",
-   "at": "2026-10-05T11:31:51+00:00"
-  },
   "u:537e23d0ce2c1024": {
    "s": "posted",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Islamabad High Court asks FBR to monitor production lines only",
    "at": "2026-12-23T03:30:12+00:00"
+  },
+  "t:854120ed9d15fa2a": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "NADRA launches dedicated helpline to support overseas Pakistanis",
+   "at": "2026-12-23T03:30:58+00:00"
+  },
+  "u:aa04546d9172496c": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "NADRA launches dedicated helpline to support overseas Pakistanis",
+   "at": "2026-12-23T03:30:58+00:00"
   }
  }
 }
