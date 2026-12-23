@@ -42787,3 +42787,18 @@
 [2026-12-23 03:49:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-23 03:49:57 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Female Education and Employment Report 2026
 [2026-12-23 03:49:58 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1778 in / 591 out tokens
+[2026-12-23 03:49:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44e7de954212958d97c8772f129
+[2026-12-23 03:49:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): Jim Osman
+[2026-12-23 03:50:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44e70cfe478d841d7df8c48a10d
+[2026-12-23 03:50:14 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 159/300 chars, resolved=True): Our Films Adapted from Works Published Between 1922–1962*
+[2026-12-23 03:50:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44f640b74832a97960af80e4019
+[2026-12-23 03:50:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): New OTT releases this week: Tantara 3 to Lockbox - 10 movies and serie
+[2026-12-23 03:50:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44f640b74832a97960af80e4019
+[2026-12-23 03:50:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 109/300 chars, resolved=True): Netflix cancels new 'Bourne meets Rocky' action thriller series despit
+[2026-12-23 03:50:16 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 03:50:18 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-23 03:50:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-23 03:50:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-23 03:50:57 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-23 03:52:00 AM] [DRAMAS_BOT] [SUCCESS] Published: Turkish TV dramas draw scrutiny
+[2026-12-23 03:52:01 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 730 in / 426 out tokens
