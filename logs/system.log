@@ -43088,3 +43088,10 @@
 [2026-12-23 03:31:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-23 03:31:51 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan AI Training and Paid Internship Schemes
 [2026-12-23 03:31:52 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 3424 in / 1007 out tokens
+[2026-12-23 03:31:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be969d5bf4159904193c3396c5b9
+[2026-12-23 03:31:53 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Jim Osman
+[2026-12-23 03:31:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2be96a537843bab86aafebdc4cf10
+[2026-12-23 03:31:54 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 163/300 chars, resolved=True): 3 Walking Dead shows are coming to Netflix UK next month, but not the 
+[2026-12-23 03:31:55 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 03:34:51 PM] [DRAMAS_BOT] [SUCCESS] Published: TV Revs Up: How 2027 Is Poised to Bring in Bigger Shows and Fandoms
+[2026-12-23 03:34:53 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1619 in / 531 out tokens
