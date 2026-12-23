@@ -42828,3 +42828,20 @@
 [2026-12-23 03:52:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b45783fdf487badd44dd067e7080
 [2026-12-23 03:52:24 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
 [2026-12-23 03:52:24 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-23 03:52:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4579e72042eb8da43f4002eccb5
+[2026-12-23 03:52:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 100/400 chars, resolved=True): 236-Million-Year-Old Reptile Fossil Could Be the Closest Known Relativ
+[2026-12-23 03:52:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4579e72042eb8da43f4002eccb5
+[2026-12-23 03:52:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Dinosaur tail preserves tooth marks from a Pyrenees predator's meal
+[2026-12-23 03:52:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b4579e72042eb8da43f4002eccb5
+[2026-12-23 03:52:26 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): The dinosaur body plan began evolving before dinosaurs walked the Eart
+[2026-12-23 03:52:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457ac5204ca5a5acd52fd9647b9
+[2026-12-23 03:52:26 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-23 03:52:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457ac5204ca5a5acd52fd9647b9
+[2026-12-23 03:52:26 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Terrifying T. rex and gentle giant Titanosaurs - prehistoric discoveri
+[2026-12-23 03:52:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457a36e6458ba426e561fb5725a
+[2026-12-23 03:52:26 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-23 03:52:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457a36e6458ba426e561fb5725a
+[2026-12-23 03:52:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-23 03:52:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457a36e6458ba426e561fb5725a
+[2026-12-23 03:52:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
+[2026-12-23 03:52:29 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
