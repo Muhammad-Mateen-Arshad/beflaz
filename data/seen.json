@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:936cd38eae98e637": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "FTSE 100 today: Stocks rise as U.S. tech rally outweighs Iran war risk",
-   "at": "2026-10-06T11:36:55+00:00"
-  },
-  "t:3eec7290eaaa9e5a": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Political awareness or double standards?",
-   "at": "2026-10-06T17:38:10+00:00"
-  },
   "u:4dde97c0bbb2dfc0": {
    "s": "rejected",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Exhibition on ancient Shu civilization from China opens in Paris",
    "at": "2026-12-23T19:32:14+00:00"
+  },
+  "t:16edc3b35e640361": {
+   "s": "posted",
+   "n": "news",
+   "t": "PM Shehbaz calls for seamless synergy among 'all elements of national power' to combat ter",
+   "at": "2026-12-23T23:30:11+00:00"
+  },
+  "u:be0ed0f4bd6de03a": {
+   "s": "posted",
+   "n": "news",
+   "t": "PM Shehbaz calls for seamless synergy among 'all elements of national power' to combat ter",
+   "at": "2026-12-23T23:30:11+00:00"
   }
  }
 }

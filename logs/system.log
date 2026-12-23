@@ -43211,3 +43211,7 @@
 [2026-12-23 07:31:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
 [2026-12-23 07:32:14 PM] [HISTORY_BOT] [SUCCESS] Published: Exhibition on ancient Shu civilization from China opens in Paris
 [2026-12-23 07:32:15 PM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 1591 in / 659 out tokens
+[2026-12-23 11:29:35 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-23 11:29:40 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 11:30:11 PM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz calls for seamless synergy among 'all elements of national power' to combat terrorism
+[2026-12-23 11:30:12 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1540 in / 511 out tokens
