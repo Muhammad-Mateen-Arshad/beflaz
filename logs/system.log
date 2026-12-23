@@ -43036,3 +43036,18 @@
 [2026-12-23 11:31:45 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Elimu Scholarship 2027 opens for 15,000 grade 10 learners, application
 [2026-12-23 11:32:06 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: US Education Department Policy Updates and Overview
 [2026-12-23 11:32:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1653 in / 506 out tokens
+[2026-12-23 11:32:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-23 11:32:08 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-23 11:32:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb13990f146b3bf9e87a84f3f6f6
+[2026-12-23 11:32:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-23 11:32:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb13990f146b3bf9e87a84f3f6f6
+[2026-12-23 11:32:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-23 11:32:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb1392d3a48929a780073ae63feb
+[2026-12-23 11:32:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-23 11:32:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb1392d3a48929a780073ae63feb
+[2026-12-23 11:32:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
+[2026-12-23 11:32:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb1392d3a48929a780073ae63feb
+[2026-12-23 11:32:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-23 11:32:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb1392d3a48929a780073ae63feb
+[2026-12-23 11:32:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-23 11:32:10 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
