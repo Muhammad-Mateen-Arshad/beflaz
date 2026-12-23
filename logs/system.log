@@ -43177,3 +43177,6 @@
 [2026-12-23 07:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2166173942329119ec888b84443
 [2026-12-23 07:30:46 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
 [2026-12-23 07:30:46 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 9}
+[2026-12-23 07:30:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 07:31:16 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal Scholarship Tax Credit K-12 Program Guide
+[2026-12-23 07:31:17 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1649 in / 495 out tokens
