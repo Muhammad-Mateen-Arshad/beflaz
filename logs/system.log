@@ -43215,3 +43215,19 @@
 [2026-12-23 11:29:40 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 11:30:11 PM] [NEWS_BOT] [SUCCESS] Published: PM Shehbaz calls for seamless synergy among 'all elements of national power' to combat terrorism
 [2026-12-23 11:30:12 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1540 in / 511 out tokens
+[2026-12-23 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5985a7ba429a98916397e57ed0f
+[2026-12-23 11:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Entrapped, Extorted, Prosecuted: Pakistan's Blasphemy Laws As A Racket
+[2026-12-23 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5985a7ba429a98916397e57ed0f
+[2026-12-23 11:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-23 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5985a7ba429a98916397e57ed0f
+[2026-12-23 11:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Sheikh Hasina leads a street movement as Bangladesh govt clings to its
+[2026-12-23 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c598609a549989592d0d0b02d5ab
+[2026-12-23 11:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 11:30:15 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 280/400 chars, resolved=True): Pakistan, Sri Lanka move to deepen security cooperation, combat cross-
+[2026-12-23 11:30:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5987dc37427c9f60c2ae117c7e3
+[2026-12-23 11:30:15 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan carries out airstrikes in eastern Afghanistan, causing multip
+[2026-12-23 11:30:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c59870d814a08a96065235ca79e0
+[2026-12-23 11:30:16 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 11:30:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c5988469d478a95feeda65b5b7ad
+[2026-12-23 11:30:16 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 11:30:16 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
