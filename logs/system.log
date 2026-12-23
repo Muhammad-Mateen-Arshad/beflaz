@@ -43197,3 +43197,17 @@
 [2026-12-23 07:31:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c2187989446f284e01c95e2bfbff
 [2026-12-23 07:31:20 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-23 07:31:20 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-23 07:31:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c21894032424d90a9540d38ff2d2
+[2026-12-23 07:31:21 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 97/400 chars, resolved=True): Prehistoric birds 'more widespread' than thought
+[2026-12-23 07:31:22 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 07:31:47 PM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (119 words, need 150)): A 66-million-year-old bird bone sat in Yale's museum collections for n
+[2026-12-23 07:31:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c21a3d9e446b9ac8011011a91982
+[2026-12-23 07:31:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-23 07:31:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c21a3383242d49651995c9eb493b
+[2026-12-23 07:31:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-23 07:31:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c21a3383242d49651995c9eb493b
+[2026-12-23 07:31:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-23 07:31:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c21a3383242d49651995c9eb493b
+[2026-12-23 07:31:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-23 07:32:14 PM] [HISTORY_BOT] [SUCCESS] Published: Exhibition on ancient Shu civilization from China opens in Paris
+[2026-12-23 07:32:15 PM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 1591 in / 659 out tokens
