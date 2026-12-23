@@ -43160,3 +43160,7 @@
 [2026-12-23 07:29:35 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-23 07:29:53 PM] [NEWS_BOT] [SUCCESS] Published: Bangladesh ex-PM Hasina to return home on Saturday by land: aide
 [2026-12-23 07:29:54 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1603 in / 471 out tokens
+[2026-12-23 07:30:03 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-23 07:30:08 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 07:30:42 PM] [JOBS_BOT] [SUCCESS] Published: FBR Private Sector Jobs Drive for Balochistan Youth
+[2026-12-23 07:30:44 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1484 in / 696 out tokens
