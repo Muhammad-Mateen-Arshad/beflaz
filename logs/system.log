@@ -42732,3 +42732,11 @@
 [2026-12-23 03:31:04 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-23 03:33:01 AM] [DRAMAS_BOT] [SUCCESS] Published: 20 Baby Names Inspired by the Heroines, Heiresses, and Dreamers of ‘The Gilded Age’
 [2026-12-23 03:33:02 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1943 in / 530 out tokens
+[2026-12-23 03:33:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b40ee67864c408a0b1fd305c6535
+[2026-12-23 03:33:03 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Elimu Scholarship 2027 opens for 15,000 grade 10 learners, application
+[2026-12-23 03:33:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 340/400 chars, resolved=True): Bandari Maritime Academy scholarships open for young Kenyans
+[2026-12-23 03:33:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b40ee67864c408a0b1fd305c6535
+[2026-12-23 03:33:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): The new luxury is inner well-being: How Himalayan Siddhaa Akshar is ta
+[2026-12-23 03:33:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 03:33:31 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: MacKenzie Scott $5.5M Donation for New Orleans Education
+[2026-12-23 03:33:31 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1619 in / 515 out tokens
