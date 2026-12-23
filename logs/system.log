@@ -42845,3 +42845,18 @@
 [2026-12-23 03:52:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b457a36e6458ba426e561fb5725a
 [2026-12-23 03:52:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
 [2026-12-23 03:52:29 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-23 07:29:34 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 07:33:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-23 07:33:20 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-23 07:33:34 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-23 07:34:07 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-23 07:34:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:35:10 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:35:44 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:36:17 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:36:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:37:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:38:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:38:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:39:12 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-23 07:39:42 AM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
