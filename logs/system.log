@@ -42777,3 +42777,13 @@
 [2026-12-23 03:48:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-23 03:49:27 AM] [NEWS_BOT] [SUCCESS] Published: Iran blames US, vows ‘revenge’ over killings in Iraq
 [2026-12-23 03:49:28 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1607 in / 493 out tokens
+[2026-12-23 03:49:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44c97cf947d1b7fa457a8717e27
+[2026-12-23 03:49:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Sheikh Hasina leads a street movement as Bangladesh govt clings to its
+[2026-12-23 03:49:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44c97cf947d1b7fa457a8717e27
+[2026-12-23 03:49:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 03:49:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44caed144c08a4033a57a7bdb54
+[2026-12-23 03:49:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 03:49:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b44ca1534406389d0c082e07480c
+[2026-12-23 03:49:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-23 03:49:57 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Female Education and Employment Report 2026
+[2026-12-23 03:49:58 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1778 in / 591 out tokens
