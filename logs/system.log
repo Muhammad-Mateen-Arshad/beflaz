@@ -43115,3 +43115,8 @@
 [2026-12-23 03:37:20 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
 [2026-12-23 03:38:31 PM] [HISTORY_BOT] [SUCCESS] Published: Dinosaurs: the best of 2026 research
 [2026-12-23 03:38:35 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1508 in / 597 out tokens
+[2026-12-23 06:18:52 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-23 06:18:58 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-23 06:19:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-23 06:21:55 PM] [NEWS_BOT] [SUCCESS] Published: Govt raises petrol, diesel prices by Re1 per litre
+[2026-12-23 06:21:57 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1055 in / 545 out tokens
