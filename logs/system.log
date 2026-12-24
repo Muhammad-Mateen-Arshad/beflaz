@@ -43397,3 +43397,9 @@
 [2026-12-24 03:52:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971b77644cc6a75f33313fce0b8
 [2026-12-24 03:52:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
 [2026-12-24 03:52:59 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
+[2026-12-24 03:53:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971c92954cea85096525b708437
+[2026-12-24 03:53:00 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 137/400 chars, resolved=True): China-Pakistan Vocational Education Programme Opens in Hubei
+[2026-12-24 03:53:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971c92954cea85096525b708437
+[2026-12-24 03:53:00 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Samar vows legal action over disrespect to national flag, Quaid-i-Azam
+[2026-12-24 03:53:37 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: QAU Islamabad Spring 2027 Admissions and Scholarships
+[2026-12-24 03:53:38 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1603 in / 763 out tokens
