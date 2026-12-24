@@ -43761,3 +43761,14 @@
 [2026-12-24 11:49:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-24 11:53:43 PM] [JOBS_BOT] [SUCCESS] Published: NADRA Launches AI Chatbot for One ID Services Guide
 [2026-12-24 11:53:44 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 894 in / 436 out tokens
+[2026-12-24 11:53:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db0889d1d4e91b005e2a1226a77e
+[2026-12-24 11:53:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 11:53:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db08956224fbca3bf33409ce175c
+[2026-12-24 11:53:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New Friday OTT releases (December 25, 2026): 5 movies, shows to watch 
+[2026-12-24 11:53:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db08956224fbca3bf33409ce175c
+[2026-12-24 11:53:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): ‘Emily in Paris’ series finale review: Netflix hit says ‘au revoir’
+[2026-12-24 11:53:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db08956224fbca3bf33409ce175c
+[2026-12-24 11:53:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): There have been 38 new Netflix movies in 2026 — here’s the 7 worth wat
+[2026-12-24 11:53:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db0897b9743b5a74ecffe4e96d2f
+[2026-12-24 11:53:46 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
+[2026-12-24 11:53:46 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
