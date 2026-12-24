@@ -43325,3 +43325,10 @@
 [2026-12-24 03:30:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-24 03:31:55 AM] [JOBS_BOT] [SUCCESS] Published: Sanitation Worker Job Rights: Sindh Court Order 2025
 [2026-12-24 03:31:56 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1417 in / 528 out tokens
+[2026-12-24 03:31:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c922d2e96409c90a6299cbdee0fa
+[2026-12-24 03:31:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 03:31:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 263/300 chars, resolved=True): Super Cup Prize Money Could Help Lazio Unlock Transfer Market
+[2026-12-24 03:31:59 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 03:32:01 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-24 03:33:03 AM] [DRAMAS_BOT] [SUCCESS] Published: Friday OTT Releases This Week (December 25, 2026): 6 New Movies And Shows On JioHotstar, Netflix To SonyLIV
+[2026-12-24 03:33:04 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1046 in / 646 out tokens
