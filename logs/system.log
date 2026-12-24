@@ -43639,3 +43639,7 @@
 [2026-12-24 05:59:38 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1614 in / 487 out tokens
 [2026-12-24 06:00:12 PM] [JOBS_BOT] [SUCCESS] Published: Sri Lanka India ETCA Trade Negotiations: Job Market Overview
 [2026-12-24 06:00:14 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1732 in / 497 out tokens
+[2026-12-24 06:00:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d5dae996547c9b2a2918391d2bc0
+[2026-12-24 06:00:14 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 06:00:48 PM] [DRAMAS_BOT] [SUCCESS] Published: Ahsan Iqbal Announces PTV Revival Plan With New Drama Series
+[2026-12-24 06:00:49 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 901 in / 516 out tokens
