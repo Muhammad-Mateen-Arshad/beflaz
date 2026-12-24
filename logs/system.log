@@ -43789,3 +43789,7 @@
 [2026-12-24 11:54:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db0a8592d433598a7abeff4128e3
 [2026-12-24 11:54:29 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-24 11:54:29 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-24 11:54:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db0b5a1754766bf7df7b436af88e
+[2026-12-24 11:54:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): 10 New Dinosaur Discoveries From 2026 Include a “Hell Chicken” and a H
+[2026-12-24 11:54:55 PM] [HISTORY_BOT] [SUCCESS] Published: Mastodon Tooth Discovery: Julian donated fossil; museum will exhibit it
+[2026-12-24 11:54:57 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 451 in / 319 out tokens
