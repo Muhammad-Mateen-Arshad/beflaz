@@ -43724,3 +43724,5 @@
 [2026-12-24 11:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dab2498ce410ab157693bf69ac0f
 [2026-12-24 11:30:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
 [2026-12-24 11:30:44 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
+[2026-12-24 11:31:16 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal School Choice Scholarship Guidance for K-12 Students
+[2026-12-24 11:31:17 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1681 in / 644 out tokens
