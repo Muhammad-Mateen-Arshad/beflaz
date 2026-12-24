@@ -43683,3 +43683,20 @@
 [2026-12-24 07:32:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 159/400 chars, resolved=True): QAU hosts international conference on Quaid-e-Azam's vision
 [2026-12-24 07:33:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UAF Spring 2027 Postgraduate Admissions and Scholarships
 [2026-12-24 07:33:25 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1365 in / 643 out tokens
+[2026-12-24 07:33:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-24 07:33:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-24 07:33:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d73861bcd481a9da2b7ea0f1aaf3
+[2026-12-24 07:33:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-24 07:33:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d73861bcd481a9da2b7ea0f1aaf3
+[2026-12-24 07:33:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-24 07:33:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d73861bcd481a9da2b7ea0f1aaf3
+[2026-12-24 07:33:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Can people with diabetes eat Christmas cake and desserts?
+[2026-12-24 07:33:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d73871c0c42db8e4f48a8bc8dcc7
+[2026-12-24 07:33:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-24 07:33:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d73871c0c42db8e4f48a8bc8dcc7
+[2026-12-24 07:33:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-24 07:33:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d73871c0c42db8e4f48a8bc8dcc7
+[2026-12-24 07:33:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-24 07:33:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d73871c0c42db8e4f48a8bc8dcc7
+[2026-12-24 07:33:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Scientists may have discovered a way to reverse aging in this body par
+[2026-12-24 07:33:28 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
