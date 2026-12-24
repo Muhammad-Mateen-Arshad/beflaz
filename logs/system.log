@@ -43749,3 +43749,15 @@
 [2026-12-24 11:31:53 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 730 in / 442 out tokens
 [2026-12-24 11:49:43 PM] [NEWS_BOT] [SUCCESS] Published: PPP has 'no issues' with devolution of power, will extend cooperation for govt's consensus efforts: Bilawal
 [2026-12-24 11:49:44 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1512 in / 468 out tokens
+[2026-12-24 11:49:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2daf99a6294485acc95724773bcec
+[2026-12-24 11:49:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-24 11:49:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2daf99a6294485acc95724773bcec
+[2026-12-24 11:49:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-24 11:49:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): Pakistan, Sri Lanka move to deepen security cooperation, combat cross-
+[2026-12-24 11:49:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2daf9abca44ce6aec719a8aad2a30
+[2026-12-24 11:49:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-24 11:49:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2daf9a8b1546f8bd244810720ae24
+[2026-12-24 11:49:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-24 11:49:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 11:53:43 PM] [JOBS_BOT] [SUCCESS] Published: NADRA Launches AI Chatbot for One ID Services Guide
+[2026-12-24 11:53:44 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 894 in / 436 out tokens
