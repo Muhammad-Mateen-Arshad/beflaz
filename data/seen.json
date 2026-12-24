@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:86b639908defb9a9": {
-   "s": "posted",
-   "n": "news",
-   "t": "DG ISPR says Pakistani troops present in Saudi Arabia 'for decades' across multiple domain",
-   "at": "2026-10-07T18:02:04+00:00"
-  },
-  "t:f40ddf0c4261dd04": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "New IT Hub Opens in Zhob to Boost Digital Skills and Jobs",
-   "at": "2026-10-07T18:02:50+00:00"
-  },
   "u:4f694bb4705e9492": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Over 20 killed, 50 injured in suicide attack during funeral prayers in KP's Khyber",
    "at": "2026-12-24T15:29:54+00:00"
+  },
+  "t:971c7ea4184871ca": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "National CERT Urges TLS 1.3 Upgrade as AI and Quantum Risks to Encryption Grow for Pakista",
+   "at": "2026-12-24T15:30:31+00:00"
+  },
+  "u:643ff29a7c1a3c96": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "National CERT Urges TLS 1.3 Upgrade as AI and Quantum Risks to Encryption Grow for Pakista",
+   "at": "2026-12-24T15:30:31+00:00"
   }
  }
 }

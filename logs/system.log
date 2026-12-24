@@ -43598,3 +43598,5 @@
 [2026-12-24 11:32:24 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
 [2026-12-24 03:29:54 PM] [NEWS_BOT] [SUCCESS] Published: Over 20 killed, 50 injured in suicide attack during funeral prayers in KP's Khyber
 [2026-12-24 03:29:56 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1627 in / 542 out tokens
+[2026-12-24 03:30:32 PM] [JOBS_BOT] [SUCCESS] Published: National CERT Urges TLS 1.3 Upgrade in Pakistan
+[2026-12-24 03:30:32 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1604 in / 616 out tokens
