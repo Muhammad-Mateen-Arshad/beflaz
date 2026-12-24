@@ -43556,3 +43556,7 @@
 [2026-12-24 11:30:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
 [2026-12-24 11:31:10 AM] [JOBS_BOT] [SUCCESS] Published: Maliha and Manisha MMA Success Story and Details
 [2026-12-24 11:31:11 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1963 in / 491 out tokens
+[2026-12-24 11:31:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d0280a1f34b7fa947e47c8554381
+[2026-12-24 11:31:12 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 11:31:44 AM] [DRAMAS_BOT] [SUCCESS] Published: Pakistan and Türkiye: a Friendship Told Through Stories
+[2026-12-24 11:31:45 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1524 in / 510 out tokens
