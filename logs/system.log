@@ -43351,3 +43351,21 @@
 [2026-12-24 03:33:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a33ad143b297f36ebbc08804c
 [2026-12-24 03:33:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-24 03:33:58 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-24 03:33:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a7c90746b3b7518eb535557c5
+[2026-12-24 03:33:59 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 97/400 chars, resolved=True): Prehistoric birds more widespread than thought
+[2026-12-24 03:33:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a7c90746b3b7518eb535557c5
+[2026-12-24 03:33:59 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): After 2 human skeletons, archaeologists find 30 burial urns at Tamil N
+[2026-12-24 03:34:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a7c90746b3b7518eb535557c5
+[2026-12-24 03:34:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Rajasthan researcher Lal Bahadur claims to have turned mercury into go
+[2026-12-24 03:34:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a803ce48f1a5be29d8f35cff1
+[2026-12-24 03:34:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-24 03:34:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a8085749fb829e886c5e71355
+[2026-12-24 03:34:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-24 03:34:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a8085749fb829e886c5e71355
+[2026-12-24 03:34:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-24 03:34:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c92a8085749fb829e886c5e71355
+[2026-12-24 03:34:03 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-24 03:34:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 03:34:06 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-24 03:34:56 AM] [HISTORY_BOT] [SUCCESS] Published: Roman Temple Built Over an Iron Age Forge Yields Mysterious Eye-Shaped Offerings
+[2026-12-24 03:34:57 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1358 in / 536 out tokens
