@@ -43499,3 +43499,17 @@
 [2026-12-24 11:00:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-24 11:01:02 AM] [NEWS_BOT] [SUCCESS] Published: At least 14 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber
 [2026-12-24 11:01:04 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1648 in / 508 out tokens
+[2026-12-24 11:01:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfb711c9d45daa38643aab9758ef
+[2026-12-24 11:01:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-24 11:01:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfb711c9d45daa38643aab9758ef
+[2026-12-24 11:01:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 115/400 chars, resolved=True): National CERT Urges TLS 1.3 Upgrade as AI and Quantum Risks to Encrypt
+[2026-12-24 11:01:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfb711c9d45daa38643aab9758ef
+[2026-12-24 11:01:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Entrapped, Extorted, Prosecuted: Pakistan's Blasphemy Laws As A Racket
+[2026-12-24 11:01:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfb722fea477fb32867a080d32c0
+[2026-12-24 11:01:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-24 11:01:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfb722fea477fb32867a080d32c0
+[2026-12-24 11:01:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-24 11:01:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 280/400 chars, resolved=True): Pakistan, Sri Lanka move to deepen security cooperation, combat cross-
+[2026-12-24 11:02:24 AM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Copper-Gold Project Work Pause and Employment Update
+[2026-12-24 11:02:25 AM] [JOBS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
+[2026-12-24 11:02:26 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1523 in / 505 out tokens
