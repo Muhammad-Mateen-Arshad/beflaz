@@ -43320,3 +43320,8 @@
 [2026-12-23 11:56:17 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1528 in / 505 out tokens
 [2026-12-24 03:30:27 AM] [NEWS_BOT] [SUCCESS] Published: Mideast war has slowed economic recovery: IMF
 [2026-12-24 03:30:28 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1479 in / 545 out tokens
+[2026-12-24 03:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c91d5371d4aa8995403d4026f5f5
+[2026-12-24 03:30:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-24 03:30:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 03:31:55 AM] [JOBS_BOT] [SUCCESS] Published: Sanitation Worker Job Rights: Sindh Court Order 2025
+[2026-12-24 03:31:56 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1417 in / 528 out tokens
