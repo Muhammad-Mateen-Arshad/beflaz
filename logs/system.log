@@ -43600,3 +43600,12 @@
 [2026-12-24 03:29:56 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1627 in / 542 out tokens
 [2026-12-24 03:30:32 PM] [JOBS_BOT] [SUCCESS] Published: National CERT Urges TLS 1.3 Upgrade in Pakistan
 [2026-12-24 03:30:32 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1604 in / 616 out tokens
+[2026-12-24 03:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3a983ba948889ad1544e5e17493
+[2026-12-24 03:30:33 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 202/300 chars, resolved=True): Jim Osman
+[2026-12-24 03:30:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3a99ce294ac9a5eca80fc39c7ba
+[2026-12-24 03:30:33 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New Friday OTT releases (December 25, 2026): 5 movies, shows to watch 
+[2026-12-24 03:30:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3a99ce294ac9a5eca80fc39c7ba
+[2026-12-24 03:30:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): There have been 38 new Netflix movies in 2026 — here’s the 7 worth wat
+[2026-12-24 03:30:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3a9ae9054f9cb093257aa0f7031
+[2026-12-24 03:30:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
+[2026-12-24 03:30:34 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 4, 'thin': 4, 'already_seen': 12}
