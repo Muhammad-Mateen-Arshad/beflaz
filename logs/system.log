@@ -43670,3 +43670,10 @@
 [2026-12-24 07:30:19 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-24 07:30:50 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Employment and Poverty Analysis Report
 [2026-12-24 07:30:51 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1819 in / 509 out tokens
+[2026-12-24 07:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d72eb89f44f03a743f10b3c45ecf
+[2026-12-24 07:30:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 07:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d72ec5807465190b917ade24275c
+[2026-12-24 07:30:52 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): New Friday OTT releases (December 25, 2026): 5 movies, shows to watch 
+[2026-12-24 07:30:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 07:32:25 PM] [DRAMAS_BOT] [SUCCESS] Published: What’s new on Netflix UK in January 2027: Confirmed films and series
+[2026-12-24 07:32:26 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1607 in / 592 out tokens
