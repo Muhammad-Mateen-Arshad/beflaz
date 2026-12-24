@@ -43454,3 +43454,10 @@
 [2026-12-24 07:30:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f8209f4168942879fd1ebe496
 [2026-12-24 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
 [2026-12-24 07:30:00 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
+[2026-12-24 07:30:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f94b294e1f946898b5dc16092
+[2026-12-24 07:30:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 07:30:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 263/300 chars, resolved=True): Super Cup Prize Money Could Help Lazio Unlock Transfer Market
+[2026-12-24 07:30:03 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 07:30:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-24 07:30:51 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's Sci-Fi Thriller Series Releases Epic New Trailer Ahead of Next Month's Streaming Debut
+[2026-12-24 07:30:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 941 in / 464 out tokens
