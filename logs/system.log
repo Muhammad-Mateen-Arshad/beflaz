@@ -43461,3 +43461,6 @@
 [2026-12-24 07:30:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-24 07:30:51 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's Sci-Fi Thriller Series Releases Epic New Trailer Ahead of Next Month's Streaming Debut
 [2026-12-24 07:30:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 941 in / 464 out tokens
+[2026-12-24 07:30:53 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 07:31:38 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship 2027-28: 490 Seats
+[2026-12-24 07:31:39 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1709 in / 675 out tokens
