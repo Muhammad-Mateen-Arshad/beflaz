@@ -43627,3 +43627,8 @@
 [2026-12-24 03:31:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3ac974ed4e9a9cb0998a8ca6411
 [2026-12-24 03:31:21 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
 [2026-12-24 03:31:21 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-24 03:31:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3acab5834b0dab34dd07bd7e3ec
+[2026-12-24 03:31:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): 7 Indian destinations known for their unique fossil sites and prehisto
+[2026-12-24 03:31:23 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-24 03:32:11 PM] [HISTORY_BOT] [SUCCESS] Published: Girl uncovers 700,000-year-old mammoth tooth and wanted to throw it away
+[2026-12-24 03:32:12 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 783 in / 486 out tokens
