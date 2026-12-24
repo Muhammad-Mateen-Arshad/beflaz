@@ -43496,3 +43496,6 @@
 [2026-12-24 07:31:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cca6037534a5eb702a65c3472e10
 [2026-12-24 07:31:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Argentine fossils shed new light on the origins of dinosaurs
 [2026-12-24 07:31:45 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 7, 'thin': 7}
+[2026-12-24 11:00:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-24 11:01:02 AM] [NEWS_BOT] [SUCCESS] Published: At least 14 killed, 32 injured in suicide attack during funeral prayers in KP's Khyber
+[2026-12-24 11:01:04 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1648 in / 508 out tokens
