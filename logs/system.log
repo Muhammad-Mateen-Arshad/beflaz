@@ -43609,3 +43609,5 @@
 [2026-12-24 03:30:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d3a9ae9054f9cb093257aa0f7031
 [2026-12-24 03:30:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
 [2026-12-24 03:30:34 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 4, 'thin': 4, 'already_seen': 12}
+[2026-12-24 03:31:16 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Fulbright Colombia AI Research Scholarship 2027 Guide
+[2026-12-24 03:31:17 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1597 in / 730 out tokens
