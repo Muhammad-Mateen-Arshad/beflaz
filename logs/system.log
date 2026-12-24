@@ -43513,3 +43513,7 @@
 [2026-12-24 11:02:24 AM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Copper-Gold Project Work Pause and Employment Update
 [2026-12-24 11:02:25 AM] [JOBS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
 [2026-12-24 11:02:26 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1523 in / 505 out tokens
+[2026-12-24 11:02:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cfbc2ecd441f0bce9126e4784ea9
+[2026-12-24 11:02:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 11:03:56 AM] [DRAMAS_BOT] [SUCCESS] Published: Bangla-dubbed ‘Sultan Salahuddin Ayyubi’ returns with season 2
+[2026-12-24 11:03:58 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 654 in / 427 out tokens
