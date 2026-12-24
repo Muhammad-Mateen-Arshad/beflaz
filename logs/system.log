@@ -43373,3 +43373,15 @@
 [2026-12-24 03:51:35 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-24 03:52:01 AM] [NEWS_BOT] [SUCCESS] Published: Peshawar police deny knowledge of Sohail Afridi’s whereabouts
 [2026-12-24 03:52:02 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1572 in / 481 out tokens
+[2026-12-24 03:52:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c96e34cbd477388b2da0ac2ea1fb
+[2026-12-24 03:52:03 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-24 03:52:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c96e34cbd477388b2da0ac2ea1fb
+[2026-12-24 03:52:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Entrapped, Extorted, Prosecuted: Pakistan's Blasphemy Laws As A Racket
+[2026-12-24 03:52:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c96e423784de5b9fe859cfb6eb96
+[2026-12-24 03:52:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-24 03:52:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c96e423784de5b9fe859cfb6eb96
+[2026-12-24 03:52:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-24 03:52:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 280/400 chars, resolved=True): Pakistan, Sri Lanka move to deepen security cooperation, combat cross-
+[2026-12-24 03:52:07 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 03:52:56 AM] [JOBS_BOT] [SUCCESS] Published: HAFED Contractual Staff Security of Service Ruling
+[2026-12-24 03:52:57 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1439 in / 542 out tokens
