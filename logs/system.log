@@ -43438,3 +43438,19 @@
 [2026-12-24 03:54:23 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1561 in / 506 out tokens
 [2026-12-24 07:29:56 AM] [NEWS_BOT] [SUCCESS] Published: At least 13 dead in suicide attack in KP's Khyber
 [2026-12-24 07:29:57 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 501 in / 418 out tokens
+[2026-12-24 07:29:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f658e2495cbb9881c48da2ff4
+[2026-12-24 07:29:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): https://www.nation.com.pk/23-Dec-2026/hashoo-s-thamin-management-consu
+[2026-12-24 07:29:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f658e2495cbb9881c48da2ff4
+[2026-12-24 07:29:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 115/400 chars, resolved=True): National CERT Urges TLS 1.3 Upgrade as AI and Quantum Risks to Encrypt
+[2026-12-24 07:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f658e2495cbb9881c48da2ff4
+[2026-12-24 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Entrapped, Extorted, Prosecuted: Pakistan's Blasphemy Laws As A Racket
+[2026-12-24 07:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f715744994b5e1477d8b46988
+[2026-12-24 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-24 07:29:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f715744994b5e1477d8b46988
+[2026-12-24 07:29:59 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-24 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 280/400 chars, resolved=True): Pakistan, Sri Lanka move to deepen security cooperation, combat cross-
+[2026-12-24 07:30:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f8209f4168942879fd1ebe496
+[2026-12-24 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Pakistan carries out airstrikes in eastern Afghanistan, causing multip
+[2026-12-24 07:30:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cc9f8209f4168942879fd1ebe496
+[2026-12-24 07:30:00 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-24 07:30:00 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 3, 'tried': 8, 'thin': 8}
