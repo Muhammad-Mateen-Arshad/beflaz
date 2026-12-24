@@ -43385,3 +43385,15 @@
 [2026-12-24 03:52:07 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-24 03:52:56 AM] [JOBS_BOT] [SUCCESS] Published: HAFED Contractual Staff Security of Service Ruling
 [2026-12-24 03:52:57 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1439 in / 542 out tokens
+[2026-12-24 03:52:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971908ec48d6a695d0262c42d39
+[2026-12-24 03:52:57 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-24 03:52:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 263/300 chars, resolved=True): Super Cup Prize Money Could Help Lazio Unlock Transfer Market
+[2026-12-24 03:52:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971a87364a6fb1b361817ff80c7
+[2026-12-24 03:52:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 136/300 chars, resolved=True): Netflix's 6-episode thriller masterpiece deserves its status as one of
+[2026-12-24 03:52:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971a87364a6fb1b361817ff80c7
+[2026-12-24 03:52:58 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): 3 Body Problem season 2: UK release date, cast and the trailer’s huge 
+[2026-12-24 03:52:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971a87364a6fb1b361817ff80c7
+[2026-12-24 03:52:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 163/300 chars, resolved=True): 3 Walking Dead shows are coming to Netflix UK next month, but not the 
+[2026-12-24 03:52:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c971b77644cc6a75f33313fce0b8
+[2026-12-24 03:52:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
+[2026-12-24 03:52:59 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
