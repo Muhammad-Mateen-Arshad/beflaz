@@ -43772,3 +43772,5 @@
 [2026-12-24 11:53:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2db0897b9743b5a74ecffe4e96d2f
 [2026-12-24 11:53:46 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): ‘Not a Stranger’ Release Date, Cast, Trailer, Plot and Everything Else
 [2026-12-24 11:53:46 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
+[2026-12-24 11:54:12 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: AIMS South Africa AI for Science Scholarships 2027
+[2026-12-24 11:54:13 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1568 in / 618 out tokens
