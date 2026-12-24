@@ -43666,3 +43666,7 @@
 [2026-12-24 06:02:14 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1621 in / 533 out tokens
 [2026-12-24 07:30:14 PM] [NEWS_BOT] [SUCCESS] Published: Govt raises petrol price by Rs2 per litre, keeps diesel rate unchanged at Rs314
 [2026-12-24 07:30:15 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 889 in / 539 out tokens
+[2026-12-24 07:30:16 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-24 07:30:19 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-24 07:30:50 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Employment and Poverty Analysis Report
+[2026-12-24 07:30:51 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1819 in / 509 out tokens
