@@ -43677,3 +43677,9 @@
 [2026-12-24 07:30:53 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-24 07:32:25 PM] [DRAMAS_BOT] [SUCCESS] Published: What’s new on Netflix UK in January 2027: Confirmed films and series
 [2026-12-24 07:32:26 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1607 in / 592 out tokens
+[2026-12-24 07:32:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d734bba2942df9cca625da2a461f
+[2026-12-24 07:32:57 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): Mastercard Foundation Scholarship 2027: Age Limits Are 29 and 35
+[2026-12-24 07:32:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d736942794ebd91cc16a5b4c4be4
+[2026-12-24 07:32:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 159/400 chars, resolved=True): QAU hosts international conference on Quaid-e-Azam's vision
+[2026-12-24 07:33:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UAF Spring 2027 Postgraduate Admissions and Scholarships
+[2026-12-24 07:33:25 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1365 in / 643 out tokens
