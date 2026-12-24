@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:3001f608caef506f": {
-   "s": "posted",
-   "n": "scholarships",
-   "t": "PhD Scholarships in UK Open for Pakistanis With £23,805 Annual Stipend",
-   "at": "2026-10-07T07:34:43+00:00"
-  },
-  "t:9480c4c0cae576a5": {
-   "s": "posted",
-   "n": "history",
-   "t": "Stunning Biblical Discoveries Emerge Near Jerusalem’s Temple Mount",
-   "at": "2026-10-07T07:37:01+00:00"
-  },
   "u:04753a1f321ce0aa": {
    "s": "posted",
    "n": "history",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Forensic Study of a Baltic Island Skull Uncovers Rare Evidence of Mesolithic Scalping",
    "at": "2026-12-24T03:54:21+00:00"
+  },
+  "t:ba035afbc9ab69be": {
+   "s": "posted",
+   "n": "news",
+   "t": "At least 13 dead in suicide attack in KP's Khyber",
+   "at": "2026-12-24T07:29:56+00:00"
+  },
+  "u:b94dc895d57e4933": {
+   "s": "posted",
+   "n": "news",
+   "t": "At least 13 dead in suicide attack in KP's Khyber",
+   "at": "2026-12-24T07:29:56+00:00"
   }
  }
 }
