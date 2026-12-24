@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:1d108ff7ba5f78ca": {
-   "s": "posted",
-   "n": "history",
-   "t": "Sotheby’s Puts “Jodi,” the First Nanotyrannus Ever Offered for Sale, on the Block With a $",
-   "at": "2026-10-07T03:36:50+00:00"
-  },
-  "t:c2b1e413be13df9f": {
-   "s": "posted",
-   "n": "news",
-   "t": "Islamabad ATC indicts Imaan, Hadi in security breach case despite objection over incomplet",
-   "at": "2026-10-07T07:30:19+00:00"
-  },
   "u:54be8185cf649d63": {
    "s": "posted",
    "n": "news",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Roman Temple Built Over an Iron Age Forge Yields Mysterious Eye-Shaped Offerings",
    "at": "2026-12-24T03:34:56+00:00"
+  },
+  "t:5a2171cbebcfc5c3": {
+   "s": "posted",
+   "n": "news",
+   "t": "Peshawar police deny knowledge of Sohail Afridi’s whereabouts",
+   "at": "2026-12-24T03:52:01+00:00"
+  },
+  "u:2d06d10c2d57380a": {
+   "s": "posted",
+   "n": "news",
+   "t": "Peshawar police deny knowledge of Sohail Afridi’s whereabouts",
+   "at": "2026-12-24T03:52:01+00:00"
   }
  }
 }
