@@ -43743,3 +43743,7 @@
 [2026-12-24 11:31:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dab4764544dd88cbc8d69e48a673
 [2026-12-24 11:31:20 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Signs of depression to watch for in an older loved one
 [2026-12-24 11:31:20 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-24 11:31:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dab48205e4addb393e204c9ed699
+[2026-12-24 11:31:21 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): 10 New Dinosaur Discoveries From 2026 Include a “Hell Chicken” and a H
+[2026-12-24 11:31:52 PM] [HISTORY_BOT] [SUCCESS] Published: Two dinosaur teeth found on Yaverland beach go on display at museum
+[2026-12-24 11:31:53 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 730 in / 442 out tokens
