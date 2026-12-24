@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:a1c655e3010f014c": {
-   "s": "posted",
-   "n": "news",
-   "t": "Govt raises petrol price by Rs1.82 per litre, reduces high-speed diesel rate by Re0.91",
-   "at": "2026-10-07T23:29:46+00:00"
-  },
-  "t:be47ac1ace47d4a0": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Punjab Announces Director-Level Jobs With Rs. 750,000 Monthly Salary",
-   "at": "2026-10-07T23:30:06+00:00"
-  },
   "u:320b424ceda81662": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Girl uncovers 700,000-year-old mammoth tooth and wanted to throw it away",
    "at": "2026-12-24T15:32:11+00:00"
+  },
+  "t:2a1e85c5d9cb240a": {
+   "s": "posted",
+   "n": "news",
+   "t": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+   "at": "2026-12-24T17:59:36+00:00"
+  },
+  "u:0121f88c5d6725f1": {
+   "s": "posted",
+   "n": "news",
+   "t": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+   "at": "2026-12-24T17:59:36+00:00"
   }
  }
 }
