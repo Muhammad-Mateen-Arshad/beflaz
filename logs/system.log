@@ -44219,3 +44219,20 @@
 [2026-12-25 11:29:32 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-25 11:30:08 PM] [NEWS_BOT] [SUCCESS] Published: 138 officials served notices over social media activity
 [2026-12-25 11:30:09 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 915 in / 537 out tokens
+[2026-12-25 11:30:10 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 11:30:44 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Modest recovery seen in 2027
+[2026-12-25 11:30:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca467fb4cd3be40cc42fa46264
+[2026-12-25 11:30:44 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:30:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 244/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-25 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca5ba8c4336b6df68ea8263204
+[2026-12-25 11:30:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): After Alvida, things changed: Nabeel Shaukat Ali on the success of 'Da
+[2026-12-25 11:30:45 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca54a654895931291cdd4c5014
+[2026-12-25 11:30:45 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): WhatsApp, ChatGPT lead Pakistan's most downloaded Apps in 2026
+[2026-12-25 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca54a654895931291cdd4c5014
+[2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Pakistan Staggers Bids for Three Power Distributors Through May 2027
+[2026-12-25 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca54a654895931291cdd4c5014
+[2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca6e6004c93a26fa82d5c8a919
+[2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1619 in / 586 out tokens
+[2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'rejected': 1, 'already_seen': 5, 'thin': 7}
