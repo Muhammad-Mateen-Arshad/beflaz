@@ -43945,3 +43945,11 @@
 [2026-12-25 07:31:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e1bce67514b159d636807858167c
 [2026-12-25 07:31:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
 [2026-12-25 07:31:26 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
+[2026-12-25 07:31:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e1bcffcae4d2ea0717b6918ff04b
+[2026-12-25 07:31:27 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): AI, IT education essential to prepare youth for global future: Governo
+[2026-12-25 07:31:28 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 308/400 chars, resolved=True): A Bay, Two Campuses and a January Deadline: Swansea from Singleton Par
+[2026-12-25 07:31:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-25 07:31:34 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 07:31:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-25 07:32:36 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Purdue University Scholarship Application Guide 2027
+[2026-12-25 07:32:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1553 in / 569 out tokens
