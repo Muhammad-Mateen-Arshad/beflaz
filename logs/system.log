@@ -44103,3 +44103,13 @@
 [2026-12-25 03:33:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8cc73cdb4699b5f5b47f99018d0
 [2026-12-25 03:33:28 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
 [2026-12-25 03:33:28 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-25 03:33:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8cc942874a4d9586628967dec35
+[2026-12-25 03:33:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
+[2026-12-25 03:33:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8cc942874a4d9586628967dec35
+[2026-12-25 03:33:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 91/400 chars, resolved=True): ‘A very old Christmas tree’: Nova Scotian finds pine cones potentially
+[2026-12-25 03:33:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8cc942874a4d9586628967dec35
+[2026-12-25 03:33:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): In 2002, an Italian marble worker cut a limestone block into six slabs
+[2026-12-25 03:33:30 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 03:37:57 PM] [HISTORY_BOT] [SUCCESS] Published: Paleontologists in Hungary found a tiny snail locked in Burmese amber. Then they saw the mohawk of bristles rising off its shell.
+[2026-12-25 03:38:05 PM] [HISTORY_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
+[2026-12-25 03:38:05 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1537 in / 522 out tokens
