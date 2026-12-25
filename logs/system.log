@@ -43882,3 +43882,20 @@
 [2026-12-25 03:37:31 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): AI, IT education essential to prepare youth for global future: Governo
 [2026-12-25 03:37:55 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: CPEC Knowledge Cooperation Scholarships for Youth
 [2026-12-25 03:37:56 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1678 in / 349 out tokens
+[2026-12-25 03:37:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-25 03:37:58 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-25 03:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de516f2c04bb7a2c477d0c03860a
+[2026-12-25 03:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-25 03:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de516f2c04bb7a2c477d0c03860a
+[2026-12-25 03:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-25 03:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de516f2c04bb7a2c477d0c03860a
+[2026-12-25 03:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 143/800 chars, resolved=True): What to know about the Medicare GLP-1 bridge program for weight loss
+[2026-12-25 03:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51774dc4e7ab3b28702cf78e44
+[2026-12-25 03:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-25 03:37:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51774dc4e7ab3b28702cf78e44
+[2026-12-25 03:37:59 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): 6 Supplements a Pharmacist Recommends for Older Adults
+[2026-12-25 03:38:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51774dc4e7ab3b28702cf78e44
+[2026-12-25 03:38:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-25 03:38:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51774dc4e7ab3b28702cf78e44
+[2026-12-25 03:38:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
+[2026-12-25 03:38:00 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
