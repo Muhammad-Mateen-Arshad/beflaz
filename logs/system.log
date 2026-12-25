@@ -43844,3 +43844,7 @@
 [2026-12-25 03:31:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de3a167a8459eafb8886d3816155
 [2026-12-25 03:31:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-25 03:31:46 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-25 03:31:47 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 03:31:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-25 03:32:34 AM] [HISTORY_BOT] [SUCCESS] Published: 10 New Dinosaur Discoveries From 2026 Include a “Hell Chicken” and a Heron-Like Hunter
+[2026-12-25 03:32:35 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1728 in / 719 out tokens
