@@ -44236,3 +44236,12 @@
 [2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1619 in / 586 out tokens
 [2026-12-25 11:30:46 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'rejected': 1, 'already_seen': 5, 'thin': 7}
+[2026-12-25 11:30:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca6b10e4f77aa5ac619bfa3ffe
+[2026-12-25 11:30:47 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-25 11:30:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca7b6be4b92b3521627f1f138a
+[2026-12-25 11:30:47 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): 'Bridgerton' season 5 release date set on Netflix for spring 2027
+[2026-12-25 11:30:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efca7b6be4b92b3521627f1f138a
+[2026-12-25 11:30:47 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on Netfli
+[2026-12-25 11:30:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 11:32:05 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once
+[2026-12-25 11:32:06 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1069 in / 477 out tokens
