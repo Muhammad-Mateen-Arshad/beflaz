@@ -43975,3 +43975,13 @@
 [2026-12-25 11:15:28 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1613 in / 529 out tokens
 [2026-12-25 11:16:07 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Privatisation Plan: Key Entities and Updates
 [2026-12-25 11:16:09 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1608 in / 513 out tokens
+[2026-12-25 11:16:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e507902f54ef58197cf54c76380d
+[2026-12-25 11:16:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-25 11:16:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e507a1b844be1ab507b6c6bc3453
+[2026-12-25 11:16:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on Netfli
+[2026-12-25 11:16:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e507a1b844be1ab507b6c6bc3453
+[2026-12-25 11:16:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): OTT Releases Today: Harry Potter, Emily in Paris 6 and other new movie
+[2026-12-25 11:16:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e507a1b844be1ab507b6c6bc3453
+[2026-12-25 11:16:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): Tom Holland’s ‘Spider-Man: Brand New Day’ Extended Cut Officially Hits
+[2026-12-25 11:16:38 AM] [DRAMAS_BOT] [SUCCESS] Published: Guillermo del Toro’s ‘Frankenstein’ Extended Cut Officially Hits Netflix in 1 Week
+[2026-12-25 11:16:40 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1614 in / 602 out tokens
