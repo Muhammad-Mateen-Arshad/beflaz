@@ -43899,3 +43899,19 @@
 [2026-12-25 03:38:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51774dc4e7ab3b28702cf78e44
 [2026-12-25 03:38:00 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-25 03:38:00 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-25 03:38:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de5186ab54522bb847b3be4e90f9
+[2026-12-25 03:38:00 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Tamiflu is one of the world's most-used flu drugs, but in a trial of f
+[2026-12-25 03:38:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de518f02f4a1599ee30d72f3c608
+[2026-12-25 03:38:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-25 03:38:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de518f02f4a1599ee30d72f3c608
+[2026-12-25 03:38:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 143/400 chars, resolved=True): Creative DIY ideas for keiki during the holiday break
+[2026-12-25 03:38:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de518f02f4a1599ee30d72f3c608
+[2026-12-25 03:38:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): Ranking Every Dinosaur In Jurassic World Dominion Worst To Best
+[2026-12-25 03:38:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51945224545bbad71d26b4d4b9
+[2026-12-25 03:38:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-25 03:38:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51945224545bbad71d26b4d4b9
+[2026-12-25 03:38:02 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-25 03:38:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de51945224545bbad71d26b4d4b9
+[2026-12-25 03:38:04 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-25 03:38:32 AM] [HISTORY_BOT] [SUCCESS] Published: Peacock Pottery, Burial Urns, Old Coins Point To Ancient Civilization In Tamil Nadu
+[2026-12-25 03:38:33 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 716 in / 531 out tokens
