@@ -44115,3 +44115,7 @@
 [2026-12-25 03:38:05 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1537 in / 522 out tokens
 [2026-12-25 05:59:32 PM] [NEWS_BOT] [SUCCESS] Published: Govt withdraws Al Jazeera's operating permission over regulatory non-compliance
 [2026-12-25 05:59:33 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 947 in / 511 out tokens
+[2026-12-25 05:59:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eaf067e2a4e7499ab3b9f7da21f0
+[2026-12-25 05:59:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite de
+[2026-12-25 06:00:10 PM] [JOBS_BOT] [SUCCESS] Published: How to Check If a Visa Is Original or Fake Guide 2026
+[2026-12-25 06:00:11 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1932 in / 664 out tokens
