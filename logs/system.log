@@ -43967,3 +43967,9 @@
 [2026-12-25 07:33:21 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-25 07:33:58 AM] [HISTORY_BOT] [SUCCESS] Published: Year end: Dinosaur, drones and festivities marked CO 150
 [2026-12-25 07:33:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1719 in / 569 out tokens
+[2026-12-25 11:11:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-25 11:11:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-25 11:13:56 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-25 11:14:37 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-25 11:15:27 AM] [NEWS_BOT] [SUCCESS] Published: 12 suspects arrested, case registered in connection with suicide attack in Khyber
+[2026-12-25 11:15:28 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1613 in / 529 out tokens
