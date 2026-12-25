@@ -43793,3 +43793,7 @@
 [2026-12-24 11:54:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): 10 New Dinosaur Discoveries From 2026 Include a “Hell Chicken” and a H
 [2026-12-24 11:54:55 PM] [HISTORY_BOT] [SUCCESS] Published: Mastodon Tooth Discovery: Julian donated fossil; museum will exhibit it
 [2026-12-24 11:54:57 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 451 in / 319 out tokens
+[2026-12-25 03:29:36 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 03:29:43 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-25 03:30:12 AM] [NEWS_BOT] [SUCCESS] Published: Shield investors from red tape, PM orders
+[2026-12-25 03:30:13 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1376 in / 554 out tokens
