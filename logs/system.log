@@ -44279,3 +44279,5 @@
 [2026-12-25 11:34:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd66042f4849a4a0e8ac4ef124c
 [2026-12-25 11:34:01 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
 [2026-12-25 11:34:01 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-25 11:36:45 PM] [NEWS_BOT] [SUCCESS] Published: Russia launches missile attack on Kyiv after Christmas ceasefire expires
+[2026-12-25 11:36:46 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1203 in / 539 out tokens
