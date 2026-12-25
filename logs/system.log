@@ -43953,3 +43953,12 @@
 [2026-12-25 07:31:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-25 07:32:36 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Purdue University Scholarship Application Guide 2027
 [2026-12-25 07:32:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1553 in / 569 out tokens
+[2026-12-25 07:32:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-25 07:32:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-25 07:32:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e1c168b314a64a540532f9187b36
+[2026-12-25 07:32:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-25 07:32:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e1c168b314a64a540532f9187b36
+[2026-12-25 07:32:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-25 07:32:40 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 07:33:18 AM] [HEALTH_BOT] [SUCCESS] Published: Eldercare outlook 2027: Eight shifts that will redefine India’s senior care industry
+[2026-12-25 07:33:19 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1654 in / 523 out tokens
