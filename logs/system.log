@@ -43962,3 +43962,8 @@
 [2026-12-25 07:32:40 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-25 07:33:18 AM] [HEALTH_BOT] [SUCCESS] Published: Eldercare outlook 2027: Eight shifts that will redefine India’s senior care industry
 [2026-12-25 07:33:19 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1654 in / 523 out tokens
+[2026-12-25 07:33:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e1c3fb4054adc914d3cf40126748
+[2026-12-25 07:33:20 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Tamiflu is one of the world's most-used flu drugs, but in a trial of f
+[2026-12-25 07:33:21 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 07:33:58 AM] [HISTORY_BOT] [SUCCESS] Published: Year end: Dinosaur, drones and festivities marked CO 150
+[2026-12-25 07:33:58 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1719 in / 569 out tokens
