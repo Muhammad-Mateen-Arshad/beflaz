@@ -44245,3 +44245,11 @@
 [2026-12-25 11:30:48 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-25 11:32:05 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once
 [2026-12-25 11:32:06 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1069 in / 477 out tokens
+[2026-12-25 11:32:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efcf682244a19a99a519fe44aa4f
+[2026-12-25 11:32:07 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 187/400 chars, resolved=True): Hungary opens scholarships for Kenyan students: How to qualify and app
+[2026-12-25 11:32:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 11:32:36 PM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 400): Scholarships for Pakistani Students in 2027: Deadlines, Funding and Ho
+[2026-12-25 11:32:37 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-25 11:32:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-25 11:33:26 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: USP Multan Admissions and Scholarships Spring 2027
+[2026-12-25 11:33:26 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 3476 in / 1347 out tokens
