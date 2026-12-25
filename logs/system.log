@@ -44281,3 +44281,19 @@
 [2026-12-25 11:34:01 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
 [2026-12-25 11:36:45 PM] [NEWS_BOT] [SUCCESS] Published: Russia launches missile attack on Kyiv after Christmas ceasefire expires
 [2026-12-25 11:36:46 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1203 in / 539 out tokens
+[2026-12-25 11:36:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe0e5725460a9670864560793ef
+[2026-12-25 11:36:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:36:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe0e5725460a9670864560793ef
+[2026-12-25 11:36:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-25 11:36:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 244/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-25 11:36:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe0fea884981ac5aee206e4c3a6
+[2026-12-25 11:36:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): After Alvida, things changed: Nabeel Shaukat Ali on the success of 'Da
+[2026-12-25 11:36:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe10240b4732857397116f22976
+[2026-12-25 11:36:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 136/400 chars, resolved=True): WhatsApp, ChatGPT lead Pakistan's most downloaded Apps in 2026
+[2026-12-25 11:36:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe10240b4732857397116f22976
+[2026-12-25 11:36:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Pakistan Staggers Bids for Three Power Distributors Through May 2027
+[2026-12-25 11:36:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe10240b4732857397116f22976
+[2026-12-25 11:36:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:36:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe10f23245c48422d660bcf7f00
+[2026-12-25 11:36:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:36:48 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 8}
