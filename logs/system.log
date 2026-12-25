@@ -44142,3 +44142,12 @@
 [2026-12-25 06:01:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eaf6fd0294423a84ea31c6d7ff39
 [2026-12-25 06:01:19 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-25 06:01:19 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-25 06:01:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eaf700c1242e38a6362fc57caa25
+[2026-12-25 06:01:20 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
+[2026-12-25 06:01:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eaf700c1242e38a6362fc57caa25
+[2026-12-25 06:01:35 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 143/400 chars, resolved=True): A new dinosaur discovery adds a piece to the evolutionary puzzle
+[2026-12-25 06:01:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eaf700c1242e38a6362fc57caa25
+[2026-12-25 06:01:35 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 91/400 chars, resolved=True): A very old Christmas tree: Nova Scotian finds pine cones potentially f
+[2026-12-25 06:01:37 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 06:02:03 PM] [HISTORY_BOT] [SUCCESS] Published: Bizarre Facts You Probably Didn't Know About The Grand Canyon
+[2026-12-25 06:02:05 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1557 in / 524 out tokens
