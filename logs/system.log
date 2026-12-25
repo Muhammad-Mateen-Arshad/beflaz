@@ -43851,3 +43851,19 @@
 [2026-12-25 03:36:45 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-25 03:37:10 AM] [NEWS_BOT] [SUCCESS] Published: IMF call to lower income tax threshold questioned
 [2026-12-25 03:37:10 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1592 in / 559 out tokens
+[2026-12-25 03:37:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4e74e7d43bb8b9136efe5dd60c
+[2026-12-25 03:37:12 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): UP provided govt jobs to 10.25 lakh youths in nearly 10 years: CM Adit
+[2026-12-25 03:37:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4e74e7d43bb8b9136efe5dd60c
+[2026-12-25 03:37:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 190/400 chars, resolved=True): Taliban just ousted female polio vaccinators. One woman's reaction: 'I
+[2026-12-25 03:37:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4f75e6246ca8d335cfad74bf92
+[2026-12-25 03:37:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 03:37:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4f75e6246ca8d335cfad74bf92
+[2026-12-25 03:37:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-25 03:37:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): ‘Quaid’s Pakistan is shining’: Shehbaz vows to turn Jinnah’s vision in
+[2026-12-25 03:37:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4f790854ae3bd7be9be54a057d
+[2026-12-25 03:37:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-25 03:37:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4f8728b40d3acebab29d92ff61
+[2026-12-25 03:37:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 03:37:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4f80d544aec955f90438a4a986
+[2026-12-25 03:37:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 03:37:28 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
