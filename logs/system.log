@@ -44119,3 +44119,7 @@
 [2026-12-25 05:59:34 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite de
 [2026-12-25 06:00:10 PM] [JOBS_BOT] [SUCCESS] Published: How to Check If a Visa Is Original or Fake Guide 2026
 [2026-12-25 06:00:11 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1932 in / 664 out tokens
+[2026-12-25 06:00:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2eaf2c9a9240f99429f1409ad13d5
+[2026-12-25 06:00:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-25 06:00:44 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s 2027 Lineup: All the Big Releases Awaited in the Coming Year
+[2026-12-25 06:00:46 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1499 in / 524 out tokens
