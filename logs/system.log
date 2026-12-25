@@ -44068,3 +44068,7 @@
 [2026-12-25 11:34:15 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1418 in / 485 out tokens
 [2026-12-25 03:30:04 PM] [NEWS_BOT] [SUCCESS] Published: President, PM praise Christian community's contributions to Pakistan's development in Christmas messages
 [2026-12-25 03:30:07 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1469 in / 493 out tokens
+[2026-12-25 03:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8c005fd94152bfaf93b4c2ac979
+[2026-12-25 03:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite de
+[2026-12-25 03:30:37 PM] [JOBS_BOT] [SUCCESS] Published: Ratlam Municipal Corporation Watchwoman Recruitment
+[2026-12-25 03:30:38 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1329 in / 441 out tokens
