@@ -44015,3 +44015,16 @@
 [2026-12-25 11:29:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-25 11:30:08 AM] [NEWS_BOT] [SUCCESS] Published: 'Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL
 [2026-12-25 11:30:09 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 844 in / 492 out tokens
+[2026-12-25 11:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e53c1cb934407b70ebd6f381403a
+[2026-12-25 11:30:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 142/400 chars, resolved=True): UP provided govt jobs to 10.25 lakh youths in nearly 10 years: CM Adit
+[2026-12-25 11:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e53c1cb934407b70ebd6f381403a
+[2026-12-25 11:30:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e53c2d6024ca889615e71d7dc1f8
+[2026-12-25 11:30:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e53c2d6024ca889615e71d7dc1f8
+[2026-12-25 11:30:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-25 11:30:11 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 292/400 chars, resolved=True): ‘Quaid’s Pakistan is shining’: Shehbaz vows to turn Jinnah’s vision in
+[2026-12-25 11:30:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e53c3d96143afa866f342c114d05
+[2026-12-25 11:30:11 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 11:31:27 AM] [JOBS_BOT] [SUCCESS] Published: NADRA and Passport Online Services for Overseas Pakistanis 2027
+[2026-12-25 11:31:28 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 892 in / 529 out tokens
