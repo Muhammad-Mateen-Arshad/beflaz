@@ -44072,3 +44072,12 @@
 [2026-12-25 03:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite de
 [2026-12-25 03:30:37 PM] [JOBS_BOT] [SUCCESS] Published: Ratlam Municipal Corporation Watchwoman Recruitment
 [2026-12-25 03:30:38 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1329 in / 441 out tokens
+[2026-12-25 03:30:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8c1e9e5947a0a7a195bfa1fa71f
+[2026-12-25 03:30:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-25 03:30:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8c1fc17d472bb3832bb4168f081
+[2026-12-25 03:30:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 156/300 chars, resolved=True): Bridgerton Season 5 Release Date: Francesca & Michaela In Netflix Teas
+[2026-12-25 03:30:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8c1fc17d472bb3832bb4168f081
+[2026-12-25 03:30:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): 'Bridgerton' Season 5 Release Date Set On Netflix For Spring 2027
+[2026-12-25 03:30:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-25 03:31:17 PM] [DRAMAS_BOT] [SUCCESS] Published: Bridgerton season 5 finally gets release date - and the first-look photos are here
+[2026-12-25 03:31:18 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 764 in / 392 out tokens
