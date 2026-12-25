@@ -44216,3 +44216,6 @@
 [2026-12-25 07:32:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec4c7824644f7a798bcad6d0953d
 [2026-12-25 07:32:26 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
 [2026-12-25 07:32:26 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2026-12-25 11:29:32 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 11:30:08 PM] [NEWS_BOT] [SUCCESS] Published: 138 officials served notices over social media activity
+[2026-12-25 11:30:09 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 915 in / 537 out tokens
