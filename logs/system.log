@@ -44169,3 +44169,13 @@
 [2026-12-25 07:31:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-25 07:31:02 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1761 in / 371 out tokens
 [2026-12-25 07:31:02 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'rejected': 1, 'thin': 7}
+[2026-12-25 07:31:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec476f42b402f9a22a29d4215cbb
+[2026-12-25 07:31:02 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-25 07:31:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec4772c9c4647aa238a93bb5b49e
+[2026-12-25 07:31:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): 'Bridgerton' season 5 release date set on Netflix for spring 2027
+[2026-12-25 07:31:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec4772c9c4647aa238a93bb5b49e
+[2026-12-25 07:31:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 50/300 chars, resolved=True): Netflix makes major release change to its steamiest show ever with fir
+[2026-12-25 07:31:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec4772c9c4647aa238a93bb5b49e
+[2026-12-25 07:31:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on Netfli
+[2026-12-25 07:31:31 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s Sci-Fi Masterpiece Officially Returns in 1 Month After a Nearly 3-Year Wait
+[2026-12-25 07:31:33 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 816 in / 452 out tokens
