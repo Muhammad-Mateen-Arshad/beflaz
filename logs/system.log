@@ -44153,3 +44153,19 @@
 [2026-12-25 06:02:05 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1557 in / 524 out tokens
 [2026-12-25 07:30:10 PM] [NEWS_BOT] [SUCCESS] Published: ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps
 [2026-12-25 07:30:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1756 in / 628 out tokens
+[2026-12-25 07:30:59 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Wars, Trump’s declining power and Europe’s discontent: The world in 20
+[2026-12-25 07:31:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec47313a544a6a22e0251c82ec53
+[2026-12-25 07:31:00 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-25 07:31:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec47313a544a6a22e0251c82ec53
+[2026-12-25 07:31:00 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 07:31:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 244/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-25 07:31:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec475e03247b6bc688e284104d1e
+[2026-12-25 07:31:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): After Alvida, things changed: Nabeel Shaukat Ali on the success of 'Da
+[2026-12-25 07:31:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec475c0db4914ac1555138ee18f6
+[2026-12-25 07:31:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Pakistan Staggers Bids for Three Power Distributors Through May 2027
+[2026-12-25 07:31:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec475c0db4914ac1555138ee18f6
+[2026-12-25 07:31:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Pakistan News | Latest Headlines & Stories | Reuters
+[2026-12-25 07:31:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ec475c0db4914ac1555138ee18f6
+[2026-12-25 07:31:02 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-25 07:31:02 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1761 in / 371 out tokens
+[2026-12-25 07:31:02 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'rejected': 1, 'thin': 7}
