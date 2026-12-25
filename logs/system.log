@@ -44012,3 +44012,6 @@
 [2026-12-25 11:17:22 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
 [2026-12-25 11:17:43 AM] [HISTORY_BOT] [SUCCESS] Published: Creative DIY ideas for keiki during the holiday break
 [2026-12-25 11:17:46 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1354 in / 436 out tokens
+[2026-12-25 11:29:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-25 11:30:08 AM] [NEWS_BOT] [SUCCESS] Published: 'Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL
+[2026-12-25 11:30:09 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 844 in / 492 out tokens
