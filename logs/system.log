@@ -44262,3 +44262,20 @@
 [2026-12-25 11:33:30 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-25 11:33:55 PM] [HEALTH_BOT] [SUCCESS] Published: Diets rich in vegetables, especially leafy greens, are linked to lower dementia risk
 [2026-12-25 11:33:56 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1463 in / 526 out tokens
+[2026-12-25 11:33:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd6533e04b51843dca5167ee3b4
+[2026-12-25 11:33:57 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
+[2026-12-25 11:33:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd6533e04b51843dca5167ee3b4
+[2026-12-25 11:33:57 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 91/400 chars, resolved=True): ‘A very old Christmas tree’: Nova Scotian finds pine cones potentially
+[2026-12-25 11:33:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd6533e04b51843dca5167ee3b4
+[2026-12-25 11:33:57 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 65/400 chars, resolved=True): Colorado fossils suggest underground nests helped animals survive the 
+[2026-12-25 11:33:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd65cb734854ba706b8eabf53dd
+[2026-12-25 11:33:58 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-25 11:33:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd66042f4849a4a0e8ac4ef124c
+[2026-12-25 11:33:58 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-25 11:34:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd66042f4849a4a0e8ac4ef124c
+[2026-12-25 11:34:01 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-25 11:34:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd66042f4849a4a0e8ac4ef124c
+[2026-12-25 11:34:01 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 166/400 chars, resolved=True): Secret society may have rebuilt civilization after apocalypse and left
+[2026-12-25 11:34:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efd66042f4849a4a0e8ac4ef124c
+[2026-12-25 11:34:01 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
+[2026-12-25 11:34:01 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
