@@ -44041,3 +44041,7 @@
 [2026-12-25 11:33:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5472ffec4e168d280afe1995bea
 [2026-12-25 11:33:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
 [2026-12-25 11:33:06 AM] [DRAMAS_BOT] [ERROR] Nothing published. Last error: RemoteProtocolError: Server disconnected without sending a response.
+[2026-12-25 11:33:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e547385864c1cbafda59227a290c
+[2026-12-25 11:33:09 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 187/400 chars, resolved=True): Hungary opens scholarships for Kenyan students: How to qualify and app
+[2026-12-25 11:33:35 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Lahore Spring 2027 Scholarships
+[2026-12-25 11:33:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1487 in / 499 out tokens
