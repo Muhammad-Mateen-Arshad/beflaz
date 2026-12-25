@@ -44062,3 +44062,7 @@
 [2026-12-25 11:33:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5493999042bb909eceeec9e9436
 [2026-12-25 11:33:39 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-25 11:33:39 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-25 11:33:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5494ccf6438c8196b4cd24c76d3
+[2026-12-25 11:33:40 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
+[2026-12-25 11:34:14 AM] [HISTORY_BOT] [SUCCESS] Published: Scarred Skull Bones Reveal Spinosaurus Was More Vicious Than We Thought
+[2026-12-25 11:34:15 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1418 in / 485 out tokens
