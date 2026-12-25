@@ -44028,3 +44028,16 @@
 [2026-12-25 11:30:11 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-25 11:31:27 AM] [JOBS_BOT] [SUCCESS] Published: NADRA and Passport Online Services for Overseas Pakistanis 2027
 [2026-12-25 11:31:28 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 892 in / 529 out tokens
+[2026-12-25 11:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e54101b2e442b8ead29358b457c9
+[2026-12-25 11:31:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-25 11:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e54113681468e8fdb26c7ae9fbf5
+[2026-12-25 11:31:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on Netfli
+[2026-12-25 11:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e54113681468e8fdb26c7ae9fbf5
+[2026-12-25 11:31:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): OTT Releases Today: Harry Potter, Emily in Paris 6 and other new movie
+[2026-12-25 11:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e54113681468e8fdb26c7ae9fbf5
+[2026-12-25 11:31:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): Tom Holland’s ‘Spider-Man: Brand New Day’ Extended Cut Officially Hits
+[2026-12-25 11:31:31 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-25 11:33:06 AM] [DRAMAS_BOT] [ERROR] What Canadians are watching this holiday weekend: Top 10 movies, serie -> RemoteProtocolError: Server disconnected without sending a response.
+[2026-12-25 11:33:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e5472ffec4e168d280afe1995bea
+[2026-12-25 11:33:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-25 11:33:06 AM] [DRAMAS_BOT] [ERROR] Nothing published. Last error: RemoteProtocolError: Server disconnected without sending a response.
