@@ -43878,3 +43878,7 @@
 [2026-12-25 03:37:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4fae9af4a8e9b975eb40765628
 [2026-12-25 03:37:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
 [2026-12-25 03:37:30 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
+[2026-12-25 03:37:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2de4fa52144f6f9b48e95f72f3f35
+[2026-12-25 03:37:31 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): AI, IT education essential to prepare youth for global future: Governo
+[2026-12-25 03:37:55 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: CPEC Knowledge Cooperation Scholarships for Youth
+[2026-12-25 03:37:56 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1678 in / 349 out tokens
