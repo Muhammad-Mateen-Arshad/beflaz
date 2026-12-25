@@ -44081,3 +44081,8 @@
 [2026-12-25 03:30:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-25 03:31:17 PM] [DRAMAS_BOT] [SUCCESS] Published: Bridgerton season 5 finally gets release date - and the first-look photos are here
 [2026-12-25 03:31:18 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 764 in / 392 out tokens
+[2026-12-25 03:32:59 PM] [SCHOLARSHIPS_BOT] [INFO] Rejected by quality gate (numbers not found in source: 100): Fully Funded AI and Large Language Models (LLM) Scholarship 2027 for A
+[2026-12-25 03:33:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e8c47088f4a999632c6182bfad93
+[2026-12-25 03:33:00 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 187/400 chars, resolved=True): Hungary opens scholarships for Kenyan students: How to qualify and app
+[2026-12-25 03:33:24 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Allama Muhammad Iqbal Scholarship Updates 2025-2026
+[2026-12-25 03:33:25 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 2 calls, 2620 in / 1065 out tokens
