@@ -43848,3 +43848,6 @@
 [2026-12-25 03:31:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-25 03:32:34 AM] [HISTORY_BOT] [SUCCESS] Published: 10 New Dinosaur Discoveries From 2026 Include a “Hell Chicken” and a Heron-Like Hunter
 [2026-12-25 03:32:35 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1728 in / 719 out tokens
+[2026-12-25 03:36:45 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-25 03:37:10 AM] [NEWS_BOT] [SUCCESS] Published: IMF call to lower income tax threshold questioned
+[2026-12-25 03:37:10 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1592 in / 559 out tokens
