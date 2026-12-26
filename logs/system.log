@@ -44361,3 +44361,16 @@
 [2026-12-26 03:30:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-26 03:30:57 AM] [JOBS_BOT] [SUCCESS] Published: PPSC Announces Results for Multiple Punjab Jobs
 [2026-12-26 03:30:58 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1135 in / 731 out tokens
+[2026-12-26 03:30:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f34f24a1f435abb369802fe6a12e
+[2026-12-26 03:30:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 03:30:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f34f3485647328a11ddefc266924
+[2026-12-26 03:30:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 150/300 chars, resolved=True): Netflix officially confirms Bridgerton season 5 release date in new te
+[2026-12-26 03:30:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f34f3485647328a11ddefc266924
+[2026-12-26 03:30:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on Netfli
+[2026-12-26 03:30:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f34f3485647328a11ddefc266924
+[2026-12-26 03:30:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): 'Bridgerton' Season 5 Release Date Set On Netflix For Spring 2027
+[2026-12-26 03:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f34f3485647328a11ddefc266924
+[2026-12-26 03:31:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): 'Wednesday', 'One Piece' Among 19 Netflix Series To Return In 2027
+[2026-12-26 03:31:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f34f460a74495a045ffeca1ddd22
+[2026-12-26 03:31:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-26 03:31:00 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
