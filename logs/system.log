@@ -44486,3 +44486,7 @@
 [2026-12-26 07:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on Netfli
 [2026-12-26 07:30:52 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s New 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot
 [2026-12-26 07:30:53 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 937 in / 538 out tokens
+[2026-12-26 07:30:54 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): River City Growth, Tauranga Sea Air, and Fees Priced Paper by Paper
+[2026-12-26 07:30:56 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-26 07:31:26 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Kenya 180,000 Bed Student Accommodation Plan Overview
+[2026-12-26 07:31:26 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 719 in / 424 out tokens
