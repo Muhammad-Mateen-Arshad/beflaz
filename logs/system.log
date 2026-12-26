@@ -44679,3 +44679,18 @@
 [2026-12-26 03:39:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-26 03:45:04 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘A Quiet Place: Part 3’ Star’s New Netflix Movie Officially Sets Streaming Release
 [2026-12-26 03:45:05 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1193 in / 528 out tokens
+[2026-12-26 03:45:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fe101f8af4926bba8b8d086fb2c0
+[2026-12-26 03:45:06 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hungary scholarship opens for Nigerians in 2027, DSA sets December 202
+[2026-12-26 03:45:06 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Taichung Tuition Without Taipei Prices: Asia University's NT$47,170 Se
+[2026-12-26 03:45:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fe101f8af4926bba8b8d086fb2c0
+[2026-12-26 03:45:21 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Cutting MOScholars won't fix Missouri school budgets | Opinion
+[2026-12-26 03:45:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fe101f8af4926bba8b8d086fb2c0
+[2026-12-26 03:45:21 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin
+[2026-12-26 03:45:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fe111ebf343cbaaa73aa952302f9
+[2026-12-26 03:45:22 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 'Pink for girls, blue for boys': CM says students to get Apple laptops
+[2026-12-26 03:45:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fe111ebf343cbaaa73aa952302f9
+[2026-12-26 03:45:22 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-26 03:45:23 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-26 03:45:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-26 03:55:24 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Government Merit Scholarships and Youth Initiatives
+[2026-12-26 03:55:26 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1300 in / 387 out tokens
