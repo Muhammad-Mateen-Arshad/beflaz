@@ -44560,3 +44560,20 @@
 [2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2a67844a92b40de6f8a9f61f1
 [2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
 [2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-26 10:42:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2b007944be8ffd6a4a0443142
+[2026-12-26 10:42:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 178/400 chars, resolved=True): How did a fish thought extinct since the dinosaurs turn up alive?
+[2026-12-26 10:42:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2b9f3949a0ac666d904598d47
+[2026-12-26 10:42:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-26 10:42:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2b9f3949a0ac666d904598d47
+[2026-12-26 10:42:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Giant Triceratops skeleton reveals why a healthy adult could be danger
+[2026-12-26 10:42:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2bc5a94eda90dc8dffda850ae
+[2026-12-26 10:42:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-26 10:42:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2bc5a94eda90dc8dffda850ae
+[2026-12-26 10:42:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-26 10:42:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2bc5a94eda90dc8dffda850ae
+[2026-12-26 10:42:54 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-26 10:42:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2bc5a94eda90dc8dffda850ae
+[2026-12-26 10:42:54 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
+[2026-12-26 10:42:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2ec02449959240edf30dfd0cf
+[2026-12-26 10:42:54 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): Deadly prehistoric snakes the length of a bus, 7 tonne crocodiles and 
+[2026-12-26 10:42:54 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
