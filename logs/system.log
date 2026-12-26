@@ -44416,3 +44416,7 @@
 [2026-12-26 03:34:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-26 03:35:08 AM] [JOBS_BOT] [SUCCESS] Published: PPSC PMS Final Results 2026: 98 Candidates Selected
 [2026-12-26 03:35:09 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 975 in / 530 out tokens
+[2026-12-26 03:35:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f35ed0f1e4336a0c3b7a2722818f
+[2026-12-26 03:35:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 03:35:44 AM] [DRAMAS_BOT] [SUCCESS] Published: Wednesday Season 3 Release Window Officially Confirmed By Netflix
+[2026-12-26 03:35:45 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 930 in / 541 out tokens
