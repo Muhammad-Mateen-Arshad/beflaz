@@ -44543,3 +44543,20 @@
 [2026-12-26 10:42:23 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
 [2026-12-26 10:42:47 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Wyoming Scholarships and Financial Aid Guide
 [2026-12-26 10:42:48 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1569 in / 601 out tokens
+[2026-12-26 10:42:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-26 10:42:49 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a29c127466d90ff9573e8a2ddb
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a29c127466d90ff9573e8a2ddb
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a29c127466d90ff9573e8a2ddb
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 141/800 chars, resolved=True): Worst health habits for people 55 and up, according to longevity exper
+[2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a29c127466d90ff9573e8a2ddb
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 112/800 chars, resolved=True): The good news we learned about aging this year
+[2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2a67844a92b40de6f8a9f61f1
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): OC Fitness Coach Expands Healthy Aging Initiative in Orange County, Ca
+[2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2a67844a92b40de6f8a9f61f1
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-26 10:42:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2a67844a92b40de6f8a9f61f1
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
+[2026-12-26 10:42:50 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
