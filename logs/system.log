@@ -44514,3 +44514,19 @@
 [2026-12-26 10:41:02 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-26 10:41:30 AM] [NEWS_BOT] [SUCCESS] Published: Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal
 [2026-12-26 10:41:31 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1330 in / 481 out tokens
+[2026-12-26 10:41:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dc2dc24617b4073d73f7c1801
+[2026-12-26 10:41:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 10:41:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dcda6e4f25a51f9691dfe8f45
+[2026-12-26 10:41:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 10:41:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 244/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-26 10:41:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dd839f442487df9ce70def421
+[2026-12-26 10:41:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): After Alvida, things changed: Nabeel Shaukat Ali on the success of 'Da
+[2026-12-26 10:41:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dd87cb4765946617114a25da4
+[2026-12-26 10:41:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Pakistan Staggers Bids for Three Power Distributors Through May 2027
+[2026-12-26 10:41:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dd87cb4765946617114a25da4
+[2026-12-26 10:41:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 10:41:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dd2949490abcf0e744a4fe816
+[2026-12-26 10:41:33 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 10:41:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dd52cc405b9d236f68c8456f9
+[2026-12-26 10:41:34 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Punjab Counter Narcotics Force CNF Jobs 2026–2027 Excise, Taxation & N
+[2026-12-26 10:41:34 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
