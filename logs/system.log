@@ -44530,3 +44530,7 @@
 [2026-12-26 10:41:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99dd52cc405b9d236f68c8456f9
 [2026-12-26 10:41:34 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Punjab Counter Narcotics Force CNF Jobs 2026–2027 Excise, Taxation & N
 [2026-12-26 10:41:34 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
+[2026-12-26 10:41:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99de7f6941f599d9a00aa545394
+[2026-12-26 10:41:35 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 10:42:05 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's Upcoming Epic Fantasy Movie Officially Rewrites The Rules After 76 Years
+[2026-12-26 10:42:07 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1594 in / 515 out tokens
