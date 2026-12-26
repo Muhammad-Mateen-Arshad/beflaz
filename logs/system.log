@@ -44793,3 +44793,19 @@
 [2026-12-26 05:07:52 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1714 in / 544 out tokens
 [2026-12-26 07:29:54 PM] [NEWS_BOT] [SUCCESS] Published: 2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile
 [2026-12-26 07:29:55 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1519 in / 461 out tokens
+[2026-12-26 07:29:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b46fd54a3abe3e14f5e818106
+[2026-12-26 07:29:56 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-26 07:29:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b46fd54a3abe3e14f5e818106
+[2026-12-26 07:29:56 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
+[2026-12-26 07:29:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b46fd54a3abe3e14f5e818106
+[2026-12-26 07:29:56 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 07:29:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b5b8314c46bd4e2a1197883cd
+[2026-12-26 07:29:57 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 07:29:57 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 280/400 chars, resolved=True): Zardari signs four laws, including Sweeping Federal Property Managemen
+[2026-12-26 07:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b6a1b5445f900983e1ffc6e23
+[2026-12-26 07:29:58 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 07:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b6817a4dffbedad824be57b27
+[2026-12-26 07:29:58 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Overseas Pakistanis to access passport and NADRA services online from 
+[2026-12-26 07:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b6817a4dffbedad824be57b27
+[2026-12-26 07:29:58 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 07:29:59 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
