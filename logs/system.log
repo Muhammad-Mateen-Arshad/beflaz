@@ -44731,3 +44731,19 @@
 [2026-12-26 05:05:08 PM] [NEWS_BOT] [SUCCESS] Published: Costly electricity, flour reverse weekly inflation's declining trend
 [2026-12-26 05:05:08 PM] [NEWS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
 [2026-12-26 05:05:09 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 2181 in / 642 out tokens
+[2026-12-26 05:05:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c5074c4e269a94d054c133a82
+[2026-12-26 05:05:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-26 05:05:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c5074c4e269a94d054c133a82
+[2026-12-26 05:05:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
+[2026-12-26 05:05:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c5074c4e269a94d054c133a82
+[2026-12-26 05:05:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 05:05:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c6bda643b7b36558062dd437c
+[2026-12-26 05:05:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 05:05:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 280/400 chars, resolved=True): Zardari signs four laws, including Sweeping Federal Property Managemen
+[2026-12-26 05:05:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c7e5cd43439b737ab168baca1
+[2026-12-26 05:05:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 05:05:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c75c8742918ff37c05eaa183c
+[2026-12-26 05:05:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Overseas Pakistanis to access passport and NADRA services online from 
+[2026-12-26 05:05:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c75c8742918ff37c05eaa183c
+[2026-12-26 05:05:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 05:05:12 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
