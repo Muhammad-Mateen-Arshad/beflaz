@@ -44970,3 +44970,5 @@
 [2026-12-26 11:31:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e36ff064524a3e626e53180d87
 [2026-12-26 11:31:03 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
 [2026-12-26 11:31:03 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-26 11:31:27 PM] [HISTORY_BOT] [SUCCESS] Published: World's only known Triceratops herd to go on view at Dallas' Perot Museum in 2027
+[2026-12-26 11:31:28 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1192 in / 551 out tokens
