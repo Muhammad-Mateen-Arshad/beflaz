@@ -44476,3 +44476,13 @@
 [2026-12-26 07:30:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6d001a3a4173a438bb5d8365698
 [2026-12-26 07:30:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Punjab Counter Narcotics Force CNF Jobs 2026–2027 Excise, Taxation & N
 [2026-12-26 07:30:08 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
+[2026-12-26 07:30:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6d0147974ef6b8b93604f933053
+[2026-12-26 07:30:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 07:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6d01e48f4be9a79077168201b5e
+[2026-12-26 07:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 148/300 chars, resolved=True): Netflix’s adaptation of 91-year-old franchise confirms season 2 releas
+[2026-12-26 07:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6d01e48f4be9a79077168201b5e
+[2026-12-26 07:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 150/300 chars, resolved=True): Netflix officially confirms Bridgerton season 5 release date in new te
+[2026-12-26 07:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6d01e48f4be9a79077168201b5e
+[2026-12-26 07:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 199/300 chars, resolved=True): New OTT releases to watch this weekend: 9 new movies & shows on Netfli
+[2026-12-26 07:30:52 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix’s New 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot
+[2026-12-26 07:30:53 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 937 in / 538 out tokens
