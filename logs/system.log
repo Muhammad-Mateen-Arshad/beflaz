@@ -44534,3 +44534,12 @@
 [2026-12-26 10:41:35 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
 [2026-12-26 10:42:05 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix's Upcoming Epic Fantasy Movie Officially Rewrites The Rules After 76 Years
 [2026-12-26 10:42:07 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1594 in / 515 out tokens
+[2026-12-26 10:42:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99ff720a49bf9f53d9664d074a2
+[2026-12-26 10:42:07 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hungary scholarship opens for Nigerians in 2027, DSA sets December 202
+[2026-12-26 10:42:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f99ff720a49bf9f53d9664d074a2
+[2026-12-26 10:42:23 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Cutting MOScholars won't fix Missouri school budgets | Opinion
+[2026-12-26 10:42:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a0f92564aee809e42df39e1994
+[2026-12-26 10:42:23 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 'Pink for girls, blue for boys': CM says students to get Apple laptops
+[2026-12-26 10:42:23 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
+[2026-12-26 10:42:47 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Wyoming Scholarships and Financial Aid Guide
+[2026-12-26 10:42:48 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1569 in / 601 out tokens
