@@ -44577,3 +44577,5 @@
 [2026-12-26 10:42:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f9a2ec02449959240edf30dfd0cf
 [2026-12-26 10:42:54 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): Deadly prehistoric snakes the length of a bus, 7 tonne crocodiles and 
 [2026-12-26 10:42:54 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-26 11:30:04 AM] [NEWS_BOT] [SUCCESS] Published: Murder case registered after TikToker found shot dead at home near Charsadda-Mardan border
+[2026-12-26 11:30:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 715 in / 504 out tokens

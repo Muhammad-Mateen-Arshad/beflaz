@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:d73eaa84a8c7eeff": {
-   "s": "posted",
-   "n": "news",
-   "t": "Govt reduces petrol price by Re0.66 per litre, raises high-speed diesel rate by Re0.52",
-   "at": "2026-10-09T23:38:30+00:00"
-  },
-  "t:5471570f3edc288b": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Nigeria’s industrial policy needs factories, not paper – Ex-UNIDO chief",
-   "at": "2026-10-09T23:38:49+00:00"
-  },
   "u:916040951340f527": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "Office of Scholarships & Financial Aid",
    "at": "2026-12-26T10:42:47+00:00"
+  },
+  "t:c6275628d8eda8fc": {
+   "s": "posted",
+   "n": "news",
+   "t": "Murder case registered after TikToker found shot dead at home near Charsadda-Mardan border",
+   "at": "2026-12-26T11:30:04+00:00"
+  },
+  "u:6679de33afd5a0ab": {
+   "s": "posted",
+   "n": "news",
+   "t": "Murder case registered after TikToker found shot dead at home near Charsadda-Mardan border",
+   "at": "2026-12-26T11:30:04+00:00"
   }
  }
 }
