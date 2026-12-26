@@ -44607,3 +44607,11 @@
 [2026-12-26 11:30:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa542ec384905814c274cfa9ee3a
 [2026-12-26 11:30:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
 [2026-12-26 11:30:10 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 11}
+[2026-12-26 11:30:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa542e3f14d1f987bc3b5dfd4fde
+[2026-12-26 11:30:11 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hungary scholarship opens for Nigerians in 2027, DSA sets December 202
+[2026-12-26 11:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa542e3f14d1f987bc3b5dfd4fde
+[2026-12-26 11:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Cutting MOScholars won't fix Missouri school budgets | Opinion
+[2026-12-26 11:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa5525eda4cf08599201194021c6
+[2026-12-26 11:30:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 'Pink for girls, blue for boys': CM says students to get Apple laptops
+[2026-12-26 11:30:27 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
+[2026-12-26 11:30:27 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'already_seen': 16, 'tried': 4, 'thin': 4}
