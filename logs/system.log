@@ -44394,3 +44394,8 @@
 [2026-12-26 03:31:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f351ca37d4c8787a9371e9cb5f54
 [2026-12-26 03:31:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-26 03:31:41 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-26 03:31:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f351dcf2643199d021d86fb8aa8f
+[2026-12-26 03:31:41 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
+[2026-12-26 03:31:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 03:32:17 AM] [HISTORY_BOT] [SUCCESS] Published: Thailand’s dinosaur kingdom: How prehistoric giants could revive the fortunes of the forgotten northeast
+[2026-12-26 03:32:18 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1542 in / 578 out tokens
