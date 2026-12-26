@@ -44649,3 +44649,12 @@
 [2026-12-26 11:30:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa55994e34983bc0210772396dbc
 [2026-12-26 11:30:33 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): Deadly prehistoric snakes the length of a bus, 7 tonne crocodiles and 
 [2026-12-26 11:30:33 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 8}
+[2026-12-26 03:29:30 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-26 03:32:28 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-26 03:32:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-26 03:32:54 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-26 03:33:24 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-26 03:35:28 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-26 03:36:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-26 03:39:09 PM] [NEWS_BOT] [SUCCESS] Published: President signs 4 bills into law, including one creating authority to develop federal properties
+[2026-12-26 03:39:10 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1457 in / 554 out tokens
