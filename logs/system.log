@@ -44866,3 +44866,14 @@
 [2026-12-26 11:18:24 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-26 11:19:03 PM] [JOBS_BOT] [SUCCESS] Published: FIA Fake Overseas Job Offer Warning and Crackdown Updates
 [2026-12-26 11:19:04 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1442 in / 478 out tokens
+[2026-12-26 11:19:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304b68071d4580a990d817e124bf5
+[2026-12-26 11:19:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 11:19:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304b68732643ffb15884d7b6d9707
+[2026-12-26 11:19:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-26 11:19:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304b69a54641f2a2f16d3fc3f51e4
+[2026-12-26 11:19:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 30/300 chars, resolved=True): Wednesday season 3 release window confirmed by Netflix alongside 19 se
+[2026-12-26 11:19:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304b69a54641f2a2f16d3fc3f51e4
+[2026-12-26 11:19:05 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 45/300 chars, resolved=True): Untamed Fans Can Finally Relax: Season 2 Is Officially Coming in 2027
+[2026-12-26 11:19:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304b6aea164ee58e203e010f116c6
+[2026-12-26 11:19:06 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-26 11:19:06 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
