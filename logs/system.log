@@ -44928,3 +44928,15 @@
 [2026-12-26 11:30:15 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-26 11:30:39 PM] [JOBS_BOT] [SUCCESS] Published: Chad Military Update: Security Notice and Key Details
 [2026-12-26 11:30:39 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1842 in / 345 out tokens
+[2026-12-26 11:30:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e20aa954da8bbfc8c613e1b956
+[2026-12-26 11:30:40 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 11:30:41 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-26 11:30:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e21738a46268a09b45ce2cb9ca
+[2026-12-26 11:30:41 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-26 11:30:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e21dd724709a776f363963ea83
+[2026-12-26 11:30:42 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 30/300 chars, resolved=True): Wednesday season 3 release window confirmed by Netflix alongside 19 se
+[2026-12-26 11:30:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e21dd724709a776f363963ea83
+[2026-12-26 11:30:42 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 45/300 chars, resolved=True): Untamed Fans Can Finally Relax: Season 2 Is Officially Coming in 2027
+[2026-12-26 11:30:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e22294d41ee941dbea06505069
+[2026-12-26 11:30:42 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-26 11:30:42 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 11}
