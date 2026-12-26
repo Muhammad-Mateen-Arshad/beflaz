@@ -44579,3 +44579,19 @@
 [2026-12-26 10:42:54 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
 [2026-12-26 11:30:04 AM] [NEWS_BOT] [SUCCESS] Published: Murder case registered after TikToker found shot dead at home near Charsadda-Mardan border
 [2026-12-26 11:30:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 715 in / 504 out tokens
+[2026-12-26 11:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa53da3764d7a8414370d3c95c74
+[2026-12-26 11:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
+[2026-12-26 11:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa53e74a042ce9c729148d209a2c
+[2026-12-26 11:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 11:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 244/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-26 11:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa53eb0034bd3b76d259b3a5e6ad
+[2026-12-26 11:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): After Alvida, things changed: Nabeel Shaukat Ali on the success of 'Da
+[2026-12-26 11:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa53f0530416ca54a4cd88f211b1
+[2026-12-26 11:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Pakistan Staggers Bids for Three Power Distributors Through May 2027
+[2026-12-26 11:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa53f0530416ca54a4cd88f211b1
+[2026-12-26 11:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 11:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa53f5d394f508dd69dfc74cc0d7
+[2026-12-26 11:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 11:30:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fa53fef9b4dc8ae2e05a17e33d5f
+[2026-12-26 11:30:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Punjab Counter Narcotics Force CNF Jobs 2026–2027 Excise, Taxation & N
+[2026-12-26 11:30:08 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
