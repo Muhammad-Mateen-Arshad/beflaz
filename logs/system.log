@@ -44728,3 +44728,6 @@
 [2026-12-26 03:55:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fe3721b4b46dba2cc7b2beb980e1
 [2026-12-26 03:55:33 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
 [2026-12-26 03:55:33 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-26 05:05:08 PM] [NEWS_BOT] [SUCCESS] Published: Costly electricity, flour reverse weekly inflation's declining trend
+[2026-12-26 05:05:08 PM] [NEWS_BOT] [WARN] Telegram sendPhoto failed (('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))), falling back to text
+[2026-12-26 05:05:09 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 2181 in / 642 out tokens
