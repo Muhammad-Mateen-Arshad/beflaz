@@ -44747,3 +44747,11 @@
 [2026-12-26 05:05:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c75c8742918ff37c05eaa183c
 [2026-12-26 05:05:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-26 05:05:12 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-26 05:05:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff3c8b95b48daa9ff5e620a05e3d
+[2026-12-26 05:05:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 05:05:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-26 05:05:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-26 05:05:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-26 05:05:37 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 05:06:12 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week and Top 10 Movies & Series: December 26, 2026
+[2026-12-26 05:06:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1938 in / 617 out tokens
