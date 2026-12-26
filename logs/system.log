@@ -44507,3 +44507,7 @@
 [2026-12-26 07:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6d51d78e48f5a4a4d4edd08b7cc
 [2026-12-26 07:31:29 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-26 07:31:29 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-26 07:31:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f6d52e2084f9a9dfe342f75d2fc0
+[2026-12-26 07:31:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
+[2026-12-26 07:31:51 AM] [HISTORY_BOT] [SUCCESS] Published: A 100-million-year-old ichthyosaur fossil was found in a Roman rubbish pit in England; the 1,900-year-old discovery provides the earliest evidence of deliberate fossil ...
+[2026-12-26 07:31:52 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 809 in / 304 out tokens
