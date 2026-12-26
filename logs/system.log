@@ -44859,3 +44859,6 @@
 [2026-12-26 07:31:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30162951b141bea4428948511b337
 [2026-12-26 07:31:55 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
 [2026-12-26 07:31:55 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 8}
+[2026-12-26 11:11:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-26 11:13:44 PM] [NEWS_BOT] [SUCCESS] Published: GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded
+[2026-12-26 11:13:45 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1430 in / 540 out tokens

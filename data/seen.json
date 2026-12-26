@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:a2d627fae754c20c": {
-   "s": "posted",
-   "n": "news",
-   "t": "World Economic Forum presents case for ‘administrative redesign’ in Pakistan",
-   "at": "2026-10-10T03:30:00+00:00"
-  },
-  "t:342b3ec4089359d8": {
-   "s": "posted",
-   "n": "scholarships",
-   "t": "AI Scholarships in UK for Pakistani Students",
-   "at": "2026-10-10T03:30:54+00:00"
-  },
   "u:3a001efa164dbf25": {
    "s": "posted",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "How Savannah Energy is turning energy investment into economic value across Africa",
    "at": "2026-12-26T19:31:46+00:00"
+  },
+  "t:9d1a526997d18cb4": {
+   "s": "posted",
+   "n": "news",
+   "t": "GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded",
+   "at": "2026-12-26T23:13:44+00:00"
+  },
+  "u:68294aa38383d9a7": {
+   "s": "posted",
+   "n": "news",
+   "t": "GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded",
+   "at": "2026-12-26T23:13:44+00:00"
   }
  }
 }
