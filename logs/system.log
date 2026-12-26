@@ -44674,3 +44674,8 @@
 [2026-12-26 03:39:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fdfa1dcd343daa21724dd9a446f1
 [2026-12-26 03:39:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Punjab Counter Narcotics Force CNF Jobs 2026–2027 Excise, Taxation & N
 [2026-12-26 03:39:13 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-26 03:39:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fdfa20e8043ba951385d6e65e03f
+[2026-12-26 03:39:14 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 03:39:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-26 03:45:04 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘A Quiet Place: Part 3’ Star’s New Netflix Movie Officially Sets Streaming Release
+[2026-12-26 03:45:05 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1193 in / 528 out tokens
