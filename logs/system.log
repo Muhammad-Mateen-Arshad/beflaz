@@ -44816,3 +44816,12 @@
 [2026-12-26 07:30:03 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-26 07:30:39 PM] [DRAMAS_BOT] [SUCCESS] Published: Bridgerton confirms season five release date and romance
 [2026-12-26 07:30:40 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 810 in / 378 out tokens
+[2026-12-26 07:30:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015e0b20645678f987e16e67c950
+[2026-12-26 07:30:41 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hungary scholarship opens for Nigerians in 2027, DSA sets December 202
+[2026-12-26 07:30:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015e0b20645678f987e16e67c950
+[2026-12-26 07:30:56 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Cutting MOScholars won't fix Missouri school budgets | Opinion
+[2026-12-26 07:30:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015e0b20645678f987e16e67c950
+[2026-12-26 07:30:56 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin
+[2026-12-26 07:30:57 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 07:31:46 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Savannah Energy SEE-IT Scholarship Programme in Nigeria
+[2026-12-26 07:31:48 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1544 in / 525 out tokens
