@@ -44914,3 +44914,17 @@
 [2026-12-26 11:29:31 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-26 11:30:11 PM] [NEWS_BOT] [SUCCESS] Published: ECB chief questions PSL spending; Multan Sultans owner terms remarks ‘colonial and racist’
 [2026-12-26 11:30:11 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1536 in / 512 out tokens
+[2026-12-26 11:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e0485c748128ec898f22a728da
+[2026-12-26 11:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-26 11:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e0485c748128ec898f22a728da
+[2026-12-26 11:30:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
+[2026-12-26 11:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e05871b4edabf741eb9bcc6552
+[2026-12-26 11:30:13 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 11:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 281/400 chars, resolved=True): Shehbaz pays tribute to Benazir, vows to uphold democratic values
+[2026-12-26 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e0650f443039b8b7621b655929
+[2026-12-26 11:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): IDF says it killed some 30 terror operatives in Gaza over past week, h
+[2026-12-26 11:30:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e0650f443039b8b7621b655929
+[2026-12-26 11:30:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Pakistan closes Al Jazeera's Islamabad bureau over regulatory issues
+[2026-12-26 11:30:15 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 11:30:39 PM] [JOBS_BOT] [SUCCESS] Published: Chad Military Update: Security Notice and Key Details
+[2026-12-26 11:30:39 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1842 in / 345 out tokens
