@@ -44511,3 +44511,6 @@
 [2026-12-26 07:31:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
 [2026-12-26 07:31:51 AM] [HISTORY_BOT] [SUCCESS] Published: A 100-million-year-old ichthyosaur fossil was found in a Roman rubbish pit in England; the 1,900-year-old discovery provides the earliest evidence of deliberate fossil ...
 [2026-12-26 07:31:52 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 809 in / 304 out tokens
+[2026-12-26 10:41:02 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-26 10:41:30 AM] [NEWS_BOT] [SUCCESS] Published: Largest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal
+[2026-12-26 10:41:31 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1330 in / 481 out tokens
