@@ -44809,3 +44809,10 @@
 [2026-12-26 07:29:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b6817a4dffbedad824be57b27
 [2026-12-26 07:29:58 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-26 07:29:59 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2026-12-26 07:29:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3015b71d874fada62a22ef6b7c90c
+[2026-12-26 07:29:59 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-26 07:30:00 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-26 07:30:01 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 263/300 chars, resolved=True): Super Cup Prize Money Could Help Lazio Unlock Transfer Market
+[2026-12-26 07:30:03 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 07:30:39 PM] [DRAMAS_BOT] [SUCCESS] Published: Bridgerton confirms season five release date and romance
+[2026-12-26 07:30:40 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 810 in / 378 out tokens
