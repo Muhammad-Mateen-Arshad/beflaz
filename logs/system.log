@@ -44862,3 +44862,7 @@
 [2026-12-26 11:11:25 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-26 11:13:44 PM] [NEWS_BOT] [SUCCESS] Published: GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded
 [2026-12-26 11:13:45 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1430 in / 540 out tokens
+[2026-12-26 11:13:47 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 11:18:24 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-26 11:19:03 PM] [JOBS_BOT] [SUCCESS] Published: FIA Fake Overseas Job Offer Warning and Crackdown Updates
+[2026-12-26 11:19:04 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1442 in / 478 out tokens
