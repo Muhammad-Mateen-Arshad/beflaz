@@ -44344,3 +44344,6 @@
 [2026-12-25 11:37:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2efe32a10a4ab6b9587447d05c308
 [2026-12-25 11:37:25 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Egypt unearths three sarcophagi linked to Ramses II’s son, wife in Saq
 [2026-12-25 11:37:25 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-26 03:29:35 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 03:30:23 AM] [NEWS_BOT] [SUCCESS] Published: Over three-quarters of PSDP projects hit by delays
+[2026-12-26 03:30:24 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1551 in / 492 out tokens
