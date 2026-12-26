@@ -44402,3 +44402,17 @@
 [2026-12-26 03:34:02 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-26 03:34:25 AM] [NEWS_BOT] [SUCCESS] Published: World rallies behind Pakistan after deadly KP bombing
 [2026-12-26 03:34:26 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1417 in / 406 out tokens
+[2026-12-26 03:34:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f35c364a243969991c25819260ad
+[2026-12-26 03:34:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 03:34:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 244/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-26 03:34:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f35c426e54800a608ebad8dfd81d
+[2026-12-26 03:34:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): After Alvida, things changed: Nabeel Shaukat Ali on the success of 'Da
+[2026-12-26 03:34:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f35c4c0c0484495e319b0c192c91
+[2026-12-26 03:34:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 119/400 chars, resolved=True): Pakistan Staggers Bids for Three Power Distributors Through May 2027
+[2026-12-26 03:34:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f35c4c0c0484495e319b0c192c91
+[2026-12-26 03:34:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 03:34:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f35c597264be2a597f13c8f4c711
+[2026-12-26 03:34:29 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-26 03:34:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 03:35:08 AM] [JOBS_BOT] [SUCCESS] Published: PPSC PMS Final Results 2026: 98 Candidates Selected
+[2026-12-26 03:35:09 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 975 in / 530 out tokens
