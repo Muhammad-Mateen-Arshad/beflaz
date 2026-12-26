@@ -44755,3 +44755,12 @@
 [2026-12-26 05:05:37 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-26 05:06:12 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week and Top 10 Movies & Series: December 26, 2026
 [2026-12-26 05:06:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1938 in / 617 out tokens
+[2026-12-26 05:06:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff4193b8f4457b4b0b585139dde1
+[2026-12-26 05:06:34 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hungary scholarship opens for Nigerians in 2027, DSA sets December 202
+[2026-12-26 05:06:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff4193b8f4457b4b0b585139dde1
+[2026-12-26 05:06:49 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Cutting MOScholars won't fix Missouri school budgets | Opinion
+[2026-12-26 05:06:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ff4193b8f4457b4b0b585139dde1
+[2026-12-26 05:06:49 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin
+[2026-12-26 05:06:50 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): Oxford Without the Spires Price Tag Myth: Brookes, Headington and Hone
+[2026-12-26 05:07:11 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Youth Exiting Care Supports and Funding Overview
+[2026-12-26 05:07:23 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1859 in / 543 out tokens
