@@ -44440,3 +44440,20 @@
 [2026-12-26 03:35:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f361627a94700ad47a37e0d98798
 [2026-12-26 03:35:50 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-26 03:35:50 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-26 03:35:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f361726544588bf7eaf2a9a03b7b
+[2026-12-26 03:35:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 193/400 chars, resolved=True): Very old Christmas tree? Fossilized pine cones may be from age of dino
+[2026-12-26 03:35:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f361726544588bf7eaf2a9a03b7b
+[2026-12-26 03:35:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 91/400 chars, resolved=True): A very old Christmas tree: Nova Scotian finds pine cones potentially f
+[2026-12-26 03:35:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f361726544588bf7eaf2a9a03b7b
+[2026-12-26 03:35:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 65/400 chars, resolved=True): Colorado fossils suggest underground nests helped animals survive the 
+[2026-12-26 03:35:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f36176d764873a6f23883aef4604
+[2026-12-26 03:35:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-26 03:35:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f3618b35346d4aa5015aa7edd940
+[2026-12-26 03:35:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-26 03:35:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f3618b35346d4aa5015aa7edd940
+[2026-12-26 03:35:55 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-26 03:35:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f3618b35346d4aa5015aa7edd940
+[2026-12-26 03:35:55 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-26 03:35:56 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 03:36:29 AM] [HISTORY_BOT] [SUCCESS] Published: A Scythian Wheel, 6,000-Year-Old Sleds and Crushed Silver Bowl: Eurasia’s 2026 Discoveries
+[2026-12-26 03:36:30 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1418 in / 544 out tokens
