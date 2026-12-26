@@ -44908,3 +44908,6 @@
 [2026-12-26 11:19:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304b7e4a3843b486d4b5068b227d2
 [2026-12-26 11:19:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
 [2026-12-26 11:19:27 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-26 11:19:29 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-26 11:19:52 PM] [HISTORY_BOT] [SUCCESS] Published: Smithsonian shows off newly-discovered Ankylosaurus skull
+[2026-12-26 11:19:54 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 699 in / 429 out tokens
