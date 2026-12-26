@@ -44420,3 +44420,8 @@
 [2026-12-26 03:35:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
 [2026-12-26 03:35:44 AM] [DRAMAS_BOT] [SUCCESS] Published: Wednesday Season 3 Release Window Officially Confirmed By Netflix
 [2026-12-26 03:35:45 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 930 in / 541 out tokens
+[2026-12-26 03:35:46 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): River City Growth, Tauranga Sea Air, and Fees Priced Paper by Paper
+[2026-12-26 03:35:47 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): UTP for 2027: PETRONAS's Seri Iskandar Engineering Campus, Priced in R
+[2026-12-26 03:35:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f36135d9249fa9af476e215a93dc
+[2026-12-26 03:35:48 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Binghamton University Scholarships
+[2026-12-26 03:35:48 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'already_seen': 17, 'tried': 3, 'thin': 3}
