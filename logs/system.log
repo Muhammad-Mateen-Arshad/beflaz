@@ -44940,3 +44940,16 @@
 [2026-12-26 11:30:42 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e22294d41ee941dbea06505069
 [2026-12-26 11:30:42 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
 [2026-12-26 11:30:42 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 11}
+[2026-12-26 11:30:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e22f54c49dbb76198f74ba767f
+[2026-12-26 11:30:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Cutting MOScholars won't fix Missouri school budgets | Opinion
+[2026-12-26 11:30:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Quaid-i-Azam University in Islamabad: A Federal Research University Wh
+[2026-12-26 11:30:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e22f54c49dbb76198f74ba767f
+[2026-12-26 11:30:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin
+[2026-12-26 11:30:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Taichung Tuition Without Taipei Prices: Asia University's NT$47,170 Se
+[2026-12-26 11:30:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e3387884f98a11071496d5366b
+[2026-12-26 11:30:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 'Pink for girls, blue for boys': CM says students to get Apple laptops
+[2026-12-26 11:30:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Quaid-i-Azam University in Islamabad: A Federal Research University Wh
+[2026-12-26 11:30:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b304e3387884f98a11071496d5366b
+[2026-12-26 11:30:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-26 11:31:00 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Putra in Serdang for 2027: MYR Tuition Tables, Provisional English Off
+[2026-12-26 11:31:00 PM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 1}
