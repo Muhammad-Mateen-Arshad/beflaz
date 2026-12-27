@@ -45205,3 +45205,13 @@
 [2026-12-27 10:48:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): Netflix’s new 6-episode thriller series hits nearly a billion minutes 
 [2026-12-27 10:48:36 AM] [DRAMAS_BOT] [SUCCESS] Published: The 15 best Netflix TV shows of 2026
 [2026-12-27 10:48:37 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1692 in / 538 out tokens
+[2026-12-27 10:48:38 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Priced by medium and subject: Shanghai rows from RMB 21,000
+[2026-12-27 10:48:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Inside Koç University in Istanbul for 2027: English-Medium, Private, a
+[2026-12-27 10:48:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ed0710aa4ae18854bc1bc6e3da4
+[2026-12-27 10:48:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 'Pink for girls, blue for boys': CM says students to get Apple laptops
+[2026-12-27 10:48:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ed0710aa4ae18854bc1bc6e3da4
+[2026-12-27 10:48:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-27 10:48:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 356/400 chars, resolved=True): Nilore pricing by the credit hour: PIEAS sells specialisation, not siz
+[2026-12-27 10:48:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Tuzla, Istanbul: Dollar Tuition, Lira Dormitories, English Throughout
+[2026-12-27 10:48:41 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
+[2026-12-27 10:48:41 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 13}
