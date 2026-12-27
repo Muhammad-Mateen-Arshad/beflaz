@@ -45126,3 +45126,17 @@
 [2026-12-27 07:34:12 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-27 07:34:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-27 07:35:12 AM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-27 07:35:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bfb2b377490c896f1b018a380f3
+[2026-12-27 07:35:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
+[2026-12-27 07:35:15 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 07:35:24 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-27 07:36:31 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-27 07:36:55 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-27 07:37:16 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-27 07:37:41 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-27 07:37:44 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-27 07:38:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-27 07:39:08 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-27 07:39:39 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-27 07:41:27 AM] [JOBS_BOT] [SUCCESS] Published: Jamaat-i-Islami Call for Employment and Governance
+[2026-12-27 07:41:27 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1351 in / 462 out tokens
