@@ -45196,3 +45196,12 @@
 [2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Punjab Police announces 2,440 promotion vacancies
 [2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1652 in / 369 out tokens
 [2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 7, 'rejected': 1}
+[2026-12-27 10:47:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ecdf9a704da59d410aa771e9bc6
+[2026-12-27 10:47:59 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 10:48:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-27 10:48:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ece0473c4f82acf34cb9b156c6e
+[2026-12-27 10:48:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-27 10:48:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ece172944bb494695d31b166ee8
+[2026-12-27 10:48:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 130/300 chars, resolved=True): Netflix’s new 6-episode thriller series hits nearly a billion minutes 
+[2026-12-27 10:48:36 AM] [DRAMAS_BOT] [SUCCESS] Published: The 15 best Netflix TV shows of 2026
+[2026-12-27 10:48:37 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1692 in / 538 out tokens
