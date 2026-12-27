@@ -45459,3 +45459,18 @@
 [2026-12-27 07:31:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1237 in / 533 out tokens
 [2026-12-27 11:22:24 PM] [NEWS_BOT] [SUCCESS] Published: Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province
 [2026-12-27 11:22:25 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1575 in / 544 out tokens
+[2026-12-27 11:22:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319db2094a495ea999828d89977ad
+[2026-12-27 11:22:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 194/400 chars, resolved=True): Haryana: Over 2 lakh jobs given in past 12 years without 'parchi-kharc
+[2026-12-27 11:22:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319db2094a495ea999828d89977ad
+[2026-12-27 11:22:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 11:22:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319db356d742fe8745366143a6c56
+[2026-12-27 11:22:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): National Bank of Pakistan Jobs 2027 Apply Online for Processing Office
+[2026-12-27 11:22:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319db356d742fe8745366143a6c56
+[2026-12-27 11:22:27 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Batch Trainee Officer Jobs in Bank of Khyber 2027 Online Apply BOK BTO
+[2026-12-27 11:22:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319db356d742fe8745366143a6c56
+[2026-12-27 11:22:28 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 11:22:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 279/400 chars, resolved=True): Memon unaware of 28th Amendment timeline, says Sindh stands by provinc
+[2026-12-27 11:23:03 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): NON-FICTION The South Asians who shaped development
+[2026-12-27 11:23:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 11:23:42 PM] [JOBS_BOT] [SUCCESS] Published: Atomic Energy Organization of Iran Statement Update
+[2026-12-27 11:23:43 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2502 in / 845 out tokens
