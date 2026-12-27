@@ -45350,3 +45350,18 @@
 [2026-12-27 03:31:53 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
 [2026-12-27 03:32:20 PM] [HEALTH_BOT] [SUCCESS] Published: Forget running and heavy weights: I asked a longevity doctor what adults over 60 should do instead, and these 5 low-impact exercises came out on top
 [2026-12-27 03:32:21 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1659 in / 542 out tokens
+[2026-12-27 03:32:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f859c064ccab54f9450d69152b
+[2026-12-27 03:32:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Texas man buys ranch to flip, then finds dinosaur tracks while hunting
+[2026-12-27 03:32:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f8648a74a91828fca1a60fe26b
+[2026-12-27 03:32:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-27 03:32:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f869b354c91931a94749ced53c
+[2026-12-27 03:32:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-27 03:32:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f869b354c91931a94749ced53c
+[2026-12-27 03:32:22 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-27 03:32:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f869b354c91931a94749ced53c
+[2026-12-27 03:32:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-27 03:32:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f88d5234876ae6128862ff0f1f
+[2026-12-27 03:32:25 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): Deadly prehistoric snakes the length of a bus, 7 tonne crocodiles and 
+[2026-12-27 03:32:25 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 03:32:55 PM] [HISTORY_BOT] [SUCCESS] Published: The 9 wildest animal discoveries of 2026
+[2026-12-27 03:32:55 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1537 in / 517 out tokens
