@@ -45276,3 +45276,15 @@
 [2026-12-27 11:41:17 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-27 11:41:37 AM] [DRAMAS_BOT] [SUCCESS] Published: What’s New on OSN+ in the UAE and Saudi Arabia – January 2027
 [2026-12-27 11:41:38 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 2009 in / 514 out tokens
+[2026-12-27 11:41:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Priced by medium and subject: Shanghai rows from RMB 21,000
+[2026-12-27 11:41:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f973af874faab58e016e1fd8f29
+[2026-12-27 11:41:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Brevard schools face cuts as readers question where our money goes
+[2026-12-27 11:41:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 308/400 chars, resolved=True): Inside Koç University in Istanbul for 2027: English-Medium, Private, a
+[2026-12-27 11:41:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f974d1ba4f5099bc1945d174a80
+[2026-12-27 11:41:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 'Pink for girls, blue for boys': CM says students to get Apple laptops
+[2026-12-27 11:41:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f974d1ba4f5099bc1945d174a80
+[2026-12-27 11:41:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-27 11:41:41 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 348/400 chars, resolved=True): Nilore pricing by the credit hour: PIEAS sells specialisation, not siz
+[2026-12-27 11:41:41 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 308/400 chars, resolved=True): Inside Koç University in Istanbul for 2027: English-Medium, Private, a
+[2026-12-27 11:41:41 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
+[2026-12-27 11:41:41 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 12}
