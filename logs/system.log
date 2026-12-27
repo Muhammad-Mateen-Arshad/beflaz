@@ -45397,3 +45397,6 @@
 [2026-12-27 05:36:48 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
 [2026-12-27 05:37:17 PM] [HISTORY_BOT] [SUCCESS] Published: Texas Man Buys 193-Acre Ranch to Flip It, Discovers 100-Million-Year-Old Dinosaur Tracks Instead
 [2026-12-27 05:37:18 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1118 in / 482 out tokens
+[2026-12-27 07:29:35 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 07:30:04 PM] [NEWS_BOT] [SUCCESS] Published: Tarar takes exception to 'emotional' PPP speeches against possible Karachi province
+[2026-12-27 07:30:08 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1545 in / 496 out tokens
