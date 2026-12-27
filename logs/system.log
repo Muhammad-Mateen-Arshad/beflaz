@@ -45180,3 +45180,19 @@
 [2026-12-27 07:42:32 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 935 in / 503 out tokens
 [2026-12-27 10:46:49 AM] [NEWS_BOT] [SUCCESS] Published: 14 travellers stranded in AJK's Leepa Valley after heavy snowfall rescued by army personnel: state media
 [2026-12-27 10:46:50 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 816 in / 457 out tokens
+[2026-12-27 10:46:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ec9bf8904db58933ace37980646
+[2026-12-27 10:46:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 10:46:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ec9bc146465f92f75de85e8f40f
+[2026-12-27 10:46:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 10:46:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 281/400 chars, resolved=True): Shehbaz pays tribute to Benazir, vows to uphold democratic values
+[2026-12-27 10:47:57 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): OPPOSING NEW PROVINCES OR DENYING PEOPLE THEIR RIGHTS?
+[2026-12-27 10:47:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ec9c268d49809a677114c51ccef
+[2026-12-27 10:47:57 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 10:47:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ecde1a66427d8d3ec8a1308c344
+[2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Overseas Pakistanis to access passport and NADRA services online from 
+[2026-12-27 10:47:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ecde1a66427d8d3ec8a1308c344
+[2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 10:47:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ecde8ddc4c7bacac8939653b017
+[2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Punjab Police announces 2,440 promotion vacancies
+[2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1652 in / 369 out tokens
+[2026-12-27 10:47:58 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 7, 'rejected': 1}
