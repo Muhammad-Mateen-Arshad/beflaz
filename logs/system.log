@@ -45416,3 +45416,11 @@
 [2026-12-27 07:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167437b9f40c592d681df574aee8
 [2026-12-27 07:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-27 07:30:12 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-27 07:30:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b316745f2ae44b0bedd5e5e5c676bf
+[2026-12-27 07:30:13 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 07:30:14 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-27 07:30:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167469ee544ad88cf7d85f3a1a87
+[2026-12-27 07:30:15 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new Twilight series officially confirmed for 2 seasons
+[2026-12-27 07:30:17 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 07:30:40 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix releases 'Bridgerton' season 5 first look, announces premiere date
+[2026-12-27 07:30:45 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 661 in / 454 out tokens
