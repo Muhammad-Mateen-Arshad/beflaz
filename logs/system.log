@@ -45533,3 +45533,16 @@
 [2026-12-27 11:31:35 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-12-27 11:32:32 PM] [JOBS_BOT] [SUCCESS] Published: Gwadar Aviation and Logistics Opportunities Overview
 [2026-12-27 11:32:33 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1598 in / 468 out tokens
+[2026-12-27 11:32:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a01116e44321b2717386a95b9d6
+[2026-12-27 11:32:33 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 11:32:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a011904e47f69ba91fcc6efd787
+[2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Netflix's new Twilight series officially confirmed for 2 seasons
+[2026-12-27 11:32:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a011904e47f69ba91fcc6efd787
+[2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 140/300 chars, resolved=True): 7 TV shows we wish had gotten another season in 2026
+[2026-12-27 11:32:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a01263ea4b6ca46556dd1d8c4eb
+[2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-27 11:32:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a01263ea4b6ca46556dd1d8c4eb
+[2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): The Best International TV Shows of 2026
+[2026-12-27 11:32:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a01263ea4b6ca46556dd1d8c4eb
+[2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
+[2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
