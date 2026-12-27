@@ -45304,3 +45304,9 @@
 [2026-12-27 11:41:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f9775f474f1389f2fd48576b770
 [2026-12-27 11:41:45 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-27 11:41:45 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-27 11:41:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f97979e24ea69e5d3da61f43a97
+[2026-12-27 11:41:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Texas man buys ranch to flip, then finds dinosaur tracks while hunting
+[2026-12-27 11:41:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f97987bb464a8ba2cd65fd39f42
+[2026-12-27 11:41:46 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-27 11:42:10 AM] [HISTORY_BOT] [SUCCESS] Published: Willard is the heftiest Triceratops known to science
+[2026-12-27 11:42:11 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 933 in / 546 out tokens
