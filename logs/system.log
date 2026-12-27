@@ -45574,3 +45574,16 @@
 [2026-12-27 11:33:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a0332fcc42639d90215dec962dc
 [2026-12-27 11:33:08 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): How Mental Health Changes in Old Age
 [2026-12-27 11:33:08 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-27 11:33:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a034012a46e0825533dacc2e39b
+[2026-12-27 11:33:08 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Texas man buys ranch to flip, then finds dinosaur tracks while hunting
+[2026-12-27 11:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a0345d3b4cdaa14d46adcc89e27
+[2026-12-27 11:33:09 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-27 11:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a0345d3b4cdaa14d46adcc89e27
+[2026-12-27 11:33:09 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): The Small Arms Club Just Gained a New Member. This Dinosaur Had Tiny A
+[2026-12-27 11:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a035b41047b1b8532f62e968863
+[2026-12-27 11:33:09 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-27 11:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a035b41047b1b8532f62e968863
+[2026-12-27 11:33:09 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-27 11:33:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 11:33:35 PM] [HISTORY_BOT] [SUCCESS] Published: Lost tombs, sunken ships and ancient math: The most remarkable archaeological finds of 2026
+[2026-12-27 11:33:36 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1620 in / 565 out tokens
