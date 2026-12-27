@@ -44974,3 +44974,12 @@
 [2026-12-26 11:31:28 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1192 in / 551 out tokens
 [2026-12-27 03:02:20 AM] [NEWS_BOT] [SUCCESS] Published: Less than 2pc of salaried taxpayers foot over 45pc of bill
 [2026-12-27 03:02:21 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1776 in / 646 out tokens
+[2026-12-27 03:02:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fbe6bdb4cf7849812cff0eb79b
+[2026-12-27 03:02:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-27 03:02:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fbe6bdb4cf7849812cff0eb79b
+[2026-12-27 03:02:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
+[2026-12-27 03:02:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fbf17de4c2ca8000580f9bd690
+[2026-12-27 03:02:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 03:02:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 281/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-27 03:03:03 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Army Troops Deployment to Saudi Arabia Updates
+[2026-12-27 03:03:04 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 737 in / 395 out tokens
