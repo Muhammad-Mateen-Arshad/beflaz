@@ -45075,3 +45075,5 @@
 [2026-12-27 03:33:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3087176a874daf894e5dbd693b71e
 [2026-12-27 03:33:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
 [2026-12-27 03:33:43 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 5, 'thin': 5, 'already_seen': 11}
+[2026-12-27 03:34:22 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Queen Joseph SKAID University Scholarship 2026
+[2026-12-27 03:34:22 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 939 in / 528 out tokens
