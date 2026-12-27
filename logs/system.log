@@ -45424,3 +45424,12 @@
 [2026-12-27 07:30:17 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-27 07:30:40 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix releases 'Bridgerton' season 5 first look, announces premiere date
 [2026-12-27 07:30:45 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 661 in / 454 out tokens
+[2026-12-27 07:30:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167668146421caa25393e7d33a62
+[2026-12-27 07:30:46 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Brevard schools face cuts as readers question where our money goes
+[2026-12-27 07:30:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167668146421caa25393e7d33a62
+[2026-12-27 07:30:47 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): OAU microbiology graduate Iyanuoluwa Afolabi wanted medicine but bagge
+[2026-12-27 07:30:47 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Priced by medium and subject: Shanghai rows from RMB 21,000
+[2026-12-27 07:30:49 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 07:30:53 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-27 07:31:27 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Balochistan Chinese Supported Education Initiatives
+[2026-12-27 07:31:31 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1221 in / 500 out tokens
