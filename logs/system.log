@@ -45448,3 +45448,12 @@
 [2026-12-27 07:31:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31679696ce48df9c135d82785fc2e
 [2026-12-27 07:31:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-27 07:31:35 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-27 07:31:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167972ac841859b8476acebb1714
+[2026-12-27 07:31:36 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Texas man buys ranch to flip, then finds dinosaur tracks while hunting
+[2026-12-27 07:31:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b316798fefb4511bf43386edf0ade0
+[2026-12-27 07:31:36 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-27 07:31:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b316798fefb4511bf43386edf0ade0
+[2026-12-27 07:31:36 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): The Small Arms Club Just Gained a New Member. This Dinosaur Had Tiny A
+[2026-12-27 07:31:38 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 07:31:58 PM] [HISTORY_BOT] [SUCCESS] Published: Sanxingdui and Jinsha: Treasures from a Millennia-Old Civilization Arrive at the Guimet Museum in Paris
+[2026-12-27 07:31:58 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1237 in / 533 out tokens
