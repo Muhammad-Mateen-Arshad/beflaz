@@ -45373,3 +45373,8 @@
 [2026-12-27 05:34:59 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 194/400 chars, resolved=True): Haryana: Over 2 lakh jobs given in past 12 years without 'parchi-kharc
 [2026-12-27 05:35:30 PM] [JOBS_BOT] [SUCCESS] Published: German Industrial Job Losses and Market Outlook 2026
 [2026-12-27 05:35:32 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2801 in / 970 out tokens
+[2026-12-27 05:35:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b314c6455554738a5b87f7a94f48c1
+[2026-12-27 05:35:32 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 05:35:33 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-27 05:35:59 PM] [DRAMAS_BOT] [SUCCESS] Published: 15 Shows Like Vikings That You Really Need To See
+[2026-12-27 05:36:00 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1687 in / 529 out tokens
