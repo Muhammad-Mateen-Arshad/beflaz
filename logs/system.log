@@ -45045,3 +45045,6 @@
 [2026-12-27 03:04:59 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
 [2026-12-27 03:04:59 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 613 in / 227 out tokens
 [2026-12-27 03:04:59 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'already_seen': 6, 'rejected': 1}
+[2026-12-27 03:29:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 03:32:34 AM] [NEWS_BOT] [SUCCESS] Published: JCP revises criteria for judicial appointments, elevations
+[2026-12-27 03:32:35 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1460 in / 525 out tokens
