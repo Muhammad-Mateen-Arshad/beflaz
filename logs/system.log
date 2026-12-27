@@ -45511,3 +45511,11 @@
 [2026-12-27 11:25:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e57c7ca4677844cedd75c0740b
 [2026-12-27 11:25:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): How Mental Health Changes in Old Age
 [2026-12-27 11:25:13 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-27 11:25:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e590d654cca81196131739d725
+[2026-12-27 11:25:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Texas man buys ranch to flip, then finds dinosaur tracks while hunting
+[2026-12-27 11:25:14 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 11:25:18 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-27 11:25:28 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-27 11:25:44 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-27 11:26:53 PM] [HISTORY_BOT] [SUCCESS] Published: Giant Long-Necked Dinos Used Wyoming As A Jurassic Superhighway, Scientist Says
+[2026-12-27 11:26:54 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1580 in / 498 out tokens
