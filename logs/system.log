@@ -44995,3 +44995,19 @@
 [2026-12-27 03:03:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
 [2026-12-27 03:03:34 AM] [DRAMAS_BOT] [SUCCESS] Published: Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)
 [2026-12-27 03:03:35 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1783 in / 626 out tokens
+[2026-12-27 03:03:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308007607f4b0693aaa3a1e0c2542
+[2026-12-27 03:03:36 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hungary scholarship opens for Nigerians in 2027, DSA sets December 202
+[2026-12-27 03:03:36 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Tuzla, Istanbul: Dollar Tuition, Lira Dormitories, English Throughout
+[2026-12-27 03:03:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308007607f4b0693aaa3a1e0c2542
+[2026-12-27 03:03:51 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Cutting MOScholars won't fix Missouri school budgets | Opinion
+[2026-12-27 03:03:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308007607f4b0693aaa3a1e0c2542
+[2026-12-27 03:03:51 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin
+[2026-12-27 03:03:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308017a0484931a6faf2a4576542b
+[2026-12-27 03:03:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): 'Pink for girls, blue for boys': CM says students to get Apple laptops
+[2026-12-27 03:03:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 144/400 chars, resolved=True): Tuzla, Istanbul: Dollar Tuition, Lira Dormitories, English Throughout
+[2026-12-27 03:03:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308017a0484931a6faf2a4576542b
+[2026-12-27 03:03:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-27 03:03:57 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-27 03:04:02 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 03:04:33 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: China Bangladesh Bilateral Relations and Opportunities 2026
+[2026-12-27 03:04:33 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1702 in / 550 out tokens
