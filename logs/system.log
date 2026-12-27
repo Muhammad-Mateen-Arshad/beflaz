@@ -44983,3 +44983,15 @@
 [2026-12-27 03:02:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 281/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
 [2026-12-27 03:03:03 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Army Troops Deployment to Saudi Arabia Updates
 [2026-12-27 03:03:04 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 737 in / 395 out tokens
+[2026-12-27 03:03:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fe9211a46208da68a5dc9f2f00
+[2026-12-27 03:03:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 03:03:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fe9591148fa9d7fce89302d1ec
+[2026-12-27 03:03:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-27 03:03:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fe939454e3498d31c1056a7578
+[2026-12-27 03:03:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 30/300 chars, resolved=True): Wednesday season 3 release window confirmed by Netflix alongside 19 se
+[2026-12-27 03:03:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fe939454e3498d31c1056a7578
+[2026-12-27 03:03:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 45/300 chars, resolved=True): Untamed Fans Can Finally Relax: Season 2 Is Officially Coming in 2027
+[2026-12-27 03:03:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b307fea8d20470e846b8dd81c42355
+[2026-12-27 03:03:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-27 03:03:34 AM] [DRAMAS_BOT] [SUCCESS] Published: Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)
+[2026-12-27 03:03:35 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1783 in / 626 out tokens
