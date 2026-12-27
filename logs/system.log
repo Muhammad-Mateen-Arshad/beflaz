@@ -45313,3 +45313,19 @@
 [2026-12-27 03:29:40 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
 [2026-12-27 03:30:35 PM] [NEWS_BOT] [SUCCESS] Published: Funeral taking place for Hezbollah commander killed in Israeli strike
 [2026-12-27 03:30:36 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1593 in / 559 out tokens
+[2026-12-27 03:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1d9ece45209ef19483c6eacc2
+[2026-12-27 03:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 194/400 chars, resolved=True): Haryana: Over 2 lakh jobs given in past 12 years without 'parchi-kharc
+[2026-12-27 03:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1d9ece45209ef19483c6eacc2
+[2026-12-27 03:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 03:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1d0d854732be9f55e64977d0d
+[2026-12-27 03:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 03:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 281/400 chars, resolved=True): Shehbaz pays tribute to Benazir, vows to uphold democratic values
+[2026-12-27 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1e19434c49b7ad7d8b5469c26
+[2026-12-27 03:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1e19434c49b7ad7d8b5469c26
+[2026-12-27 03:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Newspaper - Front Page - December 27, 2026
+[2026-12-27 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1ef4ec495a97d54f102ec0547
+[2026-12-27 03:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1ef4ec495a97d54f102ec0547
+[2026-12-27 03:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Newspaper - Front Page - December 27, 2026
+[2026-12-27 03:30:39 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
