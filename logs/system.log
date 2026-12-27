@@ -45239,3 +45239,24 @@
 [2026-12-27 11:34:34 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-27 11:35:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-27 11:35:35 AM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-27 11:35:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f80afff94190b98442bdcd562e3
+[2026-12-27 11:35:38 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 11:35:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f80a6baf420e9e0200da2cce599
+[2026-12-27 11:35:38 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 11:35:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 281/400 chars, resolved=True): Shehbaz pays tribute to Benazir, vows to uphold democratic values
+[2026-12-27 11:35:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f80b65794b1aab9b84dded732a6
+[2026-12-27 11:35:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 11:35:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f80bded44bc4b3f8fa555432679
+[2026-12-27 11:35:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Overseas Pakistanis to access passport and NADRA services online from 
+[2026-12-27 11:35:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f80bded44bc4b3f8fa555432679
+[2026-12-27 11:35:40 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 11:35:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f80ceb224d7bbf88adda87729eb
+[2026-12-27 11:35:40 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Punjab Police announces 2,440 promotion vacancies
+[2026-12-27 11:35:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 11:35:55 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-27 11:37:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-27 11:37:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-27 11:38:11 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-27 11:38:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-27 11:41:13 AM] [JOBS_BOT] [SUCCESS] Published: Punjab BBMB Cadre Recruitment: 2,458 Vacancies Announced
+[2026-12-27 11:41:13 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1514 in / 471 out tokens
