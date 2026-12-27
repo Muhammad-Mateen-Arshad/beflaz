@@ -45215,3 +45215,8 @@
 [2026-12-27 10:48:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): Tuzla, Istanbul: Dollar Tuition, Lira Dormitories, English Throughout
 [2026-12-27 10:48:41 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
 [2026-12-27 10:48:41 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 13}
+[2026-12-27 10:48:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-27 10:48:42 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-27 10:48:44 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-27 10:49:23 AM] [HEALTH_BOT] [SUCCESS] Published: People With Higher BMI Have an Increased Risk of Stomach Cancer: Study Finds
+[2026-12-27 10:49:24 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1349 in / 608 out tokens
