@@ -45148,3 +45148,10 @@
 [2026-12-27 07:41:32 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-27 07:41:50 AM] [DRAMAS_BOT] [SUCCESS] Published: Wednesday Season 3 Release Window Confirmed by Netflix Alongside 19 Series Returning in 2027
 [2026-12-27 07:41:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 982 in / 517 out tokens
+[2026-12-27 07:41:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30c1406e0942c08bc88e61ac14a7e
+[2026-12-27 07:41:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hungary scholarship opens for Nigerians in 2027, DSA sets December 202
+[2026-12-27 07:41:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 360/400 chars, resolved=True): Guangzhou, Three Campuses: SCUT Engineering Without the Guesswork
+[2026-12-27 07:41:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 159/400 chars, resolved=True): Inside Koç University in Istanbul for 2027: English-Medium, Private, a
+[2026-12-27 07:41:54 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 07:42:12 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Ukanafun Oruk Anam Postgraduate UK Scholarships Guide
+[2026-12-27 07:42:12 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1756 in / 389 out tokens
