@@ -45260,3 +45260,19 @@
 [2026-12-27 11:38:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-27 11:41:13 AM] [JOBS_BOT] [SUCCESS] Published: Punjab BBMB Cadre Recruitment: 2,458 Vacancies Announced
 [2026-12-27 11:41:13 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1514 in / 471 out tokens
+[2026-12-27 11:41:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f95a014549af8173279c672ad5e
+[2026-12-27 11:41:14 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 11:41:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-27 11:41:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f95b5c4b4091a28c4f969b30234
+[2026-12-27 11:41:15 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-27 11:41:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f95b4f4a4c59b660b0926a64c14
+[2026-12-27 11:41:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 116/300 chars, resolved=True): 3 Body Problem season 2: Episode list, release date
+[2026-12-27 11:41:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f95b4f4a4c59b660b0926a64c14
+[2026-12-27 11:41:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 142/300 chars, resolved=True): Guillermo del Toro confirms his new Netflix supernatural horror movie’
+[2026-12-27 11:41:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f95c8cbc41c8999b04f375ac943
+[2026-12-27 11:41:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-27 11:41:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30f95c8cbc41c8999b04f375ac943
+[2026-12-27 11:41:16 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): The Best International TV Shows of 2026
+[2026-12-27 11:41:17 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 11:41:37 AM] [DRAMAS_BOT] [SUCCESS] Published: What’s New on OSN+ in the UAE and Saudi Arabia – January 2027
+[2026-12-27 11:41:38 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 2009 in / 514 out tokens
