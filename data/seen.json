@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:8b22f194dccbc71c": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Giorgia Cardinaletti and Francesco Bechis today newlyweds, the wedding in Fabriano: from g",
-   "at": "2026-10-10T11:30:26+00:00"
-  },
-  "t:f974c3963222b3bc": {
-   "s": "rejected",
-   "n": "scholarships",
-   "t": "US Report Details How Kenyan Graduates, Women Are Recruited, Mistreated in Jobs Abroad",
-   "at": "2026-10-10T11:32:12+00:00"
-  },
   "u:8378077c32d7786e": {
    "s": "rejected",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "JCP revises criteria for judicial appointments, elevations",
    "at": "2026-12-27T03:32:34+00:00"
+  },
+  "t:f3e5b99202c93340": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "Iran-backed Kataib Hezbollah orders fighters to await further instructions",
+   "at": "2026-12-27T03:33:41+00:00"
+  },
+  "u:91e3efcc3d8b2af4": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "Iran-backed Kataib Hezbollah orders fighters to await further instructions",
+   "at": "2026-12-27T03:33:41+00:00"
   }
  }
 }

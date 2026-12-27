@@ -45048,3 +45048,19 @@
 [2026-12-27 03:29:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-27 03:32:34 AM] [NEWS_BOT] [SUCCESS] Published: JCP revises criteria for judicial appointments, elevations
 [2026-12-27 03:32:35 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1460 in / 525 out tokens
+[2026-12-27 03:32:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3086d45e6f4c5f9d8e3ab2ace23a9
+[2026-12-27 03:32:36 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Maryam urges students to take pride in Pakistan, highlights Punjab you
+[2026-12-27 03:32:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3086d45e6f4c5f9d8e3ab2ace23a9
+[2026-12-27 03:32:36 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan Shuts Down Al Jazeera’s Islamabad Bureau
+[2026-12-27 03:32:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3086d43db743938083063bbd6a039
+[2026-12-27 03:32:37 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 03:32:37 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 281/400 chars, resolved=True): PM calls for national resolve to turn Pakistan into economic power
+[2026-12-27 03:32:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3086d5579d47fcb97c608b0edcf15
+[2026-12-27 03:32:37 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Pakistan closes Al Jazeera's Islamabad bureau over regulatory issues
+[2026-12-27 03:32:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3086d5579d47fcb97c608b0edcf15
+[2026-12-27 03:32:37 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): IDF says it killed some 30 terror operatives in Gaza over past week, h
+[2026-12-27 03:32:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-27 03:32:47 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 03:32:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-27 03:33:41 AM] [JOBS_BOT] [SUCCESS] Published: Kataib Hezbollah Statement and Iraq Security Alert
+[2026-12-27 03:33:41 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 608 in / 383 out tokens
