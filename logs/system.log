@@ -45400,3 +45400,19 @@
 [2026-12-27 07:29:35 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-27 07:30:04 PM] [NEWS_BOT] [SUCCESS] Published: Tarar takes exception to 'emotional' PPP speeches against possible Karachi province
 [2026-12-27 07:30:08 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1545 in / 496 out tokens
+[2026-12-27 07:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167417bc24f189166aeeeebde98c
+[2026-12-27 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 194/400 chars, resolved=True): Haryana: Over 2 lakh jobs given in past 12 years without 'parchi-kharc
+[2026-12-27 07:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b316741012848aa8179e7dc3bbc3e4
+[2026-12-27 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): National Bank of Pakistan Jobs 2027 Apply Online for Processing Office
+[2026-12-27 07:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b316741012848aa8179e7dc3bbc3e4
+[2026-12-27 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Batch Trainee Officer Jobs in Bank of Khyber 2027 Online Apply BOK BTO
+[2026-12-27 07:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b316741012848aa8179e7dc3bbc3e4
+[2026-12-27 07:30:10 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 07:30:11 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 289/400 chars, resolved=True): Memon unaware of 28th Amendment timeline, says Sindh stands by provinc
+[2026-12-27 07:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167437b9f40c592d681df574aee8
+[2026-12-27 07:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): National Bank of Pakistan Jobs 2027 Apply Online for Processing Office
+[2026-12-27 07:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167437b9f40c592d681df574aee8
+[2026-12-27 07:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Batch Trainee Officer Jobs in Bank of Khyber 2027 Online Apply BOK BTO
+[2026-12-27 07:30:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3167437b9f40c592d681df574aee8
+[2026-12-27 07:30:12 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-27 07:30:12 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
