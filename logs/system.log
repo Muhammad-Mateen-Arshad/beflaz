@@ -45494,3 +45494,20 @@
 [2026-12-27 11:24:32 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-27 11:25:08 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: San Jose State University Student Scholarship Details
 [2026-12-27 11:25:09 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1043 in / 474 out tokens
+[2026-12-27 11:25:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-27 11:25:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-27 11:25:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e56e83c4af68507efe2fb86ec6
+[2026-12-27 11:25:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-27 11:25:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e56e83c4af68507efe2fb86ec6
+[2026-12-27 11:25:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 158/800 chars, resolved=True): I study aging. Here's why your 'healthspan' matters more than your lif
+[2026-12-27 11:25:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e56e83c4af68507efe2fb86ec6
+[2026-12-27 11:25:11 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-27 11:25:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e57c7ca4677844cedd75c0740b
+[2026-12-27 11:25:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-27 11:25:12 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e57c7ca4677844cedd75c0740b
+[2026-12-27 11:25:12 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
+[2026-12-27 11:25:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e57c7ca4677844cedd75c0740b
+[2026-12-27 11:25:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
+[2026-12-27 11:25:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e57c7ca4677844cedd75c0740b
+[2026-12-27 11:25:13 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): How Mental Health Changes in Old Age
+[2026-12-27 11:25:13 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
