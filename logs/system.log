@@ -45474,3 +45474,10 @@
 [2026-12-27 11:23:04 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-27 11:23:42 PM] [JOBS_BOT] [SUCCESS] Published: Atomic Energy Organization of Iran Statement Update
 [2026-12-27 11:23:43 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2502 in / 845 out tokens
+[2026-12-27 11:23:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b319e004a924973adbd63d821c62af
+[2026-12-27 11:23:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 11:23:45 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-27 11:23:47 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-27 11:23:52 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 11:24:21 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release
+[2026-12-27 11:24:22 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 786 in / 482 out tokens
