@@ -45028,3 +45028,20 @@
 [2026-12-27 03:04:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30804333674f2b928d7da02ac3c37
 [2026-12-27 03:04:36 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): 5 Exercises Neurologists Want You Doing for Memory After 60
 [2026-12-27 03:04:36 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-27 03:04:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308044795a46dfbbdcef2349d5493
+[2026-12-27 03:04:36 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Texas man buys ranch to flip, then finds dinosaur tracks while hunting
+[2026-12-27 03:04:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308044795a46dfbbdcef2349d5493
+[2026-12-27 03:04:36 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 95/400 chars, resolved=True): 11 healed wounds reveal first direct evidence of Spinosaurus biting it
+[2026-12-27 03:04:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308044795a46dfbbdcef2349d5493
+[2026-12-27 03:04:37 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 178/400 chars, resolved=True): How did a fish thought extinct since the dinosaurs turn up alive?
+[2026-12-27 03:04:55 AM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (112 words, need 150)): State police offer reward for information about skeletal remains case
+[2026-12-27 03:04:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308057d27e4096a1854e73645f4e7
+[2026-12-27 03:04:55 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-27 03:04:55 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308057c5bc44e1bed9826ed262bf7
+[2026-12-27 03:04:55 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-27 03:04:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308057c5bc44e1bed9826ed262bf7
+[2026-12-27 03:04:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-27 03:04:59 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b308057c5bc44e1bed9826ed262bf7
+[2026-12-27 03:04:59 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-27 03:04:59 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 613 in / 227 out tokens
+[2026-12-27 03:04:59 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'already_seen': 6, 'rejected': 1}
