@@ -45395,3 +45395,5 @@
 [2026-12-27 05:36:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b314caf3ee34a04a5dfb176bbce113
 [2026-12-27 05:36:48 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-27 05:36:48 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-27 05:37:17 PM] [HISTORY_BOT] [SUCCESS] Published: Texas Man Buys 193-Acre Ranch to Flip It, Discovers 100-Million-Year-Old Dinosaur Tracks Instead
+[2026-12-27 05:37:18 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1118 in / 482 out tokens
