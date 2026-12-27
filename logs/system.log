@@ -45220,3 +45220,7 @@
 [2026-12-27 10:48:44 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-27 10:49:23 AM] [HEALTH_BOT] [SUCCESS] Published: People With Higher BMI Have an Increased Risk of Stomach Cancer: Study Finds
 [2026-12-27 10:49:24 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1349 in / 608 out tokens
+[2026-12-27 10:49:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ed344ae547ad89fc28bb48a94d2
+[2026-12-27 10:49:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 79/400 chars, resolved=True): Texas man buys ranch to flip, then finds dinosaur tracks while hunting
+[2026-12-27 10:50:29 AM] [HISTORY_BOT] [SUCCESS] Published: Wrexham fossil named among Britain's prehistoric finds
+[2026-12-27 10:50:30 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 918 in / 518 out tokens
