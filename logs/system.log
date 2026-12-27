@@ -45329,3 +45329,9 @@
 [2026-12-27 03:30:38 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1ef4ec495a97d54f102ec0547
 [2026-12-27 03:30:38 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Newspaper - Front Page - December 27, 2026
 [2026-12-27 03:30:39 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 8, 'tried': 8, 'thin': 8}
+[2026-12-27 03:30:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1f93a049028098a6bbe56ba34
+[2026-12-27 03:30:39 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-27 03:30:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312f1f033e4a0196101b625d8e0cf
+[2026-12-27 03:30:40 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): All the Movies Leaving Netflix in October 2026
+[2026-12-27 03:31:12 PM] [DRAMAS_BOT] [SUCCESS] Published: New on Netflix in January 2027: 5 best movies and shows to stream, plus full release list
+[2026-12-27 03:31:13 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1730 in / 599 out tokens
