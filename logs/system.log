@@ -45546,3 +45546,14 @@
 [2026-12-27 11:32:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a01263ea4b6ca46556dd1d8c4eb
 [2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
 [2026-12-27 11:32:34 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
+[2026-12-27 11:32:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a013f75545cca775fe00f250c15
+[2026-12-27 11:32:35 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Brevard schools face cuts as readers question where our money goes
+[2026-12-27 11:32:35 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Priced by medium and subject: Shanghai rows from RMB 21,000
+[2026-12-27 11:32:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31a013f75545cca775fe00f250c15
+[2026-12-27 11:32:35 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): OAU microbiology graduate Iyanuoluwa Afolabi wanted medicine but bagge
+[2026-12-27 11:32:36 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 359/400 chars, resolved=True): Belfield, CAO and a EUR2,445 Month: How UCD Really Divides EU Hope Fro
+[2026-12-27 11:32:36 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 352/400 chars, resolved=True): Nilore pricing by the credit hour: PIEAS sells specialisation, not siz
+[2026-12-27 11:32:36 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-27 11:32:38 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-27 11:33:05 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Sumakshi Singh Art Residencies and Awards 2025-2026
+[2026-12-27 11:33:06 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1696 in / 533 out tokens
