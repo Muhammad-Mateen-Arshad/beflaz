@@ -45814,3 +45814,11 @@
 [2026-12-28 12:40:29 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1137 in / 460 out tokens
 [2026-12-28 12:42:46 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: TaiwanICDF 2027 Scholarship: Eligibility and Dates
 [2026-12-28 12:42:47 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1161 in / 519 out tokens
+[2026-12-28 12:42:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-28 12:42:47 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-28 12:42:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259475ef1403ca07408a68411204
+[2026-12-28 12:42:48 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-28 12:42:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259475ef1403ca07408a68411204
+[2026-12-28 12:42:48 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-28 12:45:21 PM] [HEALTH_BOT] [SUCCESS] Published: What Happens To Your Heart When You Get Angry? Understanding The Risks Of Frequent Arguments
+[2026-12-28 12:45:23 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1457 in / 620 out tokens
