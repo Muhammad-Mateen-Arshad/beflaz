@@ -45850,3 +45850,8 @@
 [2026-12-28 03:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-28 03:31:17 PM] [JOBS_BOT] [SUCCESS] Published: NADRA Biometric Verification Deadline: Jan 31, 2027
 [2026-12-28 03:31:18 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1200 in / 560 out tokens
+[2026-12-28 03:31:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3280c7e9884cfbb3d6e81bb2748e0
+[2026-12-28 03:31:19 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 03:31:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-28 03:33:16 PM] [DRAMAS_BOT] [SUCCESS] Published: Why You Should Explore Television Shows Outside Your Own Country for Entertainment Purposes
+[2026-12-28 03:33:19 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1238 in / 455 out tokens
