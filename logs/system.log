@@ -45911,3 +45911,17 @@
 [2026-12-28 07:48:44 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-28 07:50:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: New Mexico Universal Childcare Program 2026 Guide
 [2026-12-28 07:50:24 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1710 in / 498 out tokens
+[2026-12-28 07:50:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-28 07:50:25 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-28 07:50:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32bd8268c24a3c8cd848faba25961
+[2026-12-28 07:50:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-28 07:50:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32bd8268c24a3c8cd848faba25961
+[2026-12-28 07:50:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-28 07:50:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32bd8268c24a3c8cd848faba25961
+[2026-12-28 07:50:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-28 07:50:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32bd8268c24a3c8cd848faba25961
+[2026-12-28 07:50:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-28 07:50:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32bd83d2664f4e8c231de5bd9764c
+[2026-12-28 07:50:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Why spending time with friends supports healthy aging
+[2026-12-28 07:50:56 PM] [HEALTH_BOT] [SUCCESS] Published: Free Litchfield Workshop To Feature Heart-Healthy Cooking And Balance Exercises
+[2026-12-28 07:50:59 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 698 in / 531 out tokens
