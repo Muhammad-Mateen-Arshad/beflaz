@@ -45807,3 +45807,8 @@
 [2026-12-28 12:39:32 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1320 in / 504 out tokens
 [2026-12-28 12:39:55 PM] [JOBS_BOT] [SUCCESS] Published: Reko Diq Copper Gold Project Employment Update 2026
 [2026-12-28 12:39:56 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1705 in / 609 out tokens
+[2026-12-28 12:39:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32589c18774fc8ad33026d7380f10
+[2026-12-28 12:39:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 12:39:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-28 12:40:28 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix announces huge change to Bridgerton season five - it's being hailed the 'best decision' yet
+[2026-12-28 12:40:29 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1137 in / 460 out tokens
