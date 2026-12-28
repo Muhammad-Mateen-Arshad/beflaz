@@ -45709,3 +45709,8 @@
 [2026-12-28 03:39:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9eb72ce4bef9e9634da7fceede
 [2026-12-28 03:39:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Scientists found 4,057 animal remains in a sealed Spanish cave, reveal
 [2026-12-28 03:39:24 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-28 07:29:34 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 07:29:36 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-28 07:29:39 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-28 07:30:15 AM] [NEWS_BOT] [SUCCESS] Published: Trump says US military launched precision strike against Cuba
+[2026-12-28 07:30:16 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 615 in / 359 out tokens
