@@ -45983,3 +45983,8 @@
 [2026-12-28 11:38:59 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-28 11:39:52 PM] [HEALTH_BOT] [SUCCESS] Published: Older Adults Improved Aerobic Fitness In 8 Weeks (& Never Left Home)
 [2026-12-28 11:39:52 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1337 in / 580 out tokens
+[2026-12-28 11:39:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f34999ab4b24ae8701f760006d9
+[2026-12-28 11:39:53 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Amateur collectors picked up a fossil in Japan, and it turned out to b
+[2026-12-28 11:39:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 11:41:50 PM] [HISTORY_BOT] [SUCCESS] Published: Big John dinosaur fossil leaving Glazer Children’s Museum
+[2026-12-28 11:41:52 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 686 in / 547 out tokens
