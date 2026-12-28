@@ -45906,3 +45906,8 @@
 [2026-12-28 07:45:31 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-28 07:48:38 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Homeland or death': What Cuba's reply to Trump has in common with 'Kurulus Osman'
 [2026-12-28 07:48:42 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1179 in / 442 out tokens
+[2026-12-28 07:48:43 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32bd1afbb14b7f969620e39351ecd
+[2026-12-28 07:48:43 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): TaiwanICDF 2027 scholarship opens applications, names 10 eligible Afri
+[2026-12-28 07:48:44 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 07:50:22 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: New Mexico Universal Childcare Program 2026 Guide
+[2026-12-28 07:50:24 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1710 in / 498 out tokens
