@@ -45669,3 +45669,9 @@
 [2026-12-28 03:38:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d99903544535bf136970d327842
 [2026-12-28 03:38:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
 [2026-12-28 03:38:02 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
+[2026-12-28 03:38:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d99afc344c97ad75f6186c0f538
+[2026-12-28 03:38:02 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Brevard schools face cuts as readers question where our money goes
+[2026-12-28 03:38:04 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 03:38:06 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-28 03:39:13 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: UN Geneva Graduate Study Programme 2027 Overview
+[2026-12-28 03:39:16 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1563 in / 616 out tokens
