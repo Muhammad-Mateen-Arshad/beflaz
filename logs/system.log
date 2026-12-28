@@ -45860,3 +45860,15 @@
 [2026-12-28 03:33:21 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 293/400 chars, resolved=True): Mile End, Not Mayfair: Queen Mary for 2027, Where London Fees Meet Eas
 [2026-12-28 03:34:52 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: La Caixa Foundation INPhINIT Incoming Fellowships 2027
 [2026-12-28 03:34:52 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1526 in / 547 out tokens
+[2026-12-28 03:34:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-28 03:34:53 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-28 03:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32819d36114fa6b6095f8bcffbc25
+[2026-12-28 03:34:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-28 03:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32819d36114fa6b6095f8bcffbc25
+[2026-12-28 03:34:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-28 03:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32819d36114fa6b6095f8bcffbc25
+[2026-12-28 03:34:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-28 03:34:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32819d36114fa6b6095f8bcffbc25
+[2026-12-28 03:34:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 112/800 chars, resolved=True): The good news we learned about aging this year
+[2026-12-28 03:36:43 PM] [HEALTH_BOT] [SUCCESS] Published: Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes
+[2026-12-28 03:36:45 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1527 in / 575 out tokens
