@@ -45591,3 +45591,7 @@
 [2026-12-28 03:29:40 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-28 03:30:20 AM] [NEWS_BOT] [SUCCESS] Published: Economy better placed to sustain growth: SBP chief
 [2026-12-28 03:30:21 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1717 in / 566 out tokens
+[2026-12-28 03:30:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d7ce7088411f943728a9ae52fdc
+[2026-12-28 03:30:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 73/400 chars, resolved=True): Punjab is fighting nation’s battle against drugs, gangsters and ISI: P
+[2026-12-28 03:31:16 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Employment Market Overview 2026: Job Insights
+[2026-12-28 03:31:17 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1651 in / 459 out tokens
