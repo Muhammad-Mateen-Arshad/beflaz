@@ -45925,3 +45925,10 @@
 [2026-12-28 07:50:27 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Why spending time with friends supports healthy aging
 [2026-12-28 07:50:56 PM] [HEALTH_BOT] [SUCCESS] Published: Free Litchfield Workshop To Feature Heart-Healthy Cooking And Balance Exercises
 [2026-12-28 07:50:59 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 698 in / 531 out tokens
+[2026-12-28 07:51:00 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 07:51:22 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-28 07:51:33 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-28 07:51:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-28 07:52:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-28 07:57:02 PM] [HISTORY_BOT] [SUCCESS] Published: A vintage year in the golden age of dinosaurs
+[2026-12-28 07:57:03 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1580 in / 514 out tokens
