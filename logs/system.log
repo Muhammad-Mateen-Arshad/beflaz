@@ -45932,3 +45932,6 @@
 [2026-12-28 07:52:15 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
 [2026-12-28 07:57:02 PM] [HISTORY_BOT] [SUCCESS] Published: A vintage year in the golden age of dinosaurs
 [2026-12-28 07:57:03 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1580 in / 514 out tokens
+[2026-12-28 11:29:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-28 11:33:44 PM] [NEWS_BOT] [SUCCESS] Published: Govt keeps petrol, diesel rates unchanged
+[2026-12-28 11:33:45 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 855 in / 532 out tokens
