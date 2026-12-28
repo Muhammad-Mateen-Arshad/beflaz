@@ -45872,3 +45872,18 @@
 [2026-12-28 03:34:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 112/800 chars, resolved=True): The good news we learned about aging this year
 [2026-12-28 03:36:43 PM] [HEALTH_BOT] [SUCCESS] Published: Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes
 [2026-12-28 03:36:45 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1527 in / 575 out tokens
+[2026-12-28 03:36:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32820d1c0a44b290d4d1de13c9a7e
+[2026-12-28 03:36:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Inside Thailand’s dinosaur kingdom
+[2026-12-28 03:36:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32820e584e4ba38989e7ff97b295c
+[2026-12-28 03:36:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-28 03:36:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32820f8638409984b0f0b3122e32a
+[2026-12-28 03:36:47 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-28 03:36:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32820f8638409984b0f0b3122e32a
+[2026-12-28 03:36:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-28 03:36:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32820f8638409984b0f0b3122e32a
+[2026-12-28 03:36:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Was the alleged Atlantis discovery based on a fabricated story?
+[2026-12-28 03:36:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3282128f624b579ed835b8e8f255b
+[2026-12-28 03:36:51 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Meet the vampire camel: a 10-foot prehistoric giant with fangs built f
+[2026-12-28 03:36:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3282128f624b579ed835b8e8f255b
+[2026-12-28 03:36:51 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Scientists found 4,057 animal remains in a sealed Spanish cave, reveal
+[2026-12-28 03:36:51 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 7, 'thin': 7}
