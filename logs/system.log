@@ -45802,3 +45802,6 @@
 [2026-12-28 11:32:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
 [2026-12-28 11:32:49 AM] [HISTORY_BOT] [SUCCESS] Published: This Hands-On Science Museum In Maryland Will Spark Your Curiosity On A Memorable Day Trip
 [2026-12-28 11:32:51 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1511 in / 451 out tokens
+[2026-12-28 12:36:05 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-28 12:39:31 PM] [NEWS_BOT] [SUCCESS] Published: Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh
+[2026-12-28 12:39:32 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1320 in / 504 out tokens
