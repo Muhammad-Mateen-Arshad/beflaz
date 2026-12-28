@@ -45966,3 +45966,20 @@
 [2026-12-28 11:37:47 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 109/400 chars, resolved=True): Rising fees leave Pakistani medical aspirants struggling
 [2026-12-28 11:38:54 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: IPE CAT 2026 Scholarships: Eligibility and Benefits
 [2026-12-28 11:38:55 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1806 in / 645 out tokens
+[2026-12-28 11:38:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-28 11:38:57 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-28 11:38:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f311756a4b48ae67eac6206e8db
+[2026-12-28 11:38:57 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-28 11:38:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f311756a4b48ae67eac6206e8db
+[2026-12-28 11:38:57 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-28 11:38:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f311756a4b48ae67eac6206e8db
+[2026-12-28 11:38:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-28 11:38:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f311756a4b48ae67eac6206e8db
+[2026-12-28 11:38:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-28 11:38:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f312fb1e46c6aa386084ffabd79
+[2026-12-28 11:38:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-28 11:38:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f312fb1e46c6aa386084ffabd79
+[2026-12-28 11:38:58 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): One compound in garlic boosts muscle strength in aging mice, scientist
+[2026-12-28 11:38:59 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 11:39:52 PM] [HEALTH_BOT] [SUCCESS] Published: Older Adults Improved Aerobic Fitness In 8 Weeks (& Never Left Home)
+[2026-12-28 11:39:52 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1337 in / 580 out tokens
