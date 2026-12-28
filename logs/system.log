@@ -45595,3 +45595,17 @@
 [2026-12-28 03:30:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 73/400 chars, resolved=True): Punjab is fighting nation’s battle against drugs, gangsters and ISI: P
 [2026-12-28 03:31:16 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Employment Market Overview 2026: Job Insights
 [2026-12-28 03:31:17 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1651 in / 459 out tokens
+[2026-12-28 03:31:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d806ef1749f583a5cee7b70dcde
+[2026-12-28 03:31:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 03:31:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-28 03:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d8076efe4c75adb5e40c76bf050
+[2026-12-28 03:31:19 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Sofia Boutella’s NSFW R-Rated Thriller & More Netflix Releases This We
+[2026-12-28 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d8076efe4c75adb5e40c76bf050
+[2026-12-28 03:31:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Netflix Has 3 Elite Psychological Thriller Series You Need To Watch
+[2026-12-28 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d808232f4bbbb2970ace652c9c2
+[2026-12-28 03:31:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-28 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d808232f4bbbb2970ace652c9c2
+[2026-12-28 03:31:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): The Best International TV Shows of 2026
+[2026-12-28 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d808232f4bbbb2970ace652c9c2
+[2026-12-28 03:31:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
+[2026-12-28 03:31:20 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 10}
