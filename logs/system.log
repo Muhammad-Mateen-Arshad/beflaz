@@ -45935,3 +45935,19 @@
 [2026-12-28 11:29:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-28 11:33:44 PM] [NEWS_BOT] [SUCCESS] Published: Govt keeps petrol, diesel rates unchanged
 [2026-12-28 11:33:45 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 855 in / 532 out tokens
+[2026-12-28 11:33:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f1d95e424601af4b7d7b7c6fc2f
+[2026-12-28 11:33:46 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A breakfast
+[2026-12-28 11:33:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f1da02054c9dae166376e205374
+[2026-12-28 11:33:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): FPSC announces CSS 2027 written exam schedule from January 27
+[2026-12-28 11:33:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f1da02054c9dae166376e205374
+[2026-12-28 11:33:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-28 11:33:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 299/400 chars, resolved=True): Sherry rejects ‘anti-state’ jibe at PPP, insists party’s stance on new
+[2026-12-28 11:33:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f1dc2b3241ee895a218d7172814
+[2026-12-28 11:33:48 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-28 11:33:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 11:34:01 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-28 11:34:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-28 11:34:43 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-28 11:35:05 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-28 11:36:56 PM] [JOBS_BOT] [SUCCESS] Published: NAB Adviser Appointment: Mustafa Jamal Kazi Joins NAB
+[2026-12-28 11:36:57 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1287 in / 547 out tokens
