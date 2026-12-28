@@ -45656,3 +45656,16 @@
 [2026-12-28 03:37:23 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-28 03:37:59 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Job Market and Economic Trends Report 2026
 [2026-12-28 03:37:59 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1607 in / 439 out tokens
+[2026-12-28 03:38:00 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9980435455389ae2691fd38604
+[2026-12-28 03:38:00 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 03:38:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9986cdd4a9c8c90aebe5ea31f5
+[2026-12-28 03:38:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Sofia Boutella’s NSFW R-Rated Thriller & More Netflix Releases This We
+[2026-12-28 03:38:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9986cdd4a9c8c90aebe5ea31f5
+[2026-12-28 03:38:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Netflix Has 3 Elite Psychological Thriller Series You Need To Watch
+[2026-12-28 03:38:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d99903544535bf136970d327842
+[2026-12-28 03:38:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-28 03:38:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d99903544535bf136970d327842
+[2026-12-28 03:38:01 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): The Best International TV Shows of 2026
+[2026-12-28 03:38:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d99903544535bf136970d327842
+[2026-12-28 03:38:02 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
+[2026-12-28 03:38:02 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 10}
