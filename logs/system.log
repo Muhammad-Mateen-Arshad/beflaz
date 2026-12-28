@@ -45778,3 +45778,6 @@
 [2026-12-28 11:30:38 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-28 11:31:16 AM] [DRAMAS_BOT] [SUCCESS] Published: Dacha and Valley of the Wolves top Uzbekistan search rankings
 [2026-12-28 11:31:18 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 800 in / 591 out tokens
+[2026-12-28 11:31:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-28 11:32:02 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Illinois Federal Scholarship Tax Credit Program Update 2026
+[2026-12-28 11:32:04 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1721 in / 447 out tokens
