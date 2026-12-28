@@ -45837,3 +45837,16 @@
 [2026-12-28 03:29:38 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-28 03:30:17 PM] [NEWS_BOT] [SUCCESS] Published: Counter-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks
 [2026-12-28 03:30:19 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 988 in / 483 out tokens
+[2026-12-28 03:30:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32808c0ba54ae6b8366123ad8b23c
+[2026-12-28 03:30:21 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 147/400 chars, resolved=True): Wasim Akram: ‘Pakistan fans don’t watch India games anymore, it ruins 
+[2026-12-28 03:30:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32808c0ba54ae6b8366123ad8b23c
+[2026-12-28 03:30:36 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Hasina barred from entering Bangladesh, 7 killed in clashes
+[2026-12-28 03:30:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32808c0ba54ae6b8366123ad8b23c
+[2026-12-28 03:30:36 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A breakfast
+[2026-12-28 03:30:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32809cb0354ee9a0b498956c9e991
+[2026-12-28 03:30:36 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-28 03:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 279/400 chars, resolved=True): ‘Sindh’s Jugular Vein': Zardari rules out Karachi’s separation as Bila
+[2026-12-28 03:30:37 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32809d78674301bea8fa14270e975
+[2026-12-28 03:30:37 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-28 03:31:17 PM] [JOBS_BOT] [SUCCESS] Published: NADRA Biometric Verification Deadline: Jan 31, 2027
+[2026-12-28 03:31:18 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1200 in / 560 out tokens
