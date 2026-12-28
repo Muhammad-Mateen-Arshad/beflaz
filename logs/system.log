@@ -45721,3 +45721,17 @@
 [2026-12-28 07:30:25 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
 [2026-12-28 07:31:22 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Agriculture Sector Policy Proposals Overview 2027
 [2026-12-28 07:31:23 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1865 in / 530 out tokens
+[2026-12-28 07:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104b62e34a58b93c67a88c43378
+[2026-12-28 07:31:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 07:31:24 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-28 07:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104c1b034e4a95adf1baf59cb2e
+[2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 179/300 chars, resolved=True): OTT Releases This Week (December 28, 2026- January 4, 2027): New Movie
+[2026-12-28 07:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104c1b034e4a95adf1baf59cb2e
+[2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 203/300 chars, resolved=True): Sofia Boutella’s NSFW R-Rated Thriller & More Netflix Releases This We
+[2026-12-28 07:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104dd443481db3a1ecda2c91758
+[2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 197/300 chars, resolved=True): 15 International TV Dramas To Watch In 2027
+[2026-12-28 07:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104dd443481db3a1ecda2c91758
+[2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): The Best International TV Shows of 2026
+[2026-12-28 07:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104dd443481db3a1ecda2c91758
+[2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
+[2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 10}
