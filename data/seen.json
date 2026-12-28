@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:3261024fb9f76cb8": {
-   "s": "rejected",
-   "n": "scholarships",
-   "t": "Afghanistan placed in Tier 3 in US human trafficking report",
-   "at": "2026-10-11T11:34:54+00:00"
-  },
-  "t:cea00f912bf471d8": {
-   "s": "posted",
-   "n": "scholarships",
-   "t": "Chevening Scholarships",
-   "at": "2026-10-11T11:35:08+00:00"
-  },
   "u:b24444a479a9982d": {
    "s": "posted",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "jobs",
    "t": "A farmer’s vision for Punjab",
    "at": "2026-12-28T07:31:21+00:00"
+  },
+  "t:11cb660b0b84ea73": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Maldives, Sri Lanka, Nepal on SAU’s campus expansion map",
+   "at": "2026-12-28T07:37:45+00:00"
+  },
+  "u:a2bc53f1e11b4e13": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "Maldives, Sri Lanka, Nepal on SAU’s campus expansion map",
+   "at": "2026-12-28T07:37:45+00:00"
   }
  }
 }

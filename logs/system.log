@@ -45735,3 +45735,15 @@
 [2026-12-28 07:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104dd443481db3a1ecda2c91758
 [2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
 [2026-12-28 07:31:25 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 10}
+[2026-12-28 07:31:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104e9fb444d1889604c122660f3
+[2026-12-28 07:31:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 153/400 chars, resolved=True): Hungary announces 2027 scholarships for Kenyan students, lists qualifi
+[2026-12-28 07:31:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32104e9fb444d1889604c122660f3
+[2026-12-28 07:31:26 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Brevard schools face cuts as readers question where our money goes
+[2026-12-28 07:31:27 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 296/400 chars, resolved=True): Mile End, Not Mayfair: Queen Mary for 2027, Where London Fees Meet Eas
+[2026-12-28 07:32:03 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-28 07:32:08 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 07:32:10 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-28 07:32:16 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-28 07:32:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-28 07:37:45 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: South Asian University Campus Expansion and Scholarships
+[2026-12-28 07:37:45 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1160 in / 546 out tokens
