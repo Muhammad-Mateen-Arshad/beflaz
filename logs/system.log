@@ -45887,3 +45887,6 @@
 [2026-12-28 03:36:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3282128f624b579ed835b8e8f255b
 [2026-12-28 03:36:51 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Scientists found 4,057 animal remains in a sealed Spanish cave, reveal
 [2026-12-28 03:36:51 PM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 7, 'thin': 7}
+[2026-12-28 07:36:53 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-28 07:42:14 PM] [NEWS_BOT] [SUCCESS] Published: Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana
+[2026-12-28 07:42:14 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1544 in / 438 out tokens
