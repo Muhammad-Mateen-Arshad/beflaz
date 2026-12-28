@@ -45899,3 +45899,10 @@
 [2026-12-28 07:42:18 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 296/400 chars, resolved=True): Sherry rejects ‘anti-state’ jibe at PPP, insists party’s stance on new
 [2026-12-28 07:45:18 PM] [JOBS_BOT] [SUCCESS] Published: Indian Air Force Updates: HTT-40 Induction and News
 [2026-12-28 07:45:22 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1764 in / 499 out tokens
+[2026-12-28 07:45:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32bc53c3e64fc19c2edb71d36199f
+[2026-12-28 07:45:24 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 07:45:25 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-28 07:45:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-28 07:45:31 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 07:48:38 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Homeland or death': What Cuba's reply to Trump has in common with 'Kurulus Osman'
+[2026-12-28 07:48:42 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1179 in / 442 out tokens
