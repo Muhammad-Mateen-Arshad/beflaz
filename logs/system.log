@@ -45692,3 +45692,20 @@
 [2026-12-28 03:39:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9e6465249549ed1cd1f605ce88
 [2026-12-28 03:39:19 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): How Mental Health Changes in Old Age
 [2026-12-28 03:39:19 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-28 03:39:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9e70f2d47438a8f5bfa04b68c0
+[2026-12-28 03:39:20 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): A retired poultry farmer bought a sandstone block for his garden wall 
+[2026-12-28 03:39:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9e8205d4cd08da899a5613bdcc
+[2026-12-28 03:39:20 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-28 03:39:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9e8205d4cd08da899a5613bdcc
+[2026-12-28 03:39:20 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): The Small Arms Club Just Gained a New Member. This Dinosaur Had Tiny A
+[2026-12-28 03:39:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9e83f56411a9e1fb0d84cdc434
+[2026-12-28 03:39:20 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-28 03:39:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9e83f56411a9e1fb0d84cdc434
+[2026-12-28 03:39:21 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-28 03:39:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9e83f56411a9e1fb0d84cdc434
+[2026-12-28 03:39:23 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-28 03:39:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9eb72ce4bef9e9634da7fceede
+[2026-12-28 03:39:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): A Quest to Undo Extinction
+[2026-12-28 03:39:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9eb72ce4bef9e9634da7fceede
+[2026-12-28 03:39:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Scientists found 4,057 animal remains in a sealed Spanish cave, reveal
+[2026-12-28 03:39:24 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
