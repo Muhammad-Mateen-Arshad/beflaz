@@ -45951,3 +45951,8 @@
 [2026-12-28 11:35:05 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
 [2026-12-28 11:36:56 PM] [JOBS_BOT] [SUCCESS] Published: NAB Adviser Appointment: Mustafa Jamal Kazi Joins NAB
 [2026-12-28 11:36:57 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1287 in / 547 out tokens
+[2026-12-28 11:36:58 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32f29a3f7c4669be40e82830554ee
+[2026-12-28 11:36:58 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 11:36:59 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-28 11:37:45 PM] [DRAMAS_BOT] [SUCCESS] Published: The 11 Saddest Movies Of All Time
+[2026-12-28 11:37:46 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1559 in / 444 out tokens
