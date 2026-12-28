@@ -45609,3 +45609,8 @@
 [2026-12-28 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d808232f4bbbb2970ace652c9c2
 [2026-12-28 03:31:20 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
 [2026-12-28 03:31:20 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 10}
+[2026-12-28 03:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d809d48442d4ae3a29adbcd643b
+[2026-12-28 03:31:21 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Brevard schools face cuts as readers question where our money goes
+[2026-12-28 03:31:22 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-28 03:31:58 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Shah Rukh Khan La Trobe University PhD Scholarship
+[2026-12-28 03:31:59 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1367 in / 649 out tokens
