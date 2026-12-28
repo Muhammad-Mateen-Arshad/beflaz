@@ -45773,3 +45773,8 @@
 [2026-12-28 11:30:13 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1606 in / 452 out tokens
 [2026-12-28 11:30:35 AM] [JOBS_BOT] [SUCCESS] Published: CDA DEDU Recruitment: 180 Contractual Jobs Announced
 [2026-12-28 11:30:35 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1546 in / 745 out tokens
+[2026-12-28 11:30:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32485c45e548619d6f2b33c7148b5
+[2026-12-28 11:30:37 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-28 11:30:38 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-28 11:31:16 AM] [DRAMAS_BOT] [SUCCESS] Published: Dacha and Valley of the Wolves top Uzbekistan search rankings
+[2026-12-28 11:31:18 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 800 in / 591 out tokens
