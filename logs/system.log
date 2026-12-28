@@ -45747,3 +45747,20 @@
 [2026-12-28 07:32:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
 [2026-12-28 07:37:45 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: South Asian University Campus Expansion and Scholarships
 [2026-12-28 07:37:45 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1160 in / 546 out tokens
+[2026-12-28 07:37:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-28 07:37:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-28 07:37:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3211ca4ffd4318b4d1376c569a430
+[2026-12-28 07:37:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-28 07:37:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3211ca4ffd4318b4d1376c569a430
+[2026-12-28 07:37:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-28 07:37:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3211ca4ffd4318b4d1376c569a430
+[2026-12-28 07:37:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-28 07:37:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3211cbc845488f9c5a4a4b378ffe3
+[2026-12-28 07:37:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-28 07:37:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3211cbc845488f9c5a4a4b378ffe3
+[2026-12-28 07:37:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
+[2026-12-28 07:37:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3211cbc845488f9c5a4a4b378ffe3
+[2026-12-28 07:37:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
+[2026-12-28 07:37:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3211cbc845488f9c5a4a4b378ffe3
+[2026-12-28 07:37:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): How Mental Health Changes in Old Age
+[2026-12-28 07:37:48 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
