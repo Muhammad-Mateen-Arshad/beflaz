@@ -45798,3 +45798,7 @@
 [2026-12-28 11:32:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3248b617ae4e47b960db3d66e4600
 [2026-12-28 11:32:07 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Among Older Adults in Two Shandong Cities, Health Identity Predicted S
 [2026-12-28 11:32:07 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-28 11:32:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3248b82fff4a7ab34fff6bf64e9b8
+[2026-12-28 11:32:08 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-28 11:32:49 AM] [HISTORY_BOT] [SUCCESS] Published: This Hands-On Science Museum In Maryland Will Spark Your Curiosity On A Memorable Day Trip
+[2026-12-28 11:32:51 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1511 in / 451 out tokens
