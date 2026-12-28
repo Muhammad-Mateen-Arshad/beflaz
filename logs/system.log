@@ -45822,3 +45822,15 @@
 [2026-12-28 12:42:48 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
 [2026-12-28 12:45:21 PM] [HEALTH_BOT] [SUCCESS] Published: What Happens To Your Heart When You Get Angry? Understanding The Risks Of Frequent Arguments
 [2026-12-28 12:45:23 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1457 in / 620 out tokens
+[2026-12-28 12:45:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259e48a20462e834328e0eefe8b0
+[2026-12-28 12:45:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-28 12:45:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259e48a20462e834328e0eefe8b0
+[2026-12-28 12:45:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): The Small Arms Club Just Gained a New Member. This Dinosaur Had Tiny A
+[2026-12-28 12:45:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259e4898449d88cd2aca6bfcaa07
+[2026-12-28 12:45:25 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-28 12:45:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259e4898449d88cd2aca6bfcaa07
+[2026-12-28 12:45:25 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): Ancient Egyptian tomb linked to Pharaoh Ramses II’s wife and son disco
+[2026-12-28 12:45:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3259e4898449d88cd2aca6bfcaa07
+[2026-12-28 12:45:27 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 131/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-28 12:45:58 PM] [HISTORY_BOT] [SUCCESS] Published: Egyptologist Nacho Ares: “Egypt has the rare virtue of answering one question and raising 10 new ones”
+[2026-12-28 12:46:00 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1213 in / 522 out tokens
