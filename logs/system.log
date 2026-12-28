@@ -45855,3 +45855,8 @@
 [2026-12-28 03:31:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-28 03:33:16 PM] [DRAMAS_BOT] [SUCCESS] Published: Why You Should Explore Television Shows Outside Your Own Country for Entertainment Purposes
 [2026-12-28 03:33:19 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1238 in / 455 out tokens
+[2026-12-28 03:33:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32814074634798b0f7880b855fd9b
+[2026-12-28 03:33:21 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 149/400 chars, resolved=True): See the countries whose citizens are eligible for Taiwan 2027 scholars
+[2026-12-28 03:33:21 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 293/400 chars, resolved=True): Mile End, Not Mayfair: Queen Mary for 2027, Where London Fees Meet Eas
+[2026-12-28 03:34:52 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: La Caixa Foundation INPhINIT Incoming Fellowships 2027
+[2026-12-28 03:34:52 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1526 in / 547 out tokens
