@@ -45988,3 +45988,7 @@
 [2026-12-28 11:39:54 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-28 11:41:50 PM] [HISTORY_BOT] [SUCCESS] Published: Big John dinosaur fossil leaving Glazer Children’s Museum
 [2026-12-28 11:41:52 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 686 in / 547 out tokens
+[2026-12-29 12:19:47 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 12:20:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-29 12:21:14 AM] [NEWS_BOT] [SUCCESS] Published: Islamabad CTD to be designated investigating agency in money laundering cases
+[2026-12-29 12:21:15 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 771 in / 484 out tokens
