@@ -46045,3 +46045,6 @@
 [2026-12-29 12:23:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Amateur collectors picked up a fossil in Japan, and it turned out to b
 [2026-12-29 12:24:33 AM] [HISTORY_BOT] [SUCCESS] Published: Xinhua Headlines: Exploring the unknown together: China's scientific ties with world
 [2026-12-29 12:24:34 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1452 in / 587 out tokens
+[2026-12-29 03:29:37 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-29 03:31:39 AM] [NEWS_BOT] [SUCCESS] Published: Hasina's foiled homecoming tests India's gamble on Bangladesh
+[2026-12-29 03:31:40 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1572 in / 513 out tokens
