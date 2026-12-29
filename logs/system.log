@@ -46272,3 +46272,11 @@
 [2026-12-29 03:35:08 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 03:35:42 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Glasgow African Excellence Award 2027/28
 [2026-12-29 03:35:42 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1694 in / 682 out tokens
+[2026-12-29 03:35:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-29 03:35:44 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-29 03:35:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33d350dc6a42bf85835a86ac43a7b
+[2026-12-29 03:35:44 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-29 03:35:46 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 03:35:51 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 03:37:02 PM] [HEALTH_BOT] [SUCCESS] Published: New tool assesses older adults' protein intake
+[2026-12-29 03:37:03 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1390 in / 515 out tokens
