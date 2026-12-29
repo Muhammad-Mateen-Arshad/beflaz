@@ -46295,3 +46295,8 @@
 [2026-12-29 07:17:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-29 07:18:03 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba
 [2026-12-29 07:18:07 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1495 in / 474 out tokens
+[2026-12-29 07:18:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3407706a174e15815413c5bc36449
+[2026-12-29 07:18:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan fans avoid watching India matches as defeats ruin their mood:
+[2026-12-29 07:18:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:25:01 PM] [JOBS_BOT] [SUCCESS] Published: UP Youth Schemes: Tablet and Scooty Distribution Details
+[2026-12-29 07:25:02 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1622 in / 587 out tokens
