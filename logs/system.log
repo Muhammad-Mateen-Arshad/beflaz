@@ -46008,3 +46008,11 @@
 [2026-12-29 12:21:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-29 12:21:50 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1669 in / 370 out tokens
 [2026-12-29 12:21:50 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 7, 'rejected': 1}
+[2026-12-29 12:21:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd1e798846c5a1114eb73df2b3f
+[2026-12-29 12:21:50 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-29 12:21:52 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-29 12:21:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd202a534a67a84cf8a36c9ff4e
+[2026-12-29 12:21:52 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): OTT releases this week (Dec 28-Jan 3): New movies and shows on Netflix
+[2026-12-29 12:21:54 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 12:22:46 AM] [DRAMAS_BOT] [SUCCESS] Published: New on Netflix this week (Dec. 28–Jan. 3): All the movie and show releases to watch
+[2026-12-29 12:22:46 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1678 in / 626 out tokens
