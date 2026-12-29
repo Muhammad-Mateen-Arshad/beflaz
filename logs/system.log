@@ -46362,3 +46362,20 @@
 [2026-12-29 11:35:25 PM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-29 11:37:19 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Chenab Spring 2027 Admissions and Scholarships
 [2026-12-29 11:37:20 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1671 in / 551 out tokens
+[2026-12-29 11:37:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-29 11:37:21 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-29 11:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3444315cb340419770c35993988f5
+[2026-12-29 11:37:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-29 11:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3444315cb340419770c35993988f5
+[2026-12-29 11:37:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-29 11:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3444315cb340419770c35993988f5
+[2026-12-29 11:37:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 159/800 chars, resolved=True): My job: 'Carbery makes a significant contribution to West Cork communi
+[2026-12-29 11:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344432cd044ca78a6d1bce23389e2
+[2026-12-29 11:37:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): For Seniors, Aging with a Dog on Your Lap is a Good Thing
+[2026-12-29 11:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344432cd044ca78a6d1bce23389e2
+[2026-12-29 11:37:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): One compound in garlic boosts muscle strength in aging mice, scientist
+[2026-12-29 11:37:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344432cd044ca78a6d1bce23389e2
+[2026-12-29 11:37:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 201/800 chars, resolved=True): Middlesex County Encourages Older Adults to Prioritize Mental and Phys
+[2026-12-29 11:37:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344432cd044ca78a6d1bce23389e2
+[2026-12-29 11:37:23 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 190/800 chars, resolved=True): How fast does the NHS say older people should walk?
+[2026-12-29 11:37:23 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
