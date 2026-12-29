@@ -46187,3 +46187,13 @@
 [2026-12-29 07:49:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 07:50:11 AM] [HISTORY_BOT] [SUCCESS] Published: Montana Cowboy's Rare Ankylosaurus Skull Goes on Display at Smithsonian
 [2026-12-29 07:50:12 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 827 in / 489 out tokens
+[2026-12-29 11:29:35 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 11:29:40 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-29 11:29:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-29 11:30:06 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-29 11:30:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-29 11:30:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:31:23 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:31:57 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:33:26 AM] [NEWS_BOT] [SUCCESS] Published: Bilawal says he will never take part in 'any conspiracy' against PM Shehbaz
+[2026-12-29 11:33:27 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1554 in / 441 out tokens
