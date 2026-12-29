@@ -46312,3 +46312,15 @@
 [2026-12-29 07:26:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-12-29 07:27:48 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal Scholarship Tax Credit Program 2027 Overview
 [2026-12-29 07:27:51 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1255 in / 545 out tokens
+[2026-12-29 07:27:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-29 07:27:53 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-29 07:27:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3409b9581d476083cb2b41ec8556f
+[2026-12-29 07:27:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-29 07:27:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3409b9581d476083cb2b41ec8556f
+[2026-12-29 07:27:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-29 07:27:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3409b9581d476083cb2b41ec8556f
+[2026-12-29 07:27:54 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-29 07:27:55 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 07:28:00 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:28:46 PM] [HEALTH_BOT] [SUCCESS] Published: When it comes to your heart, it is possible to slow or reverse aging
+[2026-12-29 07:28:49 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1522 in / 612 out tokens
