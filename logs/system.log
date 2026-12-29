@@ -46048,3 +46048,19 @@
 [2026-12-29 03:29:37 AM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
 [2026-12-29 03:31:39 AM] [NEWS_BOT] [SUCCESS] Published: Hasina's foiled homecoming tests India's gamble on Bangladesh
 [2026-12-29 03:31:40 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1572 in / 513 out tokens
+[2026-12-29 03:31:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299c473d49cc8babe015997fbc2
+[2026-12-29 03:31:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Breakfast
+[2026-12-29 03:31:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299c473d49cc8babe015997fbc2
+[2026-12-29 03:31:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 03:31:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299d4e2d496fb2e199a4a9840df
+[2026-12-29 03:31:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): FPSC announces CSS 2027 written exam schedule from January 27
+[2026-12-29 03:31:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299d4e2d496fb2e199a4a9840df
+[2026-12-29 03:31:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 03:31:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 299/400 chars, resolved=True): Nadra blames institutions for delay in adopting face, iris verificatio
+[2026-12-29 03:31:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299e5c484ee9851bf11a41a1c1f
+[2026-12-29 03:31:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 03:31:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299e5c484ee9851bf11a41a1c1f
+[2026-12-29 03:31:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 62/400 chars, resolved=True): Newspaper - Front Page - December 28, 2026
+[2026-12-29 03:31:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299e7b974f2bb37ea43e856d6fe
+[2026-12-29 03:31:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 03:31:43 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
