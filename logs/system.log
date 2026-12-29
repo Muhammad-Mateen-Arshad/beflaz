@@ -46169,3 +46169,18 @@
 [2026-12-29 07:48:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-29 07:49:37 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: 2027 Chongqing University Chinese Government Scholarship
 [2026-12-29 07:49:37 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1583 in / 655 out tokens
+[2026-12-29 07:49:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-29 07:49:39 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-29 07:49:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336613d26147ca8b17f9c3ef17946
+[2026-12-29 07:49:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-29 07:49:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336613d26147ca8b17f9c3ef17946
+[2026-12-29 07:49:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-29 07:49:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336613d26147ca8b17f9c3ef17946
+[2026-12-29 07:49:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-29 07:49:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336613d26147ca8b17f9c3ef17946
+[2026-12-29 07:49:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-29 07:49:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336614da8f4dc9b2463c2fcb9a3be
+[2026-12-29 07:49:40 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-29 07:49:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336614da8f4dc9b2463c2fcb9a3be
+[2026-12-29 07:49:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
+[2026-12-29 07:49:41 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
