@@ -46342,3 +46342,11 @@
 [2026-12-29 11:30:30 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
 [2026-12-29 11:31:17 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Industrial Power Tariff 2027: Job Creation
 [2026-12-29 11:31:18 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1813 in / 613 out tokens
+[2026-12-29 11:31:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-29 11:31:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3442c8055c433d821c877da4226fb
+[2026-12-29 11:31:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 116/300 chars, resolved=True): 24 book-to-screen titles coming to Netflix in 2027
+[2026-12-29 11:31:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3442c8055c433d821c877da4226fb
+[2026-12-29 11:31:20 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 129/300 chars, resolved=True): Popular Sherlock Holmes TV Show Finally Lands Netflix Streaming Releas
+[2026-12-29 11:31:21 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 11:32:19 PM] [DRAMAS_BOT] [SUCCESS] Published: Stranger Things Spin-off Takes Huge Step Forward As Millie Bobby Brown And David Harbour’s Netflix Return In FBI Show Sets 2027 Production Start
+[2026-12-29 11:32:19 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1406 in / 496 out tokens
