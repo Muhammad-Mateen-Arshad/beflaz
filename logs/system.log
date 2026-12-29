@@ -46259,3 +46259,8 @@
 [2026-12-29 11:50:04 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 752 in / 437 out tokens
 [2026-12-29 03:31:40 PM] [NEWS_BOT] [SUCCESS] Published: Govt announces power relief package for industries in bid to boost exports
 [2026-12-29 03:31:42 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1599 in / 512 out tokens
+[2026-12-29 03:31:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33d25fc56444d7a168dc4c38036a2
+[2026-12-29 03:31:44 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan fans avoid watching India matches as defeats ruin their mood:
+[2026-12-29 03:31:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 03:32:40 PM] [JOBS_BOT] [SUCCESS] Published: Punjab Police SPU Driver Constable Recruitment 2027
+[2026-12-29 03:32:42 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1574 in / 713 out tokens
