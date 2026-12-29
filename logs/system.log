@@ -46292,3 +46292,6 @@
 [2026-12-29 03:37:10 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 03:37:43 PM] [HISTORY_BOT] [SUCCESS] Published: Dinosaur Replicas Are Waiting Inside These US Airport Terminals
 [2026-12-29 03:37:45 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1399 in / 557 out tokens
+[2026-12-29 07:17:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 07:18:03 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba
+[2026-12-29 07:18:07 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1495 in / 474 out tokens
