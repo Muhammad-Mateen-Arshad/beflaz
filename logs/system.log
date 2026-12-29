@@ -46237,3 +46237,20 @@
 [2026-12-29 11:48:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-29 11:49:45 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Sukkur IBA Talent Hunt Scholarships: Key Details
 [2026-12-29 11:49:46 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1214 in / 583 out tokens
+[2026-12-29 11:49:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-29 11:49:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-29 11:49:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5b36d949c6950d7522f7b4b85
+[2026-12-29 11:49:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-29 11:49:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5b36d949c6950d7522f7b4b85
+[2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-29 11:49:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5b36d949c6950d7522f7b4b85
+[2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-29 11:49:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5b36d949c6950d7522f7b4b85
+[2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-29 11:49:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5c2d6147e99b3ea72c93bfe7e
+[2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): The Best Longevity Advice We Got This Year
+[2026-12-29 11:49:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5c2d6147e99b3ea72c93bfe7e
+[2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 190/800 chars, resolved=True): How fast does the NHS say older people should walk?
+[2026-12-29 11:49:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5c2d6147e99b3ea72c93bfe7e
+[2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Scientists may have discovered a way to reverse aging in this body par
+[2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
