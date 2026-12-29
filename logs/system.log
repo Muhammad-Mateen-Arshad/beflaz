@@ -46184,3 +46184,6 @@
 [2026-12-29 07:49:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336614da8f4dc9b2463c2fcb9a3be
 [2026-12-29 07:49:41 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
 [2026-12-29 07:49:41 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-29 07:49:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:50:11 AM] [HISTORY_BOT] [SUCCESS] Published: Montana Cowboy's Rare Ankylosaurus Skull Goes on Display at Smithsonian
+[2026-12-29 07:50:12 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 827 in / 489 out tokens
