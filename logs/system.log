@@ -46217,3 +46217,23 @@
 [2026-12-29 11:42:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-29 11:43:08 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-29 11:43:38 AM] [DRAMAS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-29 11:43:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339cebb7a6434a8917044a35e6902
+[2026-12-29 11:43:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): TaiwanICDF scholarship covers tuition and flights for Africans, but ex
+[2026-12-29 11:43:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 150/400 chars, resolved=True): Three funding nations, one Scottish campus: Stirling prices by domicil
+[2026-12-29 11:43:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339cebb7a6434a8917044a35e6902
+[2026-12-29 11:43:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): TaiwanICDF 2027 scholarship opens applications, names 10 eligible Afri
+[2026-12-29 11:43:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339cebb7a6434a8917044a35e6902
+[2026-12-29 11:43:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): UAE scholarship scheme looks beyond classroom to find tomorrow's leade
+[2026-12-29 11:43:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 11:43:47 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-29 11:44:04 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-29 11:44:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 11:44:22 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-29 11:44:49 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:45:20 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:45:50 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:46:21 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:47:14 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:48:01 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 11:49:45 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Sukkur IBA Talent Hunt Scholarships: Key Details
+[2026-12-29 11:49:46 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1214 in / 583 out tokens
