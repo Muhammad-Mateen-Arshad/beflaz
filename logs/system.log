@@ -46016,3 +46016,13 @@
 [2026-12-29 12:21:54 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 12:22:46 AM] [DRAMAS_BOT] [SUCCESS] Published: New on Netflix this week (Dec. 28–Jan. 3): All the movie and show releases to watch
 [2026-12-29 12:22:46 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1678 in / 626 out tokens
+[2026-12-29 12:22:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd57b014478ca958fd7075e5060
+[2026-12-29 12:22:47 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): TaiwanICDF scholarship covers tuition and flights for Africans, but ex
+[2026-12-29 12:22:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd57b014478ca958fd7075e5060
+[2026-12-29 12:22:48 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): TaiwanICDF 2027 scholarship opens applications, names 10 eligible Afri
+[2026-12-29 12:22:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd57b014478ca958fd7075e5060
+[2026-12-29 12:22:48 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): India’s Exam System Betrayed a Generation
+[2026-12-29 12:22:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd58495349879e9093c24d5fce7
+[2026-12-29 12:22:48 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 109/400 chars, resolved=True): Rising fees leave Pakistani medical aspirants struggling
+[2026-12-29 12:23:27 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan Medical Education Scholarships: Needs and Updates
+[2026-12-29 12:23:28 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1353 in / 555 out tokens
