@@ -46123,3 +46123,19 @@
 [2026-12-29 07:37:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-29 07:38:07 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
 [2026-12-29 07:38:37 AM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
+[2026-12-29 07:38:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33637ee08649b1a702b22441a700d
+[2026-12-29 07:38:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan fans avoid watching India matches as defeats ruin their mood:
+[2026-12-29 07:38:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33637ee08649b1a702b22441a700d
+[2026-12-29 07:38:39 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A Breakfast
+[2026-12-29 07:38:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33637f11fe42b8b6107dd1b94d08d
+[2026-12-29 07:38:40 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): FPSC announces CSS 2027 written exam schedule from January 27
+[2026-12-29 07:38:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33637f11fe42b8b6107dd1b94d08d
+[2026-12-29 07:38:40 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 07:38:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 299/400 chars, resolved=True): ‘Sindh’s Jugular Vein': Zardari rules out Karachi’s separation as Bila
+[2026-12-29 07:38:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3363815bc44473841cc992e345893
+[2026-12-29 07:38:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 07:38:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336381c9ba4bb7b6a010b5ce6da1d
+[2026-12-29 07:38:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 07:38:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336382fe6645b999c5974e87914f2
+[2026-12-29 07:38:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Special Protection Unit Punjab Police 2027 for Driver Constable BPS-07
+[2026-12-29 07:38:42 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
