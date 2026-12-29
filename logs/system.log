@@ -46379,3 +46379,22 @@
 [2026-12-29 11:37:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344432cd044ca78a6d1bce23389e2
 [2026-12-29 11:37:23 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 190/800 chars, resolved=True): How fast does the NHS say older people should walk?
 [2026-12-29 11:37:23 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-29 11:37:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344433a2014ce1bde9362d128ac18
+[2026-12-29 11:37:23 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): A private ranch in North Dakota held the dinosaur skeleton of one of t
+[2026-12-29 11:37:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344433a2014ce1bde9362d128ac18
+[2026-12-29 11:37:23 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists uncover remains of enormous 13-tonne dinosaur bigger th
+[2026-12-29 11:37:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344433a2014ce1bde9362d128ac18
+[2026-12-29 11:37:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 109/400 chars, resolved=True): Newly discovered armored dinosaur named in honor of longtime Utah pale
+[2026-12-29 11:37:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344433a2014ce1bde9362d128ac18
+[2026-12-29 11:37:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Carbon clues: How we can improve our knowledge of extinct mammal diets
+[2026-12-29 11:37:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344434ed894100be1461fd5e4bbfd
+[2026-12-29 11:37:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-29 11:37:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b344434ed894100be1461fd5e4bbfd
+[2026-12-29 11:37:24 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): The Small Arms Club Just Gained a New Member. This Dinosaur Had Tiny A
+[2026-12-29 11:37:25 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 11:37:32 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-29 11:37:42 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-29 11:37:44 PM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-29 11:37:48 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-29 11:42:09 PM] [HISTORY_BOT] [SUCCESS] Published: 10 Stunning Biblical Archaeology Discoveries of 2026 That Brought Scripture to Life
+[2026-12-29 11:42:10 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1491 in / 528 out tokens
