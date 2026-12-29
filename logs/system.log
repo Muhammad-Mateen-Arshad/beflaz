@@ -46306,3 +46306,9 @@
 [2026-12-29 07:25:06 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 07:25:54 PM] [DRAMAS_BOT] [SUCCESS] Published: Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho
 [2026-12-29 07:25:55 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1709 in / 543 out tokens
+[2026-12-29 07:25:57 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:25:59 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-29 07:26:09 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-29 07:26:21 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-29 07:27:48 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal Scholarship Tax Credit Program 2027 Overview
+[2026-12-29 07:27:51 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1255 in / 545 out tokens
