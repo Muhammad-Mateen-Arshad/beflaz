@@ -46086,3 +46086,19 @@
 [2026-12-29 03:34:08 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): HEC, China’s CNCB Explore Avenues of Joint Research, Scientific Collab
 [2026-12-29 03:34:09 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
 [2026-12-29 03:34:09 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 12}
+[2026-12-29 03:34:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-29 03:34:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-29 03:34:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a31bd284ae590f212f7d8959c9
+[2026-12-29 03:34:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-29 03:34:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a31bd284ae590f212f7d8959c9
+[2026-12-29 03:34:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-29 03:34:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a31bd284ae590f212f7d8959c9
+[2026-12-29 03:34:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-29 03:34:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a31bd284ae590f212f7d8959c9
+[2026-12-29 03:34:10 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-29 03:34:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a31bd284ae590f212f7d8959c9
+[2026-12-29 03:34:11 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 115/800 chars, resolved=True): The good news we learned about aging this year
+[2026-12-29 03:34:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a33d75146cf92b610f91bd1c30
+[2026-12-29 03:34:11 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
+[2026-12-29 03:34:34 AM] [HEALTH_BOT] [SUCCESS] Published: Garlic compound strengthens aging muscles without adding bulk
+[2026-12-29 03:34:35 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1238 in / 566 out tokens
