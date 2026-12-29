@@ -46072,3 +46072,17 @@
 [2026-12-29 03:31:45 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 03:33:51 AM] [DRAMAS_BOT] [SUCCESS] Published: Gillian Anderson’s New Adaptation Of Gritty Historical Thriller Confirms Netflix Release Window
 [2026-12-29 03:33:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 937 in / 424 out tokens
+[2026-12-29 03:33:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a20b517458b9abb051b1d9ea78
+[2026-12-29 03:33:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): TaiwanICDF scholarship covers tuition and flights for Africans, but ex
+[2026-12-29 03:33:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a20b517458b9abb051b1d9ea78
+[2026-12-29 03:33:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): TaiwanICDF 2027 scholarship opens applications, names 10 eligible Afri
+[2026-12-29 03:33:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a21586a431b9b8c049286d8838
+[2026-12-29 03:33:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 109/400 chars, resolved=True): Rising fees leave Pakistani medical aspirants struggling
+[2026-12-29 03:33:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a21586a431b9b8c049286d8838
+[2026-12-29 03:33:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 167/400 chars, resolved=True): Over 700 awarded degrees at 13th Sukkur IBA convocation
+[2026-12-29 03:33:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a21307f43b69ec8d1e637fbd00
+[2026-12-29 03:33:53 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): HEC urges universities to strengthen academic networks
+[2026-12-29 03:34:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a21307f43b69ec8d1e637fbd00
+[2026-12-29 03:34:08 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): HEC, China’s CNCB Explore Avenues of Joint Research, Scientific Collab
+[2026-12-29 03:34:09 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 365/400 chars, resolved=True): Merit Scholarships & Awards
+[2026-12-29 03:34:09 AM] [SCHOLARSHIPS_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 12}
