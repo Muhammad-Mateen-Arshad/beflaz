@@ -46041,3 +46041,7 @@
 [2026-12-29 12:23:31 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd835c64434cb2a1dbcddbe5877
 [2026-12-29 12:23:31 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): One compound in garlic boosts muscle strength in aging mice, scientist
 [2026-12-29 12:23:31 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-29 12:23:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd83385d454a9467e31589f20bc
+[2026-12-29 12:23:32 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Amateur collectors picked up a fossil in Japan, and it turned out to b
+[2026-12-29 12:24:33 AM] [HISTORY_BOT] [SUCCESS] Published: Xinhua Headlines: Exploring the unknown together: China's scientific ties with world
+[2026-12-29 12:24:34 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1452 in / 587 out tokens
