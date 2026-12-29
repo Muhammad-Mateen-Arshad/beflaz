@@ -46139,3 +46139,23 @@
 [2026-12-29 07:38:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336382fe6645b999c5974e87914f2
 [2026-12-29 07:38:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Special Protection Unit Punjab Police 2027 for Driver Constable BPS-07
 [2026-12-29 07:38:42 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2026-12-29 07:38:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336383c48140ba8d50895d67e7ee5
+[2026-12-29 07:38:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-29 07:38:44 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-29 07:38:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33638463a5429ba26a79184c4fd33
+[2026-12-29 07:38:44 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
+[2026-12-29 07:38:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336384ec0043af9e20fc8aa075cca
+[2026-12-29 07:38:45 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 193/300 chars, resolved=True): OTT Releases This Week: Mayan: Chapter 1, Frankenstein and more new mo
+[2026-12-29 07:38:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b336384ec0043af9e20fc8aa075cca
+[2026-12-29 07:38:45 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): OTT releases this week (Dec 28-Jan 3): New movies and shows on Netflix
+[2026-12-29 07:38:46 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:38:51 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-29 07:39:01 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-29 07:40:08 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-29 07:40:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-29 07:41:40 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:43:34 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:44:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:44:41 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:46:20 AM] [DRAMAS_BOT] [SUCCESS] Published: ‘We Live in Nanjing’: Netflix Picks Up Weekly Episodes of Post-Apocalyptic Sci-Fi C-Drama
+[2026-12-29 07:46:21 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 930 in / 582 out tokens
