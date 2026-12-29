@@ -46108,3 +46108,18 @@
 [2026-12-29 03:34:47 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 03:38:29 AM] [HISTORY_BOT] [SUCCESS] Published: Exploring the unknown together: China's scientific ties with world
 [2026-12-29 03:38:30 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1449 in / 471 out tokens
+[2026-12-29 07:29:40 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 07:29:46 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:30:05 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-29 07:31:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-29 07:31:59 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 25s
+[2026-12-29 07:32:24 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-29 07:33:48 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:34:26 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:35:00 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:35:36 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:36:22 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:36:53 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:37:28 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:38:07 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 30s
+[2026-12-29 07:38:37 AM] [NEWS_BOT] [ERROR] AI unavailable: Gemini did not answer after several retries
