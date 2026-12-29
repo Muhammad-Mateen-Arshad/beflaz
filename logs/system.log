@@ -46064,3 +46064,11 @@
 [2026-12-29 03:31:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299e7b974f2bb37ea43e856d6fe
 [2026-12-29 03:31:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-29 03:31:43 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 8}
+[2026-12-29 03:31:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33299fc236481fb377ad1fc8e3430
+[2026-12-29 03:31:43 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-29 03:31:44 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-29 03:31:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3329a0ae8b4a778481cfd48796693
+[2026-12-29 03:31:44 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
+[2026-12-29 03:31:45 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 03:33:51 AM] [DRAMAS_BOT] [SUCCESS] Published: Gillian Anderson’s New Adaptation Of Gritty Historical Thriller Confirms Netflix Release Window
+[2026-12-29 03:33:52 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 937 in / 424 out tokens
