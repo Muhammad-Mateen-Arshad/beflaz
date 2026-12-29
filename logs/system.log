@@ -46102,3 +46102,9 @@
 [2026-12-29 03:34:11 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 149/800 chars, resolved=True): Are you over 55? These common health mistakes could make aging harder
 [2026-12-29 03:34:34 AM] [HEALTH_BOT] [SUCCESS] Published: Garlic compound strengthens aging muscles without adding bulk
 [2026-12-29 03:34:35 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1238 in / 566 out tokens
+[2026-12-29 03:34:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b332a4ba72441c782c1274866a5ae3
+[2026-12-29 03:34:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Amateur collectors picked up a fossil in Japan, and it turned out to b
+[2026-12-29 03:34:42 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-29 03:34:47 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 03:38:29 AM] [HISTORY_BOT] [SUCCESS] Published: Exploring the unknown together: China's scientific ties with world
+[2026-12-29 03:38:30 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1449 in / 471 out tokens
