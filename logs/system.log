@@ -46300,3 +46300,9 @@
 [2026-12-29 07:18:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 07:25:01 PM] [JOBS_BOT] [SUCCESS] Published: UP Youth Schemes: Tablet and Scooty Distribution Details
 [2026-12-29 07:25:02 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1622 in / 587 out tokens
+[2026-12-29 07:25:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34090f2025455c9daca203d7c9f73
+[2026-12-29 07:25:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-29 07:25:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-29 07:25:06 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:25:54 PM] [DRAMAS_BOT] [SUCCESS] Published: Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho
+[2026-12-29 07:25:55 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1709 in / 543 out tokens
