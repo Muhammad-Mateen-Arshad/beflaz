@@ -45992,3 +45992,19 @@
 [2026-12-29 12:20:29 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-29 12:21:14 AM] [NEWS_BOT] [SUCCESS] Published: Islamabad CTD to be designated investigating agency in money laundering cases
 [2026-12-29 12:21:15 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 771 in / 484 out tokens
+[2026-12-29 12:21:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fcfb1bc546448650735e76281a3
+[2026-12-29 12:21:16 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): A breakfast
+[2026-12-29 12:21:47 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): The bridges India must build first
+[2026-12-29 12:21:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fcfb1bc546448650735e76281a3
+[2026-12-29 12:21:47 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 12:21:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd1b82774d8ba2342cebf60bf82
+[2026-12-29 12:21:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 162/400 chars, resolved=True): FPSC announces CSS 2027 written exam schedule from January 27
+[2026-12-29 12:21:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd1b82774d8ba2342cebf60bf82
+[2026-12-29 12:21:48 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 12:21:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 299/400 chars, resolved=True): Sherry rejects ‘anti-state’ jibe at PPP, insists party’s stance on new
+[2026-12-29 12:21:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd1dddd445e78765b877541c9cf
+[2026-12-29 12:21:49 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 12:21:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b32fd1d70254b4e913c5d83d15ccaa
+[2026-12-29 12:21:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-29 12:21:50 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1669 in / 370 out tokens
+[2026-12-29 12:21:50 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 7, 'rejected': 1}
