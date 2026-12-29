@@ -46264,3 +46264,6 @@
 [2026-12-29 03:31:45 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-29 03:32:40 PM] [JOBS_BOT] [SUCCESS] Published: Punjab Police SPU Driver Constable Recruitment 2027
 [2026-12-29 03:32:42 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1574 in / 713 out tokens
+[2026-12-29 03:32:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-29 03:35:04 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix teases 2027 lineup with 'Wednesday', 'Bridgerton' and more returning hits
+[2026-12-29 03:35:06 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1514 in / 733 out tokens
