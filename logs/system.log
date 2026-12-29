@@ -46254,3 +46254,6 @@
 [2026-12-29 11:49:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b339e5c2d6147e99b3ea72c93bfe7e
 [2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Scientists may have discovered a way to reverse aging in this body par
 [2026-12-29 11:49:48 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-29 11:49:50 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 11:50:03 AM] [HISTORY_BOT] [SUCCESS] Published: A new dinosaur is challenging previous theories
+[2026-12-29 11:50:04 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 752 in / 437 out tokens
