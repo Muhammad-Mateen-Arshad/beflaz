@@ -46267,3 +46267,8 @@
 [2026-12-29 03:32:44 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-29 03:35:04 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix teases 2027 lineup with 'Wednesday', 'Bridgerton' and more returning hits
 [2026-12-29 03:35:06 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1514 in / 733 out tokens
+[2026-12-29 03:35:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33d32aefbb45f1bb16c36d1e9bd7f
+[2026-12-29 03:35:07 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 161/400 chars, resolved=True): TaiwanICDF scholarship covers tuition and flights for Africans, but ex
+[2026-12-29 03:35:08 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 03:35:42 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Glasgow African Excellence Award 2027/28
+[2026-12-29 03:35:42 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1694 in / 682 out tokens
