@@ -46324,3 +46324,13 @@
 [2026-12-29 07:28:00 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-29 07:28:46 PM] [HEALTH_BOT] [SUCCESS] Published: When it comes to your heart, it is possible to slow or reverse aging
 [2026-12-29 07:28:49 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1522 in / 612 out tokens
+[2026-12-29 07:28:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3409f105cc4953990113eff0894cb
+[2026-12-29 07:28:49 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): A private ranch in North Dakota held the dinosaur skeleton of one of t
+[2026-12-29 07:28:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3409f105cc4953990113eff0894cb
+[2026-12-29 07:28:50 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists uncover remains of enormous 13-tonne dinosaur bigger th
+[2026-12-29 07:28:50 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-29 07:28:53 PM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-29 07:29:10 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 15s
+[2026-12-29 07:29:27 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-29 07:30:53 PM] [HISTORY_BOT] [SUCCESS] Published: New Armored Dinosaur Species Unearthed in Utah
+[2026-12-29 07:30:56 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1016 in / 583 out tokens
