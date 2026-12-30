@@ -46791,3 +46791,17 @@
 [2026-12-30 06:50:37 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-30 06:51:25 PM] [HEALTH_BOT] [SUCCESS] Published: 8 Hours Of Sleep Vs 8 Hours In Bed: Why You May Still Wake Up Tired Despite Going To Bed On Time
 [2026-12-30 06:51:27 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1564 in / 552 out tokens
+[2026-12-30 06:51:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3552afd270430f82d543576f98441
+[2026-12-30 06:51:28 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Mark Rober’s Next Experiment? A Netflix Series
+[2026-12-30 06:51:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3552afd270430f82d543576f98441
+[2026-12-30 06:51:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 141/400 chars, resolved=True): Top 7 discoveries of 2026, from mineral finds to fossils – Interesting
+[2026-12-30 06:51:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3552b1fe3849029d0632df92fa9f6
+[2026-12-30 06:51:29 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-30 06:51:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3552b1fe3849029d0632df92fa9f6
+[2026-12-30 06:51:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 143/400 chars, resolved=True): A new dinosaur discovery adds a piece to the evolutionary puzzle
+[2026-12-30 06:51:44 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3552c0a62f4c68b8442f4138e47ac
+[2026-12-30 06:51:44 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): China claims 5,000 years of civilization - what does the archaeologica
+[2026-12-30 06:51:46 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3552c0a62f4c68b8442f4138e47ac
+[2026-12-30 06:51:46 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): 'Illuminating Discoveries' Exhibition Offers AlUla Visitors Insight in
+[2026-12-30 06:52:21 PM] [HISTORY_BOT] [SUCCESS] Published: A 3,000-Year-Old Vessel From Anatolia May Preserve a Scene of Divine Fury
+[2026-12-30 06:52:23 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1438 in / 552 out tokens
