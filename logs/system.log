@@ -46694,3 +46694,20 @@
 [2026-12-30 11:32:16 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 103/400 chars, resolved=True): Whitmer enrolls Michigan in controversial education tax program days b
 [2026-12-30 11:33:04 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Anti-Encroachment Drive at Bani and Mav Khul in Kulgam
 [2026-12-30 11:33:04 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 763 in / 358 out tokens
+[2026-12-30 11:33:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-30 11:33:06 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-30 11:33:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf2ea434440863f7e73fe6f9ec
+[2026-12-30 11:33:07 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-30 11:33:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf2ea434440863f7e73fe6f9ec
+[2026-12-30 11:33:07 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-30 11:33:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf2ea434440863f7e73fe6f9ec
+[2026-12-30 11:33:07 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-30 11:33:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf342874e5db066ff044e14638
+[2026-12-30 11:33:07 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 121/800 chars, resolved=True): I asked a trainer for seniors for 5 longevity-boosting exercises after
+[2026-12-30 11:33:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf342874e5db066ff044e14638
+[2026-12-30 11:33:08 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 135/800 chars, resolved=True): Exercise Physiologists Say a Simple Toe Exercise Can Help You Stay Hea
+[2026-12-30 11:33:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf342874e5db066ff044e14638
+[2026-12-30 11:33:08 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 145/800 chars, resolved=True): Scientists may have discovered a way to reverse aging in this body par
+[2026-12-30 11:33:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf342874e5db066ff044e14638
+[2026-12-30 11:33:08 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Our Favorite Fitness Tips of 2026
+[2026-12-30 11:33:08 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
