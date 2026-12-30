@@ -46773,3 +46773,8 @@
 [2026-12-30 06:49:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-30 06:49:54 PM] [DRAMAS_BOT] [SUCCESS] Published: 7 all-new sci-fi shows coming 2027 to Amazon, Apple, Netflix, Disney, HBO
 [2026-12-30 06:49:56 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1742 in / 576 out tokens
+[2026-12-30 06:49:58 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 314/400 chars, resolved=True): Tracking the 2026 early vote
+[2026-12-30 06:49:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b355255030e4f8db06830139529c05
+[2026-12-30 06:49:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Latest Election 2026 News and Updates
+[2026-12-30 06:50:32 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: IsDB Merit Scholarship Program 2027-2028 Details
+[2026-12-30 06:50:32 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1055 in / 542 out tokens
