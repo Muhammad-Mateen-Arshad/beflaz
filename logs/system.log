@@ -46711,3 +46711,20 @@
 [2026-12-30 11:33:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf342874e5db066ff044e14638
 [2026-12-30 11:33:08 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Our Favorite Fitness Tips of 2026
 [2026-12-30 11:33:08 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2026-12-30 11:33:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf41a3e4992846cd6836252df1
+[2026-12-30 11:33:09 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Mark Rober’s Next Experiment? A Netflix Series
+[2026-12-30 11:33:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf41a3e4992846cd6836252df1
+[2026-12-30 11:33:09 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): A private ranch in North Dakota held the dinosaur skeleton of one of t
+[2026-12-30 11:33:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf5b47745ed950effeeceb1efd
+[2026-12-30 11:33:09 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-30 11:33:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebf5b47745ed950effeeceb1efd
+[2026-12-30 11:33:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 143/400 chars, resolved=True): A new dinosaur discovery adds a piece to the evolutionary puzzle
+[2026-12-30 11:33:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ec04a99d44bea755ad9ce8fda89
+[2026-12-30 11:33:24 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): China claims 5,000 years of civilization - what does the archaeologica
+[2026-12-30 11:33:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ec04f3d4439db02642bcfa9947d
+[2026-12-30 11:33:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Meet the vampire camel: a 10-foot prehistoric giant with fangs built f
+[2026-12-30 11:33:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ec04f3d4439db02642bcfa9947d
+[2026-12-30 11:33:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): Scientists found 4,057 animal remains in a sealed Spanish cave, reveal
+[2026-12-30 11:33:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ec04f3d4439db02642bcfa9947d
+[2026-12-30 11:33:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Carbon clues: How we can improve our knowledge of extinct mammal diets
+[2026-12-30 11:33:25 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
