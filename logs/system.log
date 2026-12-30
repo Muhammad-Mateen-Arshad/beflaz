@@ -46812,3 +46812,7 @@
 [2026-12-30 07:31:55 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Economic Growth Report: Key Trends and Sectors
 [2026-12-30 07:32:00 PM] [JOBS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
 [2026-12-30 07:32:00 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2353 in / 993 out tokens
+[2026-12-30 07:32:01 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-30 07:32:02 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 07:32:34 PM] [DRAMAS_BOT] [SUCCESS] Published: The Most-Anticipated Shows of 2027 — TV Preview
+[2026-12-30 07:32:36 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 635 in / 442 out tokens
