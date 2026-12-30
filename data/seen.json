@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:01e332eaa269baa6": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Barlinnie water disruption shows 'ageing' prison problems - watchdog",
-   "at": "2026-10-15T22:45:14+00:00"
-  },
-  "t:33b97c243e62bfa3": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "NewsHawks October 15: Global Risks, Alberta’s Referendum and the Stories Shaping Thunder B",
-   "at": "2026-10-15T22:45:35+00:00"
-  },
   "u:7894dc47e2bf6f28": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "A 3,000-Year-Old Vessel From Anatolia May Preserve a Scene of Divine Fury",
    "at": "2026-12-30T18:52:21+00:00"
+  },
+  "t:6f63f96920fa8fcf": {
+   "s": "posted",
+   "n": "news",
+   "t": "Diesel rate reduced by Rs2 per litre; petrol price unchanged",
+   "at": "2026-12-30T19:30:10+00:00"
+  },
+  "u:5ddbd22444b57974": {
+   "s": "posted",
+   "n": "news",
+   "t": "Diesel rate reduced by Rs2 per litre; petrol price unchanged",
+   "at": "2026-12-30T19:30:10+00:00"
   }
  }
 }
