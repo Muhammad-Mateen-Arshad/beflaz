@@ -46551,3 +46551,12 @@
 [2026-12-30 07:30:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b313a2414735bbece37fc4cb801
 [2026-12-30 07:30:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Batch Trainee Officer Jobs in Bank of Khyber 2027 Online Apply BOK BTO
 [2026-12-30 07:30:28 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
+[2026-12-30 07:30:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b3148fe84044bac2a088b4cc8e3
+[2026-12-30 07:30:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-30 07:30:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-30 07:30:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b31616dd45d1a135aec6aad3d6f
+[2026-12-30 07:30:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): What to read in 2027
+[2026-12-30 07:30:32 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 07:30:34 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-30 07:30:55 AM] [DRAMAS_BOT] [SUCCESS] Published: Jamie Dornan’s New 6-Part Netflix Mystery Thriller Fills the Void of New Harlan Coben Releases
+[2026-12-30 07:30:55 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1185 in / 437 out tokens
