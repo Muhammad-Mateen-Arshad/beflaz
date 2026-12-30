@@ -46504,3 +46504,16 @@
 [2026-12-30 03:34:10 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-30 03:34:42 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan Minority Student Educational Scholarships 2025-26
 [2026-12-30 03:34:43 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 785 in / 442 out tokens
+[2026-12-30 03:34:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-30 03:34:45 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-30 03:34:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd572a7441ba2c27801ec1ba56
+[2026-12-30 03:34:45 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-30 03:34:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd572a7441ba2c27801ec1ba56
+[2026-12-30 03:34:45 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-30 03:34:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd572a7441ba2c27801ec1ba56
+[2026-12-30 03:34:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-30 03:34:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd667bc4edf93593fc471bdafa
+[2026-12-30 03:34:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 190/800 chars, resolved=True): How fast does the NHS say older people should walk?
+[2026-12-30 03:34:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd667bc4edf93593fc471bdafa
+[2026-12-30 03:34:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): One compound in garlic boosts muscle strength in aging mice, scientist
+[2026-12-30 03:34:46 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
