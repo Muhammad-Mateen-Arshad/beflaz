@@ -46424,3 +46424,14 @@
 [2026-12-30 12:59:45 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-30 01:01:33 AM] [DRAMAS_BOT] [SUCCESS] Published: Cannes 2027 Wish List: 15 Films We Hope to See on the Croisette
 [2026-12-30 01:01:34 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1690 in / 579 out tokens
+[2026-12-30 01:01:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3457ee16a54a53a48d085ad519f8e
+[2026-12-30 01:01:34 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 82/400 chars, resolved=True): UAE scholarship scheme looks beyond classroom to find tomorrow's leade
+[2026-12-30 01:01:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3457ee16a54a53a48d085ad519f8e
+[2026-12-30 01:01:35 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 171/400 chars, resolved=True): Vienna, Ill. school leaders look beyond traditional funding sources to
+[2026-12-30 01:01:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3457ee16a54a53a48d085ad519f8e
+[2026-12-30 01:01:35 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Hong Kong talent visa: 6 universities cut from list — does yours still
+[2026-12-30 01:01:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3457efb6594868a204ee2e15d8f15
+[2026-12-30 01:01:35 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Rethinking Academic Publishing ModelPublished on: December 30, 2026 1:
+[2026-12-30 01:01:36 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 01:02:18 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Haripur Admissions 2027: Fee Waivers
+[2026-12-30 01:02:18 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1600 in / 596 out tokens
