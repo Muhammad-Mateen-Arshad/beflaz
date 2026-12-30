@@ -46599,3 +46599,19 @@
 [2026-12-30 07:45:32 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 1925 in / 789 out tokens
 [2026-12-30 11:24:04 AM] [NEWS_BOT] [SUCCESS] Published: PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement
 [2026-12-30 11:24:04 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1466 in / 505 out tokens
+[2026-12-30 11:24:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d54b6442278c555e26eac14fa
+[2026-12-30 11:24:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Pakistan Economy Grows Faster Than Expected as Recovery Builds
+[2026-12-30 11:24:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d54b6442278c555e26eac14fa
+[2026-12-30 11:24:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 11:24:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d54b6442278c555e26eac14fa
+[2026-12-30 11:24:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 174/400 chars, resolved=True): Newspaper - Editorial - December 30, 2026
+[2026-12-30 11:24:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d6630341c89e28cf2e9a3750f
+[2026-12-30 11:24:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): FPSC announces CSS 2027 written examination schedule
+[2026-12-30 11:24:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d6630341c89e28cf2e9a3750f
+[2026-12-30 11:24:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 11:24:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 275/400 chars, resolved=True): Nadra blames institutions for delay in adopting face, iris verificatio
+[2026-12-30 11:24:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d6630341c89e28cf2e9a3750f
+[2026-12-30 11:24:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Newspaper - Front Page - December 29, 2026
+[2026-12-30 11:24:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d8b1074f859c3ccfe1a6d37f9
+[2026-12-30 11:24:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 11:24:08 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
