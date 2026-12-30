@@ -46631,3 +46631,9 @@
 [2026-12-30 11:24:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9db57794dad953e1ad8e845265
 [2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
 [2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-30 11:24:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9dc032543778f4a8a62951b1e9
+[2026-12-30 11:24:12 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): Full list of countries that hiked foreign student visa fees in 2026
+[2026-12-30 11:24:13 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9dc032543778f4a8a62951b1e9
+[2026-12-30 11:24:13 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Students, campus leaders decry divisions on DEI at college campuses
+[2026-12-30 11:24:59 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Bristol Sanctuary Scholarship Programme
+[2026-12-30 11:25:00 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1625 in / 514 out tokens
