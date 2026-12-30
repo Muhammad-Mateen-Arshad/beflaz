@@ -46654,3 +46654,5 @@
 [2026-12-30 11:26:30 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 202/800 chars, resolved=True): Our Favorite Fitness Tips of 2026
 [2026-12-30 11:26:30 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1424 in / 598 out tokens
 [2026-12-30 11:26:30 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 7, 'rejected': 1}
+[2026-12-30 11:28:00 AM] [HISTORY_BOT] [SUCCESS] Published: 2026 dinosaur research
+[2026-12-30 11:28:02 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1533 in / 542 out tokens
