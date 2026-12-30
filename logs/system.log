@@ -46853,3 +46853,11 @@
 [2026-12-30 11:31:50 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1181 in / 431 out tokens
 [2026-12-30 11:32:24 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: PTDF Overseas Scholarship 2027: Eligibility and Benefits
 [2026-12-30 11:32:24 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1586 in / 645 out tokens
+[2026-12-30 11:32:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-30 11:32:25 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-30 11:32:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3594893539471e9d653b26d1dcb06
+[2026-12-30 11:32:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): New Year's Honours list 2027: Full list of politicans, celebrities and
+[2026-12-30 11:32:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3594893539471e9d653b26d1dcb06
+[2026-12-30 11:32:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-30 11:33:12 PM] [HEALTH_BOT] [SUCCESS] Published: The wealthy spent big on living longer in 2026. These longevity trends could surge in 2027
+[2026-12-30 11:33:12 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1293 in / 544 out tokens
