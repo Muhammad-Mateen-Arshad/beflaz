@@ -46688,3 +46688,9 @@
 [2026-12-30 11:31:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 111/300 chars, resolved=True): 'Spider-Man: Brand New Day' swings onto Netflix
 [2026-12-30 11:32:13 AM] [DRAMAS_BOT] [SUCCESS] Published: 8 Elite Movies To Watch on Netflix Right Now
 [2026-12-30 11:32:15 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1499 in / 549 out tokens
+[2026-12-30 11:32:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebbf48834409aa00080cab4e082
+[2026-12-30 11:32:16 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Students, campus leaders decry divisions on DEI at college campuses
+[2026-12-30 11:32:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ebbf48834409aa00080cab4e082
+[2026-12-30 11:32:16 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 103/400 chars, resolved=True): Whitmer enrolls Michigan in controversial education tax program days b
+[2026-12-30 11:33:04 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Anti-Encroachment Drive at Bani and Mav Khul in Kulgam
+[2026-12-30 11:33:04 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 763 in / 358 out tokens
