@@ -46762,3 +46762,11 @@
 [2026-12-30 03:35:00 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1105 in / 569 out tokens
 [2026-12-30 06:48:28 PM] [NEWS_BOT] [SUCCESS] Published: Info ministry recaps 2026 CT efforts, vows Pakistan will keep hitting ‘proxies of Indian terrorism’
 [2026-12-30 06:48:30 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1623 in / 618 out tokens
+[2026-12-30 06:48:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3551ffbbf640a893653289a3cb92c
+[2026-12-30 06:48:32 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Pakistan Economy Beats Growth Forecast as Recovery Builds
+[2026-12-30 06:48:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3551ffbbf640a893653289a3cb92c
+[2026-12-30 06:48:32 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Indian Railways fares up to 63% cheaper than Pakistan, Bangladesh and 
+[2026-12-30 06:48:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3552000d6c4251b025626195a5b48
+[2026-12-30 06:48:32 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 06:49:06 PM] [JOBS_BOT] [SUCCESS] Published: University of Nevada Reno Job Opportunities Overview
+[2026-12-30 06:49:10 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1576 in / 557 out tokens
