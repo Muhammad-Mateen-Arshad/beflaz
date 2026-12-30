@@ -46534,3 +46534,20 @@
 [2026-12-30 07:29:36 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
 [2026-12-30 07:30:23 AM] [NEWS_BOT] [SUCCESS] Published: Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks
 [2026-12-30 07:30:24 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1424 in / 519 out tokens
+[2026-12-30 07:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b31187b84052a1bfbea47ad1c21
+[2026-12-30 07:30:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b311af904acf8276caa35aeabb6
+[2026-12-30 07:30:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): FPSC announces CSS 2027 written exam schedule from January 27
+[2026-12-30 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b311af904acf8276caa35aeabb6
+[2026-12-30 07:30:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): FPSC announces CSS 2027 written examination schedule
+[2026-12-30 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b311af904acf8276caa35aeabb6
+[2026-12-30 07:30:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 07:30:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b312199746bf859950acd0c9ecb
+[2026-12-30 07:30:26 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 07:30:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b3125216462993a2f547a8555c1
+[2026-12-30 07:30:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 07:30:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b313a2414735bbece37fc4cb801
+[2026-12-30 07:30:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Special Protection Unit Punjab Police 2027 for Driver Constable BPS-07
+[2026-12-30 07:30:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b313a2414735bbece37fc4cb801
+[2026-12-30 07:30:28 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Batch Trainee Officer Jobs in Bank of Khyber 2027 Online Apply BOK BTO
+[2026-12-30 07:30:28 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
