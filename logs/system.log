@@ -46445,3 +46445,17 @@
 [2026-12-30 01:02:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
 [2026-12-30 01:02:55 AM] [HEALTH_BOT] [SUCCESS] Published: For Seniors, Aging with a Dog on Your Lap is a Good Thing
 [2026-12-30 01:02:56 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1597 in / 527 out tokens
+[2026-12-30 01:02:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b345840802343289c034834e95c3a3
+[2026-12-30 01:02:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): A private ranch in North Dakota held the dinosaur skeleton of one of t
+[2026-12-30 01:02:56 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b345840802343289c034834e95c3a3
+[2026-12-30 01:02:56 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists uncover remains of enormous 13-tonne dinosaur bigger th
+[2026-12-30 01:02:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b345840802343289c034834e95c3a3
+[2026-12-30 01:02:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 133/400 chars, resolved=True): These 2026 findings are preliminary, but could have huge impacts
+[2026-12-30 01:02:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b345840802343289c034834e95c3a3
+[2026-12-30 01:02:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 109/400 chars, resolved=True): Newly discovered armored dinosaur named in honor of longtime Utah pale
+[2026-12-30 01:02:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b345841a7234530a1fd4c1a9eed87b
+[2026-12-30 01:02:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-30 01:02:57 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b345841ef124877b4f7869620448b4
+[2026-12-30 01:02:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
+[2026-12-30 01:03:24 AM] [HISTORY_BOT] [SUCCESS] Published: The Tomb of Titi Nefer: A Story of Ancient Egypt in the Age of Liberation
+[2026-12-30 01:03:25 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1418 in / 465 out tokens
