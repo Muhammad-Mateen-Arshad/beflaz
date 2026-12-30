@@ -46529,3 +46529,8 @@
 [2026-12-30 03:34:55 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2026-12-30 03:36:02 AM] [HISTORY_BOT] [SUCCESS] Published: Microbial Mat-Wrapped Bone Offers Glimpse of Dino Blood
 [2026-12-30 03:36:03 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1447 in / 502 out tokens
+[2026-12-30 07:29:31 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 07:29:34 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-30 07:29:36 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-30 07:30:23 AM] [NEWS_BOT] [SUCCESS] Published: Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks
+[2026-12-30 07:30:24 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1424 in / 519 out tokens
