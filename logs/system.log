@@ -46402,3 +46402,19 @@
 [2026-12-30 12:59:11 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-30 12:59:40 AM] [NEWS_BOT] [SUCCESS] Published: US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting
 [2026-12-30 12:59:41 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1517 in / 438 out tokens
+[2026-12-30 12:59:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34577dd2bb4de2abe80aa5f798566
+[2026-12-30 12:59:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan fans avoid watching India matches as defeats ruin their mood:
+[2026-12-30 12:59:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34577dd2bb4de2abe80aa5f798566
+[2026-12-30 12:59:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): ‘India doesn’t need graveyards, they can go to Pakistan’: Yogi Adityan
+[2026-12-30 12:59:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34577eddab4587a74edec86b80e03
+[2026-12-30 12:59:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): FPSC announces CSS 2027 written examination schedule
+[2026-12-30 12:59:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34577eddab4587a74edec86b80e03
+[2026-12-30 12:59:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 12:59:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 275/400 chars, resolved=True): Nadra blames institutions for delay in adopting face, iris verificatio
+[2026-12-30 12:59:42 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34577eddab4587a74edec86b80e03
+[2026-12-30 12:59:42 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Newspaper - Front Page - December 29, 2026
+[2026-12-30 12:59:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34577e48df4316a7de68dbaad5031
+[2026-12-30 12:59:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 12:59:43 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34577e48df4316a7de68dbaad5031
+[2026-12-30 12:59:43 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Newspaper - Front Page - December 29, 2026
+[2026-12-30 12:59:43 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
