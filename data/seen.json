@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:6bc40bd96fbf85d7": {
-   "s": "posted",
-   "n": "news",
-   "t": "National Assembly passes resolution endorsing Centre's imposition of emergency in KP",
-   "at": "2026-10-14T11:29:49+00:00"
-  },
-  "t:dac47f0fd87fefa9": {
-   "s": "rejected",
-   "n": "dramas",
-   "t": "Saudi Arabia issues emergency alerts for Riyadh and Al Kharj",
-   "at": "2026-10-14T11:36:11+00:00"
-  },
   "u:7f4b9db5076d5e2a": {
    "s": "rejected",
    "n": "dramas",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "Industry to get power boost for ‘many years’: PM",
    "at": "2026-12-30T03:30:03+00:00"
+  },
+  "t:26e9e42a20de94f1": {
+   "s": "rejected",
+   "n": "jobs",
+   "t": "A year of living dangerously?",
+   "at": "2026-12-30T03:31:18+00:00"
+  },
+  "u:1599bb712ed8ec8c": {
+   "s": "rejected",
+   "n": "jobs",
+   "t": "A year of living dangerously?",
+   "at": "2026-12-30T03:31:18+00:00"
   }
  }
 }

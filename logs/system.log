@@ -46462,3 +46462,23 @@
 [2026-12-30 03:29:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-30 03:30:03 AM] [NEWS_BOT] [SUCCESS] Published: Industry to get power boost for ‘many years’: PM
 [2026-12-30 03:30:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1506 in / 493 out tokens
+[2026-12-30 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347abd48fd469b892b93afad4ec75
+[2026-12-30 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 170/400 chars, resolved=True): Pakistan fans avoid watching India matches as defeats ruin their mood:
+[2026-12-30 03:30:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347abd48fd469b892b93afad4ec75
+[2026-12-30 03:30:06 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): ‘India doesn’t need graveyards, they can go to Pakistan’: Yogi Adityan
+[2026-12-30 03:30:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 03:30:09 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-30 03:30:11 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-30 03:31:18 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): A year of living dangerously?
+[2026-12-30 03:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347b0739f54564aafef3595f2261d
+[2026-12-30 03:31:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): FPSC announces CSS 2027 written examination schedule
+[2026-12-30 03:31:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347b0739f54564aafef3595f2261d
+[2026-12-30 03:31:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347b0772284a6f95ae19d70f58139
+[2026-12-30 03:31:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347b0894e4486c839cb4b7fd67639
+[2026-12-30 03:31:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-30 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347b08f61f469ebbf09d2d1c50f1a
+[2026-12-30 03:31:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 195/400 chars, resolved=True): Special Protection Unit Punjab Police 2027 for Driver Constable BPS-07
+[2026-12-30 03:31:20 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1725 in / 403 out tokens
+[2026-12-30 03:31:20 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 5, 'tried': 8, 'thin': 7, 'rejected': 1}
