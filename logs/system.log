@@ -46770,3 +46770,6 @@
 [2026-12-30 06:48:32 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-30 06:49:06 PM] [JOBS_BOT] [SUCCESS] Published: University of Nevada Reno Job Opportunities Overview
 [2026-12-30 06:49:10 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1576 in / 557 out tokens
+[2026-12-30 06:49:12 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-30 06:49:54 PM] [DRAMAS_BOT] [SUCCESS] Published: 7 all-new sci-fi shows coming 2027 to Amazon, Apple, Netflix, Disney, HBO
+[2026-12-30 06:49:56 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1742 in / 576 out tokens
