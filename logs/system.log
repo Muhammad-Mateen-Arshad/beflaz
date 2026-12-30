@@ -46677,3 +46677,14 @@
 [2026-12-30 11:31:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34eb8e5e43412c8e550d6a31503ba
 [2026-12-30 11:31:27 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Batch Trainee Officer Jobs in Bank of Khyber 2027 Online Apply BOK BTO
 [2026-12-30 11:31:28 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 4, 'tried': 8, 'thin': 8}
+[2026-12-30 11:31:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34eb902bc245dc8b3c794b569311c
+[2026-12-30 11:31:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 198/300 chars, resolved=True): Jim Osman
+[2026-12-30 11:31:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-30 11:31:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34eb913e8c4f0caf2a61a7f5c8371
+[2026-12-30 11:31:29 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): What to read in 2027
+[2026-12-30 11:31:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34eb912e4e4ea4a1e41d3a360e9e1
+[2026-12-30 11:31:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 116/300 chars, resolved=True): 24 book-to-screen titles coming to Netflix in 2027
+[2026-12-30 11:31:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34eb912e4e4ea4a1e41d3a360e9e1
+[2026-12-30 11:31:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 111/300 chars, resolved=True): 'Spider-Man: Brand New Day' swings onto Netflix
+[2026-12-30 11:32:13 AM] [DRAMAS_BOT] [SUCCESS] Published: 8 Elite Movies To Watch on Netflix Right Now
+[2026-12-30 11:32:15 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1499 in / 549 out tokens
