@@ -46435,3 +46435,13 @@
 [2026-12-30 01:01:36 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-30 01:02:18 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: University of Haripur Admissions 2027: Fee Waivers
 [2026-12-30 01:02:18 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1600 in / 596 out tokens
+[2026-12-30 01:02:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-30 01:02:19 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-30 01:02:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34581b309b465db7cac9880e6d095
+[2026-12-30 01:02:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-30 01:02:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34581b309b465db7cac9880e6d095
+[2026-12-30 01:02:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Can Diet Weaken, or Strengthen, Mental Health?
+[2026-12-30 01:02:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34581b309b465db7cac9880e6d095
+[2026-12-30 01:02:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 156/800 chars, resolved=True): Eat Fruit With This 1 Nutrient to Help Prevent Dementia
+[2026-12-30 01:02:55 AM] [HEALTH_BOT] [SUCCESS] Published: For Seniors, Aging with a Dog on Your Lap is a Good Thing
+[2026-12-30 01:02:56 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1597 in / 527 out tokens
