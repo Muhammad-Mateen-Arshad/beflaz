@@ -46861,3 +46861,17 @@
 [2026-12-30 11:32:26 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
 [2026-12-30 11:33:12 PM] [HEALTH_BOT] [SUCCESS] Published: The wealthy spent big on living longer in 2026. These longevity trends could surge in 2027
 [2026-12-30 11:33:12 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1293 in / 544 out tokens
+[2026-12-30 11:33:13 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3594b9a7084fe683efd296ae0ce4c
+[2026-12-30 11:33:13 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): This year’s fossil finds make us glad we’re living in 2026
+[2026-12-30 11:33:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3594b9a7084fe683efd296ae0ce4c
+[2026-12-30 11:33:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): A giant sinkhole that began forming 128,000 years ago shelters a hidde
+[2026-12-30 11:33:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3594ba78194aea8292353ba7b37ed
+[2026-12-30 11:33:14 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-30 11:33:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3594ba9c3c406999cc3a55645201f
+[2026-12-30 11:33:15 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 179/400 chars, resolved=True): YEAR-ENDER - Major archaeological discoveries in Türkiye in 2026
+[2026-12-30 11:33:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3594ba9c3c406999cc3a55645201f
+[2026-12-30 11:33:15 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Long before America's founding fathers, Rome discovered the dangers of
+[2026-12-30 11:33:17 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-30 11:33:22 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 11:33:54 PM] [HISTORY_BOT] [SUCCESS] Published: Scientists challenge a long-standing theory about Earth’s prehistoric giants
+[2026-12-30 11:33:55 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1680 in / 586 out tokens
