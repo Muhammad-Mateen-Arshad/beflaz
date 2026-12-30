@@ -46728,3 +46728,5 @@
 [2026-12-30 11:33:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34ec04f3d4439db02642bcfa9947d
 [2026-12-30 11:33:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Carbon clues: How we can improve our knowledge of extinct mammal diets
 [2026-12-30 11:33:25 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2026-12-30 03:30:17 PM] [NEWS_BOT] [SUCCESS] Published: Services chiefs stress modernising defence forces, 'institutionalising' lessons from Marka-i-Haq: ISPR
+[2026-12-30 03:30:20 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1216 in / 502 out tokens
