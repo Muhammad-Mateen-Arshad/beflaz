@@ -46778,3 +46778,16 @@
 [2026-12-30 06:49:59 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Latest Election 2026 News and Updates
 [2026-12-30 06:50:32 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: IsDB Merit Scholarship Program 2027-2028 Details
 [2026-12-30 06:50:32 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1055 in / 542 out tokens
+[2026-12-30 06:50:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-30 06:50:34 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-30 06:50:34 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35527ac0584f9ca1ede47cc5eed67
+[2026-12-30 06:50:34 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 199/800 chars, resolved=True): Pharma giant, BMW Charity Pro-Am, National Gymnastics - In The Know 12
+[2026-12-30 06:50:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35527ac0584f9ca1ede47cc5eed67
+[2026-12-30 06:50:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 189/800 chars, resolved=True): 27 for 2027: Trends shaping the year ahead
+[2026-12-30 06:50:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35527ac0584f9ca1ede47cc5eed67
+[2026-12-30 06:50:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2026-12-30 06:50:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35527ac0584f9ca1ede47cc5eed67
+[2026-12-30 06:50:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-30 06:50:37 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-30 06:51:25 PM] [HEALTH_BOT] [SUCCESS] Published: 8 Hours Of Sleep Vs 8 Hours In Bed: Why You May Still Wake Up Tired Despite Going To Bed On Time
+[2026-12-30 06:51:27 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1564 in / 552 out tokens
