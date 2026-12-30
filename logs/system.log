@@ -46587,3 +46587,13 @@
 [2026-12-30 07:43:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b62443ea4aefb526e41a2254376
 [2026-12-30 07:43:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 190/800 chars, resolved=True): How fast does the NHS say older people should walk?
 [2026-12-30 07:43:34 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-30 07:43:35 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 07:43:37 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-30 07:43:39 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-30 07:44:58 AM] [HISTORY_BOT] [INFO] Rejected by quality gate (too short (59 words, need 150)): A 4-year-old girl walking on a Welsh beach with her father in 2021 spo
+[2026-12-30 07:44:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b62603d745d9b5e536b0d31e1dd
+[2026-12-30 07:44:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): A private ranch in North Dakota held the dinosaur skeleton of one of t
+[2026-12-30 07:44:58 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34b62603d745d9b5e536b0d31e1dd
+[2026-12-30 07:44:58 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists uncover remains of enormous 13-tonne dinosaur bigger th
+[2026-12-30 07:45:32 AM] [HISTORY_BOT] [SUCCESS] Published: Home of Megalosaurus: Oxfordshire's dinosaur legacy
+[2026-12-30 07:45:32 AM] [HISTORY_BOT] [INFO] AI usage: 2 calls, 1925 in / 789 out tokens
