@@ -46730,3 +46730,6 @@
 [2026-12-30 11:33:25 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
 [2026-12-30 03:30:17 PM] [NEWS_BOT] [SUCCESS] Published: Services chiefs stress modernising defence forces, 'institutionalising' lessons from Marka-i-Haq: ISPR
 [2026-12-30 03:30:20 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1216 in / 502 out tokens
+[2026-12-30 03:30:24 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2026-12-30 03:31:24 PM] [JOBS_BOT] [SUCCESS] Published: Khyber Pakhtunkhwa Journalism Sector Overview and Status
+[2026-12-30 03:31:28 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1678 in / 543 out tokens
