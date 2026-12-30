@@ -46615,3 +46615,19 @@
 [2026-12-30 11:24:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9d8b1074f859c3ccfe1a6d37f9
 [2026-12-30 11:24:08 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-30 11:24:08 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 2, 'tried': 8, 'thin': 8}
+[2026-12-30 11:24:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-30 11:24:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9da908044f0a284af1dcbf42bc
+[2026-12-30 11:24:10 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): What to read in 2027
+[2026-12-30 11:24:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9dad7514ab2a7849cb0d6c2dc3
+[2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 116/300 chars, resolved=True): 24 book-to-screen titles coming to Netflix in 2027
+[2026-12-30 11:24:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9dad7514ab2a7849cb0d6c2dc3
+[2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 162/300 chars, resolved=True): Netflix alters scene in Brad Pitt’s new film after criticism over the 
+[2026-12-30 11:24:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9dad7514ab2a7849cb0d6c2dc3
+[2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 111/300 chars, resolved=True): 'Spider-Man: Brand New Day' swings onto Netflix
+[2026-12-30 11:24:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9db57794dad953e1ad8e845265
+[2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
+[2026-12-30 11:24:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9db57794dad953e1ad8e845265
+[2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 142/300 chars, resolved=True): 'Ertugrul' star Engin Altan returns with a new family drama, 'Aziz İst
+[2026-12-30 11:24:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34e9db57794dad953e1ad8e845265
+[2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 158/300 chars, resolved=True): Harlan Coben’s Chilling New Series ‘Lazarus’ Gets Its First Trailer
+[2026-12-30 11:24:11 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
