@@ -46459,3 +46459,6 @@
 [2026-12-30 01:02:57 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Tamil Nadus Archaeological Excavation Expands After Discovery of Over 
 [2026-12-30 01:03:24 AM] [HISTORY_BOT] [SUCCESS] Published: The Tomb of Titi Nefer: A Story of Ancient Egypt in the Age of Liberation
 [2026-12-30 01:03:25 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1418 in / 465 out tokens
+[2026-12-30 03:29:30 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 03:30:03 AM] [NEWS_BOT] [SUCCESS] Published: Industry to get power boost for ‘many years’: PM
+[2026-12-30 03:30:05 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1506 in / 493 out tokens
