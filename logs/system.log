@@ -46738,3 +46738,13 @@
 [2026-12-30 03:32:01 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1514 in / 500 out tokens
 [2026-12-30 03:33:19 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: IsDB Merit Scholarship Program 2027-2028 for Pakistan
 [2026-12-30 03:33:20 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1375 in / 570 out tokens
+[2026-12-30 03:33:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-30 03:33:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-30 03:33:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b352442bbdb460cb5c2f80062737d7
+[2026-12-30 03:33:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2026-12-30 03:33:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b352442bbdb460cb5c2f80062737d7
+[2026-12-30 03:33:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-30 03:33:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b352442bbdb460cb5c2f80062737d7
+[2026-12-30 03:33:22 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Coffee and your gut, heart, and first sip
+[2026-12-30 03:33:59 PM] [HEALTH_BOT] [SUCCESS] Published: Do You Really Need An Electrolyte Supplement? Here's What Experts Say
+[2026-12-30 03:34:02 PM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1593 in / 523 out tokens
