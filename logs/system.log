@@ -46517,3 +46517,15 @@
 [2026-12-30 03:34:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd667bc4edf93593fc471bdafa
 [2026-12-30 03:34:46 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 204/800 chars, resolved=True): One compound in garlic boosts muscle strength in aging mice, scientist
 [2026-12-30 03:34:46 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-30 03:34:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd6caab44ad9f0c7db2e2e7ab0
+[2026-12-30 03:34:47 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): A private ranch in North Dakota held the dinosaur skeleton of one of t
+[2026-12-30 03:34:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd6caab44ad9f0c7db2e2e7ab0
+[2026-12-30 03:34:47 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Archaeologists uncover remains of enormous 13-tonne dinosaur bigger th
+[2026-12-30 03:34:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b347bd6caab44ad9f0c7db2e2e7ab0
+[2026-12-30 03:34:47 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 140/400 chars, resolved=True): Van Gogh, Princess Diana, and a Dinosaur Set New Auction Benchmarks Th
+[2026-12-30 03:34:48 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 03:34:50 AM] [AI_BOT] [INFO] Switched to Gemini key 3 of 5
+[2026-12-30 03:34:52 AM] [AI_BOT] [INFO] Switched to Gemini key 4 of 5
+[2026-12-30 03:34:55 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
+[2026-12-30 03:36:02 AM] [HISTORY_BOT] [SUCCESS] Published: Microbial Mat-Wrapped Bone Offers Glimpse of Dino Blood
+[2026-12-30 03:36:03 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1447 in / 502 out tokens
