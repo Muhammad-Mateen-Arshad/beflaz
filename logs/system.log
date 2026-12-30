@@ -46807,3 +46807,8 @@
 [2026-12-30 06:52:23 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1438 in / 552 out tokens
 [2026-12-30 07:30:10 PM] [NEWS_BOT] [SUCCESS] Published: Diesel rate reduced by Rs2 per litre; petrol price unchanged
 [2026-12-30 07:30:13 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 890 in / 540 out tokens
+[2026-12-30 07:31:08 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Pakistan's Growing Engagement With Bangladesh Draws Attention As Jamaa
+[2026-12-30 07:31:09 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-30 07:31:55 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Economic Growth Report: Key Trends and Sectors
+[2026-12-30 07:32:00 PM] [JOBS_BOT] [WARN] Telegram sendPhoto 400, falling back to text: {"ok":false,"error_code":400,"description":"Bad Request: failed to get HTTP URL content"}
+[2026-12-30 07:32:00 PM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2353 in / 993 out tokens
