@@ -46945,3 +46945,8 @@
 [2026-12-31 03:30:23 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-31 03:30:50 AM] [DRAMAS_BOT] [SUCCESS] Published: New on Netflix in January 2027: ‘3 Body Problem,’ ‘Ink,’ ‘The Take’ and More
 [2026-12-31 03:30:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1693 in / 540 out tokens
+[2026-12-31 03:30:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35cc6c2d3b42ee9663ee1467ec75b
+[2026-12-31 03:30:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): University of Ghana and University of Manchester Announce Fully Funded
+[2026-12-31 03:30:54 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-31 03:31:17 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Commonwealth and Erasmus Mundus Scholarships Guide
+[2026-12-31 03:31:17 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1661 in / 509 out tokens
