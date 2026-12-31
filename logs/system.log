@@ -46967,3 +46967,12 @@
 [2026-12-31 07:29:34 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-31 07:31:30 AM] [NEWS_BOT] [SUCCESS] Published: Security forces kill 11 terrorists during intelligence-based operation in Balochistan's Khuzdar: state media
 [2026-12-31 07:31:30 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1765 in / 554 out tokens
+[2026-12-31 07:31:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3604d33b1745df9f87b21ace5034c
+[2026-12-31 07:31:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2026-12-31 07:31:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3604d33b1745df9f87b21ace5034c
+[2026-12-31 07:31:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Pakistan Economy Beats Growth Forecast as Recovery Builds
+[2026-12-31 07:31:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3604d33b1745df9f87b21ace5034c
+[2026-12-31 07:31:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Bangladesh youths lured to Pakistan with job offers, kidneys taken at 
+[2026-12-31 07:31:34 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-31 07:32:04 AM] [JOBS_BOT] [SUCCESS] Published: Punjab Highway Patrol Jobs 2027: Apply by January 18
+[2026-12-31 07:32:05 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1392 in / 639 out tokens
