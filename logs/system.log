@@ -47195,3 +47195,7 @@
 [2026-12-31 07:30:12 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-31 07:31:49 PM] [DRAMAS_BOT] [SUCCESS] Published: Everything New on Netflix in January 2027
 [2026-12-31 07:31:50 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1247 in / 493 out tokens
+[2026-12-31 07:31:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ada6676e4e639ab161198cd1811
+[2026-12-31 07:31:51 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
+[2026-12-31 07:32:38 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Hungary Scholarship 2027-28: USAT and HAT Registration
+[2026-12-31 07:32:39 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 960 in / 598 out tokens
