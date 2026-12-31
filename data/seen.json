@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:741464696710665c": {
-   "s": "posted",
-   "n": "news",
-   "t": "Govt cuts petrol price by Rs3.93 per litre",
-   "at": "2026-10-16T19:30:33+00:00"
-  },
-  "t:b7e19953765d25ac": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Canada changes Express Entry rules for high-paying jobs and removes LMIA requirement",
-   "at": "2026-10-16T19:31:11+00:00"
-  },
   "u:b1a4d261d89f9c54": {
    "s": "posted",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "New year brings rain, snowfall forecast for parts of Pakistan under westerly wave",
    "at": "2026-12-31T11:43:00+00:00"
+  },
+  "t:da94ac2ba1015de0": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "Zaffar Abbas retires as Dawn Editor today; Bahzad Alam takes over",
+   "at": "2026-12-31T11:47:00+00:00"
+  },
+  "u:bf2eef7f668e3656": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "Zaffar Abbas retires as Dawn Editor today; Bahzad Alam takes over",
+   "at": "2026-12-31T11:47:00+00:00"
   }
  }
 }

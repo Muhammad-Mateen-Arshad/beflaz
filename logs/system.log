@@ -47041,3 +47041,15 @@
 [2026-12-31 11:33:32 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1664 in / 587 out tokens
 [2026-12-31 11:43:00 AM] [NEWS_BOT] [SUCCESS] Published: New year brings rain, snowfall forecast for parts of Pakistan under westerly wave
 [2026-12-31 11:43:02 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1765 in / 550 out tokens
+[2026-12-31 11:43:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363fc7d54e497ea224394ba7fadde
+[2026-12-31 11:43:03 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2026-12-31 11:43:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363fc7d54e497ea224394ba7fadde
+[2026-12-31 11:43:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): Pakistan warns online banking services could face temporary disruption
+[2026-12-31 11:43:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363fc7d54e497ea224394ba7fadde
+[2026-12-31 11:43:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): CM Adityanath urges youth to become job creators instead of job seeker
+[2026-12-31 11:43:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363fc8b1d34fb9a9ae6096dae9d84
+[2026-12-31 11:43:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 11:43:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363fc8b1d34fb9a9ae6096dae9d84
+[2026-12-31 11:43:05 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 113/400 chars, resolved=True): Newspaper - Karachi - December 30, 2026
+[2026-12-31 11:47:00 AM] [JOBS_BOT] [SUCCESS] Published: Dawn Newspaper Editor Transition: Bahzad Alam Khan
+[2026-12-31 11:47:03 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1167 in / 616 out tokens
