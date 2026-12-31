@@ -47139,3 +47139,7 @@
 [2026-12-31 03:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675b624f74175858959a27e7fa3d
 [2026-12-31 03:33:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
 [2026-12-31 03:33:10 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-31 03:33:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675b63a284a6fada08d83123cc76
+[2026-12-31 03:33:11 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Scientists discovered the fossil of an 8-foot millipede relative on an
+[2026-12-31 03:33:45 PM] [HISTORY_BOT] [SUCCESS] Published: A Nova Scotia man hiking with his dog spotted petrified wood in a gypsum cliff; with it were fossil pine cones that a museum curator says may be 135 million years old
+[2026-12-31 03:33:47 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 785 in / 343 out tokens
