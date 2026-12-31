@@ -47233,3 +47233,18 @@
 [2026-12-31 11:30:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5ad8aa841dc8faa766e643e69e
 [2026-12-31 11:30:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2026-12-31 11:30:53 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
+[2026-12-31 11:30:54 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5ae9cc4401395f0fb97e7751fb
+[2026-12-31 11:30:54 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2026-12-31 11:30:55 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-31 11:30:55 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5af9b274fc3b31b009a2f11b78
+[2026-12-31 11:30:55 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2026-12-31 11:30:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5af9b274fc3b31b009a2f11b78
+[2026-12-31 11:30:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
+[2026-12-31 11:30:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5b03a4c4d37a4af1b8b56d16a2
+[2026-12-31 11:30:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 42/300 chars, resolved=True): When does “Bridgerton” season 5 premiere? Plot details, release date, 
+[2026-12-31 11:30:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5b03a4c4d37a4af1b8b56d16a2
+[2026-12-31 11:30:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Friday OTT Releases (January 1, 2027): 4 New Movies, Shows To Watch On
+[2026-12-31 11:30:57 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2026-12-31 11:30:59 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2026-12-31 11:32:04 PM] [DRAMAS_BOT] [SUCCESS] Published: When Will ‘From’ Seasons 4 and 5 Be on Netflix?
+[2026-12-31 11:32:05 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1582 in / 505 out tokens
