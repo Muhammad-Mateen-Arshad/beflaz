@@ -47248,3 +47248,9 @@
 [2026-12-31 11:30:59 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2026-12-31 11:32:04 PM] [DRAMAS_BOT] [SUCCESS] Published: When Will ‘From’ Seasons 4 and 5 Be on Netflix?
 [2026-12-31 11:32:05 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1582 in / 505 out tokens
+[2026-12-31 11:32:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5f623554958bc2485d8667b35f
+[2026-12-31 11:32:06 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
+[2026-12-31 11:32:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5f685c74bff9370330ffddcd32
+[2026-12-31 11:32:06 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): PM Shehbaz announces Rs50 billion in merit-based scholarships for stud
+[2026-12-31 11:32:42 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Bano Shaheen Rs50 Billion Scholarship Fund Overview
+[2026-12-31 11:32:43 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1291 in / 570 out tokens
