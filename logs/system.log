@@ -47149,3 +47149,6 @@
 [2026-12-31 07:09:41 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): Pakistan warns online banking services could face temporary disruption
 [2026-12-31 07:09:58 PM] [JOBS_BOT] [SUCCESS] Published: PRAL CEO and FBR Executive Leadership Updates 2026
 [2026-12-31 07:09:59 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1522 in / 515 out tokens
+[2026-12-31 07:10:01 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-31 07:10:16 PM] [DRAMAS_BOT] [SUCCESS] Published: 10 Shows Like The Chosen on Netflix Right Now
+[2026-12-31 07:10:16 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1552 in / 648 out tokens
