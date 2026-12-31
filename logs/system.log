@@ -47027,3 +47027,15 @@
 [2026-12-31 11:32:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Pharma giant, BMW Charity Pro-Am, National Gymnastics - In The Know 12
 [2026-12-31 11:32:44 AM] [HEALTH_BOT] [SUCCESS] Published: A little help with exercise for seniors can go a long way: study
 [2026-12-31 11:32:45 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1234 in / 517 out tokens
+[2026-12-31 11:32:45 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d5d675749e496f4c117d07b24f
+[2026-12-31 11:32:45 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Scientists discovered the fossil of an 8-foot millipede relative on an
+[2026-12-31 11:32:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d5d675749e496f4c117d07b24f
+[2026-12-31 11:32:46 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 94/400 chars, resolved=True): Fredericton girl shocked to find fossilized rock more than 400 million
+[2026-12-31 11:32:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d5d675749e496f4c117d07b24f
+[2026-12-31 11:32:46 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Mark Rober’s Next Experiment? A Netflix Series
+[2026-12-31 11:32:46 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d5e30974c1fab42c3d8bd50c12
+[2026-12-31 11:32:46 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-31 11:33:01 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d5e30974c1fab42c3d8bd50c12
+[2026-12-31 11:33:01 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 143/400 chars, resolved=True): A new dinosaur discovery adds a piece to the evolutionary puzzle
+[2026-12-31 11:33:31 AM] [HISTORY_BOT] [SUCCESS] Published: Türkiye unearths major archaeological discoveries in 2026
+[2026-12-31 11:33:32 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1664 in / 587 out tokens
