@@ -47171,3 +47171,19 @@
 [2026-12-31 07:12:10 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1023 in / 466 out tokens
 [2026-12-31 07:30:05 PM] [NEWS_BOT] [SUCCESS] Published: New provinces debate: Sanaullah says PM has devised 'formula' for 'win-win situation' for all
 [2026-12-31 07:30:05 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1576 in / 495 out tokens
+[2026-12-31 07:30:06 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ad3e063943acbbf2410162b7b9e
+[2026-12-31 07:30:06 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): Pakistan warns online banking services could face temporary disruption
+[2026-12-31 07:30:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ad3e063943acbbf2410162b7b9e
+[2026-12-31 07:30:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2026-12-31 07:30:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ad3e063943acbbf2410162b7b9e
+[2026-12-31 07:30:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Govt targets fewer blackouts, more electricity connections in 2027
+[2026-12-31 07:30:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ad3fafd14de4b873b99583fdc4b
+[2026-12-31 07:30:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 07:30:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 295/400 chars, resolved=True): Bilawal orders probe into PPP workers’ protest against governor’s rule
+[2026-12-31 07:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ad3fafd14de4b873b99583fdc4b
+[2026-12-31 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Newspaper - Front Page - December 31, 2026
+[2026-12-31 07:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ad41765d418ab69322ba9971c1b
+[2026-12-31 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 07:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36ad41765d418ab69322ba9971c1b
+[2026-12-31 07:30:09 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Newspaper - Front Page - December 31, 2026
+[2026-12-31 07:30:10 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
