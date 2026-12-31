@@ -47126,3 +47126,16 @@
 [2026-12-31 03:32:40 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Lancaster University AHRC Doctoral Studentships 2027–2028: Fully Funde
 [2026-12-31 03:33:07 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship Test Registration 2027
 [2026-12-31 03:33:08 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 954 in / 605 out tokens
+[2026-12-31 03:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-31 03:33:09 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-31 03:33:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675b5a8014088a3f5c9b9d0fac33
+[2026-12-31 03:33:09 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2026-12-31 03:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675b5a8014088a3f5c9b9d0fac33
+[2026-12-31 03:33:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-31 03:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675b5a8014088a3f5c9b9d0fac33
+[2026-12-31 03:33:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2026-12-31 03:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675b624f74175858959a27e7fa3d
+[2026-12-31 03:33:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
+[2026-12-31 03:33:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675b624f74175858959a27e7fa3d
+[2026-12-31 03:33:10 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2026-12-31 03:33:10 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
