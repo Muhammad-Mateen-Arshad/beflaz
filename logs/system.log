@@ -47269,3 +47269,11 @@
 [2026-12-31 11:32:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e61ec6364757a640ee48d3ce7ec
 [2026-12-31 11:32:47 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2026-12-31 11:32:47 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-31 11:32:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e6201c5c456280523a1cf677160
+[2026-12-31 11:32:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Scientists discovered the fossil of an 8-foot millipede relative on an
+[2026-12-31 11:32:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e6201c5c456280523a1cf677160
+[2026-12-31 11:32:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): One of the most complete triceratops skeletons in the world
+[2026-12-31 11:32:48 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e6201c5c456280523a1cf677160
+[2026-12-31 11:32:48 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Three skeletons of a new predatory dinosaur were found together in Chi
+[2026-12-31 11:33:54 PM] [HISTORY_BOT] [SUCCESS] Published: A Colossal, 13-Tonne Triceratops May Have Been More Than a Match For Even The Mightiest T. Rex
+[2026-12-31 11:33:56 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1562 in / 543 out tokens
