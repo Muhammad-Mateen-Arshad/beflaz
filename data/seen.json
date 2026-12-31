@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:95c4981071a4fbc7": {
-   "s": "posted",
-   "n": "news",
-   "t": "Political party head upset over not being appointed KP governor, claims Naqvi",
-   "at": "2026-10-16T19:05:59+00:00"
-  },
-  "t:692b23e090ecb972": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Pakistan’s Global Role, Economic Diplomacy and the Future of Khyber Pakhtunkhwa",
-   "at": "2026-10-16T19:06:37+00:00"
-  },
   "u:d1868788d73fc89a": {
    "s": "rejected",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Three days in Heyuan: Dinosaurs, Hakka lions and a green lake",
    "at": "2026-12-31T07:35:08+00:00"
+  },
+  "t:84266121e2bd3bc9": {
+   "s": "posted",
+   "n": "news",
+   "t": "22 terrorists killed, 5 soldiers martyred in operations across KP: ISPR",
+   "at": "2026-12-31T11:30:05+00:00"
+  },
+  "u:c6976b72dea2b171": {
+   "s": "posted",
+   "n": "news",
+   "t": "22 terrorists killed, 5 soldiers martyred in operations across KP: ISPR",
+   "at": "2026-12-31T11:30:05+00:00"
   }
  }
 }
