@@ -47122,3 +47122,7 @@
 [2026-12-31 03:31:03 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 142/300 chars, resolved=True): 'Ertugrul' star Engin Altan returns with a new family drama, 'Aziz İst
 [2026-12-31 03:32:38 PM] [DRAMAS_BOT] [SUCCESS] Published: Turkish-Cotton Bath Towels Feel Softer After Every Wash
 [2026-12-31 03:32:38 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1680 in / 461 out tokens
+[2026-12-31 03:32:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b367597a0aa43468ac6493ee40ee39
+[2026-12-31 03:32:40 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Lancaster University AHRC Doctoral Studentships 2027–2028: Fully Funde
+[2026-12-31 03:33:07 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship Test Registration 2027
+[2026-12-31 03:33:08 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 954 in / 605 out tokens
