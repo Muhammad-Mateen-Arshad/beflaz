@@ -47076,3 +47076,17 @@
 [2026-12-31 11:49:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364147e9184cdc91bc72b772c23b3
 [2026-12-31 11:49:27 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2026-12-31 11:49:27 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
+[2026-12-31 11:49:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364148f43b4a5f98d91f40e88caf1
+[2026-12-31 11:49:28 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Scientists discovered the fossil of an 8-foot millipede relative on an
+[2026-12-31 11:49:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364148f43b4a5f98d91f40e88caf1
+[2026-12-31 11:49:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 196/400 chars, resolved=True): This year’s fossil finds make us glad we’re living in 2026
+[2026-12-31 11:49:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364148f43b4a5f98d91f40e88caf1
+[2026-12-31 11:49:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 94/400 chars, resolved=True): Fredericton girl shocked to find fossilized rock more than 400 million
+[2026-12-31 11:49:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364149352347fc82ef98f083712fe
+[2026-12-31 11:49:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 158/400 chars, resolved=True): The Jurassic Park Dinosaur You Are Based On Your Zodiac Sign
+[2026-12-31 11:49:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364149c4234371aa5250fae95c843
+[2026-12-31 11:49:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Long before America's founding fathers, Rome discovered the dangers of
+[2026-12-31 11:49:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364149c4234371aa5250fae95c843
+[2026-12-31 11:49:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Ancient DNA reveals how Britain lost 90% of its original Neolithic gen
+[2026-12-31 11:50:01 AM] [HISTORY_BOT] [SUCCESS] Published: The golden cuttlefish was long believed to be the only venomous cephalopod. A new study found 29 shared venom genes across 20 species
+[2026-12-31 11:50:01 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1562 in / 545 out tokens
