@@ -47216,3 +47216,20 @@
 [2026-12-31 07:33:11 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1649 in / 557 out tokens
 [2026-12-31 11:30:48 PM] [NEWS_BOT] [SUCCESS] Published: Petrol price raised by Rs2 per litre, diesel rate cut by Rs2
 [2026-12-31 11:30:49 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 901 in / 597 out tokens
+[2026-12-31 11:30:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5a90dcc4ab5b0e6d282cc4b3b2
+[2026-12-31 11:30:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2026-12-31 11:30:50 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5a90dcc4ab5b0e6d282cc4b3b2
+[2026-12-31 11:30:50 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): Pakistan warns online banking services could face temporary disruption
+[2026-12-31 11:30:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5a90dcc4ab5b0e6d282cc4b3b2
+[2026-12-31 11:30:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Bangladesh youths lured to Pakistan with job offers, kidneys taken at 
+[2026-12-31 11:30:51 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5ab334a413aa4dc61230be226c
+[2026-12-31 11:30:51 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 11:30:52 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5ab334a413aa4dc61230be226c
+[2026-12-31 11:30:52 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2026-12-31 11:30:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5ace14f4ef78112916e6e04959
+[2026-12-31 11:30:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Following are the top foreign stories at 2025 hours
+[2026-12-31 11:30:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5ace14f4ef78112916e6e04959
+[2026-12-31 11:30:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): Pakistan says 45 militants, 23 soldiers killed in two separate clashes
+[2026-12-31 11:30:53 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36e5ad8aa841dc8faa766e643e69e
+[2026-12-31 11:30:53 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 11:30:53 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 7}
