@@ -47010,3 +47010,6 @@
 [2026-12-31 11:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
 [2026-12-31 11:31:01 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Employment and Economic Analysis 2026 Overview
 [2026-12-31 11:31:03 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1701 in / 562 out tokens
+[2026-12-31 11:31:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2026-12-31 11:31:43 AM] [DRAMAS_BOT] [SUCCESS] Published: Yearender: Historic ties, closer people-to-people bonds mark 55 years of China-Türkiye ties
+[2026-12-31 11:31:43 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1266 in / 391 out tokens
