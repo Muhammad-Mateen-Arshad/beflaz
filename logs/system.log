@@ -47017,3 +47017,13 @@
 [2026-12-31 11:31:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
 [2026-12-31 11:32:17 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Tasfiah Tasnim Maha Global Scholarship Success
 [2026-12-31 11:32:18 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1103 in / 419 out tokens
+[2026-12-31 11:32:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-31 11:32:19 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-31 11:32:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d435a2b4063b919aa2b3f0bfe6
+[2026-12-31 11:32:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-31 11:32:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d435a2b4063b919aa2b3f0bfe6
+[2026-12-31 11:32:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2026-12-31 11:32:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d435a2b4063b919aa2b3f0bfe6
+[2026-12-31 11:32:20 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Pharma giant, BMW Charity Pro-Am, National Gymnastics - In The Know 12
+[2026-12-31 11:32:44 AM] [HEALTH_BOT] [SUCCESS] Published: A little help with exercise for seniors can go a long way: study
+[2026-12-31 11:32:45 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1234 in / 517 out tokens
