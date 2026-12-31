@@ -47013,3 +47013,7 @@
 [2026-12-31 11:31:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
 [2026-12-31 11:31:43 AM] [DRAMAS_BOT] [SUCCESS] Published: Yearender: Historic ties, closer people-to-people bonds mark 55 years of China-Türkiye ties
 [2026-12-31 11:31:43 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1266 in / 391 out tokens
+[2026-12-31 11:31:44 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363d20e46d4115a9a520f174fc685
+[2026-12-31 11:31:44 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
+[2026-12-31 11:32:17 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Tasfiah Tasnim Maha Global Scholarship Success
+[2026-12-31 11:32:18 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1103 in / 419 out tokens
