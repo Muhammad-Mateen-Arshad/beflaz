@@ -46999,3 +46999,7 @@
 [2026-12-31 07:34:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3605603a4b42aea64fc4f7e2c3335
 [2026-12-31 07:34:03 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Arm-strengthening exercises for older adults - 30 minutes
 [2026-12-31 07:34:03 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 13, 'tried': 7, 'thin': 7}
+[2026-12-31 07:34:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36056b5b87453ab80f94987136d97
+[2026-12-31 07:34:04 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 154/400 chars, resolved=True): Mark Rober’s Next Experiment? A Netflix Series
+[2026-12-31 07:35:08 AM] [HISTORY_BOT] [SUCCESS] Published: Three days in Heyuan: Dinosaurs, Hakka lions and a green lake
+[2026-12-31 07:35:09 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1375 in / 443 out tokens
