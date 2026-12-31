@@ -47093,3 +47093,19 @@
 [2026-12-31 03:29:48 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
 [2026-12-31 03:30:23 PM] [NEWS_BOT] [SUCCESS] Published: At least 31 dead and dozens missing after avalanche buries Kashmir village
 [2026-12-31 03:30:24 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1116 in / 446 out tokens
+[2026-12-31 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675115c814f57902ebd38c016801
+[2026-12-31 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2026-12-31 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675115c814f57902ebd38c016801
+[2026-12-31 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): Pakistan warns online banking services could face temporary disruption
+[2026-12-31 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675115c814f57902ebd38c016801
+[2026-12-31 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Govt targets fewer blackouts, more electricity connections in 2027
+[2026-12-31 03:30:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3675115c814f57902ebd38c016801
+[2026-12-31 03:30:25 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 191/400 chars, resolved=True): Bangladesh youths lured to Pakistan with job offers, kidneys taken at 
+[2026-12-31 03:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36751119754e8d92239382064e358
+[2026-12-31 03:30:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 03:30:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 287/400 chars, resolved=True): Bilawal orders probe into PPP workers’ protest against governor’s rule
+[2026-12-31 03:30:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36751119754e8d92239382064e358
+[2026-12-31 03:30:26 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Newspaper - Front Page - December 31, 2026
+[2026-12-31 03:31:00 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): A personal favor from an old Army general
+[2026-12-31 03:31:01 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1324 in / 523 out tokens
+[2026-12-31 03:31:01 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'already_seen': 3, 'rejected': 1}

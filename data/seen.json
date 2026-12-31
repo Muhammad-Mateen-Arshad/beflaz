@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:b1e554c47745d4f6": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Geo Pakistan",
-   "at": "2026-10-16T22:17:27+00:00"
-  },
-  "t:0ae91424e0ecd64a": {
-   "s": "posted",
-   "n": "dramas",
-   "t": "Money Trap on Netflix turns Yılmaz Erdoğan’s caper films into an eight-episode hunt for th",
-   "at": "2026-10-16T22:17:56+00:00"
-  },
   "u:8757dd6441d6f6ca": {
    "s": "posted",
    "n": "dramas",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
    "at": "2026-12-31T15:30:23+00:00"
+  },
+  "t:abb0e53c501d2770": {
+   "s": "rejected",
+   "n": "jobs",
+   "t": "A personal favor from an old Army general",
+   "at": "2026-12-31T15:31:00+00:00"
+  },
+  "u:fd5c92a6de09dd90": {
+   "s": "rejected",
+   "n": "jobs",
+   "t": "A personal favor from an old Army general",
+   "at": "2026-12-31T15:31:00+00:00"
   }
  }
 }
