@@ -47060,3 +47060,8 @@
 [2026-12-31 11:47:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Friday OTT Releases (January 1, 2027): 4 New Movies, Shows To Watch On
 [2026-12-31 11:47:38 AM] [DRAMAS_BOT] [SUCCESS] Published: Friday OTT releases of the week: Mayan Chapter 1 to The Twin, new movies and shows on Netflix, JioHotstar, Prime Video and ZEE5
 [2026-12-31 11:47:39 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 433 in / 322 out tokens
+[2026-12-31 11:47:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3640dcba55485c92581cdce456cab
+[2026-12-31 11:47:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
+[2026-12-31 11:47:41 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 341/400 chars, resolved=True): King Saud University 2027 Guide: Admission, Aid and Riyadh
+[2026-12-31 11:49:22 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: GCU Lahore Spring 2027 Admissions and 60% Scholarships
+[2026-12-31 11:49:24 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1463 in / 601 out tokens
