@@ -47006,3 +47006,7 @@
 [2026-12-31 11:29:34 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2026-12-31 11:30:05 AM] [NEWS_BOT] [SUCCESS] Published: 22 terrorists killed, 5 soldiers martyred in operations across KP: ISPR
 [2026-12-31 11:30:06 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1724 in / 510 out tokens
+[2026-12-31 11:30:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b363cbfa1764d1ea5c24a015909c17
+[2026-12-31 11:30:07 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2026-12-31 11:31:01 AM] [JOBS_BOT] [SUCCESS] Published: Pakistan Employment and Economic Analysis 2026 Overview
+[2026-12-31 11:31:03 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1701 in / 562 out tokens
