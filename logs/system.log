@@ -46879,3 +46879,19 @@
 [2026-12-31 12:42:42 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2026-12-31 12:43:08 AM] [NEWS_BOT] [SUCCESS] Published: Second 48-hour ceasefire between Ukraine and Russia takes effect
 [2026-12-31 12:43:08 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1478 in / 573 out tokens
+[2026-12-31 12:43:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a51d1cc347df8f33e5b27ef6d87
+[2026-12-31 12:43:09 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2026-12-31 12:43:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a51d1cc347df8f33e5b27ef6d87
+[2026-12-31 12:43:09 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 180/400 chars, resolved=True): Pakistan Economy Beats Growth Forecast as Recovery Builds
+[2026-12-31 12:43:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a51d1cc347df8f33e5b27ef6d87
+[2026-12-31 12:43:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Indian Railways fares up to 63% cheaper than Pakistan, Bangladesh and 
+[2026-12-31 12:43:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a51e3aa6429db22b5c527b95dc4
+[2026-12-31 12:43:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 12:43:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 287/400 chars, resolved=True): Nadra blames institutions for delay in adopting face, iris verificatio
+[2026-12-31 12:43:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a51e3aa6429db22b5c527b95dc4
+[2026-12-31 12:43:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Newspaper - Front Page - December 29, 2026
+[2026-12-31 12:43:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a51eebdc4088989c68f2d6dae76
+[2026-12-31 12:43:10 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2026-12-31 12:43:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a51eebdc4088989c68f2d6dae76
+[2026-12-31 12:43:11 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): Newspaper - Front Page - December 29, 2026
+[2026-12-31 12:43:11 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 2}
