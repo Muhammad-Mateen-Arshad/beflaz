@@ -47090,3 +47090,6 @@
 [2026-12-31 11:49:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Ancient DNA reveals how Britain lost 90% of its original Neolithic gen
 [2026-12-31 11:50:01 AM] [HISTORY_BOT] [SUCCESS] Published: The golden cuttlefish was long believed to be the only venomous cephalopod. A new study found 29 shared venom genes across 20 species
 [2026-12-31 11:50:01 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1562 in / 545 out tokens
+[2026-12-31 03:29:48 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2026-12-31 03:30:23 PM] [NEWS_BOT] [SUCCESS] Published: At least 31 dead and dozens missing after avalanche buries Kashmir village
+[2026-12-31 03:30:24 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1116 in / 446 out tokens
