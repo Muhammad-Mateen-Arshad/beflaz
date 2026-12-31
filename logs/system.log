@@ -47065,3 +47065,14 @@
 [2026-12-31 11:47:41 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 341/400 chars, resolved=True): King Saud University 2027 Guide: Admission, Aid and Riyadh
 [2026-12-31 11:49:22 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: GCU Lahore Spring 2027 Admissions and 60% Scholarships
 [2026-12-31 11:49:24 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1463 in / 601 out tokens
+[2026-12-31 11:49:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2026-12-31 11:49:26 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2026-12-31 11:49:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364146b488482e9650f4900f5d009
+[2026-12-31 11:49:26 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2026-12-31 11:49:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364146b488482e9650f4900f5d009
+[2026-12-31 11:49:26 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2026-12-31 11:49:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364146b488482e9650f4900f5d009
+[2026-12-31 11:49:27 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 203/800 chars, resolved=True): Pharma giant, BMW Charity Pro-Am, National Gymnastics - In The Know 12
+[2026-12-31 11:49:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b364147e9184cdc91bc72b772c23b3
+[2026-12-31 11:49:27 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
+[2026-12-31 11:49:27 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 15, 'tried': 5, 'thin': 5}
