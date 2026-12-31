@@ -47167,3 +47167,5 @@
 [2026-12-31 07:10:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36a8b087064a559e33538630ef732
 [2026-12-31 07:10:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
 [2026-12-31 07:10:40 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2026-12-31 07:12:09 PM] [HISTORY_BOT] [SUCCESS] Published: Juvenile Spinosaurid Fossils Found in Thailand
+[2026-12-31 07:12:10 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1023 in / 466 out tokens
