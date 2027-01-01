@@ -47428,3 +47428,16 @@
 [2027-01-01 07:30:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-01 07:30:44 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: PM Shehbaz Rs50 Billion Scholarship Fund for Students
 [2027-01-01 07:30:45 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 823 in / 391 out tokens
+[2027-01-01 07:30:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2027-01-01 07:30:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2027-01-01 07:30:47 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3756277b3a48889011915e83ddf26
+[2027-01-01 07:30:47 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2027-01-01 07:30:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3756277b3a48889011915e83ddf26
+[2027-01-01 07:30:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2027-01-01 07:30:48 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3756277b3a48889011915e83ddf26
+[2027-01-01 07:30:48 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2027-01-01 07:30:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375628f02a45f4ab4711084e806ae
+[2027-01-01 07:30:49 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): Digital Rehabilitation for Healthy Aging Depends on Coordinated Care
+[2027-01-01 07:30:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375628f02a45f4ab4711084e806ae
+[2027-01-01 07:30:49 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
+[2027-01-01 07:30:49 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
