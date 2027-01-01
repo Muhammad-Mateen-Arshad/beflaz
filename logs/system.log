@@ -47336,3 +47336,18 @@
 [2027-01-01 01:14:52 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1133 in / 532 out tokens
 [2027-01-01 03:31:20 AM] [NEWS_BOT] [SUCCESS] Published: Iran ready for war as Trump weighs fresh strikes
 [2027-01-01 03:31:21 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1575 in / 488 out tokens
+[2027-01-01 03:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e0a3c2644ed8606d27ec0f3ae7
+[2027-01-01 03:31:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2027-01-01 03:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e0a3c2644ed8606d27ec0f3ae7
+[2027-01-01 03:31:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): Pakistan warns online banking services could face temporary disruption
+[2027-01-01 03:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e0a3c2644ed8606d27ec0f3ae7
+[2027-01-01 03:31:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Govt targets fewer blackouts, more electricity connections in 2027
+[2027-01-01 03:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e0b11fe49e8809ecee91265dbf
+[2027-01-01 03:31:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 03:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e0b11fe49e8809ecee91265dbf
+[2027-01-01 03:31:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-01 03:31:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e0d45f947f4892033f622beb01
+[2027-01-01 03:31:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Following are the top foreign stories at 2025 hours
+[2027-01-01 03:31:27 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 03:32:23 AM] [JOBS_BOT] [SUCCESS] Published: Wapda Table Tennis Championship Notice and Event Details
+[2027-01-01 03:32:24 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 905 in / 388 out tokens
