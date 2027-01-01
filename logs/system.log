@@ -47305,3 +47305,14 @@
 [2027-01-01 01:09:55 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-01 01:10:35 AM] [DRAMAS_BOT] [SUCCESS] Published: Netflix welcomes 2027 with major returns and new releases
 [2027-01-01 01:10:35 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 637 in / 426 out tokens
+[2027-01-01 01:10:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd0ce5d74a87be10caf966797ac
+[2027-01-01 01:10:36 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
+[2027-01-01 01:10:36 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd0ce5d74a87be10caf966797ac
+[2027-01-01 01:10:36 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 87/400 chars, resolved=True): Here are the stories that defined eastern Iowa in 2026
+[2027-01-01 01:10:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd0c98284c83a3969fa5d4d774b
+[2027-01-01 01:10:37 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): PM Shehbaz announces Rs50 billion in merit-based scholarships for stud
+[2027-01-01 01:10:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd0c98284c83a3969fa5d4d774b
+[2027-01-01 01:10:37 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): Pakistan PM pledges $181 million for education scholarships in next bu
+[2027-01-01 01:10:37 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 01:11:35 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship 2027-28 Deadline
+[2027-01-01 01:11:36 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 814 in / 615 out tokens
