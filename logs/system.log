@@ -47367,3 +47367,7 @@
 [2027-01-01 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4c0c8c40fc9d5db6604815116
 [2027-01-01 03:32:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
 [2027-01-01 03:32:28 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
+[2027-01-01 03:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4c6ac8466db047edc734944d7
+[2027-01-01 03:32:29 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
+[2027-01-01 03:33:06 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Cheyenne Data Center Projects 2026: Details and Updates
+[2027-01-01 03:33:07 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1737 in / 360 out tokens
