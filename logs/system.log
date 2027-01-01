@@ -47423,3 +47423,8 @@
 [2027-01-01 07:30:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375609d14a41df8e601732a36d4a9
 [2027-01-01 07:30:18 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 142/300 chars, resolved=True): 'Ertugrul' star Engin Altan returns with a new family drama, 'Aziz İst
 [2027-01-01 07:30:18 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 6}
+[2027-01-01 07:30:18 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37560afc254e719b7ac055fc3f2df
+[2027-01-01 07:30:18 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 151/400 chars, resolved=True): PTDF 2027 scholarship: What Nigerians need to win a fully funded MSc o
+[2027-01-01 07:30:20 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 07:30:44 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: PM Shehbaz Rs50 Billion Scholarship Fund for Students
+[2027-01-01 07:30:45 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 823 in / 391 out tokens
