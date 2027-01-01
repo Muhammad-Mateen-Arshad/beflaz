@@ -47796,3 +47796,10 @@
 [2027-01-01 11:31:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38376a34d4453fb2aa4099947e7a6
 [2027-01-01 11:31:56 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2027-01-01 11:31:56 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-01 11:31:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38376cb7474acb99d32f7435a4483
+[2027-01-01 11:31:57 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Seeing dinosaurs come to life on screen is like a dream, palaeontologi
+[2027-01-01 11:31:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38376cb7474acb99d32f7435a4483
+[2027-01-01 11:31:57 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 95/400 chars, resolved=True): Like a dream Scots palaeontologist opens up on bringing dinosaurs to l
+[2027-01-01 11:31:58 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 11:33:12 PM] [HISTORY_BOT] [SUCCESS] Published: Big Dino, Big Dad Energy: SUE the T. rex Comes to MOSI
+[2027-01-01 11:33:13 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 993 in / 516 out tokens
