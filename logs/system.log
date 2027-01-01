@@ -47279,3 +47279,19 @@
 [2026-12-31 11:33:56 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1562 in / 543 out tokens
 [2027-01-01 01:09:49 AM] [NEWS_BOT] [SUCCESS] Published: FO slams India's 'recurring practice of implicating Pakistan in every incident'
 [2027-01-01 01:09:49 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1514 in / 533 out tokens
+[2027-01-01 01:09:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fcded8204d279b29e6c00168fbd
+[2027-01-01 01:09:50 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 200/400 chars, resolved=True): iWork4Sindh brings remote job opportunities to womenPublished on: Dece
+[2027-01-01 01:09:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fcded8204d279b29e6c00168fbd
+[2027-01-01 01:09:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): Pakistan warns online banking services could face temporary disruption
+[2027-01-01 01:09:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fcded8204d279b29e6c00168fbd
+[2027-01-01 01:09:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Govt targets fewer blackouts, more electricity connections in 2027
+[2027-01-01 01:09:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fcdf612e4997a52b30f64806696
+[2027-01-01 01:09:51 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 01:09:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 289/400 chars, resolved=True): Bilawal orders probe into PPP workers’ protest against governor’s rule
+[2027-01-01 01:09:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fcdf612e4997a52b30f64806696
+[2027-01-01 01:09:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 156/400 chars, resolved=True): Newspaper - Front Page - December 31, 2026
+[2027-01-01 01:09:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fce060bb4a33a7d957b20b6a656
+[2027-01-01 01:09:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Following are the top foreign stories at 2025 hours
+[2027-01-01 01:09:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fce023ca46ffa0fae4b65bc55af
+[2027-01-01 01:09:52 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 01:09:53 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
