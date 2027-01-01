@@ -47316,3 +47316,13 @@
 [2027-01-01 01:10:37 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-01 01:11:35 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC Stipendium Hungaricum Scholarship 2027-28 Deadline
 [2027-01-01 01:11:36 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 814 in / 615 out tokens
+[2027-01-01 01:11:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2027-01-01 01:11:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2027-01-01 01:11:37 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd4940c448bd86bcd75678d45d4
+[2027-01-01 01:11:37 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2027-01-01 01:11:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd4940c448bd86bcd75678d45d4
+[2027-01-01 01:11:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2027-01-01 01:11:38 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd4940c448bd86bcd75678d45d4
+[2027-01-01 01:11:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2027-01-01 01:12:51 AM] [HEALTH_BOT] [SUCCESS] Published: What 2026 Taught Us About Keeping the Brain Healthy
+[2027-01-01 01:12:51 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1517 in / 558 out tokens
