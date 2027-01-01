@@ -47326,3 +47326,11 @@
 [2027-01-01 01:11:38 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
 [2027-01-01 01:12:51 AM] [HEALTH_BOT] [SUCCESS] Published: What 2026 Taught Us About Keeping the Brain Healthy
 [2027-01-01 01:12:51 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1517 in / 558 out tokens
+[2027-01-01 01:12:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd947e1c484da0c603b15fa4189
+[2027-01-01 01:12:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Seeing dinosaurs come to life on screen is like a dream, palaeontologi
+[2027-01-01 01:12:53 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b36fd947e1c484da0c603b15fa4189
+[2027-01-01 01:12:53 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Three skeletons of a new predatory dinosaur were found together in Chi
+[2027-01-01 01:12:54 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 01:13:33 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2027-01-01 01:14:51 AM] [HISTORY_BOT] [SUCCESS] Published: Ancient Armored Dinosaur Discovered in Utah Adds New Chapter to Early Cretaceous Record
+[2027-01-01 01:14:52 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1133 in / 532 out tokens
