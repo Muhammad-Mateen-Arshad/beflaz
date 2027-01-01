@@ -47580,3 +47580,13 @@
 [2027-01-01 11:59:15 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 13}
 [2027-01-01 03:30:00 PM] [NEWS_BOT] [SUCCESS] Published: National cybersecurity capabilities must be aligned with modern requirements, PM says
 [2027-01-01 03:30:01 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1413 in / 485 out tokens
+[2027-01-01 03:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c67a06794290a4a17f5b52ca5bf
+[2027-01-01 03:30:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-01 03:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c67a06794290a4a17f5b52ca5bf
+[2027-01-01 03:30:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-01 03:30:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c67a06794290a4a17f5b52ca5bf
+[2027-01-01 03:30:03 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): CM Adityanath urges youth to become job creators instead of job seeker
+[2027-01-01 03:30:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c67bad1a40b1bcfccddb002871d
+[2027-01-01 03:30:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 03:30:39 PM] [JOBS_BOT] [SUCCESS] Published: Public Health Seattle King County Career Opportunities
+[2027-01-01 03:30:40 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 647 in / 438 out tokens
