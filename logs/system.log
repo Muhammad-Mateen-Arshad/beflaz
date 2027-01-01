@@ -47484,3 +47484,19 @@
 [2027-01-01 11:31:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): HEC urges universities to strengthen academic networks
 [2027-01-01 11:31:30 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: How to Find College Scholarships Online: Key Websites
 [2027-01-01 11:31:32 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1713 in / 604 out tokens
+[2027-01-01 11:31:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2027-01-01 11:31:33 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2027-01-01 11:31:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e9520ce4afa8f0ac69a1ae3a95
+[2027-01-01 11:31:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2027-01-01 11:31:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e9520ce4afa8f0ac69a1ae3a95
+[2027-01-01 11:31:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2027-01-01 11:31:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e9520ce4afa8f0ac69a1ae3a95
+[2027-01-01 11:31:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2027-01-01 11:31:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e964c7f42f3b4150e9b86e0052
+[2027-01-01 11:31:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Is it possible to slow or reverse aging? Here’s the answer | Column
+[2027-01-01 11:31:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e964c7f42f3b4150e9b86e0052
+[2027-01-01 11:31:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): Digital Rehabilitation for Healthy Aging Depends on Coordinated Care
+[2027-01-01 11:31:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e964c7f42f3b4150e9b86e0052
+[2027-01-01 11:31:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 139/800 chars, resolved=True): I’m a doctor who studies longevity. Here’s what a week at a luxury ret
+[2027-01-01 11:32:28 AM] [HEALTH_BOT] [SUCCESS] Published: Exercises that can help seniors with balance and flexibility
+[2027-01-01 11:32:29 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1708 in / 535 out tokens
