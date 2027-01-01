@@ -47401,3 +47401,6 @@
 [2027-01-01 03:33:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e7964034386af5de243e889519
 [2027-01-01 03:33:14 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): A Quest to Undo Extinction
 [2027-01-01 03:33:14 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 13}
+[2027-01-01 07:29:27 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 07:29:44 AM] [NEWS_BOT] [SUCCESS] Published: President, PM hope for national unity, economic growth in new year
+[2027-01-01 07:29:45 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1571 in / 431 out tokens
