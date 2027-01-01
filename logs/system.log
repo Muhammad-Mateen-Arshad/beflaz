@@ -47743,3 +47743,7 @@
 [2027-01-01 07:32:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2027-01-01 07:33:10 PM] [HISTORY_BOT] [SUCCESS] Published: A Texas Ranch With 100-Million-Year-Old Dinosaur Tracks and Shark Fossils Is on the Market for $2.99 Million
 [2027-01-01 07:33:11 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1146 in / 475 out tokens
+[2027-01-01 11:29:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2027-01-01 11:29:35 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2027-01-01 11:30:02 PM] [NEWS_BOT] [SUCCESS] Published: Cuba says drones built at military site bombed by US were strictly for defence
+[2027-01-01 11:30:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 630 in / 419 out tokens
