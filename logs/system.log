@@ -47529,3 +47529,12 @@
 [2027-01-01 11:58:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794e168614a24b3bfa12db11bb71
 [2027-01-01 11:58:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2027-01-01 11:58:25 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
+[2027-01-01 11:58:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794e1ec874c7b83e98cc9acb4672
+[2027-01-01 11:58:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2027-01-01 11:58:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-01 11:58:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794e2263c49f3b347dfaa6cfcd25
+[2027-01-01 11:58:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-01 11:58:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794e360664e21ba2abfde47c5f22
+[2027-01-01 11:58:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 164/300 chars, resolved=True): OTT releases this weekend: The Twin, Black Snow season 3 and more; mov
+[2027-01-01 11:58:47 AM] [DRAMAS_BOT] [SUCCESS] Published: New OTT Releases This Week In Tamil, Telugu, Kannada, Malayalam & Hindi Languages
+[2027-01-01 11:58:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1670 in / 586 out tokens
