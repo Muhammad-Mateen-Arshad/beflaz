@@ -47621,3 +47621,13 @@
 [2027-01-01 03:32:25 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c7073bf14f6d8afbddc2fc2f23f
 [2027-01-01 03:32:25 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2027-01-01 03:32:25 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-01 03:32:26 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c70ac01c4e7ea4315b3c2698497
+[2027-01-01 03:32:26 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Necklace Valued At $4,000: Appraiser finds pearls and diamonds; maker’
+[2027-01-01 03:32:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c70ac01c4e7ea4315b3c2698497
+[2027-01-01 03:32:27 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Seeing dinosaurs come to life on screen is like a dream, palaeontologi
+[2027-01-01 03:32:27 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c70ac01c4e7ea4315b3c2698497
+[2027-01-01 03:32:27 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 95/400 chars, resolved=True): Like a dream Scots palaeontologist opens up on bringing dinosaurs to l
+[2027-01-01 03:32:28 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37c70b9ba1450fa97cdb8a1a281ec
+[2027-01-01 03:32:28 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Do the pyramids of Egypt hide the knowledge of a vanished civilization
+[2027-01-01 03:33:03 PM] [HISTORY_BOT] [SUCCESS] Published: Strange prehistoric squid was the chunkiest of its kind
+[2027-01-01 03:33:05 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1519 in / 564 out tokens
