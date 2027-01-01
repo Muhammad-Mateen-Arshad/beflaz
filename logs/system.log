@@ -47692,3 +47692,7 @@
 [2027-01-01 07:14:19 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 155/400 chars, resolved=True): God's plan to destroy mankind revealed as ancient tablet sheds chillin
 [2027-01-01 07:15:00 PM] [HISTORY_BOT] [SUCCESS] Published: Urgent Need to Return Bust of Nefertiti to Egypt
 [2027-01-01 07:15:01 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1432 in / 538 out tokens
+[2027-01-01 07:29:42 PM] [NEWS_BOT] [WARN] Feed HTTP 403: https://www.dawn.com/feeds/home
+[2027-01-01 07:29:43 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 07:30:20 PM] [NEWS_BOT] [SUCCESS] Published: Kashmir villagers tell BBC they dug for avalanche survivors for days
+[2027-01-01 07:30:20 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1424 in / 470 out tokens
