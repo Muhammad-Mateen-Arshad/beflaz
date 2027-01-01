@@ -47512,3 +47512,20 @@
 [2027-01-01 11:57:46 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2027-01-01 11:58:21 AM] [NEWS_BOT] [SUCCESS] Published: Dar directs timely fulfilment of commitments to sustain GSP+ framework
 [2027-01-01 11:58:21 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1446 in / 556 out tokens
+[2027-01-01 11:58:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794deed604417b8a4543ae0eacac
+[2027-01-01 11:58:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 40/400 chars, resolved=True): Year in review: A look at events in April 2026
+[2027-01-01 11:58:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794deed604417b8a4543ae0eacac
+[2027-01-01 11:58:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Govt targets fewer blackouts, more electricity connections in 2027
+[2027-01-01 11:58:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794deed604417b8a4543ae0eacac
+[2027-01-01 11:58:22 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): CM Adityanath urges youth to become job creators instead of job seeker
+[2027-01-01 11:58:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794ded86847969f14c21c27cb02e
+[2027-01-01 11:58:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 11:58:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794ded86847969f14c21c27cb02e
+[2027-01-01 11:58:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-01 11:58:24 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794e02c194a66bb7946f14c52695
+[2027-01-01 11:58:24 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Following are the top foreign stories at 2025 hours
+[2027-01-01 11:58:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794e02c194a66bb7946f14c52695
+[2027-01-01 11:58:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Militants target Pakistani troops in flashpoint southwest province and
+[2027-01-01 11:58:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794e168614a24b3bfa12db11bb71
+[2027-01-01 11:58:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 11:58:25 AM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 7, 'tried': 8, 'thin': 8}
