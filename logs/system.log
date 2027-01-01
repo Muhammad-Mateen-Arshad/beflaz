@@ -47441,3 +47441,16 @@
 [2027-01-01 07:30:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375628f02a45f4ab4711084e806ae
 [2027-01-01 07:30:49 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2027-01-01 07:30:49 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 14, 'tried': 6, 'thin': 6}
+[2027-01-01 07:30:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375629df6947d69abb932ed3549e5
+[2027-01-01 07:30:50 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Scientists discovered the fossil of an 8-foot millipede relative on an
+[2027-01-01 07:30:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375629df6947d69abb932ed3549e5
+[2027-01-01 07:30:50 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Seeing dinosaurs come to life on screen is like a dream, palaeontologi
+[2027-01-01 07:30:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b375629df6947d69abb932ed3549e5
+[2027-01-01 07:30:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Necklace Valued At $4,000: Appraiser finds pearls and diamonds; maker’
+[2027-01-01 07:30:51 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37562b59bb47cc85e88f5a58fff9f
+[2027-01-01 07:30:51 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 135/400 chars, resolved=True): Ancient DNA reveals lost European animal ancestry from 300,000 years a
+[2027-01-01 07:30:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37562b59bb47cc85e88f5a58fff9f
+[2027-01-01 07:30:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): How Beavers May Have Helped Shape the Languages of Europe
+[2027-01-01 07:30:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37562b59bb47cc85e88f5a58fff9f
+[2027-01-01 07:30:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): A Quest to Undo Extinction
+[2027-01-01 07:30:52 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 14}
