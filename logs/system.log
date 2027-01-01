@@ -47471,3 +47471,16 @@
 [2027-01-01 11:30:38 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 181/300 chars, resolved=True): OTT releases this week: Movies and shows to watch on New Year's weeken
 [2027-01-01 11:31:03 AM] [DRAMAS_BOT] [SUCCESS] Published: New OTT Releases This Weekend: 10 Movies And Shows To Watch On Netflix, Amazon Prime Video And More
 [2027-01-01 11:31:04 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1401 in / 564 out tokens
+[2027-01-01 11:31:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Paris, With Seven Campuses Attached: Sciences Po's Boutique Model in 2
+[2027-01-01 11:31:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e7915004f608a16b8bf8bdc8ff
+[2027-01-01 11:31:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 87/400 chars, resolved=True): Here are the stories that defined eastern Iowa in 2026
+[2027-01-01 11:31:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e79e5174ecbaeb7991377b1206
+[2027-01-01 11:31:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): PM Shehbaz announces Rs 50 billion scholarship fund for youth in next 
+[2027-01-01 11:31:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e79e5174ecbaeb7991377b1206
+[2027-01-01 11:31:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): PM Shehbaz announces Rs50 billion in merit-based scholarships for stud
+[2027-01-01 11:31:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e7ae806480b9ec9e06f67a389a
+[2027-01-01 11:31:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): PM Shehbaz announces Rs 50 billion scholarship fund for youth in next 
+[2027-01-01 11:31:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e7ae806480b9ec9e06f67a389a
+[2027-01-01 11:31:06 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): HEC urges universities to strengthen academic networks
+[2027-01-01 11:31:30 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: How to Find College Scholarships Online: Key Websites
+[2027-01-01 11:31:32 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1713 in / 604 out tokens
