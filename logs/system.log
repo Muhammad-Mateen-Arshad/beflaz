@@ -47719,3 +47719,7 @@
 [2027-01-01 07:30:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
 [2027-01-01 07:31:21 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Black Mirror’ Creator’s New Netflix Comedy ‘Blackmere’ Sets February Release Date and Adds 13 More Cast Members
 [2027-01-01 07:31:21 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1207 in / 488 out tokens
+[2027-01-01 07:31:22 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 148/400 chars, resolved=True): Jadriya scale, Arabic-first halls: Baghdad fees from the official 2026
+[2027-01-01 07:31:23 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 07:32:20 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Federal K-12 Education Freedom Tax Credit Overview
+[2027-01-01 07:32:21 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1240 in / 530 out tokens
