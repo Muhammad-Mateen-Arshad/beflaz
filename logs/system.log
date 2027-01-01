@@ -47538,3 +47538,13 @@
 [2027-01-01 11:58:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 164/300 chars, resolved=True): OTT releases this weekend: The Twin, Black Snow season 3 and more; mov
 [2027-01-01 11:58:47 AM] [DRAMAS_BOT] [SUCCESS] Published: New OTT Releases This Week In Tamil, Telugu, Kannada, Malayalam & Hindi Languages
 [2027-01-01 11:58:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1670 in / 586 out tokens
+[2027-01-01 11:58:49 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Paris, With Seven Campuses Attached: Sciences Po's Boutique Model in 2
+[2027-01-01 11:58:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 352/400 chars, resolved=True): One university, twenty-six doors: pricing a New York City system, not 
+[2027-01-01 11:58:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794f97db1435a9be3a5d5d28a7ef
+[2027-01-01 11:58:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 87/400 chars, resolved=True): Here are the stories that defined eastern Iowa in 2026
+[2027-01-01 11:58:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794fa2c8c4d63bb8c564175da796
+[2027-01-01 11:58:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): PM Shehbaz announces Rs 50 billion scholarship fund for youth in next 
+[2027-01-01 11:58:50 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3794fa2c8c4d63bb8c564175da796
+[2027-01-01 11:58:50 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 145/400 chars, resolved=True): PM Shehbaz announces Rs50 billion in merit-based scholarships for stud
+[2027-01-01 11:59:09 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: PM Shehbaz Rs 50 Billion Scholarship Fund Overview
+[2027-01-01 11:59:10 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1303 in / 465 out tokens
