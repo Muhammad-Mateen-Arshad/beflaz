@@ -47500,3 +47500,11 @@
 [2027-01-01 11:31:35 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 139/800 chars, resolved=True): I’m a doctor who studies longevity. Here’s what a week at a luxury ret
 [2027-01-01 11:32:28 AM] [HEALTH_BOT] [SUCCESS] Published: Exercises that can help seniors with balance and flexibility
 [2027-01-01 11:32:29 AM] [HEALTH_BOT] [INFO] AI usage: 1 calls, 1708 in / 535 out tokens
+[2027-01-01 11:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378ecd275f41b885efc8931afe719
+[2027-01-01 11:32:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Seeing dinosaurs come to life on screen is like a dream, palaeontologi
+[2027-01-01 11:32:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378ecd275f41b885efc8931afe719
+[2027-01-01 11:32:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 201/400 chars, resolved=True): Necklace Valued At $4,000: Appraiser finds pearls and diamonds; maker’
+[2027-01-01 11:32:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378ecd275f41b885efc8931afe719
+[2027-01-01 11:32:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 95/400 chars, resolved=True): Like a dream Scots palaeontologist opens up on bringing dinosaurs to l
+[2027-01-01 11:33:15 AM] [HISTORY_BOT] [SUCCESS] Published: Ancient Dogs, Resourceful Hobbits, Heavy Metal Scorpions and More of the Top Discoveries From the National Museum of Natural History in 2026
+[2027-01-01 11:33:15 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1536 in / 564 out tokens
