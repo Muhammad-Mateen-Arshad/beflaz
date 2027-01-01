@@ -47696,3 +47696,17 @@
 [2027-01-01 07:29:43 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-01 07:30:20 PM] [NEWS_BOT] [SUCCESS] Published: Kashmir villagers tell BBC they dug for avalanche survivors for days
 [2027-01-01 07:30:20 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1424 in / 470 out tokens
+[2027-01-01 07:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fecd9e2e4279a3645e8e6367a83
+[2027-01-01 07:30:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-01 07:30:22 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fecee0754462886f7dd941db7a1
+[2027-01-01 07:30:22 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 07:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fecee0754462886f7dd941db7a1
+[2027-01-01 07:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-01 07:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fed0b3b846aba5b415a16a22685
+[2027-01-01 07:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Following are the top foreign stories at 2025 hours
+[2027-01-01 07:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fed0b3b846aba5b415a16a22685
+[2027-01-01 07:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Pakistan Army in 2026: Military achievements, strategic challenges und
+[2027-01-01 07:30:24 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fed0a02442499b9f8d9b0842e3c
+[2027-01-01 07:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 07:30:54 PM] [JOBS_BOT] [SUCCESS] Published: KP Govt Teaching Jobs 2027: 10,651 Vacancies Announced
+[2027-01-01 07:30:55 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1150 in / 625 out tokens
