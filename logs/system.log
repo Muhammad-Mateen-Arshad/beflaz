@@ -47650,3 +47650,12 @@
 [2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1542 in / 471 out tokens
 [2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 7, 'rejected': 1}
+[2027-01-01 07:13:15 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37facad23a46cba659ea2608fb26e
+[2027-01-01 07:13:15 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2027-01-01 07:13:16 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-01 07:13:16 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37facc6d364774a4a9df45a9f548c
+[2027-01-01 07:13:16 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-01 07:13:17 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37facc17d74030a5c5b8abb9cda20
+[2027-01-01 07:13:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
+[2027-01-01 07:13:31 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week and Top 10 Movies & Series: New Years Day 2027
+[2027-01-01 07:13:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 2029 in / 481 out tokens
