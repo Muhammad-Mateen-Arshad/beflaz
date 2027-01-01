@@ -47508,3 +47508,7 @@
 [2027-01-01 11:32:30 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 95/400 chars, resolved=True): Like a dream Scots palaeontologist opens up on bringing dinosaurs to l
 [2027-01-01 11:33:15 AM] [HISTORY_BOT] [SUCCESS] Published: Ancient Dogs, Resourceful Hobbits, Heavy Metal Scorpions and More of the Top Discoveries From the National Museum of Natural History in 2026
 [2027-01-01 11:33:15 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1536 in / 564 out tokens
+[2027-01-01 11:57:38 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2027-01-01 11:57:46 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2027-01-01 11:58:21 AM] [NEWS_BOT] [SUCCESS] Published: Dar directs timely fulfilment of commitments to sustain GSP+ framework
+[2027-01-01 11:58:21 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1446 in / 556 out tokens
