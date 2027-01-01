@@ -47659,3 +47659,5 @@
 [2027-01-01 07:13:17 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
 [2027-01-01 07:13:31 PM] [DRAMAS_BOT] [SUCCESS] Published: New Releases on Netflix This Week and Top 10 Movies & Series: New Years Day 2027
 [2027-01-01 07:13:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 2029 in / 481 out tokens
+[2027-01-01 07:14:12 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: January 2027 Scholarships and Grants for Nigerian Students
+[2027-01-01 07:14:13 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1683 in / 719 out tokens
