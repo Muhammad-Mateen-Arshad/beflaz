@@ -47764,3 +47764,16 @@
 [2027-01-01 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836ff005645e8a8c859e86a5ec56
 [2027-01-01 11:30:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 139/400 chars, resolved=True): Newspaper - Front Page - January 1, 2027
 [2027-01-01 11:30:08 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
+[2027-01-01 11:30:09 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3837012b444736b5d226390f470dc
+[2027-01-01 11:30:09 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2027-01-01 11:30:10 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-01 11:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3837026ab14e6e9eeb046b403f225
+[2027-01-01 11:30:10 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-01 11:30:10 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3837021c2946dd9b5b2367968d028
+[2027-01-01 11:30:10 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Everything Coming To Netflix In January 2027 — All The New Movies, TV 
+[2027-01-01 11:30:11 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3837021c2946dd9b5b2367968d028
+[2027-01-01 11:30:11 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
+[2027-01-01 11:30:12 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-01 11:30:14 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
+[2027-01-01 11:31:01 PM] [DRAMAS_BOT] [SUCCESS] Published: Netflix Is Finally Bringing Back a No. 1 Hit After Nearly 3 Years—See Its January 2027 Lineup
+[2027-01-01 11:31:02 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1644 in / 587 out tokens
