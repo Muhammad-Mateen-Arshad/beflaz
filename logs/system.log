@@ -47747,3 +47747,20 @@
 [2027-01-01 11:29:35 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2027-01-01 11:30:02 PM] [NEWS_BOT] [SUCCESS] Published: Cuba says drones built at military site bombed by US were strictly for defence
 [2027-01-01 11:30:02 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 630 in / 419 out tokens
+[2027-01-01 11:30:04 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836fb079d446e97a4f33b9ac2f88
+[2027-01-01 11:30:04 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-01 11:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836fb079d446e97a4f33b9ac2f88
+[2027-01-01 11:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-01 11:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836fb079d446e97a4f33b9ac2f88
+[2027-01-01 11:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): The year ahead: What the world can expect in 2027
+[2027-01-01 11:30:05 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836fd956b4de58b3d0d22fd426f9
+[2027-01-01 11:30:05 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 11:30:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836fd956b4de58b3d0d22fd426f9
+[2027-01-01 11:30:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-01 11:30:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836ffee5b4d7c8f49528da43da7a
+[2027-01-01 11:30:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Pakistan Army in 2026: Military achievements, strategic challenges und
+[2027-01-01 11:30:07 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836ff005645e8a8c859e86a5ec56
+[2027-01-01 11:30:07 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 11:30:08 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3836ff005645e8a8c859e86a5ec56
+[2027-01-01 11:30:08 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 139/400 chars, resolved=True): Newspaper - Front Page - January 1, 2027
+[2027-01-01 11:30:08 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 9, 'tried': 8, 'thin': 8}
