@@ -47351,3 +47351,19 @@
 [2027-01-01 03:31:27 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-01 03:32:23 AM] [JOBS_BOT] [SUCCESS] Published: Wapda Table Tennis Championship Notice and Event Details
 [2027-01-01 03:32:24 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 905 in / 388 out tokens
+[2027-01-01 03:32:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e48c3c64d77954efed3fa69aa0
+[2027-01-01 03:32:25 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2027-01-01 03:32:26 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-01 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4a670d4e3290f4d1412656df2
+[2027-01-01 03:32:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-01 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4b236841468917d4534311b0f
+[2027-01-01 03:32:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 42/300 chars, resolved=True): When does “Bridgerton” season 5 premiere? Plot details, release date, 
+[2027-01-01 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4b236841468917d4534311b0f
+[2027-01-01 03:32:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): Friday OTT Releases (January 1, 2027): 4 New Movies, Shows To Watch On
+[2027-01-01 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4b236841468917d4534311b0f
+[2027-01-01 03:32:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 128/300 chars, resolved=True): Every Movie and TV Show Coming to Netflix in January 2027
+[2027-01-01 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4b236841468917d4534311b0f
+[2027-01-01 03:32:27 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 196/300 chars, resolved=True): New to Netflix in January 2027
+[2027-01-01 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b371e4c0c8c40fc9d5db6604815116
+[2027-01-01 03:32:28 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
+[2027-01-01 03:32:28 AM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 5}
