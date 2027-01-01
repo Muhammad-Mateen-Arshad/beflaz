@@ -47710,3 +47710,12 @@
 [2027-01-01 07:30:24 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2027-01-01 07:30:54 PM] [JOBS_BOT] [SUCCESS] Published: KP Govt Teaching Jobs 2027: 10,651 Vacancies Announced
 [2027-01-01 07:30:55 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1150 in / 625 out tokens
+[2027-01-01 07:30:56 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fef0cbec463ca8985886bdab3f9
+[2027-01-01 07:30:56 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2027-01-01 07:30:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-01 07:30:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fef19efc4603a54971518fab489
+[2027-01-01 07:30:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-01 07:30:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fef1aa824c3d97a8424f337da40
+[2027-01-01 07:30:57 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
+[2027-01-01 07:31:21 PM] [DRAMAS_BOT] [SUCCESS] Published: ‘Black Mirror’ Creator’s New Netflix Comedy ‘Blackmere’ Sets February Release Date and Adds 13 More Cast Members
+[2027-01-01 07:31:21 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1207 in / 488 out tokens
