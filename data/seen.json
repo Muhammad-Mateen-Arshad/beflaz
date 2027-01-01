@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:7a2e3cb9b6d537d4": {
-   "s": "posted",
-   "n": "jobs",
-   "t": "Al-Jadaan: Wars and Supply Disruptions Heighten Risks to Global Economy",
-   "at": "2026-10-17T08:06:37+00:00"
-  },
-  "t:8b7e909cc958770e": {
-   "s": "posted",
-   "n": "scholarships",
-   "t": "The Cost Of A Promise That Was Never Kept",
-   "at": "2026-10-17T08:07:13+00:00"
-  },
   "u:551ded77184a3387": {
    "s": "posted",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "PM Shehbaz announces Rs50 billion scholarship fund for deserving students",
    "at": "2027-01-01T07:30:44+00:00"
+  },
+  "t:c653734c4d05b3f8": {
+   "s": "posted",
+   "n": "news",
+   "t": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist gro",
+   "at": "2027-01-01T11:30:11+00:00"
+  },
+  "u:bde3c853681e12e9": {
+   "s": "posted",
+   "n": "news",
+   "t": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist gro",
+   "at": "2027-01-01T11:30:11+00:00"
   }
  }
 }

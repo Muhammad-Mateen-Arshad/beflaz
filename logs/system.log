@@ -47454,3 +47454,5 @@
 [2027-01-01 07:30:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37562b59bb47cc85e88f5a58fff9f
 [2027-01-01 07:30:52 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): A Quest to Undo Extinction
 [2027-01-01 07:30:52 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 14}
+[2027-01-01 11:30:11 AM] [NEWS_BOT] [SUCCESS] Published: ‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups
+[2027-01-01 11:30:13 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1574 in / 515 out tokens
