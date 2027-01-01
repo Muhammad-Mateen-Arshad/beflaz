@@ -47740,3 +47740,6 @@
 [2027-01-01 07:32:23 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37ff4682554189bac59cdd4e48a61
 [2027-01-01 07:32:23 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2027-01-01 07:32:23 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-01 07:32:26 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2027-01-01 07:33:10 PM] [HISTORY_BOT] [SUCCESS] Published: A Texas Ranch With 100-Million-Year-Old Dinosaur Tracks and Shark Fossils Is on the Market for $2.99 Million
+[2027-01-01 07:33:11 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1146 in / 475 out tokens
