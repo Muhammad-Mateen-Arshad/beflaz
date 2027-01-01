@@ -47456,3 +47456,9 @@
 [2027-01-01 07:30:52 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 6, 'thin': 6, 'already_seen': 14}
 [2027-01-01 11:30:11 AM] [NEWS_BOT] [SUCCESS] Published: ‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups
 [2027-01-01 11:30:13 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1574 in / 515 out tokens
+[2027-01-01 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e450524497d8546e72293f95c3
+[2027-01-01 11:30:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 40/400 chars, resolved=True): Year in review: A look at events in April 2026
+[2027-01-01 11:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b378e450524497d8546e72293f95c3
+[2027-01-01 11:30:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 146/400 chars, resolved=True): Govt targets fewer blackouts, more electricity connections in 2027
+[2027-01-01 11:30:35 AM] [JOBS_BOT] [SUCCESS] Published: South Korea AI Worker Retraining Plans 2027 Overview
+[2027-01-01 11:30:36 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1352 in / 386 out tokens
