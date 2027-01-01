@@ -47633,3 +47633,20 @@
 [2027-01-01 03:33:05 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1519 in / 564 out tokens
 [2027-01-01 07:12:16 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'
 [2027-01-01 07:12:17 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1482 in / 463 out tokens
+[2027-01-01 07:12:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fa92ff264db3a74605a03c15858
+[2027-01-01 07:12:19 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-01 07:12:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fa92ff264db3a74605a03c15858
+[2027-01-01 07:12:20 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-01 07:12:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fa94bc244f36a2098ac602b33b3
+[2027-01-01 07:12:20 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 07:12:21 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fa94bc244f36a2098ac602b33b3
+[2027-01-01 07:12:21 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-01 07:13:13 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Pakistan’s ISI targets Indian students abroad, lures Bangladeshis with
+[2027-01-01 07:13:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fa952c554c5688941f2ec200e20
+[2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): Following are the top foreign stories at 2025 hours
+[2027-01-01 07:13:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37fa952c554c5688941f2ec200e20
+[2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Pakistan Army in 2026: Military achievements, strategic challenges und
+[2027-01-01 07:13:14 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37faca691a4392b0de3f4f9c53d03
+[2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1542 in / 471 out tokens
+[2027-01-01 07:13:14 PM] [JOBS_BOT] [INFO] Nothing published this run: {'already_seen': 6, 'tried': 8, 'thin': 7, 'rejected': 1}
