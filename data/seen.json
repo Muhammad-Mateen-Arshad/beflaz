@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:1480ec24e1220f2c": {
-   "s": "posted",
-   "n": "news",
-   "t": "Pakistan has enough energy supplies to last through November, planning for winter spike: A",
-   "at": "2026-10-17T08:05:53+00:00"
-  },
-  "t:3896bcad6b39cfbd": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Pakistan Says Attacks on Gulf Energy Infrastructure 'Worrying' for Outlook",
-   "at": "2026-10-17T08:06:05+00:00"
-  },
   "u:913af55c6a63c1d0": {
    "s": "rejected",
    "n": "jobs",
@@ -36008,6 +35996,18 @@
    "n": "news",
    "t": "President, PM hope for national unity, economic growth in new year",
    "at": "2027-01-01T07:29:44+00:00"
+  },
+  "t:4eaabff24eed8aa0": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "PTI slams govt’s performance on economic, security fronts in 2026",
+   "at": "2027-01-01T07:30:13+00:00"
+  },
+  "u:534fc24e5243f823": {
+   "s": "posted",
+   "n": "jobs",
+   "t": "PTI slams govt’s performance on economic, security fronts in 2026",
+   "at": "2027-01-01T07:30:13+00:00"
   }
  }
 }
