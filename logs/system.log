@@ -47578,3 +47578,5 @@
 [2027-01-01 11:59:15 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3795121bd84f27acef35847142b98
 [2027-01-01 11:59:15 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): How Beavers May Have Helped Shape the Languages of Europe
 [2027-01-01 11:59:15 AM] [HISTORY_BOT] [INFO] Nothing published this run: {'tried': 7, 'thin': 7, 'already_seen': 13}
+[2027-01-01 03:30:00 PM] [NEWS_BOT] [SUCCESS] Published: National cybersecurity capabilities must be aligned with modern requirements, PM says
+[2027-01-01 03:30:01 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1413 in / 485 out tokens

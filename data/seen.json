@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:32810d9b4050648a": {
-   "s": "posted",
-   "n": "news",
-   "t": "Pope to return to Vatican after cancer surgery",
-   "at": "2026-10-17T11:31:12+00:00"
-  },
-  "t:78c8835272dc44e1": {
-   "s": "posted",
-   "n": "news",
-   "t": "Trump waives several Russia sanctions as row with Zelensky intensifies",
-   "at": "2026-10-17T11:48:30+00:00"
-  },
   "u:b6bb1637df093af8": {
    "s": "posted",
    "n": "news",
@@ -36008,6 +35996,18 @@
    "n": "scholarships",
    "t": "PM Shehbaz announces Rs 50 billion scholarship fund for youth in next budget",
    "at": "2027-01-01T11:59:09+00:00"
+  },
+  "t:e13cc0bd1a63ce32": {
+   "s": "posted",
+   "n": "news",
+   "t": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
+   "at": "2027-01-01T15:30:00+00:00"
+  },
+  "u:3ccc68b0595d987b": {
+   "s": "posted",
+   "n": "news",
+   "t": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
+   "at": "2027-01-01T15:30:00+00:00"
   }
  }
 }
