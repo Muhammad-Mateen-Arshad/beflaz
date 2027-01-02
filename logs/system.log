@@ -48035,3 +48035,7 @@
 [2027-01-02 10:59:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d894ac5d4dc39bbe6e52b939d43
 [2027-01-02 10:59:34 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Is it possible to slow or reverse aging? Here’s the answer | Column
 [2027-01-02 10:59:34 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-02 10:59:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d8964eaa4177b3fa4527a3a848c
+[2027-01-02 10:59:35 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 179/400 chars, resolved=True): New Spinosaurus dinosaur brought to life for Jurassic World video game
+[2027-01-02 11:00:24 AM] [HISTORY_BOT] [SUCCESS] Published: The Science Museum In Georgia Where You Can Unearth Real Fossils And Sift Through Sparkling Gems
+[2027-01-02 11:00:25 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1683 in / 440 out tokens
