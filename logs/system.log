@@ -48167,3 +48167,9 @@
 [2027-01-02 03:36:22 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1639 in / 478 out tokens
 [2027-01-02 05:37:33 PM] [NEWS_BOT] [SUCCESS] Published: Trump says US military seeks 'total victory' over Iran
 [2027-01-02 05:37:34 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1646 in / 482 out tokens
+[2027-01-02 05:37:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3935df4ceb4969b6629f0f9240393
+[2027-01-02 05:37:35 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): 200 jobs at risk! Chinese donkey meat plant in Pakistan threatens shut
+[2027-01-02 05:37:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3935df4ceb4969b6629f0f9240393
+[2027-01-02 05:37:36 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): CPEC 2.0 must drive Pakistan's economic competitiveness: Ahsan Iqbal
+[2027-01-02 05:38:11 PM] [JOBS_BOT] [SUCCESS] Published: JD Vance Comments on Trump Iran War and Strikes 2026
+[2027-01-02 05:38:12 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1605 in / 457 out tokens
