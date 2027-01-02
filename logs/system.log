@@ -47824,3 +47824,14 @@
 [2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
 [2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1947 in / 354 out tokens
 [2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'rejected': 1, 'already_seen': 7}
+[2027-01-02 12:58:33 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bb974fb4c85b14070768fe00f2
+[2027-01-02 12:58:33 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2027-01-02 12:58:34 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-02 12:58:34 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bba72864379be328641bfb656d
+[2027-01-02 12:58:34 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-02 12:58:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bba40304693b106ef91abab2c4
+[2027-01-02 12:58:35 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Everything Coming To Netflix In January 2027 — All The New Movies, TV 
+[2027-01-02 12:58:35 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bba40304693b106ef91abab2c4
+[2027-01-02 12:58:35 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
+[2027-01-02 01:00:26 AM] [DRAMAS_BOT] [SUCCESS] Published: New shows & movies to watch this weekend: ‘The Twin’ on Netflix and more
+[2027-01-02 01:00:27 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1850 in / 550 out tokens
