@@ -48013,3 +48013,8 @@
 [2027-01-02 10:58:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Everything Coming To Netflix In January 2027 — All The New Movies, TV 
 [2027-01-02 10:58:47 AM] [DRAMAS_BOT] [SUCCESS] Published: New OTT Releases This Week (January 1–3, 2027): Latest Movies and Web Series on Netflix, Prime Video, JioHotstar and More
 [2027-01-02 10:58:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1600 in / 794 out tokens
+[2027-01-02 10:58:49 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d868bc6f4d09aa99bd9021b340f
+[2027-01-02 10:58:49 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): Oxford to Cambridge: 4 scholarships that can fund your postgraduate st
+[2027-01-02 10:58:49 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 347/400 chars, resolved=True): Newark arithmetic: one urban campus, three price universes
+[2027-01-02 10:59:29 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Doktor Para sa Bayan Medical Scholarships 2026
+[2027-01-02 10:59:30 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 789 in / 404 out tokens
