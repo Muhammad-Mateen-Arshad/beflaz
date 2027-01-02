@@ -48157,3 +48157,11 @@
 [2027-01-02 03:36:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39196088fc4f07b08236684fefcb5
 [2027-01-02 03:36:02 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2027-01-02 03:36:02 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
+[2027-01-02 03:36:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3919629f1247cbb9f0a861f17d2cb
+[2027-01-02 03:36:02 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): A Texas man was searching his creek for arrowheads. Now his $2.9 milli
+[2027-01-02 03:36:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3919629f1247cbb9f0a861f17d2cb
+[2027-01-02 03:36:03 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 179/400 chars, resolved=True): New Spinosaurus dinosaur brought to life for Jurassic World video game
+[2027-01-02 03:36:03 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3919629f1247cbb9f0a861f17d2cb
+[2027-01-02 03:36:03 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Least dangerous dinosaurs ranked by human threat
+[2027-01-02 03:36:21 PM] [HISTORY_BOT] [SUCCESS] Published: What’s NEW in Tampa Bay in 2027: New rides, new experiences and more!
+[2027-01-02 03:36:22 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1639 in / 478 out tokens
