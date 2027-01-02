@@ -48213,3 +48213,10 @@
 [2027-01-02 05:54:35 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3939daa02b4cd4909d95b17b2b152
 [2027-01-02 05:54:35 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): Digital Rehabilitation for Healthy Aging Depends on Coordinated Care
 [2027-01-02 05:54:35 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-02 05:54:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3939db6f3347cf8d7b64bbca066aa
+[2027-01-02 05:54:36 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): A Texas man was searching his creek for arrowheads. Now his $2.9 milli
+[2027-01-02 05:54:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3939db6f3347cf8d7b64bbca066aa
+[2027-01-02 05:54:36 PM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 179/400 chars, resolved=True): New Spinosaurus dinosaur brought to life for Jurassic World video game
+[2027-01-02 05:54:37 PM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-02 05:55:05 PM] [HISTORY_BOT] [SUCCESS] Published: Egyptian Hieroglyphs: The Language of the Gods, the Voice of an Ancient Civilization
+[2027-01-02 05:55:06 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1404 in / 606 out tokens
