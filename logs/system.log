@@ -48140,3 +48140,20 @@
 [2027-01-02 03:34:39 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 165/400 chars, resolved=True): In opting into Trump school tax-credit program, Newsom recasts his leg
 [2027-01-02 03:35:58 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Doktor Para sa Bayan Act Medical Scholarships 2026
 [2027-01-02 03:35:58 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 797 in / 450 out tokens
+[2027-01-02 03:35:59 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2027-01-02 03:35:59 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2027-01-02 03:36:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39195f693c4b22b501ef77ff86449
+[2027-01-02 03:36:00 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 166/800 chars, resolved=True): I Drink Lemon Water Every Morning and Noticed 3 Benefits
+[2027-01-02 03:36:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39195f693c4b22b501ef77ff86449
+[2027-01-02 03:36:00 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2027-01-02 03:36:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39195f693c4b22b501ef77ff86449
+[2027-01-02 03:36:00 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2027-01-02 03:36:00 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39195f693c4b22b501ef77ff86449
+[2027-01-02 03:36:00 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2027-01-02 03:36:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39196088fc4f07b08236684fefcb5
+[2027-01-02 03:36:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 196/800 chars, resolved=True): 7 Exercises Aging Experts Want You to Start Now
+[2027-01-02 03:36:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39196088fc4f07b08236684fefcb5
+[2027-01-02 03:36:01 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): Digital Rehabilitation for Healthy Aging Depends on Coordinated Care
+[2027-01-02 03:36:02 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39196088fc4f07b08236684fefcb5
+[2027-01-02 03:36:02 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
+[2027-01-02 03:36:02 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 11, 'tried': 8, 'thin': 8}
