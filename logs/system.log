@@ -47907,3 +47907,20 @@
 [2027-01-02 03:31:55 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-02 03:32:24 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC MPhil PhD Admission Rules and 160 Exchange Scholarships
 [2027-01-02 03:32:25 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 837 in / 558 out tokens
+[2027-01-02 03:32:26 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2027-01-02 03:32:26 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2027-01-02 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fca01d648a69a1dfce52d7217f
+[2027-01-02 03:32:27 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2027-01-02 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fca01d648a69a1dfce52d7217f
+[2027-01-02 03:32:27 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2027-01-02 03:32:27 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fca01d648a69a1dfce52d7217f
+[2027-01-02 03:32:27 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2027-01-02 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcbc673493397e9933a5d75a7f
+[2027-01-02 03:32:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): Digital Rehabilitation for Healthy Aging Depends on Coordinated Care
+[2027-01-02 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcbc673493397e9933a5d75a7f
+[2027-01-02 03:32:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Is it possible to slow or reverse aging? Here’s the answer | Column
+[2027-01-02 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcbc673493397e9933a5d75a7f
+[2027-01-02 03:32:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 120/800 chars, resolved=True): A Physical Therapist Shares 3 Exercises to Help You Hold a Wall Sit Lo
+[2027-01-02 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcbc673493397e9933a5d75a7f
+[2027-01-02 03:32:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
+[2027-01-02 03:32:28 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
