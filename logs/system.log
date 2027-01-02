@@ -47943,3 +47943,19 @@
 [2027-01-02 07:30:05 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-02 07:31:05 AM] [JOBS_BOT] [SUCCESS] Published: Gwadar Meat Plant Jobs at Risk Over Export Restrictions
 [2027-01-02 07:31:06 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 883 in / 550 out tokens
+[2027-01-02 07:31:07 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7bafcb3437980afd500b3692a5
+[2027-01-02 07:31:07 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2027-01-02 07:31:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-02 07:31:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7bc06ca4a26a517819b0a17324
+[2027-01-02 07:31:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-02 07:31:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7bcfdce45c1a8314550fa2ec5b
+[2027-01-02 07:31:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
+[2027-01-02 07:31:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7bcfdce45c1a8314550fa2ec5b
+[2027-01-02 07:31:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Everything Coming To Netflix In January 2027 — All The New Movies, TV 
+[2027-01-02 07:31:08 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7bcfdce45c1a8314550fa2ec5b
+[2027-01-02 07:31:08 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): Netflix’s new adaptation of 182-year-old swashbuckling classic confirm
+[2027-01-02 07:31:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7bc313b47e28d24391fb090f78
+[2027-01-02 07:31:09 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
+[2027-01-02 07:31:09 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-02 07:32:02 AM] [DRAMAS_BOT] [SUCCESS] Published: S2 Episode 50 Lente na die Storm: Rengin beplan haar wraak
+[2027-01-02 07:32:02 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 723 in / 424 out tokens
