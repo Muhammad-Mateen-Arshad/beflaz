@@ -47959,3 +47959,12 @@
 [2027-01-02 07:31:09 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-02 07:32:02 AM] [DRAMAS_BOT] [SUCCESS] Published: S2 Episode 50 Lente na die Storm: Rengin beplan haar wraak
 [2027-01-02 07:32:02 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 723 in / 424 out tokens
+[2027-01-02 07:32:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7f3d23749deab53c03e4060387
+[2027-01-02 07:32:04 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Latest Election 2026 News and Updates
+[2027-01-02 07:32:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7f4c20b40eb9e6737f8495e1ca
+[2027-01-02 07:32:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): PM announces Rs50 billion fund for education scholarships
+[2027-01-02 07:32:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a7f4c20b40eb9e6737f8495e1ca
+[2027-01-02 07:32:05 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): PM Shehbaz announces Rs 50 billion scholarship fund for youth in next 
+[2027-01-02 07:32:06 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-02 07:33:02 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: PM Shehbaz Rs50 Billion Educational Scholarships 2027
+[2027-01-02 07:33:03 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 771 in / 494 out tokens
