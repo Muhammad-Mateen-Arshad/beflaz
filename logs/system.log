@@ -48248,3 +48248,13 @@
 [2027-01-02 07:30:18 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b395049315a4af8953eb99479011f2
 [2027-01-02 07:30:18 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 56/300 chars, resolved=True): Netflix’s (very) R-rated thriller with 13 billion minutes viewed is on
 [2027-01-02 07:30:18 PM] [DRAMAS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 8, 'already_seen': 4}
+[2027-01-02 07:30:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39504a714642a8b10fa8af4dc4cda
+[2027-01-02 07:30:19 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): Oxford to Cambridge: 4 scholarships that can fund your postgraduate st
+[2027-01-02 07:30:19 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39504a714642a8b10fa8af4dc4cda
+[2027-01-02 07:30:19 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 165/400 chars, resolved=True): In opting into Trump school tax-credit program, Newsom recasts his leg
+[2027-01-02 07:30:19 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 354/400 chars, resolved=True): Newark arithmetic: one urban campus, three price universes
+[2027-01-02 07:30:20 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 309/400 chars, resolved=True): University of Kentucky 2027 Guide: Costs and Admissions
+[2027-01-02 07:30:20 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39504c46bc434d96c34c61842d7d9
+[2027-01-02 07:30:20 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): PM announces Rs50 billion fund for education scholarships
+[2027-01-02 07:30:34 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: School of Economics and Law Scholarships Guide
+[2027-01-02 07:30:35 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1526 in / 459 out tokens
