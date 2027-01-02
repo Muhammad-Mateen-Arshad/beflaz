@@ -48041,3 +48041,19 @@
 [2027-01-02 11:00:25 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1683 in / 440 out tokens
 [2027-01-02 11:30:20 AM] [NEWS_BOT] [SUCCESS] Published: Pakistan condemns fresh escalation in Middle East, urges all sides to resume diplomacy
 [2027-01-02 11:30:21 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1549 in / 514 out tokens
+[2027-01-02 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dfcdb3b14ecaa7e5fa8f7c817f1
+[2027-01-02 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-02 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dfcdb3b14ecaa7e5fa8f7c817f1
+[2027-01-02 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-02 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dfcdb3b14ecaa7e5fa8f7c817f1
+[2027-01-02 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal
+[2027-01-02 11:30:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dfcf245c463e8c7a19981c6455b
+[2027-01-02 11:30:23 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 11:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dfcf245c463e8c7a19981c6455b
+[2027-01-02 11:30:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-02 11:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dfd1caff46e7a3370a797953b8b
+[2027-01-02 11:30:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 11:30:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38dfd1231a4596a9b027cc3961630
+[2027-01-02 11:30:25 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 11:31:28 AM] [JOBS_BOT] [SUCCESS] Published: PPSC 2026 Competitive Exam: LHC Age Relief Order
+[2027-01-02 11:31:28 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 925 in / 628 out tokens
