@@ -47838,3 +47838,20 @@
 [2027-01-02 01:00:29 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-02 01:00:59 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Benevolent Fund Scholarships 2026-27 Guide
 [2027-01-02 01:01:00 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1375 in / 835 out tokens
+[2027-01-02 01:01:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2027-01-02 01:01:02 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2027-01-02 01:01:02 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384c4e94a349549179a15fc16f153
+[2027-01-02 01:01:02 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 131/800 chars, resolved=True): The Best Nutrient for Lowering Cholesterol, According to a Cardiologis
+[2027-01-02 01:01:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384c4e94a349549179a15fc16f153
+[2027-01-02 01:01:03 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2027-01-02 01:01:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384c4e94a349549179a15fc16f153
+[2027-01-02 01:01:03 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2027-01-02 01:01:03 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384c4f50c149c79125cdbb343cb4a
+[2027-01-02 01:01:03 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 164/800 chars, resolved=True): Is it safe for adults over 70 to walk on ice?
+[2027-01-02 01:01:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384c4f50c149c79125cdbb343cb4a
+[2027-01-02 01:01:04 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): Digital Rehabilitation for Healthy Aging Depends on Coordinated Care
+[2027-01-02 01:01:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384c4f50c149c79125cdbb343cb4a
+[2027-01-02 01:01:05 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 197/800 chars, resolved=True): Is it possible to slow or reverse aging? Here’s the answer | Column
+[2027-01-02 01:01:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384c4f50c149c79125cdbb343cb4a
+[2027-01-02 01:01:05 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 120/800 chars, resolved=True): A Physical Therapist Shares 3 Exercises to Help You Hold a Wall Sit Lo
+[2027-01-02 01:01:05 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
