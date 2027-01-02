@@ -47932,3 +47932,5 @@
 [2027-01-02 03:32:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Three new dinosaurs were hidden among fossils long filed as a single V
 [2027-01-02 03:32:53 AM] [HISTORY_BOT] [SUCCESS] Published: Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s
 [2027-01-02 03:32:54 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1533 in / 630 out tokens
+[2027-01-02 07:30:00 AM] [NEWS_BOT] [SUCCESS] Published: US, Israel launch new strikes on Iran, restarting conflict after months-long lull
+[2027-01-02 07:30:01 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1545 in / 495 out tokens
