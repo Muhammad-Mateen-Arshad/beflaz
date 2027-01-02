@@ -47861,3 +47861,6 @@
 [2027-01-02 01:01:54 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 20s
 [2027-01-02 01:02:51 AM] [HISTORY_BOT] [SUCCESS] Published: A New Mexico fossil sat unexamined in a museum drawer for 80 years and turned out to be an entirely unknown predator that hunted alongside its “cousin” before the age of ...
 [2027-01-02 01:02:52 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1240 in / 541 out tokens
+[2027-01-02 03:29:33 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2027-01-02 03:30:09 AM] [NEWS_BOT] [SUCCESS] Published: Regional FMs to meet Iranian leaders tomorrow
+[2027-01-02 03:30:09 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1430 in / 500 out tokens
