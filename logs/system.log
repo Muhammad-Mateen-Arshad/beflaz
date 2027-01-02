@@ -47881,3 +47881,18 @@
 [2027-01-02 03:31:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal
 [2027-01-02 03:31:20 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2397 in / 956 out tokens
 [2027-01-02 03:31:20 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 6, 'already_seen': 5, 'rejected': 2}
+[2027-01-02 03:31:21 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f897f524a0fb628e382ede2306
+[2027-01-02 03:31:21 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 201/300 chars, resolved=True): Jim Osman
+[2027-01-02 03:31:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-02 03:31:22 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f8ab45e43da848ce30a0120660
+[2027-01-02 03:31:22 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-02 03:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f8a44d44ee5b7b73ff76456f70
+[2027-01-02 03:31:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Everything Coming To Netflix In January 2027 — All The New Movies, TV 
+[2027-01-02 03:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f8a44d44ee5b7b73ff76456f70
+[2027-01-02 03:31:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 89/300 chars, resolved=True): Netflix new releases January 2027
+[2027-01-02 03:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f8a44d44ee5b7b73ff76456f70
+[2027-01-02 03:31:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 144/300 chars, resolved=True): Netflix’s new adaptation of 182-year-old swashbuckling classic confirm
+[2027-01-02 03:31:23 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f8b91cf460b8116ae319708182
+[2027-01-02 03:31:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
+[2027-01-02 03:31:51 AM] [DRAMAS_BOT] [SUCCESS] Published: What's on in Scotland in 2027: 27 best concerts, festivals and shows
+[2027-01-02 03:31:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1673 in / 425 out tokens
