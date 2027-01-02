@@ -48258,3 +48258,20 @@
 [2027-01-02 07:30:20 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): PM announces Rs50 billion fund for education scholarships
 [2027-01-02 07:30:34 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: School of Economics and Law Scholarships Guide
 [2027-01-02 07:30:35 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1526 in / 459 out tokens
+[2027-01-02 07:30:36 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: https://www.harvardhealth.org/blog/whats-good-for-the-heart-is-good-for-the-mind-201811231
+[2027-01-02 07:30:36 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 0/800 chars, resolved=True): Brain health rests on heart health: Guidelines for lifestyle changes
+[2027-01-02 07:30:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39505fd2414b7783e69ef26151e95
+[2027-01-02 07:30:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 142/800 chars, resolved=True): Fibre replaces protein as experts reveal the 27 biggest health and wel
+[2027-01-02 07:30:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39505fd2414b7783e69ef26151e95
+[2027-01-02 07:30:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 152/800 chars, resolved=True): Some anti-aging fads may be overhyped and best avoided in 2027, pharma
+[2027-01-02 07:30:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39505fd2414b7783e69ef26151e95
+[2027-01-02 07:30:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 200/800 chars, resolved=True): Popular supplement can increase strength even without exercise, study 
+[2027-01-02 07:30:40 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39505fd2414b7783e69ef26151e95
+[2027-01-02 07:30:40 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 70/800 chars, resolved=True): Rich People Spent Big On Trying To Live Longer In 2026. These Longevit
+[2027-01-02 07:30:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3950610401436e886f7b99af47ca5
+[2027-01-02 07:30:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 67/800 chars, resolved=True): This exercise type is tied to stronger brains, per latest study
+[2027-01-02 07:30:41 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3950610401436e886f7b99af47ca5
+[2027-01-02 07:30:41 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 196/800 chars, resolved=True): 7 Exercises Aging Experts Want You to Start Now
+[2027-01-02 07:30:57 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3950610401436e886f7b99af47ca5
+[2027-01-02 07:30:57 PM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 184/800 chars, resolved=True): Digital Rehabilitation for Healthy Aging Depends on Coordinated Care
+[2027-01-02 07:30:57 PM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 10, 'tried': 8, 'thin': 8}
