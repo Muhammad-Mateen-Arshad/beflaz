@@ -48222,3 +48222,13 @@
 [2027-01-02 05:55:06 PM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1404 in / 606 out tokens
 [2027-01-02 07:29:45 PM] [NEWS_BOT] [SUCCESS] Published: Trump says US will 'keep going' until all Iran war objectives met, seeks 'total victory'
 [2027-01-02 07:29:46 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1759 in / 462 out tokens
+[2027-01-02 07:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39502a32ed4a92ab4cc99a1594d8f
+[2027-01-02 07:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): 200 jobs at risk! Chinese donkey meat plant in Pakistan threatens shut
+[2027-01-02 07:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39502a32ed4a92ab4cc99a1594d8f
+[2027-01-02 07:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): CPEC 2.0 must drive Pakistan's economic competitiveness: Ahsan Iqbal
+[2027-01-02 07:29:47 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39502b20484b3086a4ed245f598a4
+[2027-01-02 07:29:47 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 07:29:49 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39502b20484b3086a4ed245f598a4
+[2027-01-02 07:29:49 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-02 07:30:14 PM] [JOBS_BOT] [SUCCESS] Published: Pakistan Civil Bureaucracy Postings and Transfer Notice
+[2027-01-02 07:30:15 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1324 in / 427 out tokens
