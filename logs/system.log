@@ -47934,3 +47934,12 @@
 [2027-01-02 03:32:54 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1533 in / 630 out tokens
 [2027-01-02 07:30:00 AM] [NEWS_BOT] [SUCCESS] Published: US, Israel launch new strikes on Iran, restarting conflict after months-long lull
 [2027-01-02 07:30:01 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1545 in / 495 out tokens
+[2027-01-02 07:30:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a77acb9041b5a5723e7a5895f6e
+[2027-01-02 07:30:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-02 07:30:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a77acb9041b5a5723e7a5895f6e
+[2027-01-02 07:30:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-02 07:30:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a77acb9041b5a5723e7a5895f6e
+[2027-01-02 07:30:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal
+[2027-01-02 07:30:05 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-02 07:31:05 AM] [JOBS_BOT] [SUCCESS] Published: Gwadar Meat Plant Jobs at Risk Over Export Restrictions
+[2027-01-02 07:31:06 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 883 in / 550 out tokens
