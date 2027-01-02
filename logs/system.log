@@ -48134,3 +48134,9 @@
 [2027-01-02 03:34:04 PM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
 [2027-01-02 03:34:37 PM] [DRAMAS_BOT] [SUCCESS] Published: 'Ertugrul' star Engin Altan returns with a new family drama, 'Aziz İstanbul'
 [2027-01-02 03:34:38 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 796 in / 574 out tokens
+[2027-01-02 03:34:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39190ee2a84f1b8bde6c387cd25c7
+[2027-01-02 03:34:39 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): Oxford to Cambridge: 4 scholarships that can fund your postgraduate st
+[2027-01-02 03:34:39 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b39190ee2a84f1b8bde6c387cd25c7
+[2027-01-02 03:34:39 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 165/400 chars, resolved=True): In opting into Trump school tax-credit program, Newsom recasts his leg
+[2027-01-02 03:35:58 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Doktor Para sa Bayan Act Medical Scholarships 2026
+[2027-01-02 03:35:58 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 797 in / 450 out tokens
