@@ -48188,3 +48188,11 @@
 [2027-01-02 05:50:00 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 10s
 [2027-01-02 05:50:31 PM] [DRAMAS_BOT] [SUCCESS] Published: Black Mirror Creator’s New Netflix Comedy Sets Release Date
 [2027-01-02 05:50:32 PM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1019 in / 499 out tokens
+[2027-01-02 05:50:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3938e8772b4748a83ce131acd4921
+[2027-01-02 05:50:33 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): Oxford to Cambridge: 4 scholarships that can fund your postgraduate st
+[2027-01-02 05:50:33 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3938e8772b4748a83ce131acd4921
+[2027-01-02 05:50:33 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 165/400 chars, resolved=True): In opting into Trump school tax-credit program, Newsom recasts his leg
+[2027-01-02 05:50:33 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 349/400 chars, resolved=True): Newark arithmetic: one urban campus, three price universes
+[2027-01-02 05:50:33 PM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 304/400 chars, resolved=True): University of Kentucky 2027 Guide: Costs and Admissions
+[2027-01-02 05:54:30 PM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Punjab Minority Student Scholarships 2026-27: Eligibility
+[2027-01-02 05:54:31 PM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1417 in / 676 out tokens
