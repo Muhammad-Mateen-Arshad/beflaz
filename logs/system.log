@@ -47924,3 +47924,11 @@
 [2027-01-02 03:32:28 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcbc673493397e9933a5d75a7f
 [2027-01-02 03:32:28 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 144/800 chars, resolved=True): 4 Stair Exercises a Strength Coach Recommends for Stronger Legs After 
 [2027-01-02 03:32:28 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-02 03:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcd763446659b631e09874e572
+[2027-01-02 03:32:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 139/400 chars, resolved=True): Seeing dinosaurs come to life on screen is like a dream, Edinburgh pal
+[2027-01-02 03:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcd763446659b631e09874e572
+[2027-01-02 03:32:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 197/400 chars, resolved=True): Seeing dinosaurs come to life on screen is ‘like a dream’, palaeontolo
+[2027-01-02 03:32:29 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fcd763446659b631e09874e572
+[2027-01-02 03:32:29 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Three new dinosaurs were hidden among fossils long filed as a single V
+[2027-01-02 03:32:53 AM] [HISTORY_BOT] [SUCCESS] Published: Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s
+[2027-01-02 03:32:54 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1533 in / 630 out tokens
