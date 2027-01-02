@@ -47896,3 +47896,14 @@
 [2027-01-02 03:31:23 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 155/300 chars, resolved=True): The Saddest Movies Of All Time
 [2027-01-02 03:31:51 AM] [DRAMAS_BOT] [SUCCESS] Published: What's on in Scotland in 2027: 27 best concerts, festivals and shows
 [2027-01-02 03:31:51 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1673 in / 425 out tokens
+[2027-01-02 03:31:52 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fa8a6384a709410a179791573f
+[2027-01-02 03:31:52 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 164/400 chars, resolved=True): 2026 Was The Year Of The Higher Education Mega Gift
+[2027-01-02 03:31:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386fa8a6384a709410a179791573f
+[2027-01-02 03:31:54 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 198/400 chars, resolved=True): Latest Election 2026 News and Updates
+[2027-01-02 03:31:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386faaa6894cb09dccb7dd4bd03ef
+[2027-01-02 03:31:54 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): PM announces Rs50 billion fund for education scholarships
+[2027-01-02 03:31:54 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386faaa6894cb09dccb7dd4bd03ef
+[2027-01-02 03:31:54 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): PM Shehbaz announces Rs 50 billion scholarship fund for youth in next 
+[2027-01-02 03:31:55 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-02 03:32:24 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: HEC MPhil PhD Admission Rules and 160 Exchange Scholarships
+[2027-01-02 03:32:25 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 837 in / 558 out tokens

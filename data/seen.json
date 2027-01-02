@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:005a8900cdc5d5b2": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Kazakhstan to brace for dust storms, ice slick and ground frosts",
-   "at": "2026-10-18T03:31:18+00:00"
-  },
-  "t:1e41be35758fad7f": {
-   "s": "rejected",
-   "n": "scholarships",
-   "t": "Clearwater gets update on downtown development projects",
-   "at": "2026-10-18T03:31:55+00:00"
-  },
   "u:a0e326a5e67a3204": {
    "s": "rejected",
    "n": "scholarships",
@@ -36008,6 +35996,18 @@
    "n": "dramas",
    "t": "What's on in Scotland in 2027: 27 best concerts, festivals and shows",
    "at": "2027-01-02T03:31:51+00:00"
+  },
+  "t:f428afd0b48d6ec1": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "HEC introduces new admission rules for MPhil and PHD admissions",
+   "at": "2027-01-02T03:32:24+00:00"
+  },
+  "u:f1bcb60b1c0a8c40": {
+   "s": "posted",
+   "n": "scholarships",
+   "t": "HEC introduces new admission rules for MPhil and PHD admissions",
+   "at": "2027-01-02T03:32:24+00:00"
   }
  }
 }
