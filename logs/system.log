@@ -48094,3 +48094,8 @@
 [2027-01-02 11:34:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38e0c00a054287ab729630a745661
 [2027-01-02 11:34:25 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 73/800 chars, resolved=True): Fitness trackers substitute scores for health goals, stressing users a
 [2027-01-02 11:34:25 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-02 11:34:25 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38e0c139d44706a0815e39d7788fc
+[2027-01-02 11:34:25 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 179/400 chars, resolved=True): New Spinosaurus dinosaur brought to life for Jurassic World video game
+[2027-01-02 11:34:27 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2027-01-02 11:36:02 AM] [HISTORY_BOT] [SUCCESS] Published: Best cheap days out on Norfolk and Essex £9.50 Hols – including seaside theme parks and fireworks
+[2027-01-02 11:36:03 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 1767 in / 391 out tokens
