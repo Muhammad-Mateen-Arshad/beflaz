@@ -48004,3 +48004,12 @@
 [2027-01-02 10:57:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
 [2027-01-02 10:58:03 AM] [JOBS_BOT] [SUCCESS] Published: CDA Islamabad Wildlife Park Project Work and Tenders
 [2027-01-02 10:58:04 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1101 in / 549 out tokens
+[2027-01-02 10:58:05 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d83c035b4798b1fd07e97350c51
+[2027-01-02 10:58:05 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 200/300 chars, resolved=True): Jim Osman
+[2027-01-02 10:58:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 292/300 chars, resolved=True): Osmanlı Devleti
+[2027-01-02 10:58:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d83ebfe74ca090ec58b523c6b34
+[2027-01-02 10:58:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 122/300 chars, resolved=True): 10 movies released since 2020 that are 10/10 masterpieces
+[2027-01-02 10:58:06 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d83e3e364616a93f566675ce43a
+[2027-01-02 10:58:06 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Everything Coming To Netflix In January 2027 — All The New Movies, TV 
+[2027-01-02 10:58:47 AM] [DRAMAS_BOT] [SUCCESS] Published: New OTT Releases This Week (January 1–3, 2027): Latest Movies and Web Series on Netflix, Prime Video, JioHotstar and More
+[2027-01-02 10:58:48 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1600 in / 794 out tokens
