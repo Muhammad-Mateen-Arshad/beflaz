@@ -48102,3 +48102,20 @@
 [2027-01-02 03:29:29 PM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2027-01-02 03:33:28 PM] [NEWS_BOT] [SUCCESS] Published: Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy
 [2027-01-02 03:33:28 PM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1596 in / 559 out tokens
+[2027-01-02 03:33:29 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3918c9fe1e45908ff4e3e1f158b3d
+[2027-01-02 03:33:29 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): 200 jobs at risk! Chinese donkey meat plant in Pakistan threatens shut
+[2027-01-02 03:33:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3918c9fe1e45908ff4e3e1f158b3d
+[2027-01-02 03:33:30 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 202/400 chars, resolved=True): CPEC 2.0 must drive Pakistan's economic competitiveness: Ahsan Iqbal
+[2027-01-02 03:33:30 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3918c9fe1e45908ff4e3e1f158b3d
+[2027-01-02 03:33:30 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-02 03:33:31 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3918ca277044f099c8c47d4bdf47d
+[2027-01-02 03:33:31 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 03:33:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3918ca277044f099c8c47d4bdf47d
+[2027-01-02 03:33:32 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-02 03:33:32 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3918ccc4d0475583ebe95349bf2d3
+[2027-01-02 03:33:32 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 03:34:00 PM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Combat operations resumed in Iran because president has a responsibili
+[2027-01-02 03:34:01 PM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3918ccabc74601ad8bc4f20cdd23b
+[2027-01-02 03:34:01 PM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 03:34:01 PM] [JOBS_BOT] [INFO] AI usage: 1 calls, 672 in / 420 out tokens
+[2027-01-02 03:34:01 PM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'already_seen': 9, 'rejected': 1}
