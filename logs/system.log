@@ -47992,3 +47992,15 @@
 [2027-01-02 07:34:29 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 998 in / 522 out tokens
 [2027-01-02 10:57:14 AM] [NEWS_BOT] [SUCCESS] Published: Dar speaks to Iran's Araghchi, stresses need for restraint and de-escalation following fresh US-Israeli strikes
 [2027-01-02 10:57:14 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1554 in / 443 out tokens
+[2027-01-02 10:57:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d80bd5304cfc96c65137f5d3b67
+[2027-01-02 10:57:16 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-02 10:57:16 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d80bd5304cfc96c65137f5d3b67
+[2027-01-02 10:57:16 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-02 10:57:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d80bd5304cfc96c65137f5d3b67
+[2027-01-02 10:57:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal
+[2027-01-02 10:57:17 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d80d5d6f4bdebde0001161999e8
+[2027-01-02 10:57:17 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 10:57:19 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38d80d5d6f4bdebde0001161999e8
+[2027-01-02 10:57:19 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-02 10:58:03 AM] [JOBS_BOT] [SUCCESS] Published: CDA Islamabad Wildlife Park Project Work and Tenders
+[2027-01-02 10:58:04 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1101 in / 549 out tokens
