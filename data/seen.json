@@ -9,18 +9,6 @@
   "history"
  ],
  "items": {
-  "u:cc676e36c359b8e9": {
-   "s": "rejected",
-   "n": "jobs",
-   "t": "Japan expected to rank sixth in Global GDP Rankings by 2027, IMF",
-   "at": "2026-10-18T18:20:55+00:00"
-  },
-  "t:a9c899f0ae322b16": {
-   "s": "posted",
-   "n": "dramas",
-   "t": "New 'Castlevania' Release Is Officially a Return to Form for the Gothic Fantasy Franchise",
-   "at": "2026-10-18T18:21:31+00:00"
-  },
   "u:d965bbf42ae3f0ff": {
    "s": "posted",
    "n": "dramas",
@@ -36008,6 +35996,18 @@
    "n": "history",
    "t": "Egyptian Hieroglyphs: The Language of the Gods, the Voice of an Ancient Civilization",
    "at": "2027-01-02T17:55:05+00:00"
+  },
+  "t:f49618d6d7b578ed": {
+   "s": "posted",
+   "n": "news",
+   "t": "Trump says US will 'keep going' until all Iran war objectives met, seeks 'total victory'",
+   "at": "2027-01-02T19:29:45+00:00"
+  },
+  "u:ad55b6c8b6119189": {
+   "s": "posted",
+   "n": "news",
+   "t": "Trump says US will 'keep going' until all Iran war objectives met, seeks 'total victory'",
+   "at": "2027-01-02T19:29:45+00:00"
   }
  }
 }
