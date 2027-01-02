@@ -48066,3 +48066,14 @@
 [2027-01-02 11:31:30 AM] [DRAMAS_BOT] [INFO] Skipped (source text too thin, 143/300 chars, resolved=True): Everything Coming To Netflix In January 2027 — All The New Movies, TV 
 [2027-01-02 11:32:38 AM] [DRAMAS_BOT] [SUCCESS] Published: 8 Elite Netflix Series to Binge Right Now
 [2027-01-02 11:32:38 AM] [DRAMAS_BOT] [INFO] AI usage: 1 calls, 1559 in / 555 out tokens
+[2027-01-02 11:32:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38e057eb9742a6a9ace46d1a0e927
+[2027-01-02 11:32:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 122/400 chars, resolved=True): Oxford to Cambridge: 4 scholarships that can fund your postgraduate st
+[2027-01-02 11:32:39 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38e057eb9742a6a9ace46d1a0e927
+[2027-01-02 11:32:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 165/400 chars, resolved=True): In opting into Trump school tax-credit program, Newsom recasts his leg
+[2027-01-02 11:32:39 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 363/400 chars, resolved=True): Newark arithmetic: one urban campus, three price universes
+[2027-01-02 11:32:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38e057c3db4d4692376c3ba2187f5
+[2027-01-02 11:32:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 203/400 chars, resolved=True): PM announces Rs50 billion fund for education scholarships
+[2027-01-02 11:32:40 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38e057c3db4d4692376c3ba2187f5
+[2027-01-02 11:32:40 AM] [SCHOLARSHIPS_BOT] [INFO] Skipped (source text too thin, 204/400 chars, resolved=True): PM Shehbaz announces Rs 50 billion scholarship fund for youth in next 
+[2027-01-02 11:34:22 AM] [SCHOLARSHIPS_BOT] [SUCCESS] Published: Pakistan Observer Podcast 2026 Educational Opportunities
+[2027-01-02 11:34:22 AM] [SCHOLARSHIPS_BOT] [INFO] AI usage: 1 calls, 1609 in / 489 out tokens
