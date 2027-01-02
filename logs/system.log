@@ -47985,3 +47985,8 @@
 [2027-01-02 07:33:09 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a834ca21406fabb68ccdf8b290a
 [2027-01-02 07:33:09 AM] [HEALTH_BOT] [INFO] Skipped (source text too thin, 120/800 chars, resolved=True): A Physical Therapist Shares 3 Exercises to Help You Hold a Wall Sit Lo
 [2027-01-02 07:33:09 AM] [HEALTH_BOT] [INFO] Nothing published this run: {'already_seen': 12, 'tried': 8, 'thin': 8}
+[2027-01-02 07:33:10 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38a836ee2047d48e4da0dac92ce38
+[2027-01-02 07:33:10 AM] [HISTORY_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Three new dinosaurs were hidden among fossils long filed as a single V
+[2027-01-02 07:33:11 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-02 07:34:28 AM] [HISTORY_BOT] [SUCCESS] Published: Vacaciones de verano en Mendoza: llega Family Park con dinosaurios gigantes y torneos gamer al Espacio Arizu
+[2027-01-02 07:34:29 AM] [HISTORY_BOT] [INFO] AI usage: 1 calls, 998 in / 522 out tokens
