@@ -47864,3 +47864,20 @@
 [2027-01-02 03:29:33 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
 [2027-01-02 03:30:09 AM] [NEWS_BOT] [SUCCESS] Published: Regional FMs to meet Iranian leaders tomorrow
 [2027-01-02 03:30:09 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1430 in / 500 out tokens
+[2027-01-02 03:30:11 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f42edfb47e08f90daa5bc9f0e9
+[2027-01-02 03:30:11 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-02 03:30:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f42edfb47e08f90daa5bc9f0e9
+[2027-01-02 03:30:12 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-02 03:30:12 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f42edfb47e08f90daa5bc9f0e9
+[2027-01-02 03:30:12 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal
+[2027-01-02 03:30:14 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f44df7d4ab2800cb3575c309b1
+[2027-01-02 03:30:14 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-02 03:30:41 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): Army trio fall as Wapda, KP reach TT semis
+[2027-01-02 03:30:41 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f469f934248a8d64635cb3abcb
+[2027-01-02 03:30:41 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 03:30:44 AM] [AI_BOT] [WARN] Gemini server busy, retrying in 5s
+[2027-01-02 03:31:19 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): NADRA and Passport Services Go Online as an Overseas Citizen’s Renewal
+[2027-01-02 03:31:20 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b386f6134224683ab1cb0a9fdd3beb
+[2027-01-02 03:31:20 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 160/400 chars, resolved=True): CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal
+[2027-01-02 03:31:20 AM] [JOBS_BOT] [INFO] AI usage: 2 calls, 2397 in / 956 out tokens
+[2027-01-02 03:31:20 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 6, 'already_seen': 5, 'rejected': 2}
