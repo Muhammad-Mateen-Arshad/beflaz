@@ -47806,3 +47806,21 @@
 [2027-01-02 12:57:37 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
 [2027-01-02 12:58:01 AM] [NEWS_BOT] [SUCCESS] Published: ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements
 [2027-01-02 12:58:02 AM] [NEWS_BOT] [INFO] AI usage: 1 calls, 1020 in / 512 out tokens
+[2027-01-02 12:58:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384b9bf512408a970e6aa30980168
+[2027-01-02 12:58:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 163/400 chars, resolved=True): Pakistan’s Political Year
+[2027-01-02 12:58:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384b9bf512408a970e6aa30980168
+[2027-01-02 12:58:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Nine cents: reigniting Pakistan's industrial engine
+[2027-01-02 12:58:04 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384b9bf512408a970e6aa30980168
+[2027-01-02 12:58:04 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 104/400 chars, resolved=True): The year ahead: What the world can expect in 2027
+[2027-01-02 12:58:05 AM] [AI_BOT] [INFO] Switched to Gemini key 2 of 5
+[2027-01-02 12:58:30 AM] [JOBS_BOT] [INFO] Rejected by quality gate (too many 'not specified' (source too thin)): EU ban on Russian LNG starts, UK energy bills up 26%
+[2027-01-02 12:58:30 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bb65bdf4a31979b7a7bcee9229
+[2027-01-02 12:58:30 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 12:58:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bb65bdf4a31979b7a7bcee9229
+[2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 80/400 chars, resolved=True): Radio Pakistan’s mobile app connects you with the world of information
+[2027-01-02 12:58:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bb8f70d40d09be4a0f66059639
+[2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 199/400 chars, resolved=True): Pakistan Army in 2026: Military achievements, strategic challenges und
+[2027-01-02 12:58:32 AM] [SOURCES_BOT] [WARN] Resolved but could not extract page text: http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384bb8fd244e238b1f626b2fdc89b
+[2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] Skipped (source text too thin, 130/400 chars, resolved=True): Convert United States Dollar To Pakistani Rupee
+[2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] AI usage: 1 calls, 1947 in / 354 out tokens
+[2027-01-02 12:58:32 AM] [JOBS_BOT] [INFO] Nothing published this run: {'tried': 8, 'thin': 7, 'rejected': 1, 'already_seen': 7}
